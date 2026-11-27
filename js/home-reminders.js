@@ -327,6 +327,7 @@
 
     root.innerHTML = cards.sort((a, b) => a.date - b.date).map(card => card.html).join('');
     renderBirthdayTab();
+    document.dispatchEvent(new CustomEvent('brief-reminders-updated'));
   }
 
   async function loadOccasions() {
@@ -340,6 +341,7 @@
     render();
   }
 
+  window.briefReminders = { nextBinCollection, nextClockChange, nextFestiveDate, sortedOccasions, milestoneText, typeLabel, nextOccurrence, get occasions() { return occasions; } };
   ensureBirthdayTab();
   render();
   loadOccasions();

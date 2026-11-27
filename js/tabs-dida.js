@@ -179,7 +179,7 @@
       const content=items.length?`${salesStrip}<div class="tab-list">${activityCards}</div>`:'<div class="empty">Nothing listed today.</div>';
       return `<section class="tab-group tab-group-fun" data-section-key="${esc(key)}">${heading}${content}</section>`;
     }
-    const list=(items||[]).slice(0,10);
+    const list=(items||[]).slice(0,12);
     const stories=list.map((item,index)=>story(item,section,index));
     const isAi=section==='ai';
     const listClass=isAi?'tab-list single-line-list':'tab-list news-grid';
@@ -236,6 +236,9 @@
     for(const item of items||[]){if(!kept.some(prev=>sameAiStory(item,prev)))kept.push(item)}
     return kept;
   }
+  // v7: Local, AI and Sweden show only stories from the last seven days.
+  function withinWeek(items){const cutoff=Date.now()-7*86400000;return (items||[]).filter(item=>{const t=Date.parse(item?.publishedAt||'');return Number.isFinite(t)&&t>=cutoff&&t<=Date.now()+6*3600000})}
+  window.briefWithinWeek=withinWeek;
   function newestFirst(items){return [...(items||[])].sort((a,b)=>(Date.parse(b.publishedAt||'')||0)-(Date.parse(a.publishedAt||'')||0))}
 
   function didaIcon(name){
@@ -307,12 +310,12 @@
     if(nav)nav.dataset.profile=profile;
     window.syncBriefInbox(profile);
     const news=[];
-    if(profile==='sofia'&&data.sections?.Sweden?.length)news.push(['Sweden',deduplicateNews(data.sections.Sweden).slice(0,10)]);
+    if(profile==='sofia'&&data.sections?.Sweden?.length)news.push(['Sweden',deduplicateNews(withinWeek(data.sections.Sweden)).slice(0,10)]);
     const whatsOnRegex=/\b(?:what['’]?s\s+(?:going\s+)?on|what\s+is\s+(?:going\s+)?on|things\s+to\s+do)\b/i;
-    const localNews=deduplicateNews(newestFirst((data.sections?.['Local news']||[]).filter(item=>!whatsOnRegex.test(`${item.title||''} ${item.summary||''}`)))).slice(0,10);
+    const localNews=deduplicateNews(newestFirst(withinWeek(data.sections?.['Local news']).filter(item=>!whatsOnRegex.test(`${item.title||''} ${item.summary||''}`)))).slice(0,12);
     news.push(['Local News',localNews]);
     document.getElementById('newsTabGroups').innerHTML=news.map(x=>group(x[0],x[1])).join('');
-    document.getElementById('aiTabGroups').innerHTML=group('',aiOrder(data.sections?.AI||[]).slice(0,10),'ai');
+    document.getElementById('aiTabGroups').innerHTML=group('',aiOrder(withinWeek(data.sections?.AI)).slice(0,10),'ai');
     const funItems=(data.sections?.Fun||[]).filter(item=>funEventInWindow(item));
     document.getElementById('funTabGroups').innerHTML=group('',funItems,'fun');
     document.getElementById('funCount').textContent=`${funItems.length} ${funItems.length===1?'event':'events'}`;

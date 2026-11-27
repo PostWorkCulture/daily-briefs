@@ -32,6 +32,6 @@ function dedupeTonight(items=[]){
 
 const originalRenderWatch=typeof renderWatch==='function'?renderWatch:null;
 if(originalRenderWatch){
-  renderWatch=function(items=[]){originalRenderWatch(dedupeTonight(items).slice(0,5));};
+  renderWatch=function(items=[]){originalRenderWatch(dedupeTonight(items).slice(0,3));};
   if(typeof state!=='undefined'&&state.data?.watch) renderWatch(state.data.watch);
 }

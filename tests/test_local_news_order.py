@@ -73,7 +73,7 @@ class LocalNewsOrderTests(unittest.TestCase):
             {
                 "title": f"Teddington local update {index}",
                 "summary": "",
-                "publishedAt": f"2026-08-{index + 10:02d}T09:00:00+01:00",
+                "publishedAt": f"2026-08-{20 + index // 4:02d}T{8 + index % 4:02d}:00:00+01:00",
                 "url": f"https://example.com/local-{index}",
             }
             for index in range(16)
@@ -85,15 +85,44 @@ class LocalNewsOrderTests(unittest.TestCase):
             "url": "https://example.com/not-local",
         }
 
-        with patch.object(refresh, "google_news", return_value=[rejected, *accepted]):
+        now = refresh.datetime(2026, 8, 25, 12, tzinfo=refresh.TZ)
+        with patch.object(refresh, "google_news", return_value=[rejected, *accepted]), patch.object(refresh, "NOW", now):
             result = refresh.local_news()
 
-        self.assertEqual(len(result), 16)
+        self.assertEqual(len(result), 12)
         self.assertNotIn(rejected["title"], {item["title"] for item in result})
-        self.assertEqual(
-            [item["publishedAt"] for item in result],
-            sorted((item["publishedAt"] for item in accepted), reverse=True),
-        )
+        dates = [item["publishedAt"] for item in result]
+        self.assertEqual(dates, sorted(dates, reverse=True))
+
+    def test_news_window_helper_drops_old_undated_and_future_items(self) -> None:
+        now = refresh.datetime(2026, 11, 27, 12, tzinfo=refresh.TZ)
+        items = [
+            {"title": "fresh", "publishedAt": "2026-11-26T09:00:00+00:00"},
+            {"title": "edge", "publishedAt": "2026-11-20T12:30:00+00:00"},
+            {"title": "old", "publishedAt": "2026-11-20T09:00:00+00:00"},
+            {"title": "undated", "publishedAt": ""},
+            {"title": "future", "publishedAt": "2026-12-01T09:00:00+00:00"},
+        ]
+        kept = refresh.within_news_window(items, now=now)
+        self.assertEqual([item["title"] for item in kept], ["fresh", "edge"])
+
+    def test_local_news_is_seven_days_only_and_never_widened(self) -> None:
+        now = refresh.datetime(2026, 8, 25, 12, tzinfo=refresh.TZ)
+        stale = [
+            {"title": f"Teddington archive story {i}", "summary": "", "url": f"https://example.com/old-{i}",
+             "publishedAt": f"2026-08-{10 + i:02d}T09:00:00+01:00"}
+            for i in range(8)
+        ]
+        fresh = [{"title": "Teddington library reopens", "summary": "", "url": "https://example.com/new",
+                  "publishedAt": "2026-08-24T09:00:00+01:00"}]
+        queries = []
+        def fake_google_news(query, limit=6, max_age_days=4):
+            queries.append((query, max_age_days))
+            return [*stale, *fresh]
+        with patch.object(refresh, "google_news", side_effect=fake_google_news), patch.object(refresh, "NOW", now):
+            result = refresh.local_news()
+        self.assertEqual([item["title"] for item in result], ["Teddington library reopens"])
+        self.assertTrue(queries and all(days == 7 and "when:7d" in query for query, days in queries))
 
     def test_routine_sports_results_are_rejected_but_significant_sports_news_is_kept(self) -> None:
         rejected = (

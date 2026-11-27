@@ -96,8 +96,10 @@ def check_icon_metadata_files() -> None:
             raise AssertionError(f"{profile} current world fact is not human-first")
         tv_picks = profile_data.get("watch") or []
         allowed_tv_lanes = {"dark-documentary", "dark-scripted", "sci-fi", "apple-premiere", "major-sport"}
-        if len(tv_picks) != 5:
-            raise AssertionError(f"{profile} must contain exactly five TV Picks")
+        # v7 (27 Nov 2026): three picks. Editions generated before v7 carried five.
+        legacy_edition = all(str(pick.get("generatedDate") or "") < "2026-11-27" for pick in tv_picks)
+        if len(tv_picks) != 3 and not (legacy_edition and len(tv_picks) == 5):
+            raise AssertionError(f"{profile} must contain exactly three TV Picks")
         if any(pick.get("interestLane") not in allowed_tv_lanes for pick in tv_picks):
             raise AssertionError(f"{profile} TV Picks contain an item outside Pete's strict interests: {tv_picks}")
         if sum(pick.get("interestLane") == "dark-documentary" for pick in tv_picks) < 3:
@@ -157,6 +159,20 @@ def check_icon_metadata_files() -> None:
             raise AssertionError(f"Coming up renderer does not reference {filename}")
 
 
+def open_sheet(page, tile_selector: str) -> None:
+    """v7 Living sky: rich Home content lives in a tile's detail sheet."""
+    if page.evaluate("document.querySelector('#skySheet')?.open"):
+        close_sheet(page)
+    page.locator(f"{tile_selector} .tile-open").click()
+    page.wait_for_function("document.querySelector('#skySheet')?.open === true", timeout=5000)
+
+
+def close_sheet(page) -> None:
+    if page.evaluate("document.querySelector('#skySheet')?.open"):
+        page.locator('#skySheet [data-sheet-close]').click()
+        page.wait_for_function("!document.querySelector('#skySheet')?.open", timeout=5000)
+
+
 def check_profile_routes(browser) -> None:
     cases = (
         (f"http://127.0.0.1:{PORT}/pete/", "pete"),
@@ -175,7 +191,7 @@ def check_profile_routes(browser) -> None:
             for attempt in range(2):
                 try:
                     page.wait_for_function(
-                        f"document.querySelector('#greeting')?.textContent === 'Hey {profile.title()}' && "
+                        f"/^Good (?:morning|afternoon|evening), {profile.title()}$/.test(document.querySelector('#greeting')?.textContent?.trim() || '') && "
                         f"document.querySelector('#primaryNav')?.dataset.profile === '{profile}'",
                         timeout=15000,
                     )
@@ -233,7 +249,7 @@ def check_reduced_motion(browser) -> None:
             try:
                 page.locator("#greeting").wait_for(state="visible", timeout=15000)
                 page.wait_for_function(
-                    "document.querySelector('#greeting')?.textContent?.trim() === 'Hey Pete'",
+                    "/^Good (?:morning|afternoon|evening), Pete$/.test(document.querySelector('#greeting')?.textContent?.trim() || '')",
                     timeout=15000,
                 )
                 page.locator("#view-news .tab-story").first.wait_for(
@@ -268,15 +284,16 @@ def check_reduced_motion(browser) -> None:
 
 
 def check_viewport(browser, name: str) -> None:
-    page = browser.new_page(viewport=VIEWPORTS[name])
+    page = browser.new_context(viewport=VIEWPORTS[name]).new_page()
     page.set_default_timeout(10000)
     try:
         page.goto(BASE_URL, wait_until="domcontentloaded", timeout=15000)
         page.locator("#greeting").wait_for(state="visible", timeout=10000)
         greeting = page.locator("#greeting")
-        if greeting.inner_text() != "Hey Pete":
-            raise AssertionError(f"{name}: Pete greeting is not 'Hey Pete'")
-        max_greeting_px = 52 if name == "mobile" else 68
+        if not re.fullmatch(r"Good (?:morning|afternoon|evening), Pete", greeting.inner_text().strip()):
+            raise AssertionError(f"{name}: Pete greeting is not the v7 time-of-day greeting")
+        # v7 Living sky: huge light greeting (supersedes the 52/68 px cap).
+        max_greeting_px = 120
         greeting_size = float(greeting.evaluate("el => parseFloat(getComputedStyle(el).fontSize)"))
         if greeting_size > max_greeting_px:
             raise AssertionError(
@@ -284,11 +301,11 @@ def check_viewport(browser, name: str) -> None:
             )
         page.evaluate("() => window.loadProfile('sofia')")
         page.wait_for_function(
-            "document.querySelector('#greeting')?.textContent === 'Hey Sofia'"
+            "/^Good (?:morning|afternoon|evening), Sofia$/.test(document.querySelector('#greeting')?.textContent?.trim() || '')"
         )
         page.evaluate("() => window.loadProfile('pete')")
         page.wait_for_function(
-            "document.querySelector('#greeting')?.textContent === 'Hey Pete'"
+            "/^Good (?:morning|afternoon|evening), Pete$/.test(document.querySelector('#greeting')?.textContent?.trim() || '')"
         )
         page.wait_for_timeout(1200)
         expected_links = {
@@ -395,10 +412,12 @@ def check_viewport(browser, name: str) -> None:
             r"""
             () => {
               const whatsOnRegex=/\b(?:what['’]?s\s+(?:going\s+)?on|what\s+is\s+(?:going\s+)?on|things\s+to\s+do)\b/i;
+              const cutoff = Date.now() - 7 * 86400000;
               const expected = [...(state.data?.sections?.['Local news'] || [])]
                 .filter(item => !whatsOnRegex.test(`${item.title||''} ${item.summary||''}`))
+                .filter(item => (Date.parse(item.publishedAt || '') || 0) >= cutoff)
                 .sort((a,b) => (Date.parse(b.publishedAt || '') || 0) - (Date.parse(a.publishedAt || '') || 0))
-                .slice(0, 10)
+                .slice(0, 12)
                 .map(item => item.title);
               const group = [...document.querySelectorAll('#newsTabGroups .tab-group')]
                 .find(section => section.querySelector('h3')?.textContent.trim() === 'Local News');
@@ -409,12 +428,13 @@ def check_viewport(browser, name: str) -> None:
         )
         if local_news_order["actual"] != local_news_order["expected"]:
             raise AssertionError(f"{name}: Local News is not rendered newest first: {local_news_order}")
-        if len(local_news_order["actual"]) != 10:
-            raise AssertionError(f"{name}: Local News must show exactly top 10 stories: {len(local_news_order['actual'])}")
+        # v7: up to 12 stories from the last seven days; fewer is correct, never padded.
+        if len(local_news_order["actual"]) > 12:
+            raise AssertionError(f"{name}: Local News must show at most 12 stories: {len(local_news_order['actual'])}")
 
         news_cards = page.locator('#newsTabGroups .tab-group .tab-story.news-card')
-        if news_cards.count() != 10:
-            raise AssertionError(f"{name}: Local News stories must show exactly 10 news cards: {news_cards.count()}")
+        if news_cards.count() > 12:
+            raise AssertionError(f"{name}: Local News stories must show at most 12 news cards: {news_cards.count()}")
 
         fire_stories = [t for t in local_news_order["actual"] if re.search(r"\b(?:fire|blaze)\b", t, re.IGNORECASE)]
         # Two fire stories are duplicates only when they cover the same place;
@@ -495,7 +515,9 @@ def check_viewport(browser, name: str) -> None:
         )
         if not home_order:
             raise AssertionError(f"{name}: Calendar is not above Coming up on Home")
+        open_sheet(page, '#homeRemindersSection')
         bin_reminder_text = page.locator('#homeReminders .home-reminder-card.bin').inner_text()
+        close_sheet(page)
         bin_reminder_copy = bin_reminder_text.casefold()
         recycling_week = 'recycling' in bin_reminder_copy
         valid_bin_copy = (
@@ -509,6 +531,7 @@ def check_viewport(browser, name: str) -> None:
         location_place, separator, location_region = location_text.partition('·')
         if not separator or not location_place.strip() or not location_region.strip():
             raise AssertionError(f"{name}: Fact location lacks wider country/region context: {location_text}")
+        open_sheet(page, '#calendarSection')
         calendar_cards = page.locator('#calendarSummaryCards button')
         if calendar_cards.count() != 2:
             raise AssertionError(f"{name}: expected two Calendar summary filters")
@@ -584,11 +607,13 @@ def check_viewport(browser, name: str) -> None:
         if page.locator('#calendarMonthTitle').inner_text() != month_before:
             raise AssertionError(f"{name}: Today does not return to the current calendar month")
         page.locator('[data-view-target="home"]').click()
-        calendar_cards.first.hover()
-        page.wait_for_timeout(250)
-        calendar_shadow = calendar_cards.first.evaluate("el => getComputedStyle(el).boxShadow")
 
+        sheet_for = {'#homeReminders .home-reminder-card': '#homeRemindersSection', '.uk-extreme': '#weatherPanel'}
         for selector in ('#homeReminders .home-reminder-card', '#sceneryFact', '#sceneryCard', '.uk-extreme'):
+            if selector in sheet_for:
+                open_sheet(page, sheet_for[selector])
+            else:
+                close_sheet(page)
             card = page.locator(selector).first
             card.hover()
             page.wait_for_timeout(250)
@@ -605,9 +630,10 @@ def check_viewport(browser, name: str) -> None:
                     f"shadow={shadow}, transform={transform}"
                 )
 
+        close_sheet(page)
         tv_cards = page.locator('#watchStrip .watch-card.artwork')
-        if tv_cards.count() != 5:
-            raise AssertionError(f"{name}: expected five exact-artwork TV Picks, found {tv_cards.count()}")
+        if tv_cards.count() != 3:
+            raise AssertionError(f"{name}: expected three exact-artwork TV Picks, found {tv_cards.count()}")
         for index in range(tv_cards.count()):
             card = tv_cards.nth(index)
             artwork = card.get_attribute('data-artwork') or ''
@@ -652,11 +678,13 @@ def check_viewport(browser, name: str) -> None:
         page.evaluate("renderWatch(state.data.watch)")
         if first_tv_title in page.locator('#watchStrip .watch-card b').all_text_contents():
             raise AssertionError(f"{name}: TV feedback was lost on rerender")
+        open_sheet(page, '#tvTile')
         page.locator('#tvPreferences summary').click()
         page.get_by_role('button', name=f'Restore {first_tv_title}', exact=True).click()
         if first_tv_title not in page.locator('#watchStrip .watch-card b').all_text_contents():
             raise AssertionError(f"{name}: restoring TV pick failed")
         page.locator('#tvPreferences summary').click()
+        close_sheet(page)
 
         page.locator('[data-view-target="fun"]').click()
         page.wait_for_function("window.scrollY < 2")
@@ -888,6 +916,7 @@ def check_viewport(browser, name: str) -> None:
             failures.append(
                 f"widescreen rail does not use the available space: {shell_width}px"
             )
+        open_sheet(page, '#homeRemindersSection')
         visual = page.evaluate(
             r"""
             () => {
@@ -915,10 +944,10 @@ def check_viewport(browser, name: str) -> None:
               };
               const canvasTitleSelectors = [
                 '#greeting',
-                '#homeRemindersSection .section-head h2',
-                '#calendarSection .section-head h2',
-                '#sceneryPanel .section-head h2',
-                '.tonight-block > .section-head h2',
+                '#homeRemindersSection .tile-head h2',
+                '#calendarSection .tile-head h2',
+                '#sceneryPanel .tile-head h2',
+                '#tvTile .tile-head h2',
                 '#view-news > .tab-panel > .section-head h2',
                 '#view-news .tab-group > h3',
                 '#view-ai .section-head h2',
@@ -934,6 +963,8 @@ def check_viewport(browser, name: str) -> None:
               return {
                 bodyRgb: rgb,
                 bodyBackgroundImage: bodyStyle.backgroundImage,
+                skyLayer: getComputedStyle(document.body, '::before').backgroundImage,
+                skyPhase: document.documentElement.dataset.sky || '',
                 bodyBackgroundColor: bodyStyle.backgroundColor,
                 factBeforeImage: Boolean(fact.compareDocumentPosition(image) & Node.DOCUMENT_POSITION_FOLLOWING),
                 factText: document.querySelector('#sceneryFactText')?.textContent?.trim() || '',
@@ -950,7 +981,7 @@ def check_viewport(browser, name: str) -> None:
                 dateColour: getComputedStyle(date).color,
                 canvasTitleColours: canvasTitles.map(node => getComputedStyle(node).color),
                 canvasTitleContrasts: canvasTitles.map(node => contrast(parseRgb(getComputedStyle(node).color), rgb)),
-                weatherTitleColour: getComputedStyle(document.querySelector('#weatherPanel .section-head h2')).color,
+                weatherTitleColour: getComputedStyle(document.querySelector('#weatherPanel .tile-head h2 .tile-open')).color,
                 sceneryImageFilter: getComputedStyle(document.querySelector('#sceneryImage')).filter,
                 sceneryImageVisible: !document.querySelector('#sceneryImage')?.hidden,
                 sceneryImageNaturalWidth: document.querySelector('#sceneryImage')?.naturalWidth || 0,
@@ -1003,16 +1034,11 @@ def check_viewport(browser, name: str) -> None:
             }
             """
         )
-        if visual["bodyRgb"] != [3, 5, 4]:
-            failures.append(f"Signal Grid black canvas changed: {visual['bodyRgb']}")
-        if "linear-gradient" not in visual["bodyBackgroundImage"]:
-            failures.append(
-                f"Signal Grid technical canvas is missing: {visual['bodyBackgroundImage']}"
-            )
-        if visual["bodyBackgroundColor"] != "rgb(3, 5, 4)":
-            failures.append(
-                f"body does not use the approved black canvas: {visual['bodyBackgroundColor']}"
-            )
+        # v7 Living sky supersedes the Signal Grid black canvas.
+        if "linear-gradient" not in visual["skyLayer"]:
+            failures.append(f"Living sky gradient is missing: {visual['skyLayer']}")
+        if visual["skyPhase"] not in {"night", "predawn", "sunrise", "dayGrey", "dayClear", "dusk"}:
+            failures.append(f"Living sky phase is not set: {visual['skyPhase']}")
         if visual["topbarCount"] != 0:
             failures.append("duplicate topbar date, weather or profile text remains")
         if visual["dateTop"] > 48:
@@ -1034,22 +1060,22 @@ def check_viewport(browser, name: str) -> None:
                 failures.append(f"weather card does not use its cached exact-place image: {card}")
             if not card["sourceHref"].startswith("https://commons.wikimedia.org/wiki/File:"):
                 failures.append(f"weather card image credit is not linked to its source: {card}")
-        if visual["greetingMarginTop"] < 16:
-            failures.append(f"greeting was not moved down: margin {visual['greetingMarginTop']}")
+
         if visual["heroBrandCount"] != 0:
             failures.append("visible Daily Briefs wordmark remains")
         approved_ink = "rgb(244, 247, 242)"
+        sky_ink = "rgb(246, 248, 251)"
         approved_muted_ink = "rgb(168, 176, 169)"
-        approved_copy_colours = {approved_ink, approved_muted_ink}
-        if visual["greetingColour"] != approved_ink or visual["dateColour"] != "rgb(124, 244, 106)":
+        approved_copy_colours = {approved_ink, approved_muted_ink, sky_ink, "rgba(246, 248, 251, 0.5)", "rgba(246, 248, 251, 0.72)"}
+        if visual["greetingColour"] != sky_ink or visual["dateColour"] != sky_ink:
             failures.append(
-                f"greeting or date does not use the Signal Grid colours: {visual}"
+                f"greeting or date does not use the Living sky ink: {visual['greetingColour']} / {visual['dateColour']}"
             )
-        if any(colour != approved_ink for colour in visual["canvasTitleColours"]):
+        if any(colour not in {approved_ink, sky_ink} for colour in visual["canvasTitleColours"]):
             failures.append(f"titles on the black canvas do not use the approved light ink: {visual['canvasTitleColours']}")
         if any(ratio < 4.5 for ratio in visual["canvasTitleContrasts"]):
             failures.append(f"titles on the black canvas fall below 4.5:1 contrast: {visual['canvasTitleContrasts']}")
-        if visual["weatherTitleColour"] != approved_ink:
+        if visual["weatherTitleColour"] not in {approved_ink, sky_ink}:
             failures.append(f"Weather title is not readable on its dark card: {visual['weatherTitleColour']}")
         if visual["sceneryImageFilter"] != "none" or any(value != "none" for value in visual["tvArtworkFilters"]):
             failures.append(
@@ -1126,7 +1152,7 @@ def check_viewport(browser, name: str) -> None:
             card = matching[0]
             if card["backgroundImage"] != "none" or card["backgroundColour"] != expected_colour:
                 failures.append(f"Coming up {theme} card is not on its dark Signal Grid surface {expected_colour}: {card}")
-            if any(colour != approved_ink for colour in card["textColours"]):
+            if any(colour not in {approved_ink, sky_ink} for colour in card["textColours"]):
                 failures.append(f"Coming up {theme} text does not use the approved light ink: {card}")
         reminder_tops = {round(card["top"]) for card in visual["reminderCards"]}
         if name != "mobile":
@@ -1136,6 +1162,7 @@ def check_viewport(browser, name: str) -> None:
                 failures.append(f"Coming up cards remain too tall for the compact row: {visual['reminderCards']}")
         elif len(reminder_tops) != len(visual["reminderCards"]):
             failures.append(f"Coming up cards overlap on mobile: {visual['reminderCards']}")
+        close_sheet(page)
         if visual["navAfter"] not in {"none", '""'}:
             failures.append(f"navigation star layer remains: {visual['navAfter']}")
         if any(content not in {"none", '""'} for content in visual["buttonAfter"]):
@@ -1159,7 +1186,11 @@ def check_viewport(browser, name: str) -> None:
             nav_button = page.locator(f'[data-view-target="{target}"]')
             nav_button.hover()
             page.wait_for_timeout(220)
-            actual_colour = nav_button.evaluate("el => getComputedStyle(el).color")
+            for _settle in range(10):  # let the 0.18s colour transition finish
+                actual_colour = nav_button.evaluate("el => getComputedStyle(el).color")
+                if actual_colour == expected_colour:
+                    break
+                page.wait_for_timeout(120)
             if actual_colour != expected_colour:
                 failures.append(
                     f"{target} navigation colour does not appear on hover: "
@@ -1266,7 +1297,7 @@ def check_viewport(browser, name: str) -> None:
         for profile in ("pete", "sofia"):
             page.evaluate(f"() => window.loadProfile('{profile}')")
             page.wait_for_function(
-                f"document.querySelector('#greeting')?.textContent === 'Hey {profile.title()}'"
+                f"/^Good (?:morning|afternoon|evening), {profile.title()}$/.test(document.querySelector('#greeting')?.textContent?.trim() || '')"
             )
             page.locator('[data-view-target="news"]').click()
             news_groups = page.evaluate(
@@ -1398,8 +1429,13 @@ def check_viewport(browser, name: str) -> None:
             if birthday["navPink"] != "255,150,205" or birthday["headingColour"] != approved_ink:
                 failures.append(f"{profile} Birthday heading is not readable light ink or navigation hover is not bright pink: {birthday}")
             birthday_card = page.locator('.birthday-card').first
-            birthday_card.hover()
-            page.wait_for_timeout(250)
+            for _attempt in range(4):
+                birthday_card.scroll_into_view_if_needed()
+                page.wait_for_timeout(300)
+                birthday_card.hover()
+                page.wait_for_timeout(250)
+                if birthday_card.evaluate("el => el.matches(':hover')"):
+                    break
             birthday_shadow = birthday_card.evaluate("el => getComputedStyle(el).boxShadow")
             birthday_transform = birthday_card.evaluate("el => getComputedStyle(el).transform")
             if "124, 244, 106" not in birthday_shadow or birthday_transform != "none":
@@ -1408,19 +1444,21 @@ def check_viewport(browser, name: str) -> None:
                     f"shadow={birthday_shadow}, transform={birthday_transform}"
                 )
             page.locator('[data-view-target="home"]').click()
+            open_sheet(page, '#homeRemindersSection')
             home_birthday = page.locator('.home-reminder-card.birthday')
             home_birthday.hover()
             page.wait_for_timeout(250)
             home_birthday_shadow = home_birthday.evaluate("el => getComputedStyle(el).boxShadow")
+            close_sheet(page)
             if "124, 244, 106" not in home_birthday_shadow:
                 failures.append(f"{profile} Home Birthday hover does not match Calendar glow")
 
         page.evaluate("() => window.loadProfile('pete')")
         page.wait_for_function(
-            "document.querySelector('#greeting')?.textContent === 'Hey Pete'"
+            "/^Good (?:morning|afternoon|evening), Pete$/.test(document.querySelector('#greeting')?.textContent?.trim() || '')"
         )
         page.locator('[data-view-target="dida"]').click()
-        page.locator('.dida-card').first.wait_for(state="visible", timeout=10000)
+        page.locator('#view-dida .dida-card').first.wait_for(state="visible", timeout=10000)
         dida = page.evaluate(
             r"""
             () => {
@@ -1462,7 +1500,7 @@ def check_viewport(browser, name: str) -> None:
         if dida["hasSaveBtn"] != 0 or dida["hasTriedBtn"] != 0:
             failures.append("Dida still has save favourite or tried buttons")
 
-        dida_card = page.locator('.dida-card').first
+        dida_card = page.locator('#view-dida .dida-card').first
         dida_card.hover()
         page.wait_for_timeout(250)
         dida_card_transform = dida_card.evaluate("el => getComputedStyle(el).transform")
@@ -1481,7 +1519,7 @@ def check_viewport(browser, name: str) -> None:
 
         page.evaluate("() => window.loadProfile('sofia')")
         page.wait_for_function(
-            "document.querySelector('#greeting')?.textContent === 'Hey Sofia'"
+            "/^Good (?:morning|afternoon|evening), Sofia$/.test(document.querySelector('#greeting')?.textContent?.trim() || '')"
         )
         ordered = page.locator('#primaryNav button:visible').evaluate_all("els => els.sort((a,b) => {const x=a.getBoundingClientRect(),y=b.getBoundingClientRect();return x.top-y.top || x.left-y.left}).map(e=>e.dataset.viewTarget)")
         if ordered.index('fun') + 1 != ordered.index('news'):
@@ -1506,10 +1544,35 @@ def check_viewport(browser, name: str) -> None:
         page.close()
 
 
+def edition_clock() -> str:
+    """09:00 London on the published edition's date. v7 news is seven-day only in
+    the browser, so the check views each edition as of its own morning."""
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    data = json.loads((ROOT / "data" / "pete.json").read_text(encoding="utf-8"))
+    day = (data.get("refreshStatus") or {}).get("date") or datetime.now(ZoneInfo("Europe/London")).date().isoformat()
+    return datetime.fromisoformat(f"{day}T09:00:00").replace(tzinfo=ZoneInfo("Europe/London")).isoformat()
+
+
+def pin_edition_clock(browser) -> None:
+    from datetime import datetime
+    when = datetime.fromisoformat(edition_clock())
+    original = browser.new_context
+
+    def new_context(*args, **kwargs):
+        kwargs.setdefault("timezone_id", "Europe/London")
+        context = original(*args, **kwargs)
+        context.clock.install(time=when)
+        return context
+
+    browser.new_context = new_context
+
+
 def main() -> int:
     check_icon_metadata_files()
     with sync_playwright() as p:
         browser = p.chromium.launch()
+        pin_edition_clock(browser)
         try:
             check_profile_routes(browser)
             check_reduced_motion(browser)

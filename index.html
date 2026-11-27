@@ -43,53 +43,119 @@
   <link rel="stylesheet" href="css/fluid-widescreen.css?v=20260924-events">
   <link rel="stylesheet" href="css/inbox-view.css?v=20260924-events">
   <link rel="stylesheet" href="css/fun.css?v=20260924-events">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@200..700&display=swap">
+  <link rel="stylesheet" href="css/living-sky.css?v=20261127-v7">
 </head>
 <body>
   <main class="app-shell">
-    <div class="brief-view active" id="view-home" data-view="home">
-      <section class="hero">
-        <div class="eyebrow" id="briefDate">Loading brief…</div>
-        <h1 id="greeting">Hey Pete</h1>
+    <div class="brief-view active sky-home" id="view-home" data-view="home">
+      <header class="sky-hero">
+        <p class="sky-dateline"><span id="briefDate">Loading brief…</span><span class="sky-edition">05:00 edition</span></p>
+        <h1 id="greeting">Good morning</h1>
+        <p class="sky-summary" id="skySummary" aria-live="polite"></p>
         <button type="button" class="inbox-mobile-entry" data-open-inbox hidden>Inbox</button>
-      </section>
+      </header>
 
       <div hidden aria-hidden="true"><span id="intro"></span><span id="weatherTemp"></span><span id="weatherSummary"></span><span id="calendarCount"></span><span id="calendarSummary"></span><span id="storyCount"></span></div>
 
-      <section class="panel-block weather-block" id="weatherPanel">
-        <div class="section-head"><h2>Weather</h2><span class="section-kicker">Met Office · KT8 2LE</span></div>
-        <div class="forecast-strip" id="forecastStrip"></div>
-        <div class="uk-yesterday" id="yesterdayExtremes" hidden></div>
+      <section class="sky-day" id="skyDay" aria-labelledby="skyDayTitle">
+        <h2 class="sky-label" id="skyDayTitle">Your day</h2>
+        <div class="sky-day-chart" id="skyDayChart"></div>
       </section>
 
-      <section class="panel-block calendar-block calendar-priority" id="calendarSection">
-        <div class="section-head"><h2>Calendar</h2><button class="calendar-open-button" type="button" data-open-calendar>Month view</button></div>
-        <div class="calendar-summary" id="calendarSummaryCards"></div>
-        <div class="list-card calendar-list" id="calendarList"></div>
-      </section>
+      <div class="bento" id="skyBento">
+        <article class="tile tile-weather" id="weatherPanel" data-tile="weather">
+          <header class="tile-head"><h2><button class="tile-open" type="button" aria-haspopup="dialog">Weather</button></h2><span class="tile-kicker">Met Office · KT8 2LE</span></header>
+          <div class="wx-motion" aria-hidden="true"></div>
+          <div class="tile-face" id="weatherFace"></div>
+          <div class="tile-detail" hidden>
+            <div class="forecast-strip" id="forecastStrip"></div>
+            <div class="uk-yesterday" id="yesterdayExtremes" hidden></div>
+            <p class="sheet-source"><a id="weatherSourceLink" href="https://weather.metoffice.gov.uk/forecast/gcpsrrk8m?nearestTo=West+Molesey+%28Surrey%29" target="_blank" rel="noopener noreferrer">Full Met Office forecast ↗</a></p>
+          </div>
+        </article>
 
-      <section class="panel-block home-reminders-block" id="homeRemindersSection">
-        <div class="section-head"><h2>Coming up</h2><span class="section-kicker">Home reminders</span></div>
-        <div class="home-reminders-grid" id="homeReminders" aria-live="polite"></div>
-      </section>
+        <article class="tile tile-today calendar-priority" id="calendarSection" data-tile="today">
+          <header class="tile-head"><h2><button class="tile-open" type="button" aria-haspopup="dialog">Today</button></h2><span class="tile-kicker">Google Calendar</span></header>
+          <div class="tile-face" id="todayFace"></div>
+          <div class="tile-detail" hidden>
+            <div class="sheet-actions"><button class="calendar-open-button" type="button" data-open-calendar>Month view</button></div>
+            <div class="calendar-summary" id="calendarSummaryCards"></div>
+            <div class="list-card calendar-list" id="calendarList"></div>
+          </div>
+        </article>
 
-      <section class="panel-block scenery-block" id="sceneryPanel">
-        <div class="section-head"><h2>Around the world</h2></div>
-        <a class="scenery-fact" id="sceneryFact" href="#" target="_blank" rel="noopener noreferrer">
-          <span id="sceneryFactLabel">Insane fact of the day</span>
-          <p id="sceneryFactText">Loading today’s fact…</p>
-          <small id="sceneryFactSource">Verified source</small>
-        </a>
-        <a class="scenery-card" id="sceneryCard" href="#" target="_blank" rel="noopener noreferrer">
-          <img id="sceneryImage" alt="Remarkable place around the world">
-          <div class="scenery-shade"></div>
-          <div class="scenery-copy"><span id="sceneryCountry">Explore</span><strong id="sceneryPlace">Somewhere remarkable</strong><small id="sceneryCredit"></small></div>
-        </a>
-      </section>
+        <article class="tile tile-arsenal" id="arsenalTile" data-tile="arsenal" hidden>
+          <header class="tile-head"><h2><button class="tile-open" type="button" aria-haspopup="dialog">Arsenal</button></h2><span class="tile-kicker">Men's first team</span></header>
+          <div class="tile-face" id="arsenalFace"></div>
+          <div class="tile-detail" id="arsenalDetail" hidden></div>
+        </article>
 
-      <section class="panel-block tonight-block">
-        <div class="section-head"><h2>TV Picks</h2><span class="section-kicker">Crime · Docs · Apple</span></div>
-        <div class="watch-strip" id="watchStrip"></div>
-      </section>
+        <article class="tile tile-coming" id="homeRemindersSection" data-tile="coming">
+          <header class="tile-head"><h2><button class="tile-open" type="button" aria-haspopup="dialog">Coming up</button></h2></header>
+          <div class="tile-face" id="comingFace"></div>
+          <div class="tile-detail" hidden>
+            <div class="home-reminders-grid" id="homeReminders" aria-live="polite"></div>
+          </div>
+        </article>
+
+        <article class="tile tile-local tile-full" id="localTile" data-tile="local">
+          <header class="tile-head"><h2><button class="tile-open" type="button" aria-haspopup="dialog">Local news</button></h2><span class="tile-kicker">Last 7 days</span></header>
+          <div class="tile-face" id="localFace"></div>
+          <div class="tile-detail" id="localDetail" hidden></div>
+        </article>
+
+        <article class="tile tile-tv tile-full tonight-block" id="tvTile" data-tile="tv">
+          <header class="tile-head"><h2><button class="tile-open" type="button" aria-haspopup="dialog">TV Picks</button></h2><span class="tile-kicker">Crime · Docs · Apple</span></header>
+          <div class="tile-face"><div class="watch-strip" id="watchStrip"></div></div>
+          <div class="tile-detail" id="tvDetail" hidden></div>
+        </article>
+
+        <article class="tile tile-dida" id="didaTile" data-tile="dida">
+          <header class="tile-head"><h2><button class="tile-open" type="button" aria-haspopup="dialog">Dida</button></h2><span class="tile-kicker">Play together</span></header>
+          <div class="tile-face" id="didaFace"></div>
+          <div class="tile-detail" id="didaDetail" hidden></div>
+        </article>
+
+        <article class="tile tile-world" id="sceneryPanel" data-tile="world">
+          <header class="tile-head"><h2><button class="tile-open" type="button" aria-haspopup="dialog">Around the world</button></h2></header>
+          <div class="tile-face world-face">
+            <a class="scenery-fact" id="sceneryFact" href="#" target="_blank" rel="noopener noreferrer">
+              <span id="sceneryFactLabel">Insane fact of the day</span>
+              <p id="sceneryFactText">Loading today’s fact…</p>
+              <small id="sceneryFactSource">Verified source</small>
+            </a>
+            <a class="scenery-card" id="sceneryCard" href="#" target="_blank" rel="noopener noreferrer">
+              <img id="sceneryImage" alt="Remarkable place around the world">
+              <div class="scenery-shade"></div>
+              <div class="scenery-copy"><span id="sceneryCountry">Explore</span><strong id="sceneryPlace">Somewhere remarkable</strong><small id="sceneryCredit"></small></div>
+            </a>
+          </div>
+          <div class="tile-detail" id="worldDetail" hidden></div>
+        </article>
+
+        <article class="tile tile-ai" id="aiTile" data-tile="ai">
+          <header class="tile-head"><h2><button class="tile-open" type="button" aria-haspopup="dialog">AI</button></h2><span class="tile-kicker">Last 7 days</span></header>
+          <div class="tile-face" id="aiFace"></div>
+          <div class="tile-detail" id="aiDetail" hidden></div>
+        </article>
+
+        <article class="tile tile-sweden" id="swedenTile" data-tile="sweden" hidden>
+          <header class="tile-head"><h2><button class="tile-open" type="button" aria-haspopup="dialog">Sweden</button></h2><span class="tile-kicker">Last 7 days</span></header>
+          <div class="tile-face" id="swedenFace"></div>
+          <div class="tile-detail" id="swedenDetail" hidden></div>
+        </article>
+
+        <article class="tile tile-birthday tile-full" id="birthdayTile" data-tile="birthday" hidden>
+          <header class="tile-head"><h2><button class="tile-open" type="button" aria-haspopup="dialog">Birthday</button></h2></header>
+          <div class="tile-face" id="birthdayFace"></div>
+          <div class="tile-detail" id="birthdayDetail" hidden></div>
+        </article>
+      </div>
+
+      <footer class="sky-footer" id="skyFooter"></footer>
 
       <section hidden><div id="interestGrid"></div><div id="contentGroups"></div><article id="leadCard"><h3></h3><p></p></article></section>
     </div>
@@ -198,5 +264,12 @@
   <script src="js/tv-picks-artwork.js?v=20260827a" defer></script>
   <script src="js/tv-feedback.js?v=20260905a" defer></script>
   <script src="js/arsenal-result-image.js?v=20260817f" defer></script>
+  <dialog class="sky-sheet" id="skySheet" aria-labelledby="skySheetTitle">
+    <div class="sky-sheet-inner">
+      <header class="sky-sheet-head"><h2 id="skySheetTitle"></h2><button type="button" class="sky-sheet-close" data-sheet-close aria-label="Close">×</button></header>
+      <div class="sky-sheet-body" id="skySheetBody"></div>
+    </div>
+  </dialog>
+  <script src="js/living-sky.js?v=20261127-v7" defer></script>
 </body>
 </html>

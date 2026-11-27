@@ -19,12 +19,6 @@ class QualityBoundaryTests(unittest.TestCase):
         self.assertFalse(refresh.local_family_activity_item({'title':'Hagley Park Road fire'}))
         self.assertFalse(refresh.local_family_activity_item({'title':'Adults-only Lego event in Kingston'}))
 
-    def test_adversarial_positive_words_do_not_pass(self):
-        for title in ('Trump promising Argentina support for Falklands demands', 'PIP benefit denials overturned after tribunal win', 'Fury and Joshua boxing talks reopened', 'Clock starts ticking on race to buy Scotland church'):
-            self.assertFalse(refresh.positive_uk_news_item_is_in_scope({'title':title}), title)
-        for title in ('NHS promising trial improves cancer treatment', 'Restored railway station reopens to passengers', 'Community charity football fundraiser raises £5000'):
-            self.assertTrue(refresh.positive_uk_news_item_is_in_scope({'title':title}), title)
-
     def test_old_weekend_listings_expire_but_future_seasons_remain(self):
         with patch.object(refresh, 'NOW', datetime(2026,9,5,tzinfo=refresh.TZ)):
             self.assertTrue(refresh.local_event_has_expired({'title':"What's on in Teddington this weekend",'publishedAt':'2026-08-27T09:00:00+01:00'}))

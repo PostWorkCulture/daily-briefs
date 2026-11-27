@@ -24,7 +24,13 @@ After every material change, report: Missing; Unexpectedly changed; Newly added;
 - [ ] General-bin weeks read `General & garden waste` and `Put out both bins`, without repetitive collection wording.
 - [ ] Coming up text remains wholly inside the left graphite column and does not overlap the right-side artwork.
 - [ ] `prefers-reduced-motion` disables scripted smooth scrolling, navigation animation, and visible transition duration; keyboard focus retains a real outline.
-- [ ] The greeting and every title on the black canvas use warm-white `#F4F7F2`, the date uses `#7CF46A`, and all meet at least 4.5:1 contrast.
+- [ ] v7 Living sky: the full-page gradient follows time of day and the written Met Office condition (pre-dawn indigo, sunrise amber, overcast grey-blue, dusk warm, night near-black) and every tile picks up its tint; greeting, date and tile titles stay light and readable on every sky.
+- [ ] Header shows the date and `05:00 edition`, then the huge light Geist greeting (`Good morning/afternoon/evening, Pete|Sofia`), then the template summary (weather + first calendar event + next Arsenal game for Pete only).
+- [ ] Your day line runs 06:00–midnight: real Met Office hourly temperatures only (an honest note when absent), sunrise/sunset labels, timed calendar events as bands, wettest window hatched only from written rain/shower conditions, bin day and birthday markers, pulsing now dot.
+- [ ] Home order: header, Your day, Weather (2×2), Today (2×1), Arsenal (Pete only), Coming up, Local news (full), TV Picks (3, full), Dida, Around the world, AI, Sweden (Sofia only), Birthday (birthday month only), footer (fact of the day, refresh time). Markets and UK News do not appear.
+- [ ] Bento grid: 4 columns desktop, 2 at ≤820 px, 1 at ≤560 px; frosted tiles with 24 px radius and a faint 1 px edge.
+- [ ] Tapping a tile (or its title button) opens a detail sheet; Esc, the close button or the backdrop closes it and returns every moved control (calendar filters, Coming up cards, England extremes, TV feedback) to its tile.
+- [ ] With `prefers-reduced-motion`, tile rise, line draw, number roll, now-dot pulse, weather motion and sheet animation are all off.
 
 ## Resilience
 
@@ -66,23 +72,23 @@ After every material change, report: Missing; Unexpectedly changed; Newly added;
 - [ ] News and Arsenal media blocks appear only after the exact publisher image loads and decodes at 1,200 × 675 or larger; failed or slow images leave a text-only story with no empty dark slab.
 - [ ] On mobile, only an image-verified lead uses full-width media; later verified images use compact thumbnails.
 - [ ] Around the world leads with its sourced fact and then its precisely matched linked image.
-- [ ] Around the world imagery and all five TV Pick artworks render in full colour with no grayscale filter.
+- [ ] Around the world imagery and all three TV Pick artworks render in full colour with no grayscale filter.
 - [ ] The current fact is human-first, genuinely unusual, source-verified, unused, not retired, and drawn from the people, population, traditions, records, or music range.
 - [ ] Every current and catalogue fact shows a useful `place/area · country/region` location line.
-- [ ] Five unique TV Picks per profile, each tied to a new episode from the previous or next seven days.
-- [ ] All five primary TV Picks are initially visible on desktop/mobile; voluntary hidden picks refill only from current eligible alternatives, and individual Restore works.
+- [ ] Three unique TV Picks per profile, each tied to a new episode from the previous or next seven days; at most six alternatives.
+- [ ] All three primary TV Picks are initially visible on desktop/mobile; voluntary hidden picks refill only from current eligible alternatives (keeping 1–2 documentaries), and individual Restore works.
 - [ ] Every TV Pick has an exact TVMaze programme image, service/channel, availability date, real destination, and today's generated date.
 - [ ] TV Picks history matches the displayed list; recent titles are avoided when enough fresh programmes exist.
 - [ ] TV Picks contain no routine sport; only World Cup, UEFA Euros or Wimbledon sport is permitted.
 - [ ] Every TV Pick passes a hard interest gate: dark/investigative documentary, dark crime/thriller/mystery, `Silo`/science fiction, a new Apple TV+ premiere, or an allowed major-sport programme.
-- [ ] The selection contains at least three qualifying documentaries, carries forward the previous day's picks instead of publishing a weaker mix, and contains no more than four documentaries when another eligible category is available.
+- [ ] The selection contains at least one and no more than two qualifying documentaries, and carries forward the previous day's picks instead of publishing a weaker mix.
 - [ ] TV Picks contain no reality programme or Gary Barlow, and no nature, travel, gardening, medical, food, light crime-comedy, routine enforcement, lifestyle, or generic documentary filler.
 - [ ] Recent-title avoidance is a soft freshness preference and never displaces a stronger on-profile programme.
 - [ ] BBC iPlayer, Channel 4 and Netflix receive first platform preference when equally strong current picks are available.
 - [ ] Local News is rendered newest to oldest after merging every configured local search.
-- [ ] Every Local News story has headline or summary evidence for the approved KT8 cluster; broad Surrey, Elmbridge, or London references and foreign/unrelated namesakes are rejected. The refresh may extend from 14 to 30 days for depth but does not widen the geography.
-- [ ] Local News targets 16 stories, prioritises named local publications and family or child activities, and excludes routine sports results unless the item covers an opening, major change, or major event.
-- [ ] Every UK News story has explicit positive-outcome evidence and contains no conflict, crime, death, disaster, scandal, crisis, fear-led, adversarial, or otherwise distressing subject; a short feed is topped up from the previous edition's positive stories, never a negative fallback.
+- [ ] Every Local News story has headline or summary evidence for the approved KT8 cluster; broad Surrey, Elmbridge, or London references and foreign/unrelated namesakes are rejected. Only stories from the last seven days are eligible; the window and geography are never widened to pad the section.
+- [ ] Local News shows up to 12 stories (fewer when the seven-day window is short), prioritises named local publications and family or child activities, and excludes routine sports results unless the item covers an opening, major change, or major event.
+- [ ] Local, AI and Sweden contain only stories published in the last seven days, at refresh, in carried top-ups and in the browser; the UK News section is gone.
 - [ ] Dida has one page-level title followed by exactly three graphite age-six zones with bright green titles and outlines.
 - [ ] Birthday months use a full-width single card, two balanced half-width cards, or three equal cards on one Chromebook row.
 - [ ] All offered sources and destinations are real and clickable.

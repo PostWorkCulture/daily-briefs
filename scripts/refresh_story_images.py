@@ -225,7 +225,7 @@ def candidates(payload: dict, profile: str) -> dict[str, list[dict]]:
     news_groups = []
     if profile == "sofia":
         news_groups.append(sections.get("Sweden") or [])
-    news_groups.extend([sections.get("Local news") or [], sections.get("UK news") or []])
+    news_groups.extend([sections.get("Local news") or []])
     arsenal = []
     if profile == "pete":
         arsenal.extend((payload.get("arsenal") or {}).get("news") or [])

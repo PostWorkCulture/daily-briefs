@@ -40,11 +40,23 @@
   }
   function draw() {
     const seen = new Set();
-    const visible = [...current, ...(state.data?.watchAlternatives || [])].filter(item => {
+    const isDoc = item => item?.interestLane === 'dark-documentary';
+    const pool = [...current, ...(state.data?.watchAlternatives || [])].filter(item => {
       const id = identity(item);
       if (hidden[id] || seen.has(id)) return false;
       seen.add(id); return true;
-    }).slice(0,5);
+    });
+    // v7: three picks with at least one and no more than two documentaries.
+    const visible = [];
+    for (const item of pool) {
+      if (visible.length === 3) break;
+      if (isDoc(item) && visible.filter(isDoc).length >= 2) continue;
+      visible.push(item);
+    }
+    if (visible.length && !visible.some(isDoc)) {
+      const doc = pool.find(item => isDoc(item) && !visible.includes(item));
+      if (doc) { if (visible.length === 3) visible[2] = doc; else visible.push(doc); }
+    }
     base(visible);
     document.querySelectorAll('#watchStrip .watch-card').forEach(card => {
       const item = visible.find(pick => pick.title === card.querySelector('b')?.textContent);

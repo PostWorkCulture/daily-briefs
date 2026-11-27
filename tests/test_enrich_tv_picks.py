@@ -216,61 +216,52 @@ class TvPickTests(unittest.TestCase):
         self.assertIn("Available since", last_week["meta"])
         self.assertIn("Thu 3 Sep", next_week["meta"])
 
+    @staticmethod
+    def scripted(count: int, start: int = 40) -> list[dict]:
+        return [
+            tv.candidate(
+                episode(f"Dark Thriller {i}", episode_id=start + i, show_type="Scripted", genres=["Drama", "Thriller"]),
+                date(2026, 8, 27),
+            )
+            for i in range(1, count + 1)
+        ]
+
     def test_selection_rolls_forward_before_reusing_recent_titles(self) -> None:
-        candidates = [tv.candidate(episode(f"Fresh Programme {i}", episode_id=i), date(2026, 8, 27)) for i in range(1, 7)]
+        candidates = [tv.candidate(episode(f"Fresh Programme {i}", episode_id=i), date(2026, 8, 27)) for i in range(1, 4)]
         old = tv.candidate(episode("Yesterday's Pick", episode_id=20), date(2026, 8, 27))
-        items = [item for item in [old, *candidates] if item]
+        items = [item for item in [old, *candidates, *self.scripted(2)] if item]
         history = [{"date": "2026-08-26", "titles": ["Yesterday's Pick"]}]
         selected = tv.select_picks(items, date(2026, 8, 27), history)
-        self.assertEqual(len(selected), 5)
+        self.assertEqual(len(selected), 3)
         self.assertNotIn("Yesterday's Pick", {item["title"] for item in selected})
 
-    def test_selection_is_documentary_led_when_strong_options_exist(self) -> None:
+    def test_selection_has_one_or_two_documentaries_when_strong_options_exist(self) -> None:
         documentaries = [
             tv.candidate(episode(f"Murder Investigation {i}", episode_id=i), date(2026, 8, 27))
             for i in range(1, 5)
         ]
-        scripted = [
-            tv.candidate(
-                episode(
-                    f"Dark Thriller {i}",
-                    episode_id=20 + i,
-                    show_type="Scripted",
-                    genres=["Drama", "Thriller"],
-                ),
-                date(2026, 8, 27),
-            )
-            for i in range(1, 4)
-        ]
-        selected = tv.select_picks([item for item in [*documentaries, *scripted] if item], date(2026, 8, 27), [])
+        selected = tv.select_picks([item for item in [*documentaries, *self.scripted(3)] if item], date(2026, 8, 27), [])
+        self.assertEqual(len(selected), 3)
         documentary_count = sum(item["interestLane"] == "dark-documentary" for item in selected)
-        self.assertGreaterEqual(documentary_count, 3)
-        self.assertLessEqual(documentary_count, 4)
+        self.assertGreaterEqual(documentary_count, 1)
+        self.assertLessEqual(documentary_count, 2)
 
-    def test_selection_fails_instead_of_publishing_too_few_picks(self) -> None:
-        items = [tv.candidate(episode(f"Programme {i}", episode_id=i), date(2026, 8, 27)) for i in range(1, 4)]
-        with self.assertRaisesRegex(RuntimeError, "Only 3 current TV Picks"):
-            tv.select_picks([item for item in items if item], date(2026, 8, 27), [])
-
-    def test_selection_fails_without_three_qualifying_documentaries(self) -> None:
+    def test_documentary_cap_is_never_relaxed_to_fill_the_list(self) -> None:
         documentaries = [
             tv.candidate(episode(f"Murder File {i}", episode_id=i), date(2026, 8, 27))
-            for i in range(1, 3)
+            for i in range(1, 7)
         ]
-        scripted = [
-            tv.candidate(
-                episode(
-                    f"Dark Thriller {i}",
-                    episode_id=40 + i,
-                    show_type="Scripted",
-                    genres=["Drama", "Thriller"],
-                ),
-                date(2026, 8, 27),
-            )
-            for i in range(1, 5)
-        ]
-        with self.assertRaisesRegex(RuntimeError, "Only 2 dark or investigative documentaries"):
-            tv.select_picks([item for item in [*documentaries, *scripted] if item], date(2026, 8, 27), [])
+        with self.assertRaisesRegex(RuntimeError, "Only 2 current TV Picks"):
+            tv.select_picks([item for item in documentaries if item], date(2026, 8, 27), [])
+
+    def test_selection_fails_instead_of_publishing_too_few_picks(self) -> None:
+        items = [tv.candidate(episode("Programme 1", episode_id=1), date(2026, 8, 27)), *self.scripted(1)]
+        with self.assertRaisesRegex(RuntimeError, "Only 2 current TV Picks"):
+            tv.select_picks([item for item in items if item], date(2026, 8, 27), [])
+
+    def test_selection_fails_without_any_qualifying_documentary(self) -> None:
+        with self.assertRaisesRegex(RuntimeError, "Only 0 dark or investigative documentaries"):
+            tv.select_picks([item for item in self.scripted(4) if item], date(2026, 8, 27), [])
 
     def test_crime_and_scandals_on_preferred_services_receive_priority(self) -> None:
         cable_crime = tv.candidate(

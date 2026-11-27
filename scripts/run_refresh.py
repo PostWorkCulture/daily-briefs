@@ -51,7 +51,6 @@ VALIDATION_COMPONENT_PATTERNS = (
     (r"Arsenal first-team news", "sections.Arsenal news"),
     (r"section content bleed: (?P<section>[^:]+?):", "sections.{section}"),
     (r"Local News", "sections.Local news"),
-    (r"UK News", "sections.UK news"),
     (r"family activity", "sections.Fun"),
     (r"\bimage\b|\bstory image", "storyImages"),
 )
@@ -277,7 +276,7 @@ def check_arsenal(profiles: dict[str, dict], previous: Previous, status: Status,
 
 def check_watch(profiles: dict[str, dict], previous: Previous, status: Status) -> None:
     picks = profiles["pete"].get("watch") or []
-    fresh = len(picks) == 5 and all(p.get("generatedDate") == status.today for p in picks)
+    fresh = len(picks) == 3 and all(p.get("generatedDate") == status.today for p in picks)
     if not fresh:
         status.carry("watch", "TV Picks could not be rebuilt for today")
         restore_watch(profiles, previous)

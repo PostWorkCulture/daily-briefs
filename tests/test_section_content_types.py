@@ -23,7 +23,7 @@ class SectionContentTypeTests(unittest.TestCase):
                     "url": "https://news.google.com/rss/articles/opaque-id"}
             with self.subTest(title=title):
                 self.assertEqual(editorial_news([item]), [])
-                for section in ("Local news", "UK news", "Sweden", "AI", "Arsenal news"):
+                for section in ("Local news", "Sweden", "AI", "Arsenal news"):
                     self.assertTrue(section_content_type_errors({section: [item]}))
 
     def test_job_directory_root_paths_rejected_without_title_clues(self) -> None:

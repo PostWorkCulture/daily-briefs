@@ -48,7 +48,6 @@ def previous_edition(tmp: Path) -> run_refresh.Previous:
     }
     sections = {
         "Local news": [{"title": f"Local {i}", "url": f"https://example.com/local-{i}", "publishedAt": f"2026-11-0{4 - i % 3}T0{i}:00:00+00:00", "contentType": "article"} for i in range(12)],
-        "UK news": [{"title": f"UK {i}", "url": f"https://example.com/uk-{i}", "contentType": "article"} for i in range(11)],
         "Arsenal news": list(arsenal["news"]),
     }
     weather = {"source": "Met Office", "temp": "9°", "daily": [{"date": "2026-11-05"}],
@@ -88,7 +87,7 @@ class CarryForwardTests(unittest.TestCase):
     def fresh_profiles(self) -> dict:
         return {
             "pete": {"worldFact": {"date": "2026-11-05"}, "weather": {"temp": "—", "daily": []}, "watch": [],
-                     "sections": {"Local news": [], "UK news": [], "Arsenal news": []},
+                     "sections": {"Local news": [], "Arsenal news": []},
                      "arsenal": {"lastResult": {"date": "2026-11-04T20:00:00+00:00", "opponent": "Slavia Prague", "result": "2–1"},
                                  "nextFixture": None, "leaguePosition": None, "news": []}},
             "sofia": {"worldFact": {"date": "2026-11-05"}, "weather": {"temp": "—", "daily": []}, "watch": [], "sections": {}},
@@ -155,7 +154,7 @@ class CarryForwardTests(unittest.TestCase):
             "Reporter watch is not newest first": "arsenal.transferRumours",
             "Arsenal trusted transfers are not newest first": "arsenal.transfers",
             "pete: section content bleed: Local news item 3 has contentType job": "sections.Local news",
-            "sofia: fewer than 10 UK News items": "sections.UK news",
+            "sofia: more than 12 Local News items": "sections.Local news",
             "image rule is not tied to a current article: https://x": "storyImages",
             "Fact history is empty": None,
         }
@@ -207,41 +206,57 @@ class ResilientSectionTests(unittest.TestCase):
             raise ConnectionError("feed down")
         with patch.object(refresh, "previous_section", return_value=self.previous), \
                 patch.object(refresh, "is_paywalled", return_value=False), \
-                patch.dict(refresh.SECTION_SCOPE_CHECKS, {"UK news": lambda item: True}):
-            items = refresh.resilient_section("UK news", build)
+                patch.dict(refresh.SECTION_SCOPE_CHECKS, {"Arsenal news": lambda item: True}):
+            items = refresh.resilient_section("Arsenal news", build)
         self.assertEqual(len(items), 12)
-        self.assertIn("UK news", refresh.CARRIED_SECTIONS)
-        self.assertIn("feed down", refresh.CARRIED_SECTIONS["UK news"])
+        self.assertIn("Arsenal news", refresh.CARRIED_SECTIONS)
+        self.assertIn("feed down", refresh.CARRIED_SECTIONS["Arsenal news"])
 
     def test_short_feed_keeps_fresh_items_first_and_dedupes(self) -> None:
         fresh = [{"title": "Kept 0", "url": "https://example.com/0", "publishedAt": "2026-11-05T08:00:00+00:00", "contentType": "article"},
                  {"title": "Brand new", "url": "https://example.com/new", "publishedAt": "2026-11-05T09:00:00+00:00", "contentType": "article"}]
         with patch.object(refresh, "previous_section", return_value=self.previous), \
                 patch.object(refresh, "is_paywalled", return_value=False), \
+                patch.object(refresh, "NOW", refresh.datetime(2026, 11, 5, 12, tzinfo=refresh.TZ)), \
                 patch.dict(refresh.SECTION_SCOPE_CHECKS, {"Local news": lambda item: True}):
             items = refresh.resilient_section("Local news", lambda: fresh)
         urls = [item["url"] for item in items]
         self.assertEqual(len(urls), len(set(urls)))
-        self.assertEqual(len(items), 13)
+        self.assertEqual(len(items), 12)  # v7 cap
         dates = [item["publishedAt"] for item in items]
         self.assertEqual(dates, sorted(dates, reverse=True))
 
     def test_full_feed_is_untouched(self) -> None:
         fresh = [{"title": f"Fresh {i}", "url": f"https://example.com/f{i}", "contentType": "article"} for i in range(10)]
         with patch.object(refresh, "previous_section", side_effect=AssertionError("must not read previous edition")):
-            items = refresh.resilient_section("UK news", lambda: fresh)
+            items = refresh.resilient_section("Arsenal news", lambda: fresh)
         self.assertEqual(items, fresh)
         self.assertEqual(refresh.CARRIED_SECTIONS, {})
 
     def test_carried_items_still_obey_scope_and_paywall(self) -> None:
         with patch.object(refresh, "previous_section", return_value=self.previous), \
                 patch.object(refresh, "is_paywalled", side_effect=lambda item: item["title"] == "Kept 1"), \
-                patch.dict(refresh.SECTION_SCOPE_CHECKS, {"UK news": lambda item: item["title"] != "Kept 2"}):
-            items = refresh.resilient_section("UK news", lambda: [])
+                patch.dict(refresh.SECTION_SCOPE_CHECKS, {"Arsenal news": lambda item: item["title"] != "Kept 2"}):
+            items = refresh.resilient_section("Arsenal news", lambda: [])
         titles = {item["title"] for item in items}
         self.assertNotIn("Kept 1", titles)
         self.assertNotIn("Kept 2", titles)
         self.assertEqual(len(items), 10)
+
+    def test_carried_news_items_older_than_seven_days_are_dropped(self) -> None:
+        with patch.object(refresh, "previous_section", return_value=self.previous), \
+                patch.object(refresh, "is_paywalled", return_value=False), \
+                patch.object(refresh, "NOW", refresh.datetime(2026, 11, 10, 12, tzinfo=refresh.TZ)), \
+                patch.dict(refresh.SECTION_SCOPE_CHECKS, {"Local news": lambda item: True}):
+            items = refresh.resilient_section("Local news", lambda: [])
+        # Only items published on 4 Nov are inside the window ending 10 Nov 12:00.
+        self.assertTrue(items)
+        self.assertTrue(all(item["publishedAt"].startswith("2026-11-04") for item in items))
+        for section in ("AI", "Sweden"):
+            with patch.object(refresh, "previous_section", return_value=self.previous), \
+                    patch.object(refresh, "is_paywalled", return_value=False), \
+                    patch.object(refresh, "NOW", refresh.datetime(2026, 11, 27, 12, tzinfo=refresh.TZ)):
+                self.assertEqual(refresh.resilient_section(section, lambda: []), [])
 
 
 if __name__ == "__main__":

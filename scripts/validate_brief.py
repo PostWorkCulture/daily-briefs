@@ -15,7 +15,7 @@ sys.path.insert(0, str(ROOT))
 import json
 from datetime import date, datetime, timedelta
 from pathlib import Path
-from scripts.refresh import local_news_item_is_in_scope, positive_uk_news_item_is_in_scope, section_content_type_errors
+from scripts.refresh import LOCAL_NEWS_LIMIT, NEWS_WINDOW_DAYS, NEWS_WINDOW_SECTIONS, local_news_item_is_in_scope, section_content_type_errors
 from zoneinfo import ZoneInfo
 today_date=datetime.now(ZoneInfo('Europe/London')).date()
 today=today_date.isoformat()
@@ -48,12 +48,14 @@ for profile in ('pete','sofia'):
         assert str(photo.get('page') or '').startswith('https://commons.wikimedia.org/wiki/File:'), f'{profile}: {kind} image has no source page'
         assert str(photo.get('credit') or '').strip(), f'{profile}: {kind} image has no credit'
     picks=data.get('watch') or []
-    assert len(picks)==5, f'{profile}: expected exactly 5 TV Picks'
+    assert len(picks)==3, f'{profile}: expected exactly 3 TV Picks'
+    assert len(data.get('watchAlternatives') or [])<=6, f'{profile}: more than 6 TV Pick alternatives'
     assert all((x.get('title') or '').strip() for x in picks), f'{profile}: unnamed TV Pick'
     assert len({x.get('title','').casefold() for x in picks})==len(picks), f'{profile}: duplicate TV Pick'
     allowed_tv_lanes={'dark-documentary','dark-scripted','sci-fi','apple-premiere','major-sport'}
     assert all(x.get('interestLane') in allowed_tv_lanes for x in picks), f'{profile}: TV Picks contain off-profile filler'
-    assert sum(x.get('interestLane')=='dark-documentary' for x in picks)>=3, f'{profile}: TV Picks are not documentary-led'
+    doc_count=sum(x.get('interestLane')=='dark-documentary' for x in picks)
+    assert 1<=doc_count<=2, f'{profile}: TV Picks must include 1-2 documentaries (found {doc_count})'
     for pick in picks:
         assert pick.get('contentType')=='tv-pick', f'{profile}: non-programme TV Pick'
         if 'watch' not in carried:
@@ -73,14 +75,20 @@ for profile in ('pete','sofia'):
     sections=data.get('sections') or {}
     content_errors=section_content_type_errors(sections)
     assert not content_errors, f"{profile}: section content bleed: {'; '.join(content_errors)}"
+    assert 'UK news' not in sections, f'{profile}: removed UK News section returned'
+    assert 'Markets' not in sections and 'markets' not in data, f'{profile}: removed Markets section returned'
     local_items=sections.get('Local news') or []
-    assert len(local_items)>=10, f'{profile}: fewer than 10 Local News items'
+    assert len(local_items)<=LOCAL_NEWS_LIMIT, f'{profile}: more than {LOCAL_NEWS_LIMIT} Local News items'
+    now_london=datetime.now(ZoneInfo('Europe/London'))
+    for section_name in NEWS_WINDOW_SECTIONS:
+        for item in sections.get(section_name) or []:
+            published=datetime.fromisoformat(str(item.get('publishedAt') or '').replace('Z','+00:00'))
+            if published.tzinfo is None:
+                published=published.replace(tzinfo=ZoneInfo('Europe/London'))
+            assert now_london-published<=timedelta(days=NEWS_WINDOW_DAYS), f'{profile}: {section_name} story is older than {NEWS_WINDOW_DAYS} days: {item.get("title")}'
     assert all(local_news_item_is_in_scope(item) for item in local_items), f'{profile}: Local News contains a story outside the approved KT8 area'
     local_dates=[str(item.get('publishedAt') or '') for item in local_items]
     assert local_dates==sorted(local_dates,reverse=True), f'{profile}: Local News is not newest first'
-    uk_items=sections.get('UK news') or []
-    assert len(uk_items)>=10, f'{profile}: fewer than 10 UK News items'
-    assert all(positive_uk_news_item_is_in_scope(item) for item in uk_items), f'{profile}: UK News contains a non-positive story'
 
 tv_history=json.loads(Path('data/tv-picks-history.json').read_text()).get('days') or []
 assert tv_history and ('watch' in carried or tv_history[-1].get('date')==today), 'TV Picks history was not updated today'
@@ -188,7 +196,7 @@ seen={}
 all_articles=set()
 for data in (pete,sofia):
     sections=data.get('sections') or {}
-    for section in ('Local news','UK news','Sweden','AI','Career','Arsenal news'):
+    for section in ('Local news','Sweden','AI','Career','Arsenal news'):
         all_articles.update(str(item.get('url') or '').strip() for item in sections.get(section) or [])
     arsenal=data.get('arsenal') or {}
     all_articles.update(str(item.get('url') or '').strip() for item in arsenal.get('news') or [])
@@ -202,4 +210,4 @@ for article,rule in rules.items():
     key=src.split('#',1)[0]
     assert key not in seen, f'duplicate story image: {article} and {seen.get(key)}'
     seen[key]=article
-print(f'Validated {len(rules)} exact publisher image rules, strict section content types, a permanent no-repeat fact history, 10+ Local/UK stories, trusted Arsenal transfers, England-only weather extremes, newest-first UK public-sector AI jobs, dynamic two-week exact-artwork TV Picks and full Arsenal fixture details')
+print(f'Validated {len(rules)} exact publisher image rules, strict section content types, a permanent no-repeat fact history, up to 12 seven-day Local stories, seven-day AI/Sweden news, trusted Arsenal transfers, England-only weather extremes, newest-first UK public-sector AI jobs, three exact-artwork TV Picks with 1-2 documentaries and full Arsenal fixture details')

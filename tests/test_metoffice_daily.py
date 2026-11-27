@@ -80,5 +80,26 @@ class MetOfficeDailyForecastTests(unittest.TestCase):
         self.assertNotIn("Forecast", [day["condition"] for day in daily])
 
 
+    def test_hourly_today_reads_time_temperature_rain_and_condition(self) -> None:
+        html = (
+            '<div data-date="2026-10-15"><table>'
+            '<tr class="step-time"><th>Time</th><td>06:00</td><td>09:00</td><td>12:00</td></tr>'
+            '<tr class="weather-symbols"><th>Weather</th><td><img alt="Overcast"></td><td><img alt="Light rain"></td><td><img alt="Sunny intervals"></td></tr>'
+            '<tr class="step-temp"><th>Temperature</th><td>9°</td><td>12°</td><td>15°</td></tr>'
+            '<tr class="step-feels-like"><th>Feels like</th><td>6°</td><td>9°</td><td>13°</td></tr>'
+            '<tr class="precipitation-chance-row"><th>Chance of precipitation</th><td>&lt;5%</td><td>70%</td><td>≥95%</td></tr>'
+            '</table></div>'
+        )
+        hourly = metoffice.hourly_today(BeautifulSoup(html, "html.parser"), "2026-10-15")
+        self.assertEqual([h["time"] for h in hourly], ["06:00", "09:00", "12:00"])
+        self.assertEqual([h["temp"] for h in hourly], [9, 12, 15])
+        self.assertEqual([h["rainChance"] for h in hourly], [4, 70, 95])
+        self.assertEqual([h["condition"] for h in hourly], ["Overcast", "Light rain", "Sunny intervals"])
+
+    def test_hourly_today_returns_nothing_rather_than_guessing(self) -> None:
+        self.assertEqual(metoffice.hourly_today(BeautifulSoup(fixture_html(), "html.parser"), "2026-10-15"), [])
+        self.assertEqual(metoffice.hourly_today(BeautifulSoup("<html></html>", "html.parser"), "2026-10-15"), [])
+
+
 if __name__ == "__main__":
     unittest.main()

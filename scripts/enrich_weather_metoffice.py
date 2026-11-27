@@ -97,6 +97,60 @@ def hourly_peak_rain(soup: BeautifulSoup) -> dict[str, int]:
     return peaks
 
 
+def _row_cells(row) -> list:
+    """Data cells of an hourly-table row, skipping the row's own heading cell."""
+    cells = row.find_all(["td", "th"])
+    if cells and cells[0].name == "th" and not re.search(r"\d", cells[0].get_text(" ", strip=True)):
+        cells = cells[1:]
+    return cells
+
+
+def hourly_today(soup: BeautifulSoup, day: str | None = None) -> list[dict]:
+    """Hour-by-hour Met Office values for one date: time, temperature, rain chance
+    and written condition. Additive to the daily forecast; returns [] when the
+    hourly table cannot be read so nothing is ever guessed."""
+    day = day or NOW.date().isoformat()
+    section = next(
+        (s for s in soup.find_all(attrs={"data-date": True}) if str(s.get("data-date", ""))[:10] == day),
+        None,
+    )
+    if section is None:
+        return []
+    times: list[str] = []
+    temps: list[int | None] = []
+    rain: list[int | None] = []
+    conditions: list[str | None] = []
+    for row in section.find_all("tr"):
+        classes = " ".join(row.get("class") or []).lower()
+        cells = _row_cells(row)
+        texts = [clean(c.get_text(" ", strip=True)) for c in cells]
+        if not times and sum(bool(re.fullmatch(r"\d{1,2}:\d{2}", t)) for t in texts) >= 2:
+            times = [t.zfill(5) if re.fullmatch(r"\d{1,2}:\d{2}", t) else "" for t in texts]
+        elif "precipitation-chance" in classes:
+            rain = [4 if t.startswith("<") else (int(m.group(1)) if (m := re.fullmatch(r"[≥>]?\s*(\d+)%", t)) else None) for t in texts]
+        elif "temp" in classes and "feel" not in classes and not temps:
+            temps = [int(m.group(1)) if (m := re.search(r"(-?\d+)\s*°", t)) else None for t in texts]
+        elif ("symbol" in classes or "weather-type" in classes) and not conditions:
+            conditions = [
+                (condition_from(img["alt"]) if (img := c.find("img", alt=True)) else None) or condition_from(c.get_text(" ", strip=True))
+                for c in cells
+            ]
+    if not times or not temps:
+        return []
+    out = []
+    for i, time in enumerate(times):
+        temp = temps[i] if i < len(temps) else None
+        if not time or temp is None:
+            continue
+        out.append({
+            "time": time,
+            "temp": temp,
+            "rainChance": rain[i] if i < len(rain) else None,
+            "condition": conditions[i] if i < len(conditions) else None,
+        })
+    return out
+
+
 def daily_blocks(soup: BeautifulSoup) -> list[dict]:
     hourly_rain = hourly_peak_rain(soup)
     # Forecast-day cards have headings such as “Today” or “Mon 17 Aug”.
@@ -233,6 +287,7 @@ def met_weather() -> dict:
             "condition": current_condition or "Forecast",
             "currentRainChance": current_rain,
             "daily": daily[:7],
+            "hourly": hourly_today(soup),
             "bestOutdoor": best_outdoor(daily, current_rain, current_condition),
             "source": "Met Office",
             "sourceUrl": MET_URL,

@@ -28,7 +28,7 @@ HISTORY_PATH = DATA / "tv-picks-history.json"
 TVMAZE_BROADCAST = "https://api.tvmaze.com/schedule"
 TVMAZE_STREAMING = "https://api.tvmaze.com/schedule/web"
 TZ = ZoneInfo("Europe/London")
-PICK_COUNT = 5
+PICK_COUNT = 3
 PAST_DAYS = 7
 FUTURE_DAYS = 7
 
@@ -107,8 +107,10 @@ LOW_FIT_DOCUMENTARY_TERMS = re.compile(
     re.I,
 )
 HISTORY_SCORE_PENALTY = 35
-DOCUMENTARY_TARGET = 3
-DOCUMENTARY_CAP_WHEN_MIXED = 4
+# v7 (27 Nov 2026): three picks, at least one and no more than two documentaries.
+DOCUMENTARY_TARGET = 1
+DOCUMENTARY_CAP = 2
+ALTERNATIVES_COUNT = 6
 PREFERRED_SERVICE_WEIGHTS = {
     "Netflix": 60,
     "BBC iPlayer": 60,
@@ -493,22 +495,23 @@ def select_picks(candidates: list[dict[str, Any]], day: date, history: list[dict
         ):
             break
 
-    has_non_documentary = any(item.get("interestLane") != "dark-documentary" for item in ranked)
+    def documentary_full(item: dict[str, Any]) -> bool:
+        return (
+            item.get("interestLane") == "dark-documentary"
+            and len([pick for pick in selected if pick.get("interestLane") == "dark-documentary"]) >= DOCUMENTARY_CAP
+        )
+
     for item in ranked:
-        if (
-            has_non_documentary
-            and item.get("interestLane") == "dark-documentary"
-            and len([pick for pick in selected if pick.get("interestLane") == "dark-documentary"])
-            >= DOCUMENTARY_CAP_WHEN_MIXED
-        ):
+        if documentary_full(item):
             continue
         add_with_variety(item)
         if len(selected) == PICK_COUNT:
             break
 
     if len(selected) < PICK_COUNT:
+        # Relax source/category variety, never the documentary cap.
         for item in ranked:
-            if item in selected:
+            if item in selected or documentary_full(item):
                 continue
             selected.append(item)
             if len(selected) == PICK_COUNT:
@@ -552,7 +555,7 @@ def main() -> None:
         if item['title'].casefold() not in seen:
             seen.add(item['title'].casefold())
             alternatives.append(item)
-        if len(alternatives) == 12:
+        if len(alternatives) == ALTERNATIVES_COUNT:
             break
     save(picks, day, history, alternatives)
     print(f"TV Picks: selected {len(picks)} current programmes for {day.isoformat()} from {len(candidates)} exact-artwork candidates")

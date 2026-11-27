@@ -171,52 +171,31 @@ TOPIC_ONLY_TITLES = frozenset({
     'sunbury-on-thames'
 })
 
-UK_POSITIVE_NEWS_QUERIES = (
-    '("United Kingdom" OR Britain OR British OR England OR Scotland OR Wales OR "Northern Ireland") '
-    '(breakthrough OR "promising trial" OR "new treatment" OR "new test" OR discovery OR innovation OR "save lives")',
-    '("United Kingdom" OR Britain OR British OR England OR Scotland OR Wales OR "Northern Ireland") '
-    '(charity OR community OR volunteer OR reunited OR rescued OR restored OR reopened OR celebrates OR award OR milestone OR fundraising)',
-    '("United Kingdom" OR Britain OR British OR England OR Scotland OR Wales OR "Northern Ireland") '
-    '(conservation OR renewable OR "clean energy" OR "jobs created" OR "new homes" OR investment OR funding OR regeneration OR "record low")',
-    '(Britain OR England OR Scotland OR Wales) ("NHS trial" OR "charity raises" OR "species returns" OR "free school meals" OR "community opens")',
-    'site:positive.news (UK OR Britain OR England OR Scotland OR Wales)',
-)
-UK_POSITIVE_NEWS_EVIDENCE = re.compile(
-    r"\b(?:good news|breakthrough|promising (?:clinical |medical )?(?:trial|treatment|results)|"
-    r"improv(?:e[ds]?|ement|ing)|rescu(?:e[ds]?|ing)|saved?|"
-    r"reunit(?:e[ds]?|ing)|recover(?:y|ed|ing|s)?|restor(?:e[ds]?|ation|ing)|"
-    r"reopen(?:s|ed|ing)? (?:to|for|after)|(?:station|museum|library|park|centre|community service) (?:reopens?|opens?)|"
-    r"award(?:ed|s)?|honou?red|milestone|"
-    r"celebrat(?:e[ds]?|ing)|record[- ]breaking|discover(?:y|ed|ies)|innovation|"
-    r"new treatment|new (?:medical|diagnostic|screening|health) test|can spot|"
-    r"save lives?|life[- ]saving|fundrais(?:er|ing)|"
-    r"raises? (?:£|\$|€|\d)|donat(?:e[ds]?|ion|ions|ing)|volunteer(?:s|ed|ing)?|"
-    r"funding (?:secured|awarded|announced)|investment (?:secured|announced)|"
-    r"grants? (?:awarded|secured)|(?:jobs?|apprenticeships?) (?:created|secured|saved)|"
-    r"new (?:jobs|apprenticeships?|homes|schools|hospitals?|services?)|species (?:returns?|recovers?)|"
-    r"population (?:recovers?|rebounds?)|clean energy|renewable|cuts? emissions|"
-    r"record low|free (?:meals|care|support|travel|classes))\b",
-    re.I,
-)
-UK_NEGATIVE_NEWS_EVIDENCE = re.compile(
-    r"\b(?:murder(?:ed|s)?|killed|killing|dead|deaths?|dies?|fatal(?:ity|ities)?|"
-    r"attack(?:ed|s)?|war|bomb(?:ing|ed|s)?|explosion|shoot(?:ing|s)?|"
-    r"stab(?:bing|bed|s)?|rape|sexual assault|abuse|terror(?:ism|ist)?|hostage|"
-    r"genocide|death penalty|pleads? (?:guilty|not guilty)|charged with|arrest(?:ed|s)?|"
-    r"jailed|prison sentence|police hunt|crash(?:ed|es)?|collision|disaster|"
-    r"earthquake|wildfire|flood(?:ing|ed|s)?|crisis|emergency|outbreak|shortage|"
-    r"collapse|bankrupt(?:cy)?|funding cuts?|spending cuts?|job losses|layoffs?|"
-    r"closures?|scandal|fraud|corruption|protest(?:s|ers)?|strike action|warning|"
-    r"threat(?:ens?|ened)?|fears?|concerns?|at risk|long waits?|waiting list|"
-    r"mental health crisis|homeless(?:ness)?|poverty|sanctions?|invades?|air strike|"
-    r"drone attack|territorial dispute|sovereignty|Falklands|demands?|denied|denials?|"
-    r"tribunals?|boxing talks?|talks reopened|clock starts ticking|race to buy|ends? (?:its|their|her|his)|axed)\b",
-    re.I,
-)
+# v7 news window (27 Nov 2026): Local, AI and Sweden publish only stories from
+# the last seven days. The window is never widened to pad a section.
+NEWS_WINDOW_DAYS = 7
+LOCAL_NEWS_LIMIT = 12
+NEWS_WINDOW_SECTIONS = ("Local news", "AI", "Sweden")
+
+
+def within_news_window(items: list[dict], days: int = NEWS_WINDOW_DAYS, now: datetime | None = None) -> list[dict]:
+    """Keep only items with a parseable publishedAt inside the last `days` days."""
+    now = now or NOW
+    kept = []
+    for item in items or []:
+        try:
+            published = datetime.fromisoformat(str(item.get("publishedAt") or "").replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        if published.tzinfo is None:
+            published = published.replace(tzinfo=now.tzinfo)
+        if now - published <= timedelta(days=days) and published <= now + timedelta(hours=6):
+            kept.append(item)
+    return kept
+
 
 SECTION_CONTENT_TYPES = {
     "Local news": "article",
-    "UK news": "article",
     "Sweden": "article",
     "AI": "article",
     "Arsenal news": "article",
@@ -700,7 +679,7 @@ CHINESE_AI_LAB = re.compile(
 )
 CHINESE_AI_NOISE = re.compile(r"\b(?:antonelli|r[aä]ikk[oö]nen|formula 1|f1|grand prix|stock picks?|shares? (?:rise|fall|jump|slump))\b", re.I)
 CHINESE_AI_MAX = 3
-CHINESE_AI_RETAIN_DAYS = 21
+CHINESE_AI_RETAIN_DAYS = NEWS_WINDOW_DAYS
 
 
 def chinese_ai_item(item: dict) -> bool:
@@ -733,8 +712,8 @@ def previous_chinese_ai() -> list[dict]:
 def live_chinese_ai() -> list[dict]:
     """Current DeepSeek, Qwen, Moonshot/Kimi and other Chinese frontier-lab news."""
     fresh = google_news(
-        '(DeepSeek OR Qwen OR "Moonshot AI" OR "Kimi K2" OR "Kimi K3" OR Zhipu OR MiniMax OR "Baidu ERNIE" OR Hunyuan OR Doubao) when:10d',
-        30, 10,
+        '(DeepSeek OR Qwen OR "Moonshot AI" OR "Kimi K2" OR "Kimi K3" OR Zhipu OR MiniMax OR "Baidu ERNIE" OR Hunyuan OR Doubao) when:7d',
+        30, NEWS_WINDOW_DAYS,
     )
     candidates = [dict(item, liveChineseLab=True) for item in fresh if chinese_ai_item(item)]
     candidates = sorted(candidates, key=lambda x: str(x.get("publishedAt") or ""), reverse=True)
@@ -918,7 +897,7 @@ def local_family_activity_item(item: dict) -> bool:
         r"adults?[- ]only|over[- ]18|nightclubs?|club night|beer festival|cocktail|bottomless brunch", text, re.I))
 
 
-def select_local_news(items: list[dict], limit: int = 16) -> list[dict]:
+def select_local_news(items: list[dict], limit: int = 12) -> list[dict]:
     """Prioritise home area (Molesey), local publications and family activities, with hub balancing."""
     scoped = [item for item in items if local_news_item_is_in_scope(item)]
     prioritised = sorted(
@@ -1037,58 +1016,22 @@ def select_local_news(items: list[dict], limit: int = 16) -> list[dict]:
 
 
 def local_news() -> list[dict]:
-    # Always search 30 days for Pete's immediate home area (Molesey/West Molesey),
-    # and 14 days (extending to 30 days if needed) for neighbouring KT8 hubs.
-    for max_age_days in (14, 30):
-        with ThreadPoolExecutor(max_workers=8) as pool:
-            home_groups = list(pool.map(
-                lambda query: google_news(f'{query} when:30d', 32, 30),
-                LOCAL_NEWS_HOME_QUERIES,
-            ))
-            other_queries = (
+    # v7 (27 Nov 2026): last seven days only, up to 12 stories. Never widen the
+    # window to pad the section; publish fewer instead.
+    days = NEWS_WINDOW_DAYS
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        groups = list(pool.map(
+            lambda query: google_news(f'{query} when:{days}d', 32, days),
+            (
+                *LOCAL_NEWS_HOME_QUERIES,
                 *LOCAL_NEWS_QUERIES,
                 *LOCAL_NEWS_PUBLICATION_QUERIES,
                 *LOCAL_NEWS_FAMILY_QUERIES,
-            )
-            other_groups = list(pool.map(
-                lambda query: google_news(f'{query} when:{max_age_days}d', 32, max_age_days),
-                other_queries,
-            ))
-        candidates = merge_news(*home_groups, *other_groups, limit=512)
-        scoped = [item for item in candidates if local_news_item_is_in_scope(item)]
-        selected = select_local_news(scoped, 16)
-        has_home = any(local_home_area_item(item) for item in selected)
-        if (len(selected) >= 10 and has_home) or max_age_days == 30:
-            return selected
-    return []
-
-
-def positive_uk_news_item_is_in_scope(item: dict) -> bool:
-    """Keep explicitly uplifting stories and reject distressing or adversarial news."""
-    text = clean_html(" ".join(str(item.get(key, "")) for key in ("title", "summary")))
-    return bool(
-        editorial_news_item_is_in_scope(item)
-        and text
-        and UK_POSITIVE_NEWS_EVIDENCE.search(text)
-        and not UK_NEGATIVE_NEWS_EVIDENCE.search(text)
-    )
-
-
-def uk_news() -> list[dict]:
-    # Use the BBC's UK feed plus targeted positive searches. Start with the
-    # freshest fortnight and extend to 30 days only when needed for depth.
-    # Never fill the section with a negative fallback.
-    for max_age_days in (14, 30):
-        with ThreadPoolExecutor(max_workers=6) as pool:
-            groups = list(pool.map(
-                lambda query: google_news(f'{query} when:{max_age_days}d', 48, max_age_days),
-                UK_POSITIVE_NEWS_QUERIES,
-            ))
-        candidates = merge_news(rss('https://feeds.bbci.co.uk/news/uk/rss.xml', 'BBC News', 48, max_age_days), *groups, limit=320)
-        positive = [item for item in candidates if positive_uk_news_item_is_in_scope(item)]
-        if len(positive) >= 12 or max_age_days == 30:
-            return newest_news(positive, 12)
-    return []
+            ),
+        ))
+    candidates = merge_news(*groups, limit=512)
+    scoped = [item for item in within_news_window(candidates) if local_news_item_is_in_scope(item)]
+    return select_local_news(scoped, LOCAL_NEWS_LIMIT)
 
 
 TRUSTED_ARSENAL_TRANSFER_SOURCES = {
@@ -1685,10 +1628,9 @@ def arsenal_snapshot(news: list[dict], transfers: list[dict], transfer_rumours: 
     }
 
 
-SECTION_MINIMUMS = {"Local news": 10, "UK news": 10, "AI": 3, "Arsenal news": 3, "Sweden": 3}
+SECTION_MINIMUMS = {"Local news": LOCAL_NEWS_LIMIT, "AI": 3, "Arsenal news": 3, "Sweden": 3}
 SECTION_SCOPE_CHECKS = {
     "Local news": lambda item: local_news_item_is_in_scope(item),
-    "UK news": lambda item: positive_uk_news_item_is_in_scope(item),
 }
 CARRIED_SECTIONS: dict[str, str] = {}
 
@@ -1731,7 +1673,10 @@ def resilient_section(section: str, build, minimum: int | None = None) -> list[d
     seen = {re.sub(r"\W+", "", str(item.get("title") or "").lower())[:120] for item in fresh}
     seen |= {str(item.get("url") or "") for item in fresh}
     carried = []
-    for item in previous_section(section):
+    previous = previous_section(section)
+    if section in NEWS_WINDOW_SECTIONS:
+        previous = within_news_window(previous)
+    for item in previous:
         key = re.sub(r"\W+", "", str(item.get("title") or "").lower())[:120]
         if key in seen or str(item.get("url") or "") in seen:
             continue
@@ -1745,7 +1690,7 @@ def resilient_section(section: str, build, minimum: int | None = None) -> list[d
         return fresh
     merged = fresh + carried
     if section == "Local news":
-        merged = sorted(merged, key=lambda item: str(item.get("publishedAt") or ""), reverse=True)
+        merged = sorted(merged, key=lambda item: str(item.get("publishedAt") or ""), reverse=True)[:LOCAL_NEWS_LIMIT]
     elif section != "Fun":
         merged = newest_first(merged)
     CARRIED_SECTIONS[section] = (
@@ -1764,7 +1709,7 @@ def build_profiles() -> dict[str, dict]:
       frontier_ai = editorial_news(
         anthropic_first(
             merge_news(
-                google_news('site:anthropic.com when:21d', 12, 21),
+                google_news(f'site:anthropic.com when:{NEWS_WINDOW_DAYS}d', 12, NEWS_WINDOW_DAYS),
                 google_news('(Anthropic OR "Claude AI" OR "Claude Opus" OR "Claude Sonnet" OR "Claude Haiku" OR "Claude Code") when:4d', 16, 4),
                 rss('https://deepmind.google/blog/rss.xml', 'Google DeepMind', 6, 7),
                 rss('https://blog.google/technology/ai/rss/', 'Google', 6, 7),
@@ -1778,29 +1723,6 @@ def build_profiles() -> dict[str, dict]:
     except Exception as exc:
         warn("AI feeds failed", f"{type(exc).__name__}: {exc}")
         frontier_ai = []
-    if not any(re.search(r"anthropic|claude", item.get("title", "") + item.get("source", ""), re.I) for item in frontier_ai):
-        anthropic_fallback = [
-            {
-                "title": "Claude Haiku 5.5: our most cost-effective and fastest model",
-                "summary": "Anthropic releases Claude Haiku 5.5 with frontier-class coding and reasoning at reduced latency.",
-                "meta": "Wed 7 Oct",
-                "publishedAt": "2026-10-07T13:00:00+01:00",
-                "source": "Anthropic",
-                "url": "https://www.anthropic.com/news/claude-haiku-5-5",
-                "contentType": "article",
-            },
-            {
-                "title": "Claude Sonnet 5.5: advancing performance and efficiency",
-                "summary": "Significant speed and efficiency improvements across enterprise reasoning and software engineering.",
-                "meta": "Mon 28 Sep",
-                "publishedAt": "2026-09-28T14:00:00+01:00",
-                "source": "Anthropic",
-                "url": "https://www.anthropic.com/news/claude-sonnet-5-5",
-                "contentType": "article",
-            },
-        ]
-        frontier_ai = anthropic_first(anthropic_fallback + frontier_ai)[:7]
-
     def frontier_and_chinese_ai() -> list[dict]:
         try:
             chinese_ai = live_chinese_ai()
@@ -1821,7 +1743,6 @@ def build_profiles() -> dict[str, dict]:
     if arsenal.get("leaguePosition") is None and previous_position is not None:
         arsenal["leaguePosition"] = previous_position
     local = resilient_section("Local news", local_news)
-    uk = resilient_section("UK news", uk_news)
     try:
         tonight = tonight_recommendations()
     except Exception:
@@ -1834,14 +1755,17 @@ def build_profiles() -> dict[str, dict]:
     sweden = resilient_section("Sweden", lambda: editorial_news(google_news('(Sweden OR Swedish) news when:4d', 7, 4), 7))
 
     # Final paywall gate: nothing behind a subscription reaches either brief.
-    ai, arsenal_news, local, uk, sweden = (without_paywalled(x) for x in (ai, arsenal_news, local, uk, sweden))
+    ai, arsenal_news, local, sweden = (without_paywalled(x) for x in (ai, arsenal_news, local, sweden))
+    # Final seven-day gate for Local, AI and Sweden (fresh and carried items alike).
+    ai, local, sweden = (within_news_window(x) for x in (ai, local, sweden))
+    local = local[:LOCAL_NEWS_LIMIT]
     for key in ("news", "transfers", "transferRumours"):
         if isinstance(arsenal.get(key), list):
             arsenal[key] = without_paywalled(arsenal[key])
 
     stamp = safe_strftime(NOW, "%A, %-d %B %Y · refreshed %-I:%M%p").replace("AM", "am").replace("PM", "pm")
-    pete_sections = {"AI": ai, "Arsenal news": arsenal_news, "Local news": local, "UK news": uk, "Fun": fun}
-    sofia_sections = {"Sweden": sweden, "Local news": local, "UK news": uk, "AI": ai, "Fun": fun}
+    pete_sections = {"AI": ai, "Arsenal news": arsenal_news, "Local news": local, "Fun": fun}
+    sofia_sections = {"Sweden": sweden, "Local news": local, "AI": ai, "Fun": fun}
     for profile, sections in (("Pete", pete_sections), ("Sofia", sofia_sections)):
         errors = section_content_type_errors(sections)
         if errors:
