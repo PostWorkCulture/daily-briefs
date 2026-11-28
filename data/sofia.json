@@ -1,5 +1,11 @@
 {
-  "updatedLabel": "Saturday, 28 November 2026 · refreshed 9:18am",
+  "updatedLabel": "Saturday, 28 November 2026 · refreshed 5:06pm",
+  "edition": {
+    "date": "2026-11-28",
+    "slot": "afternoon",
+    "label": "Afternoon edition",
+    "publishedAt": "2026-11-28T17:06:59.971700+00:00"
+  },
   "worldFact": {
     "id": "al-ayyala-cultural-dance-uae",
     "editorialPriority": "human-first",
@@ -29,8 +35,8 @@
         "date": "2026-11-28",
         "high": 11,
         "low": 4,
-        "summary": "Light rain",
-        "condition": "Light rain",
+        "summary": "Heavy rain",
+        "condition": "Heavy rain",
         "rainChance": 95,
         "source": "Met Office"
       },
@@ -55,7 +61,7 @@
       {
         "date": "2026-12-01",
         "high": 13,
-        "low": 12,
+        "low": 11,
         "summary": "Light rain",
         "condition": "Light rain",
         "rainChance": 70,
@@ -91,12 +97,6 @@
     ],
     "hourly": [
       {
-        "time": "16:00",
-        "temp": 9,
-        "rainChance": 95,
-        "condition": "Light rain"
-      },
-      {
         "time": "17:00",
         "temp": 10,
         "rainChance": 95,
@@ -110,7 +110,7 @@
       },
       {
         "time": "19:00",
-        "temp": 10,
+        "temp": 11,
         "rainChance": 90,
         "condition": "Light rain"
       },
@@ -123,8 +123,8 @@
       {
         "time": "21:00",
         "temp": 11,
-        "rainChance": 60,
-        "condition": null
+        "rainChance": 50,
+        "condition": "Cloudy"
       },
       {
         "time": "22:00",
@@ -136,12 +136,13 @@
         "time": "23:00",
         "temp": 10,
         "rainChance": 40,
-        "condition": "Mist"
+        "condition": "Cloudy"
       }
     ],
+    "hourlyDate": "2026-11-28",
     "bestOutdoor": {
       "label": "Check hourly Met Office forecast",
-      "detail": "Light rain expected · rain chance around 95%",
+      "detail": "Heavy rain expected · rain chance around 95%",
       "source": "Met Office"
     },
     "source": "Met Office",
@@ -594,47 +595,60 @@
     }
   ],
   "lead": {
-    "title": "GRECO conducts Sixth-Round evaluation visit to Sweden",
+    "title": "Samuelsson Bring Sweden Victory in Single Mixed Relay",
     "summary": "",
-    "meta": "Fri 27 Nov",
-    "publishedAt": "2026-11-27T20:28:07+00:00",
-    "source": "www.coe.int",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOc2FMbjdtTUlxSlVYSWZ2WXBtNXdOWTdkSzFfZ2FMSWY3NnIzbTdwaDhGUFhGQVAwNm1Eb2ZjOTRwckg3UGktOTJIVE80cjV3d3RKZGJnV1ZQY0xPQl9STDZnZDhCSVdlU1h6Vk1aS3hxVXlFd21EUGdfVnpUdWJER2lLbUhpcmd2ejB5U2hXQ203dw?oc=5",
+    "meta": "Sat 28 Nov",
+    "publishedAt": "2026-11-28T13:11:05+00:00",
+    "source": "International Biathlon Union",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQkl2cnEtTmxvcHZLeTlRY1UySGctNlNlVXR5aUt3Uk5QUzdXT2VxUWJ2X202eEdiTkFubkYzRFNfTl9udzVFdDlfdkJaRFZBUXc5b0hyQ1Q1T2VScnF1MkxzVU16LV8xdVVpRS1udnB0QzZGaGFILUxLUjdqMFRZTXNDQ1ZGd2lkOUpxdmhQeGtsakhBTnNj?oc=5",
     "contentType": "article"
   },
   "interests": [
     {
-      "title": "GRECO conducts Sixth-Round evaluation visit to Sweden",
+      "title": "Samuelsson Bring Sweden Victory in Single Mixed Relay",
       "summary": "",
-      "meta": "Fri 27 Nov",
-      "publishedAt": "2026-11-27T20:28:07+00:00",
-      "source": "www.coe.int",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOc2FMbjdtTUlxSlVYSWZ2WXBtNXdOWTdkSzFfZ2FMSWY3NnIzbTdwaDhGUFhGQVAwNm1Eb2ZjOTRwckg3UGktOTJIVE80cjV3d3RKZGJnV1ZQY0xPQl9STDZnZDhCSVdlU1h6Vk1aS3hxVXlFd21EUGdfVnpUdWJER2lLbUhpcmd2ejB5U2hXQ203dw?oc=5",
+      "meta": "Sat 28 Nov",
+      "publishedAt": "2026-11-28T13:11:05+00:00",
+      "source": "International Biathlon Union",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQkl2cnEtTmxvcHZLeTlRY1UySGctNlNlVXR5aUt3Uk5QUzdXT2VxUWJ2X202eEdiTkFubkYzRFNfTl9udzVFdDlfdkJaRFZBUXc5b0hyQ1Q1T2VScnF1MkxzVU16LV8xdVVpRS1udnB0QzZGaGFILUxLUjdqMFRZTXNDQ1ZGd2lkOUpxdmhQeGtsakhBTnNj?oc=5",
       "contentType": "article",
       "section": "Sweden"
     },
     {
-      "title": "Lord Lebedev has cut the asking price of Stud House, his eight-bedroom Grade II-listed mansion on the Hampton Court estate, from £25 million to £19.85 million",
+      "title": "A Christmas market fit for a king: Hampton Court Palace Festive Fayre",
       "summary": "",
-      "meta": "Wed 25 Nov",
-      "publishedAt": "2026-11-25T10:30:00+00:00",
-      "source": "British Heritage Travel",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1TEtKdVQ3NHNYYVBSYjdrYUh3VEZWZVgyUk9CcUdQRk1pVFMzc0lPMmJrcng0bnRlQ3F0UkJFSVkxS3ZISXpMN2FzY3JlME9PMXhrOEs1RGR4Ml9RX1VHZTdmMS1rZVpuUmVHQzUyTWRoeFU?oc=5",
+      "meta": "Fri 27 Nov",
+      "publishedAt": "2026-11-27T00:24:32+00:00",
+      "source": "TNT Magazine",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONEw0V1Z3QW5uX1ZWbGxEWkM2VTVGZ3ZtSk5tQmo4LWh6R2kydzdBbjdnSWVwUEpjTVIwcFhKdzdNRzB0SW1rd3JZRWthYWZHUGJaZjl1S2VWc3RxZWFpOFowaUJ0Sk5TNzNTSkY0REZ4NW9JNU9JTGt6aFlIR2c2X0FQZVpoSW1aN3BZNGtHb3QybmhhWHNWZEVXWmJYcUYyNFF1TEJzZw?oc=5",
       "contentType": "article",
       "localPublication": false,
-      "familyActivity": false,
+      "familyActivity": true,
       "homeArea": true,
       "section": "Local"
     },
     {
-      "title": "Silo Media Player",
-      "summary": "",
-      "meta": "Tue 10 Nov",
-      "publishedAt": "2026-11-10T08:00:00+00:00",
-      "source": "Apple",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aQUxQeVU1VUZmeUhMZE9PU2cxSTE1ZUN3emdwQWZQRURpVDQ4ZHlIUjVaazBFdGJiQzA0SlZBQ1hjLWV5Nk5WRVlucXZQWG8xSlJ2TUw0VzRCZDlfelVuZ2NhcXNLVWdDRWkwcQ?oc=5",
-      "contentType": "article",
-      "preferenceScore": 130,
+      "title": "Global Eye",
+      "summary": "Award-winning investigations - revealing secrets, rooting out injustice, and exposing crime, corruption, and abuse. The biggest stories from BBC correspondents all over the world.",
+      "meta": "BBC Two · Mon 30 Nov, 7pm",
+      "source": "BBC Two",
+      "channel": "BBC Two",
+      "releaseDate": "2026-11-30",
+      "releaseDateLabel": "Mon 30 Nov, 7pm",
+      "url": "https://www.bbc.co.uk/programmes/m002j92n",
+      "badge": "Documentary",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/587/1467592.jpg",
+      "artworkAlt": "Global Eye programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-11-30",
+      "showId": 87011,
+      "episodeId": 3829210,
+      "contentType": "tv-pick",
+      "programmeType": "Documentary",
+      "genres": [],
+      "interestLane": "dark-documentary",
+      "generatedDate": "2026-11-28",
+      "preferenceScore": 618.5,
       "section": "Watch"
     }
   ],
@@ -715,296 +729,6 @@
       "preferenceScore": 565.2
     }
   ],
-  "sections": {
-    "Sweden": [
-      {
-        "title": "GRECO conducts Sixth-Round evaluation visit to Sweden",
-        "summary": "",
-        "meta": "Fri 27 Nov",
-        "publishedAt": "2026-11-27T20:28:07+00:00",
-        "source": "www.coe.int",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOc2FMbjdtTUlxSlVYSWZ2WXBtNXdOWTdkSzFfZ2FMSWY3NnIzbTdwaDhGUFhGQVAwNm1Eb2ZjOTRwckg3UGktOTJIVE80cjV3d3RKZGJnV1ZQY0xPQl9STDZnZDhCSVdlU1h6Vk1aS3hxVXlFd21EUGdfVnpUdWJER2lLbUhpcmd2ejB5U2hXQ203dw?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "New analysis: Swedish aid for access to contraception saves women's lives",
-        "summary": "",
-        "meta": "Fri 27 Nov",
-        "publishedAt": "2026-11-27T23:20:06+00:00",
-        "source": "Medical Xpress",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcjd1Wk9UMVNSRjVIOEVDUl82WUIxNm5xaFNwRDFLSWhwNXp2LURyaFI1Qlc1TzM0a3IzZDNONi1OZnJBaDdmYVdyYnVxSE1idXVfUW9vMGJzQThLaktqZHZwSTBPdV9nMHBsdGJQSDlSaUlfM0gxU0NSUHdOSUpydWF3dmdINzA3WGVnSE1B?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "A small right-wing party holds Sweden’s political future in its hands",
-        "summary": "",
-        "meta": "Sat 28 Nov",
-        "publishedAt": "2026-11-28T06:02:25+00:00",
-        "source": "The Irish Times",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdHpmOE5IUVpxOUczcWM4bVFndnVxMHh2Q09JZXVzbzFoSnhOZUl2bXJ4WnFGVERBMHNFM013QUNkeGI2RWsteWZhTzBFUUEzWFJzbEtpeDNDSEJIVlZvcTdVa1lDel9PSWdCWlZMQ082bnlQdW5zSlB5TmQzNnVBRk50MUI1WEI0ZDZGX1VYMjR6emJLd1Eyd0hSZjd3bHVpUmFRM3pjTmJ2UXlJa3VIZTlVX1JjMDFEWnVkWg?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Sweden reports rise in mpox",
-        "summary": "",
-        "meta": "Fri 27 Nov",
-        "publishedAt": "2026-11-27T21:38:44+00:00",
-        "source": "Outbreak News Today",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TZmRlVVdvaFdTUHFrSmVVdTVDb2hJNzk3V1pzazBJWTJ6U3lDMmNPdWE0SGlBcHNXQXR4eHV6M2xZZnBIaHdTN1FEQ2xFVEg0SkRVZmNjUGxWc19PaHN4eHV3anV4QzY2WEtMR2JrbjF6ZzRGemxF?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Sweden’s Kristersson edges closer to new term as prime minister",
-        "summary": "",
-        "meta": "Thu 26 Nov",
-        "publishedAt": "2026-11-26T16:11:00+00:00",
-        "source": "POLITICO.eu",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVnVWUktSTkl3MjhrVlNjUkhIUUhBcGMxWVdEaEJvNUlHd09sQ2hHZWpKbXBUeThGWkt4bDJrbFdHMTZzdWFfYjhyTzd4dDM3Y0NsN1hnU01iTExTVVl5T1pud1hjVHk1akVHTXd4ZElCQ2s2MnRLd0o4NDRKRlo2UWUwVGFqRTRMN2RLZjY0amxrZw?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Sweden to join Eurosystem's T2 RTGS system",
-        "summary": "",
-        "meta": "Fri 27 Nov",
-        "publishedAt": "2026-11-27T14:29:00+00:00",
-        "source": "Finextra Research",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSk51MjdQWTE4ajV5Z0txQXJWU1RyZGJDNXdvMDJQTGF6QkpkaVZJb1N1Z204QjZfdVZKdXAzNHlsVEY5UUpCeXNHd1RPZWhDZTZ6Q3ZFXzVobnJrV0FZaU5GcUZQN0ZKM19CcDRHYlc0bEY0Wktya3FGM2dybHBLeTdickVjRi1hM0lkcQ?oc=5",
-        "contentType": "article"
-      }
-    ],
-    "Local news": [
-      {
-        "title": "Lord Lebedev has cut the asking price of Stud House, his eight-bedroom Grade II-listed mansion on the Hampton Court estate, from £25 million to £19.85 million",
-        "summary": "",
-        "meta": "Wed 25 Nov",
-        "publishedAt": "2026-11-25T10:30:00+00:00",
-        "source": "British Heritage Travel",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1TEtKdVQ3NHNYYVBSYjdrYUh3VEZWZVgyUk9CcUdQRk1pVFMzc0lPMmJrcng0bnRlQ3F0UkJFSVkxS3ZISXpMN2FzY3JlME9PMXhrOEs1RGR4Ml9RX1VHZTdmMS1rZVpuUmVHQzUyTWRoeFU?oc=5",
-        "contentType": "article",
-        "localPublication": false,
-        "familyActivity": false,
-        "homeArea": true
-      },
-      {
-        "title": "Love Island, Big Brother and Traitors stars descend on Hampton Court Palace for star-studded Christmas ice rink VIP launch!",
-        "summary": "",
-        "meta": "Sat 21 Nov",
-        "publishedAt": "2026-11-21T12:46:31+00:00",
-        "source": "London Daily News",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSFBXSGE1Rjlwby1Yc3ctZ2NGOXZIMGQ4V3doMzVYd2MtYWxyWHRTMm80ZUthU0dMYjIxeG1vNG5KWVZyUHFaTV9FS0FaSnVXTXZKYlJsTVBMYXk1SUQ1cG56NGNhclFVZ0h3d3dCNnlMWE1ZX2Y1dUk3d2JRMHZkcnY2ck51ckp1VDVzV0VPTmZVNk9CZ3UyVW9UY0VnS2pqLXhQLU9NcTRyN2swTk9sellNUHc3OTZsWUNfM0k1NWVRSXB5WXV3Ymo0d0tqRGx0YVJfMS1PVGpEUlgzc0ExZnNkVzZ2Zw?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": true,
-        "homeArea": true
-      },
-      {
-        "title": "Major high street chain to close Teddington store with 30% discount for shoppers",
-        "summary": "",
-        "meta": "Sat 28 Nov",
-        "publishedAt": "2026-11-28T00:07:51+00:00",
-        "source": "Teddington Nub News",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdGs1Ujg2aVNvUnRyam5jdDlNNGdlMTJVeFN0bHJyaXQ2c2JTdEtfUHctck5jS0hiVWdiLXUyXzBZX25kMkp5S3llTnFhQndudG5PMGJ5OVduZWtIcWxVc2tuY2oyMTctZmVrNWN5U1EtVzlzUzVvUVFfel91RHJIMExZLVhfdnBFVG5Ca1M0dFpNS2RwbFJLX1NwOFBIZFQxSDBiZU00RVUzMVhIZHpZaGJhZUhCTmpWQWgzYVRLNVpTLUJHWVN6RDZB?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Should you make a Will and Lasting Power of Attorney at the same time? A Teddington guide",
-        "summary": "",
-        "meta": "Fri 27 Nov",
-        "publishedAt": "2026-11-27T17:43:33+00:00",
-        "source": "Teddington Nub News",
-        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPd1hnSXZmZXV5ekRGTkR5R0dMdnlQeE5BYTZEVHJlNmVIdkZwcERGcjc5LWdEbXc2VVFueGJ3aXluLUV4TU1ZSTREMEEzZDFPNzRQU3dYaDlmZENWUW1qakRqTlFDLUY5LWx4TGZwMUowd2lkeGkxd21RblFyNU11Q3Z6MFJMSlRDVGF2Qi11WnNoVkdJaXdnOVBHbUVVME14Y2dFX3FTRHhfSGZvd0Z6b3d3SWhLQ0E4dTFvdmxxZmIwRmhxZHh6RnoxaUQ5R08zTzBCbmZZMFBRd1ZMLUI0NFhEOG0xNHJBbFlfV2gxZGw?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "IN PICTURES: Thousands attend Teddington’s annual Christmas Lights Up event",
-        "summary": "",
-        "meta": "Fri 27 Nov",
-        "publishedAt": "2026-11-27T17:17:23+00:00",
-        "source": "Teddington Nub News",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxON0VzejdfM2Q3emkwajdwbVhGc3ZnZlVTUko2YkNwOWJGbUdqRUZIWktNb01QTU1DZHpLZmQyakw4TldQTjdvU1JMRmdpamZxMzRocVEyekRQcjVEX1FuTXhTakx1bjkwRHY1eE9HemVtQzZ1akpyalAtcnowRFlxclFFNGhyOXE5WjRmR19US1pWcG11anBYc2ktOHpRS2N2d3A5NGJ2N01EMzhEQ211aVRnOW5vUHVpTnNkNnhmR0s0WGM3QmEzemJqU1ltVEMz?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": true,
-        "homeArea": false
-      },
-      {
-        "title": "How two rabbits inspired a Surbiton family’s photo jewellery business",
-        "summary": "",
-        "meta": "Fri 27 Nov",
-        "publishedAt": "2026-11-27T15:10:49+00:00",
-        "source": "Kingston Nub News",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRmIyQTl4NktGcy1qNDFPanY0WExOTEZzWEZWSXE0eWN0Vk94eGpDNjJFenFFaTVyUFdzX2tEY3Z5Y05ibVVDVmF4M0ZOMHJjTUY1WmtWc0pwendLbThWMjhjSEsxTDFvUWk1d0l2NFktQlZZMXFDbTg4OGg1UTBUeHplRUp6SmQ2TTFCSjJSdzBsV3VVSW9hNFJzN0M3QmNfOXBWVXYwa3BrTE9HVGJIbmowbWF1ZkNZQVJaOERn?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Hundreds of cycling Santas to ride through Hampton to deliver gifts for local children",
-        "summary": "",
-        "meta": "Fri 27 Nov",
-        "publishedAt": "2026-11-27T14:32:23+00:00",
-        "source": "Teddington Nub News",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdWhENmRpUVlUenhRVGF4TnNFM3ZBR3YwQWJ6ZG1nd3Raakp4RnF1X2JvQmx5WVRGMU80MjdRRGNHY1FCRE1pcVpjZkVpYWd2S2N1THdOUzV2UW1pQ2lqakMweHViMzV2WU0yd0RueC1ZeTJzaGVaemI0aGI3UXRJMGhydW54QU5VakVyZ2x4WlZQNHhibVlhb0JzLWZPSElkSHlteWJUN1MxRExrcU93?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Kingston road to close for three months during gas mains works",
-        "summary": "",
-        "meta": "Fri 27 Nov",
-        "publishedAt": "2026-11-27T05:00:00+00:00",
-        "source": "Surrey Comet",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNT1lZcTRPUXViZEg0ZzV1QVRXUlFQSkFQbzNqdnMxbFkzR0IzaTRuN1BMYzlYQ3pEa1pCRVM2UXNRb1ZGYURnc0lJcGRMMVVpVGtwZXZtak5tRnNIdnFMaGdHZGJNbTQ4MlI1TUZWMXJ5YmNLR1RJdjlxdXhCdENleW9WWDB0aUtnRllYYlBB?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "“𝗜𝘁’𝘀 𝗴𝗼𝗼𝗱 𝘁𝗼 𝗸𝗲𝗲𝗽 𝗮 𝗰𝗹𝗲𝗮𝗻 𝘀𝗵𝗲𝗲𝘁” | Gary Warren post – Walton & Hersham (H)",
-        "summary": "",
-        "meta": "Wed 25 Nov",
-        "publishedAt": "2026-11-25T20:34:03+00:00",
-        "source": "Weston-super-Mare AFC",
-        "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPRkNMTUdYejVacnlvNkVLM1E1TEtrQ0MyVmZDZWlENlAtaU1ibjRsRlF3OHZzT1FMM3gtNHlUblVacDVsMWVUUEwxSFVSdFV3N2wwaEYxTW1NVjNMQ2RUNGNIcU9XRHBGbjlMUHcyVFI5REtvMXVOOThwRFhOUmtVekZjX0lkbmo2OWdUdnVwU3B5eV9oNjZiaC14NUJCeFo2RnpfOXlkSkZoTUF6WTFqVzlTdjBmMHJjOURUMlYxNC0wYlhnb1NRdmdCMl9XTk1jaWVGVTJ2ZUV4Y1BSX3hnUkJmdnVHUURjRjZ1Z0hzUGk4d1NDY2lkaGtyeVNsSkhZNGItZ3hfS2JiMGJMY2hydnM4WjlpQVF4NzJwMEJ4UFdQMWZDdmtheVQ0UXhESFQw?oc=5",
-        "contentType": "article",
-        "localPublication": false,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Esher RFC",
-        "summary": "",
-        "meta": "Wed 25 Nov",
-        "publishedAt": "2026-11-25T10:07:14+00:00",
-        "source": "Surrey Live",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45dVlUeVV5Yjh5VmVkTjc2UnktdlRJOGR0dTR6UGhVeUNYcUZ4bWR2aDJIdXk3Yno1RGxkVENMMjNHZlk3RExfSWRkR1pzeHN4VnZUNzdhZ3ZGaHVxajQzdzZmX0xBdlhSRW9RLUxn?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Massive Kingston estate revamp to deliver over 2,000 homes and new hub",
-        "summary": "",
-        "meta": "Wed 25 Nov",
-        "publishedAt": "2026-11-25T09:00:27+00:00",
-        "source": "Kingston Nub News",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQkNDdnZjaUE5UDBEd21hS3dmTlNQUmJxR1lDYzRzVUJXNlY2WkN2VEtoRm9FTlZ0a01qQ1RxQ09qVWlmdGVFbXRQOEdra1lrU0xtRGRhTUpSdWRZOVFadElHZGNma0tJTEV4MVhqUW43d09xem5FTWlqRjNETmNLZ2c3QlJRTnMtaFZ2ZTJnOEU1OUh3R3A1TzlRRThiYkVDcTA1bV9NY3RmMEVyMTFfUVlGS3A4Ry1US2dVZzFXTkowT1gyZXVHTA?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Kingston market traders get boost ahead of Christmas",
-        "summary": "",
-        "meta": "Mon 23 Nov",
-        "publishedAt": "2026-11-23T17:34:40+00:00",
-        "source": "Kingston Nub News",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRTJlSXgtT2FKQmNNbzRQRWg3Zl9wakZEb2llWWtJZl9La1dJWkVHOVZVRVNBSTU3SVVHMkVrUmJacFlHUHRHQzVwTmZJOVB5dUhGcDJYRUxUWlAycVZtU1lDMDczUXVJVkx0MGFHYVpIV2d1ZGdteTJsd3B0V19rMl83YlNyUXI5Ymx3OVZ1OTQ0bXR3UUpzRUxYZEFvbmJqb1JQdXZSOUlzNWFzdFpmV1E5dHRoSnh4dE55c3dlcFlNcGlCMlpWUldn?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": true,
-        "homeArea": false
-      }
-    ],
-    "AI": [
-      {
-        "title": "Migrating our Messages API to Rust",
-        "summary": "",
-        "meta": "Wed 25 Nov",
-        "publishedAt": "2026-11-25T17:15:45+00:00",
-        "source": "Anthropic",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91blh2eENvd0hsR25fTlhrSkktUlc3djUxb3NYdGo2dm1maGJfZlhvU3NhSS1rWk45WDczZnpiUzVrOEFWVVA1aDRfSXo3YkpfY0RuSzdESDVlU1FqN1VBV1N3Mm5ZdTQ?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Measuring and mitigating agent sandbox escape with Siren",
-        "summary": "",
-        "meta": "Tue 24 Nov",
-        "publishedAt": "2026-11-24T18:04:55+00:00",
-        "source": "Anthropic",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fZjR4dUV6eU1kNy1Ub1BpVmxfRXA2c3A5cU5rX2RZZFY3aU1WRGloYkUxZ1pqQmltVjQtTXFDYjhPLXJDbVlBYWxuTC1qQ2JJQW9OeEoyUQ?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Anthropic in London: AI and Science",
-        "summary": "",
-        "meta": "Tue 24 Nov",
-        "publishedAt": "2026-11-24T07:48:30+00:00",
-        "source": "Anthropic",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QV0g3WHluSnFnU1Y2QWlHSkx5RTZwd25fZEhkM28wZ3U2S0pFczdhQUZBOHFibVh1N2kyUWIyMjdIVUtld0EyeDg3Q2cyNWZUQi1BMFBWTWE2bmJKYkdGS0xzNGdZeHFyVVVDa0QzaENYU0xSZXc?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Working with AI",
-        "summary": "",
-        "meta": "Mon 23 Nov",
-        "publishedAt": "2026-11-23T21:12:08+00:00",
-        "source": "Anthropic",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QQWdUV21Fa2dHR25yU2RLd3Exd0ZQc3RERzMyZFBtWWhxS0NQZjlWR21rWXZqa3FYbmRlZEhPRGhXb19XR3UtTWd3YTdDR3JwM05VTzZoaW82UDdGQWNF?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Anthropic: investing in the apocalypse?",
-        "summary": "",
-        "meta": "Sat 28 Nov",
-        "publishedAt": "2026-11-28T08:00:00+00:00",
-        "source": "The Week",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Ud0pSRllITkFNemY0MFNMTzBKd2U4Ui1pZlNaay1OdEdZNjNIOFU4MmkxeEtUaDdSMlZzWjRTNy1pdldlbmtiZmRNQUdIR3VUS3pIeGplMTRnVkVxR3JiNlQ2dlR4bWV1QkY1cG9SOA?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "WIZARDS OF THE COAST TO GIVE ANTHROPIC SETTLEMENT TO D&D AUTHORS",
-        "summary": "",
-        "meta": "Sat 28 Nov",
-        "publishedAt": "2026-11-28T07:32:17+00:00",
-        "source": "ICv2",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNzMzS3N3MGRDX1BVSGJUZGN0QXpWUzBuZm5HU1hwYVRnZ2dROENRMlZUa3RKb2VpZ1ZHOW1xb1ZZR3c3YUZOMmhNMWo3T3RmYVRTcGJhM3BmbzAxakxnOWgtYjVOSFFHTUx1RkNIY0xLeGkwWlV5VURTOU5QanQ1UTY4YkNPS3BqRjJ1eHF0N2hUdV9fSUVubg?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Anthropic Employee Rejects Claims That Claude Sabotages User Work",
-        "summary": "",
-        "meta": "Sat 28 Nov",
-        "publishedAt": "2026-11-28T07:25:17+00:00",
-        "source": "Dawan Africa",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYmx2TndMaFVaaE91Mnp4SUNHRU5ZTXAyMnJ6UVI4ZEw5Zml6Zm5uNjJvXzF6WHg1NUNna2g3QktWTEpxSjUyQmlTek54VjY1LTZOTmwzbW1Ub3I5X0pXTTIwbjRUcnM2YjdFQ2JyNmV1OUhxb1BkNUFKQlc3Z3ItQ1UtdnNxdmNPVG5DZ3FvdmtvQ0NQa3F3WVBFaw?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Mercedes launches hybrid CLA in China with Doubao AI and Momenta driving system",
-        "summary": "",
-        "meta": "Fri 27 Nov",
-        "publishedAt": "2026-11-27T13:47:10+00:00",
-        "source": "TechNode",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOU3pqdGluUFRJWm9zMlN5YThiM2E5Y2xmaE1nSEdQNmZYcWh2VFBGUlJVOHFVRkktdkZPaUhJSDdxUVlkM0N2TU5DZjJLeWtoTG91SjUybnJ5SnhSYnlJTGlZczdjZ2c3ckZobmw3RndYMU9xaGNmZW9HSTNNRmVwVUJUNlBZT0F5aW5ab1FZdV9tenZnWXYwbVdtVTFQUE85UENiMXIxSEM4Q2o3dktmV0hR?oc=5",
-        "contentType": "article",
-        "liveChineseLab": true
-      },
-      {
-        "title": "Tencent Hunyuan Releases Hy3D 3.6 for Professional High-Poly 3D Assets",
-        "summary": "",
-        "meta": "Fri 27 Nov",
-        "publishedAt": "2026-11-27T07:20:05+00:00",
-        "source": "Pandaily",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QMkUtM21UOERWYm1LZjVsNVJZaFNfSzFRdHFoZDdEUUR3REw0SDdOMFVVeFh5YVg5MXkzdWRWZkZMX2ZlLUJKSENyYUN1aUpyQVlZSWVGRDRNalpMSVViMlVhSmllbDluT2hITmZCSzZOemswTGVV?oc=5",
-        "contentType": "article",
-        "liveChineseLab": true
-      }
-    ],
-    "Fun": []
-  },
   "watchAlternatives": [
     {
       "title": "Love Cheats",
@@ -1159,6 +883,297 @@
       "preferenceScore": 422.9
     }
   ],
+  "sections": {
+    "Sweden": [
+      {
+        "title": "Samuelsson Bring Sweden Victory in Single Mixed Relay",
+        "summary": "",
+        "meta": "Sat 28 Nov",
+        "publishedAt": "2026-11-28T13:11:05+00:00",
+        "source": "International Biathlon Union",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQkl2cnEtTmxvcHZLeTlRY1UySGctNlNlVXR5aUt3Uk5QUzdXT2VxUWJ2X202eEdiTkFubkYzRFNfTl9udzVFdDlfdkJaRFZBUXc5b0hyQ1Q1T2VScnF1MkxzVU16LV8xdVVpRS1udnB0QzZGaGFILUxLUjdqMFRZTXNDQ1ZGd2lkOUpxdmhQeGtsakhBTnNj?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Svahn eyes Overall title after Sweden sweep podium again",
+        "summary": "",
+        "meta": "Sat 28 Nov",
+        "publishedAt": "2026-11-28T13:51:22+00:00",
+        "source": "International Ski and Snowboard Federation (FIS)",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONm5zT1BHR3Q4MHg0Y1J0aDJjS3cydUZVNWZqWDRBMERHX2c4YUJVRWhfaURMWEszTXc2N1Jxc19LMzBKYV9zZGhKcE1nZUxNdDQzSTFkcVhsSWkzV0U4OExYQ3pXWFhyMktTd2hFekpWWWJubElCSFhzOVJLb1hCZzI4cGpheEhWUmc3NjBKbjAxcWNPVGlyTklnQ1VMWmMxTndVMUN4cDFtaFU?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Sweden's barriers against the far right continue to crumble",
+        "summary": "",
+        "meta": "Sat 28 Nov",
+        "publishedAt": "2026-11-28T13:20:04+00:00",
+        "source": "Le Monde.fr",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVEc4cUZYdFV5RmVaa0J0LUdqdjhXQkJlQVZmcXNicHdLYkVYdXdmaHJ3NjVmcjl5SExJYVZQRGVMc0NCeHB0YkFqSmw1bWRMSC1tYURCOG5PNHdmLXY3N3I1WTNMellSdTh3Yk5DR2ZieW5wMm9YYjUzWEdibG04TlNvekJuY1R6akZtVExHYUExSG4yVzFKWWZZNE82N1hoQVpQcTJDNVZlSUxCN2RwSmlHbG5sSGlHX0stVHVOeG1kcEI4d1BIcGVpWG5wQQ?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Swedish Team Pony Neverland WE Moves to Denmark",
+        "summary": "",
+        "meta": "Sat 28 Nov",
+        "publishedAt": "2026-11-28T10:04:51+00:00",
+        "source": "| Eurodressage",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaFZ4emxhSFZyX2FBbWRXUXZBU09Qd3IwbDlfVXNhT3FfM2NpVnVsb1NHMW1kOWg3S3Z0cnRyMTQwOFZyQ0NnLUhtZjJNRUlPNTZBdXAxVEhJYmxobVdLclBhU2JFQ2V2OHZnRmM4d2Fzd3g5S3MtaU90UVQ2OVlQSlVhLVF5UTllcFZzdg?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
+        "summary": "",
+        "meta": "Sat 28 Nov",
+        "publishedAt": "2026-11-28T00:05:17+00:00",
+        "source": "BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvT1FOQmo4SjREMzdZSnF0eGlhbnBhNlJZQ3VtNVdMX0lReUlfQmtydnBUczNqMk0yd3MwZE84bFg0N28zZmRGS0hva0s2VC1INGFIMlBUTjJtQU0?oc=5",
+        "contentType": "article"
+      }
+    ],
+    "Local news": [
+      {
+        "title": "A Christmas market fit for a king: Hampton Court Palace Festive Fayre",
+        "summary": "",
+        "meta": "Fri 27 Nov",
+        "publishedAt": "2026-11-27T00:24:32+00:00",
+        "source": "TNT Magazine",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONEw0V1Z3QW5uX1ZWbGxEWkM2VTVGZ3ZtSk5tQmo4LWh6R2kydzdBbjdnSWVwUEpjTVIwcFhKdzdNRzB0SW1rd3JZRWthYWZHUGJaZjl1S2VWc3RxZWFpOFowaUJ0Sk5TNzNTSkY0REZ4NW9JNU9JTGt6aFlIR2c2X0FQZVpoSW1aN3BZNGtHb3QybmhhWHNWZEVXWmJYcUYyNFF1TEJzZw?oc=5",
+        "contentType": "article",
+        "localPublication": false,
+        "familyActivity": true,
+        "homeArea": true
+      },
+      {
+        "title": "Lord Lebedev put his eight-bedroom mansion on the former royal hunting estate at Hampton Court up for £25",
+        "summary": "",
+        "meta": "Tue 24 Nov",
+        "publishedAt": "2026-11-24T08:00:00+00:00",
+        "source": "The Times of India",
+        "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxOblNWa2tOdlhobmtYUWpPZ3Vpdm1nbks3NENWajZocDBDMnpHVmxabGJ1SzhYbVpsR0JxZ2dPeHVwckZOakxETGJkc0tDV1NSNE1xejRORWdwRXpJZGhRamFRdTJmdGZwTG1KQ0xnaHV1ZTdsaWEtRzBlX0R5cy1GZFpFTmFtekZvSkpFNk5BX2hsbXFFTWJVLTYwX0E0WW9rRE4wME84YldhOW5PNktyc2k2VHI2aUtGMS1VVkZhRE5UMkp6eE5uVi1HekVJSFVsMEJ3dnFOQlFRVzRPMUtNV2lyMzAzeFRrcUNVSS1IWFd6UjNaZDBXM2Z1bnpkbGo1V1FCYkN0TWlSOXNCbDI3MjFMeURUYVJ5V0YxcTJFRUFGM2VwbW42XzAzYjZHUHlkT2VMMk9EUUtEcHl3T1N5NnBtbGI3LW0tYzJ3X2hMNmNEWDFhOE4yQ2JOdXdvRmxxYUx4Y0RaRlVxbzBBX1ROYnNjamNVQzhBMG9sbmw5d1N0cm5W0gGKA0FVX3lxTE5zT3g2M2p2RF9XWFVhQVZyOVp2cV9fa0NzLTBEOE1lYXhEeE1FYzYtMTUxSGhVSUNVVllHNkFmN3laTlpkaEE4RVpPVEtOb193aUpSWXlCOW9tRTlQUTNiaWVjZDNiN21sVG9OVTFuVy01SUxzLXpBVWhiTkhtaUYzVFFzcVBYMEZYeVFwMDFaaDFJTjBpSTNZOGxwVnBBSWxCTFMydjJ2OE1QS1FlSWxnZ0VFWVptVjdpQ2ZtbFZ2SFltTTlPbnVWTjdkSGVKMGhlTE9ERE1BTjRlYzhUVDA2R1FvRHNPcS1ZTDktTmVHM2hQV2dLY2hJWVZocHpQUDZOcjE1WC0xaU9MRHhnX0pJX0tyZkRPYTBTWjJLQjludmhZdGVkWWdzS3FPQ3VXckN1SzRDZ0lyRWRmRjVsOVJtVEZOU05YZWVFUzJ5b2dDb0xDSFV3S0NqbjhpV0s0cmVFY3RVU1gzTG5OcG95a1cwSkF2RWdJRFBuWFYtTlJONDkwZGJQQ3p6YXc?oc=5",
+        "contentType": "article",
+        "localPublication": false,
+        "familyActivity": false,
+        "homeArea": true
+      },
+      {
+        "title": "Shop Local in Kingston | Jewellers",
+        "summary": "",
+        "meta": "Sat 28 Nov",
+        "publishedAt": "2026-11-28T08:09:37+00:00",
+        "source": "Kingston Nub News",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xRGpYSC03WDJIWjFqakxGWTQxT1NDY0xab1NfeHpZa18xNHNUV2ZLNWFVb3NRWW1GZHhSRXhRZllXOUc3T0RYY0p4RzRXY3F3cmRmTWN4dDc2Q28?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Major high street chain to close Teddington store with 30% discount for shoppers",
+        "summary": "",
+        "meta": "Sat 28 Nov",
+        "publishedAt": "2026-11-28T00:07:51+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdGs1Ujg2aVNvUnRyam5jdDlNNGdlMTJVeFN0bHJyaXQ2c2JTdEtfUHctck5jS0hiVWdiLXUyXzBZX25kMkp5S3llTnFhQndudG5PMGJ5OVduZWtIcWxVc2tuY2oyMTctZmVrNWN5U1EtVzlzUzVvUVFfel91RHJIMExZLVhfdnBFVG5Ca1M0dFpNS2RwbFJLX1NwOFBIZFQxSDBiZU00RVUzMVhIZHpZaGJhZUhCTmpWQWgzYVRLNVpTLUJHWVN6RDZB?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Should you make a Will and Lasting Power of Attorney at the same time? A Teddington guide",
+        "summary": "",
+        "meta": "Fri 27 Nov",
+        "publishedAt": "2026-11-27T17:43:33+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPd1hnSXZmZXV5ekRGTkR5R0dMdnlQeE5BYTZEVHJlNmVIdkZwcERGcjc5LWdEbXc2VVFueGJ3aXluLUV4TU1ZSTREMEEzZDFPNzRQU3dYaDlmZENWUW1qakRqTlFDLUY5LWx4TGZwMUowd2lkeGkxd21RblFyNU11Q3Z6MFJMSlRDVGF2Qi11WnNoVkdJaXdnOVBHbUVVME14Y2dFX3FTRHhfSGZvd0Z6b3d3SWhLQ0E4dTFvdmxxZmIwRmhxZHh6RnoxaUQ5R08zTzBCbmZZMFBRd1ZMLUI0NFhEOG0xNHJBbFlfV2gxZGw?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "IN PICTURES: Thousands attend Teddington’s annual Christmas Lights Up event",
+        "summary": "",
+        "meta": "Fri 27 Nov",
+        "publishedAt": "2026-11-27T17:17:23+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxON0VzejdfM2Q3emkwajdwbVhGc3ZnZlVTUko2YkNwOWJGbUdqRUZIWktNb01QTU1DZHpLZmQyakw4TldQTjdvU1JMRmdpamZxMzRocVEyekRQcjVEX1FuTXhTakx1bjkwRHY1eE9HemVtQzZ1akpyalAtcnowRFlxclFFNGhyOXE5WjRmR19US1pWcG11anBYc2ktOHpRS2N2d3A5NGJ2N01EMzhEQ211aVRnOW5vUHVpTnNkNnhmR0s0WGM3QmEzemJqU1ltVEMz?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": true,
+        "homeArea": false
+      },
+      {
+        "title": "How two rabbits inspired a Surbiton family’s photo jewellery business",
+        "summary": "",
+        "meta": "Fri 27 Nov",
+        "publishedAt": "2026-11-27T15:10:49+00:00",
+        "source": "Kingston Nub News",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRmIyQTl4NktGcy1qNDFPanY0WExOTEZzWEZWSXE0eWN0Vk94eGpDNjJFenFFaTVyUFdzX2tEY3Z5Y05ibVVDVmF4M0ZOMHJjTUY1WmtWc0pwendLbThWMjhjSEsxTDFvUWk1d0l2NFktQlZZMXFDbTg4OGg1UTBUeHplRUp6SmQ2TTFCSjJSdzBsV3VVSW9hNFJzN0M3QmNfOXBWVXYwa3BrTE9HVGJIbmowbWF1ZkNZQVJaOERn?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Hundreds of cycling Santas to ride through Hampton to deliver gifts for local children",
+        "summary": "",
+        "meta": "Fri 27 Nov",
+        "publishedAt": "2026-11-27T14:32:23+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdWhENmRpUVlUenhRVGF4TnNFM3ZBR3YwQWJ6ZG1nd3Raakp4RnF1X2JvQmx5WVRGMU80MjdRRGNHY1FCRE1pcVpjZkVpYWd2S2N1THdOUzV2UW1pQ2lqakMweHViMzV2WU0yd0RueC1ZeTJzaGVaemI0aGI3UXRJMGhydW54QU5VakVyZ2x4WlZQNHhibVlhb0JzLWZPSElkSHlteWJUN1MxRExrcU93?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Kingston road to close for three months during gas mains works",
+        "summary": "",
+        "meta": "Fri 27 Nov",
+        "publishedAt": "2026-11-27T05:00:00+00:00",
+        "source": "Surrey Comet",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNT1lZcTRPUXViZEg0ZzV1QVRXUlFQSkFQbzNqdnMxbFkzR0IzaTRuN1BMYzlYQ3pEa1pCRVM2UXNRb1ZGYURnc0lJcGRMMVVpVGtwZXZtak5tRnNIdnFMaGdHZGJNbTQ4MlI1TUZWMXJ5YmNLR1RJdjlxdXhCdENleW9WWDB0aUtnRllYYlBB?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Former Teddington bank transforms into spacious veterinary practice with separate cat and dog wards",
+        "summary": "",
+        "meta": "Thu 26 Nov",
+        "publishedAt": "2026-11-26T16:17:56+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQa1VOSXhUNWxOMi1yMGdaVThKcVk1QmZRREFlY1BPcVdCVm5SWGdkb3pkQmExQkRnbVFheG1UZWRCUGt1cVItVklndGM2UjNpZFRYOS15a0RHbGM3eTh3WXVhUXNiRnNhTlNVTkF4SzdyWEJvY0lRTXdkdVhnWE52blNCNkRadTBHa0NwdldDVDFTTkUzVXJXc1dSNTZkc1NKUy13VmlyZ3hBU2l0QjhlaXNvM0RLZjhsZEp3RTB6QkxyWGVGSERWQnpwQTFfc1RlMXdoblJTbTZWc29jN0hvZEhVTWY?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "“𝗜𝘁’𝘀 𝗴𝗼𝗼𝗱 𝘁𝗼 𝗸𝗲𝗲𝗽 𝗮 𝗰𝗹𝗲𝗮𝗻 𝘀𝗵𝗲𝗲𝘁” | Gary Warren post – Walton & Hersham (H)",
+        "summary": "",
+        "meta": "Wed 25 Nov",
+        "publishedAt": "2026-11-25T20:34:03+00:00",
+        "source": "Weston-super-Mare AFC",
+        "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPRkNMTUdYejVacnlvNkVLM1E1TEtrQ0MyVmZDZWlENlAtaU1ibjRsRlF3OHZzT1FMM3gtNHlUblVacDVsMWVUUEwxSFVSdFV3N2wwaEYxTW1NVjNMQ2RUNGNIcU9XRHBGbjlMUHcyVFI5REtvMXVOOThwRFhOUmtVekZjX0lkbmo2OWdUdnVwU3B5eV9oNjZiaC14NUJCeFo2RnpfOXlkSkZoTUF6WTFqVzlTdjBmMHJjOURUMlYxNC0wYlhnb1NRdmdCMl9XTk1jaWVGVTJ2ZUV4Y1BSX3hnUkJmdnVHUURjRjZ1Z0hzUGk4d1NDY2lkaGtyeVNsSkhZNGItZ3hfS2JiMGJMY2hydnM4WjlpQVF4NzJwMEJ4UFdQMWZDdmtheVQ0UXhESFQw?oc=5",
+        "contentType": "article",
+        "localPublication": false,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Esher RFC",
+        "summary": "",
+        "meta": "Wed 25 Nov",
+        "publishedAt": "2026-11-25T10:07:14+00:00",
+        "source": "Surrey Live",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45dVlUeVV5Yjh5VmVkTjc2UnktdlRJOGR0dTR6UGhVeUNYcUZ4bWR2aDJIdXk3Yno1RGxkVENMMjNHZlk3RExfSWRkR1pzeHN4VnZUNzdhZ3ZGaHVxajQzdzZmX0xBdlhSRW9RLUxn?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      }
+    ],
+    "AI": [
+      {
+        "title": "Migrating our Messages API to Rust",
+        "summary": "",
+        "meta": "Wed 25 Nov",
+        "publishedAt": "2026-11-25T17:15:45+00:00",
+        "source": "Anthropic",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91blh2eENvd0hsR25fTlhrSkktUlc3djUxb3NYdGo2dm1maGJfZlhvU3NhSS1rWk45WDczZnpiUzVrOEFWVVA1aDRfSXo3YkpfY0RuSzdESDVlU1FqN1VBV1N3Mm5ZdTQ?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Measuring and mitigating agent sandbox escape with Siren",
+        "summary": "",
+        "meta": "Tue 24 Nov",
+        "publishedAt": "2026-11-24T18:04:55+00:00",
+        "source": "Anthropic",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fZjR4dUV6eU1kNy1Ub1BpVmxfRXA2c3A5cU5rX2RZZFY3aU1WRGloYkUxZ1pqQmltVjQtTXFDYjhPLXJDbVlBYWxuTC1qQ2JJQW9OeEoyUQ?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Anthropic in London: AI and Science",
+        "summary": "",
+        "meta": "Tue 24 Nov",
+        "publishedAt": "2026-11-24T07:48:30+00:00",
+        "source": "Anthropic",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QV0g3WHluSnFnU1Y2QWlHSkx5RTZwd25fZEhkM28wZ3U2S0pFczdhQUZBOHFibVh1N2kyUWIyMjdIVUtld0EyeDg3Q2cyNWZUQi1BMFBWTWE2bmJKYkdGS0xzNGdZeHFyVVVDa0QzaENYU0xSZXc?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Working with AI",
+        "summary": "",
+        "meta": "Mon 23 Nov",
+        "publishedAt": "2026-11-23T21:12:08+00:00",
+        "source": "Anthropic",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QQWdUV21Fa2dHR25yU2RLd3Exd0ZQc3RERzMyZFBtWWhxS0NQZjlWR21rWXZqa3FYbmRlZEhPRGhXb19XR3UtTWd3YTdDR3JwM05VTzZoaW82UDdGQWNF?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Claude AI Responds to Chamath Palihapitiya’s Claim That AI Could Break Bitcoin",
+        "summary": "",
+        "meta": "Sat 28 Nov",
+        "publishedAt": "2026-11-28T15:47:00+00:00",
+        "source": "24/7 Wall St.",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRUVVWUVfb3Qzblpod3VTcE1TVFlGRms1TkVTQ0FNblM3a1A3YXNmTHI1MXdaVjdCdmlsNXR6Rmh4SklHcENvOE0yTXF3RV9uajJ6TWJtVEltcGNVaGVSZ0x6SV9uM1BQNU1TZnZ0R2dJYk12dVcwVXd3cTlLNjh2Qmt2M3FzU0ZvbFJac25aV1NRWmVFVjY1TE5NdVREQ2JwN0JmX2w5S3MyRHd1cXFEbHAxaHBQODlqX3p2NEw0RThwdGZ4S1VwUHJvbVRYOXNBRWc?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states.",
+        "summary": "",
+        "meta": "Sat 28 Nov",
+        "publishedAt": "2026-11-28T15:34:19+00:00",
+        "source": "The New Stack",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tMm01OUZ5Rmo1TWtoMXVGTS1GalloeHpCcTQ3d3RVQmNzYzhtb2Q2X29vXzhidkMxZFBGWHhjNDQ4anBya3doc0I2aXR6SXFUV1pZZGtRYnd5Z1JN?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "OpenAI accuses Apple of stealing trade secrets as it counter-sues tech giant",
+        "summary": "",
+        "meta": "Sat 28 Nov",
+        "publishedAt": "2026-11-28T14:52:00+00:00",
+        "source": "The Independent",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZzFTcGEtNy1odnNDOEFzUThMR3VKVmNTOGNPY1BReWJHcDhQaXp5c0pudzhSMVhBVTU5ZHlmSDFnanJIVDBXRWVDX0g1LTFXazBKa3UyZXJXSVd1Vkp0dE1RVUxXSEZUcDFRUF9LY1dsZ291M2lhSGxtWGx1end5TGg5aXJlcjY1R1pUalNRdkI?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "ByteDance's Doubao Work Gains Exclusive Access to Jianying Official Plugin, Enabling Video Editing With a Single Command",
+        "summary": "",
+        "meta": "Sat 28 Nov",
+        "publishedAt": "2026-11-28T07:35:00+00:00",
+        "source": "BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yOThWLTBIWUFmVFJ0WlV2em4tNTdNOHpZdDZFc1lST3plZUtSMk1OQnptMndpN0lOSXVQenlnc3BRdGppTUVIYzluZ3JSZDFJejZhSm9jTUVrU3A2TVdpVnl6NGxDUkhnMXBib05RaEZyTXJramc?oc=5",
+        "contentType": "article",
+        "liveChineseLab": true
+      },
+      {
+        "title": "Tencent Hunyuan Releases Hy3D 3.6 for Professional High-Poly 3D Assets",
+        "summary": "",
+        "meta": "Fri 27 Nov",
+        "publishedAt": "2026-11-27T07:20:05+00:00",
+        "source": "Pandaily",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QMkUtM21UOERWYm1LZjVsNVJZaFNfSzFRdHFoZDdEUUR3REw0SDdOMFVVeFh5YVg5MXkzdWRWZkZMX2ZlLUJKSENyYUN1aUpyQVlZSWVGRDRNalpMSVViMlVhSmllbDluT2hITmZCSzZOemswTGVV?oc=5",
+        "contentType": "article",
+        "liveChineseLab": true
+      },
+      {
+        "title": "Moonshot AI Opens Applications for the Kimi for Science Research Program",
+        "summary": "",
+        "meta": "Fri 27 Nov",
+        "publishedAt": "2026-11-27T07:20:05+00:00",
+        "source": "Pandaily",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByNV9ILUpRaVg5X1FDQXVDN0xSU0FuMXlrbVpEbFhRZG81LU40eVVCN0FpLVNTQnZiYXByaVB6T2dDSmpDVWZWU2hOM2xhU3huQy04TlgxOTY1V3l0cXZ4ZzNlZF9zRVhyX2N3dG9MSmQ?oc=5",
+        "contentType": "article",
+        "liveChineseLab": true
+      }
+    ],
+    "Fun": []
+  },
   "refreshStatus": {
     "date": "2026-11-28",
     "degraded": true,
