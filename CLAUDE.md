@@ -57,7 +57,8 @@ Never record invented data, sources or test results. Mark anything unverified as
 ## 5. Current state (update every session)
 
 - **Specification**: master brief v7.1 (28 Nov 2026). Living sky Home, hidden white menu, Did you know.
-- **Branch**: v7 and v7.1 work is on `claude/amazing-hawking-r2kpol`; merge to `main` is required to go live.
+- **Branch**: v7 and v7.1 merged to `main` on 28 Nov 2026 (fast-forward to `ffe6c91`, Pete's "merge"); work branch `claude/amazing-hawking-r2kpol`.
+- **GitHub Actions stalled**: no workflow run of any kind (Morning refresh, Weather refresh, Pages build) since 18 Nov 2026 12:52 UTC, although all workflows are `active`; the 28 Nov push to `main` triggered none either. Likely an account-level Actions block (for example, used-up minutes or a billing hold after a visibility change). Unverified: Pete should check github.com → Settings → Billing / Actions. Until Actions run, Pages will not deploy the merge.
 - **Data freshness**: the newest committed edition is **18 November 2026**. No morning refresh has published since. Cause not yet investigated (the Windows runner is the primary runner; GitHub Actions is the backup). On stale data the seven-day rule leaves Local/AI/Sweden empty, and `validate_brief.py` fails (it did before v7 too).
 - **Open items**:
   - Met Office hourly parsing (`hourly_today`) is unit-tested against a fixture only; confirm on the first real refresh.

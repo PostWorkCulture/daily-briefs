@@ -6,6 +6,7 @@
 - **Knowledge bank**: new `CLAUDE.md` (read order, update rules, project map, sandbox notes, current state, decision log) and `DESIGN.md` (tokens, layout, components, motion, accessibility, design history). `AGENTS.md` and `README.md` point to them.
 - **`scripts/responsive_ui_check.py`**: navigation goes through `nav_click`/`open_menu`/`close_menu`; the menu geometry, colour-dot hover, back-link and stay-hidden checks replace the rail and bottom-bar checks; the Chromebook shell limit is 1180 px now that the rail is gone.
 - **Validation**: 200 Python tests and the Node test pass; the responsive check passes on mobile, desktop and widescreen with only its pre-existing Fun sale-card data assertion (stale 18 Nov data) bypassed.
+- **Published**: merged to `main` (fast-forward to `ffe6c91`). GitHub Actions has run nothing since 18 Nov, and this push triggered no Pages build, so the live site may not update until Actions runs again (see CLAUDE.md, Current state).
 
 ## 27 November 2026: Living sky redesign (master brief v7)
 
