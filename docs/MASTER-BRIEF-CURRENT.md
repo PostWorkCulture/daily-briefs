@@ -1,10 +1,14 @@
 # MASTER BRIEF - CURRENT
 
-Version 7.7, 28 November 2026. Owner: Pete.
+Version 7.8, 28 November 2026. Owner: Pete.
 Repo: PostWorkCulture/daily-briefs
 Live: https://postworkculture.github.io/daily-briefs/
 
 This is the single source of truth. Preserve every requirement unless Pete explicitly supersedes it. Never change or remove an unrelated section, route, control, field, data source, link, colour treatment, or responsive behaviour. Flag conflicts before editing. Update this file and CHANGELOG.md after approved specification changes. Run QA-CHECKLIST.md after material work.
+
+## AI freshness within Claude-first (v7.8, 28 November 2026)
+
+- Claude/Anthropic stories still lead AI, but **newest first**: Anthropic's own posts are no longer pinned above fresher Claude/Anthropic coverage (Pete: "There is no way there is no AI news for 3 days" when the tile opened with 3–5-day-old official posts). Stock-market items stay at the end of the Claude group; other labs follow. Supersedes the v7.3 "official anthropic.com news first" ordering.
 
 ## Morning, afternoon and evening editions (v7.7, 28 November 2026)
 

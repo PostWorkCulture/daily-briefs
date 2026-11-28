@@ -1,3 +1,7 @@
+## 28 November 2026: Claude-first AI is now newest first (master brief v7.8)
+
+- **Pete**: "There is no way there is no AI news for 3 days." The evening edition held fresh stories (Karpathy/Claude Code, a Claude response story, the OpenAI–Apple countersuit, DeepSeek), but `anthropic_first()` and the browser's `claudeFirst()` pinned Anthropic's own posts (23–25 Nov) above them, so the AI tile opened with 3–5-day-old items. Both now order the Claude/Anthropic group newest first (stock chatter last). Test updated; 224 tests pass.
+
 ## 28 November 2026 (fix): keep earlier hours through the full refresh
 
 - Afternoon edition verified (run 410: `edition` afternoon, same fact and TV Picks as the morning). Its `weather.hourly` started at 17:00 because `refresh.py` replaced the weather block before `enrich_weather_v2.py` could merge in the morning's hours. New `carry_todays_hourly()` in `refresh.py` keeps today's hourly values for the merge. Test added.

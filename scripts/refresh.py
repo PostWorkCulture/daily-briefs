@@ -722,12 +722,11 @@ def anthropic_first(items: list[dict]) -> list[dict]:
         return sorted(group, key=lambda x: str(x.get("publishedAt") or ""), reverse=True)
 
     def anthropic_rank(group: list[dict]) -> list[dict]:
-        # Official Anthropic news first, then product and company reporting, then stock-market chatter.
+        # 28 Nov 2026 (Pete: "no way there is no AI news for 3 days"): Claude/Anthropic
+        # stories lead, newest first; official posts are not pinned above fresher
+        # coverage. Stock-market chatter sits at the end of the group.
         group = newest(group)
-        return sorted(group, key=lambda x: (
-            0 if ANTHROPIC_NEWS_PATH.match(str(x.get("url") or "")) or str(x.get("source") or "").casefold() == "anthropic" else 1,
-            1 if AI_FINANCE_CHATTER.search(str(x.get("title") or "")) else 0,
-        ))
+        return sorted(group, key=lambda x: 1 if AI_FINANCE_CHATTER.search(str(x.get("title") or "")) else 0)
 
     anthropic = dedupe_ai_stories(anthropic_rank([x for x in items if is_anthropic_ai(x)]))[:ANTHROPIC_AI_MAX]
     google = dedupe_ai_stories(newest([x for x in items if is_google_ai(x) and google_major_announcement(x)]))[:GOOGLE_AI_MAX]

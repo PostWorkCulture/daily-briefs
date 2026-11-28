@@ -28,7 +28,7 @@ class AiPreferenceTests(unittest.TestCase):
         self.assertTrue(refresh.ai_item_is_article(story("Anthropic denies training Claude to sabotage users", "Unite.AI")))
         self.assertFalse(refresh.ai_item_is_article(story("- Anthropic", "")))
 
-    def test_claude_and_anthropic_always_lead_with_official_news_first(self):
+    def test_claude_and_anthropic_lead_newest_first(self):
         items = [
             story("OpenAI launches a new model", "OpenAI", day="2026-11-27"),
             story("Here's why Anthropic stock rallied on Friday", "Yahoo Finance", day="2026-11-27"),
@@ -36,8 +36,9 @@ class AiPreferenceTests(unittest.TestCase):
             story("Introducing Claude Opus 5.5", "Anthropic", "https://www.anthropic.com/news/claude-opus-5-5", day="2026-11-20"),
         ]
         ordered = [x["title"] for x in refresh.anthropic_first(items)]
-        self.assertEqual(ordered[0], "Introducing Claude Opus 5.5")
-        self.assertEqual(ordered[1], "Claude Code gets background agents")
+        # Claude/Anthropic lead, newest first; stock chatter last within the group.
+        self.assertEqual(ordered[0], "Claude Code gets background agents")
+        self.assertEqual(ordered[1], "Introducing Claude Opus 5.5")
         self.assertEqual(ordered[2], "Here's why Anthropic stock rallied on Friday")
         self.assertEqual(ordered[-1], "OpenAI launches a new model")
 
