@@ -1,10 +1,10 @@
 {
-  "updatedLabel": "Saturday, 28 November 2026 · refreshed 5:06pm",
+  "updatedLabel": "Saturday, 28 November 2026 · refreshed 5:53pm",
   "edition": {
     "date": "2026-11-28",
-    "slot": "afternoon",
-    "label": "Afternoon edition",
-    "publishedAt": "2026-11-28T17:06:59.971700+00:00"
+    "slot": "evening",
+    "label": "Evening edition",
+    "publishedAt": "2026-11-28T17:53:25.838051+00:00"
   },
   "worldFact": {
     "id": "al-ayyala-cultural-dance-uae",
@@ -27,14 +27,14 @@
   },
   "weather": {
     "temp": "10°",
-    "summary": "Heavy rain",
-    "condition": "Heavy rain",
+    "summary": "Light rain",
+    "condition": "Light rain",
     "currentRainChance": 30,
     "daily": [
       {
         "date": "2026-11-28",
         "high": 11,
-        "low": 4,
+        "low": 5,
         "summary": "Heavy rain",
         "condition": "Heavy rain",
         "rainChance": 95,
@@ -43,9 +43,9 @@
       {
         "date": "2026-11-29",
         "high": 10,
-        "low": 7,
-        "summary": "Mist",
-        "condition": "Mist",
+        "low": 6,
+        "summary": "Sunny",
+        "condition": "Sunny",
         "rainChance": 30,
         "source": "Met Office"
       },
@@ -73,7 +73,7 @@
         "low": 2,
         "summary": "Light rain",
         "condition": "Light rain",
-        "rainChance": 80,
+        "rainChance": 90,
         "source": "Met Office"
       },
       {
@@ -106,35 +106,35 @@
         "time": "18:00",
         "temp": 10,
         "rainChance": 95,
-        "condition": "Heavy rain"
+        "condition": "Light rain"
       },
       {
         "time": "19:00",
-        "temp": 11,
+        "temp": 10,
         "rainChance": 90,
         "condition": "Light rain"
       },
       {
         "time": "20:00",
         "temp": 11,
-        "rainChance": 60,
-        "condition": null
+        "rainChance": 50,
+        "condition": "Cloudy"
       },
       {
         "time": "21:00",
         "temp": 11,
-        "rainChance": 50,
+        "rainChance": 40,
         "condition": "Cloudy"
       },
       {
         "time": "22:00",
         "temp": 11,
-        "rainChance": 40,
-        "condition": "Mist"
+        "rainChance": 30,
+        "condition": "Cloudy"
       },
       {
         "time": "23:00",
-        "temp": 10,
+        "temp": 11,
         "rainChance": 40,
         "condition": "Cloudy"
       }
@@ -474,21 +474,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "XMAS BREAK",
-      "summary": "",
-      "url": "",
-      "start": "2026-12-21T00:00:00+00:00",
-      "end": "2027-01-01T00:00:00+00:00",
-      "date": "2026-12-21",
-      "time": "All day",
-      "allDay": true,
-      "color": null,
-      "colorId": null,
-      "googleEventId": "6o0e4m1jmitqlmslvre7r3rbf6",
-      "calendarColorSource": "calendar-default",
-      "feed": "4886e929"
-    },
-    {
       "title": "FULL DAYS",
       "summary": "",
       "url": "",
@@ -504,17 +489,17 @@
       "feed": "4886e929"
     },
     {
-      "title": "FULL DAY",
+      "title": "XMAS BREAK",
       "summary": "",
       "url": "",
-      "start": "2026-12-24T00:00:00+00:00",
-      "end": "2026-12-25T00:00:00+00:00",
-      "date": "2026-12-24",
+      "start": "2026-12-21T00:00:00+00:00",
+      "end": "2027-01-01T00:00:00+00:00",
+      "date": "2026-12-21",
       "time": "All day",
       "allDay": true,
       "color": null,
       "colorId": null,
-      "googleEventId": "ckojipb1cos68b9l6kpm8b9k65i36bb26som6b9o6ph3idj2cco32cr564",
+      "googleEventId": "6o0e4m1jmitqlmslvre7r3rbf6",
       "calendarColorSource": "calendar-default",
       "feed": "4886e929"
     },
@@ -530,6 +515,21 @@
       "color": null,
       "colorId": null,
       "googleEventId": "60qmccpp6th6ab9p6dj62b9k6tgjcbb268qm6bb370rj8cr2ccp3eo9n6c",
+      "calendarColorSource": "calendar-default",
+      "feed": "4886e929"
+    },
+    {
+      "title": "FULL DAY",
+      "summary": "",
+      "url": "",
+      "start": "2026-12-24T00:00:00+00:00",
+      "end": "2026-12-25T00:00:00+00:00",
+      "date": "2026-12-24",
+      "time": "All day",
+      "allDay": true,
+      "color": null,
+      "colorId": null,
+      "googleEventId": "ckojipb1cos68b9l6kpm8b9k65i36bb26som6b9o6ph3idj2cco32cr564",
       "calendarColorSource": "calendar-default",
       "feed": "4886e929"
     },
@@ -658,15 +658,6 @@
         "contentType": "article"
       },
       {
-        "title": "Tottenham beat Arsenal to exciting transfer coup as signing confirmed",
-        "summary": "",
-        "meta": "Sat 28 Nov",
-        "publishedAt": "2026-11-28T16:22:37+00:00",
-        "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbEVubG5zWF9xZXZzOFhjazhGZXBQWk9XTEhlRF9sMG9Xbkw0RWRPWkVKYzc5dnAyakJLM1gyck1JaV9IdUNWMXk4bW5aVUFvWm90UklocFlRaFpVcVQ4NE44aGh6VGNtMnVHRkpGc3hlLU5WMDVseW1WMkQ4TUctZ1M4MGE2MDV2RE05aWttZ0tVNkxsZV9QUzh4WkMzXy1tTkJEbw?oc=5",
-        "contentType": "article"
-      },
-      {
         "title": "Emmanuel Petit: Arsenal's biggest challengers this season are themselves",
         "summary": "",
         "meta": "Sat 28 Nov",
@@ -676,21 +667,30 @@
         "contentType": "article"
       },
       {
-        "title": "Arsenal XI vs Man City: Raya injury latest, predicted lineup and team news",
+        "title": "Arteta reveals conditions for January transfer as Arsenal track Nusa",
         "summary": "",
         "meta": "Sat 28 Nov",
-        "publishedAt": "2026-11-28T16:49:32+00:00",
+        "publishedAt": "2026-11-28T16:40:07+00:00",
         "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOU2x4bVk2YWFHa1U2Y05HUzlIXzR3bkJIZjJPeDNBZTIxb2FSc0JqZzZjTnB5cThhdTlVRWlNdDVaTkNydnlnX0Q1VkJ2TjlQU05NUHF4ZUdjQkJPSm9RUXRqaEU2Qm1wZmxTLTgwb3lNRFFPaEx2VFdFYkQ4OHBaTGpSMjJqcjFSZHNPTWNjcGdFUlVaNjVPY0Y3TXZwTWhrN0lGYnVPRFMxbW9kMkZRcGdCRzFLMTdUSllHS21lcDR0OHBMTUM2c1FCUzkxVmxFVFZuRURtWDBxQ0EzbmNCNTNBaFgxTUk4LVZLS3Z3?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM2xDXzc2akc2WXNJY0pWcXkxRENPQmVwQ0Jsc2pzd2xRQ1VQc3NVZmp1cG5fZXBnMXpSM3VuUDU3cTQ3YzdBa1BEWjRLWGZyVEthektkRnBPSGdVdzBXYWhxbzFpMm9qcTktNmlmVFJGeGJxOVA2YmpyampaY21ObDMwN3JnOF9ycU0zaFVEZF9VZzJTQ24zbUFydHRSLVRQNkE?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Go Inside Training before we take on City",
+        "title": "Smith delighted with emphatic win over Bournemouth",
         "summary": "",
         "meta": "Sat 28 Nov",
-        "publishedAt": "2026-11-28T09:51:50+00:00",
+        "publishedAt": "2026-11-28T15:32:17+00:00",
         "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ0RRZU1jRXFRblNxRkZmNThXRGV1eVZ2VFIzd01OVHpaOXYyYks0Rnh4dndWcXZ3VkdqU2NsVmhTLVNTV0N6bUdySkZ5R1lNTkd3LVlsUHd3VklxdXhaZ2ZKMFhiaWpITkJ3MWdNNFlqMTZ1SjhFRm1RN3B2eExYSEFLd2FWUnY0c1Z3?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU3R4cjBscUFVU1RMSEVNM1h6NmNXM2hsZkZTNEtvS3JONDNuM2pPenlBNnkwdFp0RlloZ2pXaUpSTjAxOFJYb05OSEdJVEV2Z3cxWTIxczIyYVFYSElqYVF3RXhoZXJsNW1vZzg2ckdoM3dvNjFoMXZKT0xwdVp0ZDR5SzlxS2VXZDhLcWlvQTkzVng4MGpB?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Tottenham beat Arsenal to exciting transfer coup as signing confirmed",
+        "summary": "",
+        "meta": "Sat 28 Nov",
+        "publishedAt": "2026-11-28T16:22:37+00:00",
+        "source": "London Evening Standard",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbEVubG5zWF9xZXZzOFhjazhGZXBQWk9XTEhlRF9sMG9Xbkw0RWRPWkVKYzc5dnAyakJLM1gyck1JaV9IdUNWMXk4bW5aVUFvWm90UklocFlRaFpVcVQ4NE44aGh6VGNtMnVHRkpGc3hlLU5WMDVseW1WMkQ4TUctZ1M4MGE2MDV2RE05aWttZ0tVNkxsZV9QUzh4WkMzXy1tTkJEbw?oc=5",
         "contentType": "article"
       }
     ],
@@ -725,6 +725,20 @@
       }
     ],
     "transferRumours": [
+      {
+        "title": "Watching Arsenal, their attack usually looks and feels better than last season. When they’re good, they’re really good to watch. So why hasn’t that translated to goals? Let’s take a look 👇 https://t.co/4TalCQkd92",
+        "summary": "",
+        "meta": "Sat 28 Nov",
+        "publishedAt": "2026-11-28T14:19:59+00:00",
+        "source": "James Benge",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FLXJaWkxvVkhSXzZEc09rTnVCTmtQa3U3eU0zWnZwcDREZUZPVHQtTTEzZGhHMXRRWG9iNG1LdFo2dnAwcGVBQUJfRE0tTWNfQmRBVlVpd19FdGRrT1VGRQ?oc=5",
+        "contentType": "transfer-rumour",
+        "trust": "Unconfirmed",
+        "speculative": true,
+        "sourceType": "X",
+        "confidence": "Arsenal specialist",
+        "sourceUrl": "https://x.com/jamesbenge"
+      },
       {
         "title": "Mikel Arteta confirmed that David Raya is training ahead of Manchester City's visit on Sunday. As you can imagine, there was not a lot else he was willing to say about the injury to his No.1.",
         "summary": "",
@@ -768,26 +782,12 @@
         "sourceUrl": "https://x.com/FabrizioRomano"
       },
       {
-        "title": "🍿🏆 Arsenal and Borussia Dortmund share points! Who’s your Man of the Match?",
+        "title": "Arteta says there is no update on David Raya.",
         "summary": "",
         "meta": "Tue 24 Nov",
-        "publishedAt": "2026-11-24T21:57:07+00:00",
-        "source": "Fabrizio Romano",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EYWZjRmZiZm1IZHhjLV9XSDM0a20yZWwzWFpYSkFoaEZWcTFKbm4xQXVXSXJWa3BMems0UUpXQjhTN0VldlVhSXFMZk9RR0NZc21OTGVjOHlDTHhka2lkLUhIeUk0QQ?oc=5",
-        "contentType": "transfer-rumour",
-        "trust": "Unconfirmed",
-        "speculative": true,
-        "sourceType": "X",
-        "confidence": "Established reporter",
-        "sourceUrl": "https://x.com/FabrizioRomano"
-      },
-      {
-        "title": "FT Arsenal 1, Borussia Dortmund 1 - What should be a very annoying night for the hosts. Another bright start frittered away in self-indulgent fashion. A top two finish, which *could* be very valuable and certainly was last season, has become a fair bit harder no",
-        "summary": "",
-        "meta": "Tue 24 Nov",
-        "publishedAt": "2026-11-24T21:51:12+00:00",
+        "publishedAt": "2026-11-24T22:25:20+00:00",
         "source": "James Benge",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4bm9mQ1EtS2pBUk1qS0tPNlBJQlhoX2ZqQmlIazJQVVpSWjd0SDNVRmhTTGtPY3Y3U1dyeXBPRDdqNS1HQi1Fd1dxNHZYN29YRndDbjlObEdYR0kzX09EZQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBbmdPZnVRSWJPZkhvX3dVeE14MzlMQ05BQnZfVnJvSmxFckpXNHNGOVZKWFJFMDFrY3BwNE1sSndxSnptNDk1ZUluNTZmRy03bmdKdUhFZG5qalE1VG5Zag?oc=5",
         "contentType": "transfer-rumour",
         "trust": "Unconfirmed",
         "speculative": true,
@@ -1129,21 +1129,31 @@
         "contentType": "article"
       },
       {
-        "title": "OpenAI accuses Apple of stealing trade secrets as it counter-sues tech giant",
+        "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
         "summary": "",
         "meta": "Sat 28 Nov",
-        "publishedAt": "2026-11-28T14:52:00+00:00",
-        "source": "The Independent",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZzFTcGEtNy1odnNDOEFzUThMR3VKVmNTOGNPY1BReWJHcDhQaXp5c0pudzhSMVhBVTU5ZHlmSDFnanJIVDBXRWVDX0g1LTFXazBKa3UyZXJXSVd1Vkp0dE1RVUxXSEZUcDFRUF9LY1dsZ291M2lhSGxtWGx1end5TGg5aXJlcjY1R1pUalNRdkI?oc=5",
+        "publishedAt": "2026-11-28T17:46:47+00:00",
+        "source": "TechCrunch",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYXlkSGhKOTM2S0Fpam5NTHpISGlrT2RIYmg5OTNkRmRZa3BLd09JLUdobmxmXzdBX1lGM3c5VGlLcUEtYWJnZXZYeWlLSXk1cGRJS2VCMjFoZFg1SmJBWllmZXhiU0h6STJhZ29IX0lZVDFWczhQVXltTHRMdFJJN1Z6ZmgzXzNkVXNKUjl6Sl90Y3oyR1pmemtkMzdBS1YxbDBUTHhQLXk?oc=5",
         "contentType": "article"
       },
       {
-        "title": "ByteDance's Doubao Work Gains Exclusive Access to Jianying Official Plugin, Enabling Video Editing With a Single Command",
+        "title": "DeepSeek AI Model Shows Resistance to Shutdown, Raising Control Concerns",
         "summary": "",
         "meta": "Sat 28 Nov",
-        "publishedAt": "2026-11-28T07:35:00+00:00",
-        "source": "BigGo Finance",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yOThWLTBIWUFmVFJ0WlV2em4tNTdNOHpZdDZFc1lST3plZUtSMk1OQnptMndpN0lOSXVQenlnc3BRdGppTUVIYzluZ3JSZDFJejZhSm9jTUVrU3A2TVdpVnl6NGxDUkhnMXBib05RaEZyTXJramc?oc=5",
+        "publishedAt": "2026-11-28T05:37:10+00:00",
+        "source": "KuCoin",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd19tUFBEa3RzZHJYQmd6VURiZGNaZlVYaGw2dW8tQUJpQldyTE5XQzlOY1RXMHQ0Nnd5cTJrMTV6QmppakdtbGtmOXZEemJqbmVXN2xWYm5FaFoxZ0pXMUZ6bjFKbGt6MlhCaUdWVkplTnZBRllFenhuQ2NGN1N2UDlPUHlEcU54R3JEVzk4ZE1ZcGRyTFByTHNpRTBnLXkxaXlHMXBzS20?oc=5",
+        "contentType": "article",
+        "liveChineseLab": true
+      },
+      {
+        "title": "Mercedes launches hybrid CLA in China with Doubao AI and Momenta driving system",
+        "summary": "",
+        "meta": "Fri 27 Nov",
+        "publishedAt": "2026-11-27T13:47:10+00:00",
+        "source": "TechNode",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOU3pqdGluUFRJWm9zMlN5YThiM2E5Y2xmaE1nSEdQNmZYcWh2VFBGUlJVOHFVRkktdkZPaUhJSDdxUVlkM0N2TU5DZjJLeWtoTG91SjUybnJ5SnhSYnlJTGlZczdjZ2c3ckZobmw3RndYMU9xaGNmZW9HSTNNRmVwVUJUNlBZT0F5aW5ab1FZdV9tenZnWXYwbVdtVTFQUE85UENiMXIxSEM4Q2o3dktmV0hR?oc=5",
         "contentType": "article",
         "liveChineseLab": true
       },
@@ -1154,16 +1164,6 @@
         "publishedAt": "2026-11-27T07:20:05+00:00",
         "source": "Pandaily",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QMkUtM21UOERWYm1LZjVsNVJZaFNfSzFRdHFoZDdEUUR3REw0SDdOMFVVeFh5YVg5MXkzdWRWZkZMX2ZlLUJKSENyYUN1aUpyQVlZSWVGRDRNalpMSVViMlVhSmllbDluT2hITmZCSzZOemswTGVV?oc=5",
-        "contentType": "article",
-        "liveChineseLab": true
-      },
-      {
-        "title": "Moonshot AI Opens Applications for the Kimi for Science Research Program",
-        "summary": "",
-        "meta": "Fri 27 Nov",
-        "publishedAt": "2026-11-27T07:20:05+00:00",
-        "source": "Pandaily",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByNV9ILUpRaVg5X1FDQXVDN0xSU0FuMXlrbVpEbFhRZG81LU40eVVCN0FpLVNTQnZiYXByaVB6T2dDSmpDVWZWU2hOM2xhU3huQy04TlgxOTY1V3l0cXZ4ZzNlZF9zRVhyX2N3dG9MSmQ?oc=5",
         "contentType": "article",
         "liveChineseLab": true
       }
@@ -1179,15 +1179,6 @@
         "contentType": "article"
       },
       {
-        "title": "Tottenham beat Arsenal to exciting transfer coup as signing confirmed",
-        "summary": "",
-        "meta": "Sat 28 Nov",
-        "publishedAt": "2026-11-28T16:22:37+00:00",
-        "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbEVubG5zWF9xZXZzOFhjazhGZXBQWk9XTEhlRF9sMG9Xbkw0RWRPWkVKYzc5dnAyakJLM1gyck1JaV9IdUNWMXk4bW5aVUFvWm90UklocFlRaFpVcVQ4NE44aGh6VGNtMnVHRkpGc3hlLU5WMDVseW1WMkQ4TUctZ1M4MGE2MDV2RE05aWttZ0tVNkxsZV9QUzh4WkMzXy1tTkJEbw?oc=5",
-        "contentType": "article"
-      },
-      {
         "title": "Emmanuel Petit: Arsenal's biggest challengers this season are themselves",
         "summary": "",
         "meta": "Sat 28 Nov",
@@ -1197,12 +1188,30 @@
         "contentType": "article"
       },
       {
-        "title": "Arsenal XI vs Man City: Raya injury latest, predicted lineup and team news",
+        "title": "Arteta reveals conditions for January transfer as Arsenal track Nusa",
         "summary": "",
         "meta": "Sat 28 Nov",
-        "publishedAt": "2026-11-28T16:49:32+00:00",
+        "publishedAt": "2026-11-28T16:40:07+00:00",
         "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOU2x4bVk2YWFHa1U2Y05HUzlIXzR3bkJIZjJPeDNBZTIxb2FSc0JqZzZjTnB5cThhdTlVRWlNdDVaTkNydnlnX0Q1VkJ2TjlQU05NUHF4ZUdjQkJPSm9RUXRqaEU2Qm1wZmxTLTgwb3lNRFFPaEx2VFdFYkQ4OHBaTGpSMjJqcjFSZHNPTWNjcGdFUlVaNjVPY0Y3TXZwTWhrN0lGYnVPRFMxbW9kMkZRcGdCRzFLMTdUSllHS21lcDR0OHBMTUM2c1FCUzkxVmxFVFZuRURtWDBxQ0EzbmNCNTNBaFgxTUk4LVZLS3Z3?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM2xDXzc2akc2WXNJY0pWcXkxRENPQmVwQ0Jsc2pzd2xRQ1VQc3NVZmp1cG5fZXBnMXpSM3VuUDU3cTQ3YzdBa1BEWjRLWGZyVEthektkRnBPSGdVdzBXYWhxbzFpMm9qcTktNmlmVFJGeGJxOVA2YmpyampaY21ObDMwN3JnOF9ycU0zaFVEZF9VZzJTQ24zbUFydHRSLVRQNkE?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Smith delighted with emphatic win over Bournemouth",
+        "summary": "",
+        "meta": "Sat 28 Nov",
+        "publishedAt": "2026-11-28T15:32:17+00:00",
+        "source": "Arsenal.com",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU3R4cjBscUFVU1RMSEVNM1h6NmNXM2hsZkZTNEtvS3JONDNuM2pPenlBNnkwdFp0RlloZ2pXaUpSTjAxOFJYb05OSEdJVEV2Z3cxWTIxczIyYVFYSElqYVF3RXhoZXJsNW1vZzg2ckdoM3dvNjFoMXZKT0xwdVp0ZDR5SzlxS2VXZDhLcWlvQTkzVng4MGpB?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Tottenham beat Arsenal to exciting transfer coup as signing confirmed",
+        "summary": "",
+        "meta": "Sat 28 Nov",
+        "publishedAt": "2026-11-28T16:22:37+00:00",
+        "source": "London Evening Standard",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbEVubG5zWF9xZXZzOFhjazhGZXBQWk9XTEhlRF9sMG9Xbkw0RWRPWkVKYzc5dnAyakJLM1gyck1JaV9IdUNWMXk4bW5aVUFvWm90UklocFlRaFpVcVQ4NE44aGh6VGNtMnVHRkpGc3hlLU5WMDVseW1WMkQ4TUctZ1M4MGE2MDV2RE05aWttZ0tVNkxsZV9QUzh4WkMzXy1tTkJEbw?oc=5",
         "contentType": "article"
       },
       {
@@ -1218,18 +1227,9 @@
         "title": "Man City XI vs Arsenal: Predicted lineup and confirmed team news",
         "summary": "",
         "meta": "Sat 28 Nov",
-        "publishedAt": "2026-11-28T08:00:37+00:00",
+        "publishedAt": "2026-11-28T17:40:07+00:00",
         "source": "London Evening Standard",
         "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNGpXbkcxb2ppcVE5UVlOSlo5S092aGg4UmYzV2UyMzFGMDJLdEhBdDlMS3ltZmxvNldWTTlBZE1COVlrbTdGQnF5eDF5WmFyLS1fb2tBbUVwU1kyOTN3TzA5MHA5Yzh2YzhqYTZ5aHNlc1N4bzBPRDhVNU90aVJCd3Z4TV9zWDY1TVViYndMdnd6cm9iNzA4dEpRVEUwR0FXQ3NvakEzZXVSRWFEdzZwdjZLYzFKTkZMSl9qbGdpUTNRUDFCNUl3bzlpNWFmSVE5THN0c3I1RDFTWUZocUVwOWVMUlI3bnM?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Smith delighted with emphatic win over Bournemouth",
-        "summary": "",
-        "meta": "Sat 28 Nov",
-        "publishedAt": "2026-11-28T15:32:17+00:00",
-        "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU3R4cjBscUFVU1RMSEVNM1h6NmNXM2hsZkZTNEtvS3JONDNuM2pPenlBNnkwdFp0RlloZ2pXaUpSTjAxOFJYb05OSEdJVEV2Z3cxWTIxczIyYVFYSElqYVF3RXhoZXJsNW1vZzg2ckdoM3dvNjFoMXZKT0xwdVp0ZDR5SzlxS2VXZDhLcWlvQTkzVng4MGpB?oc=5",
         "contentType": "article"
       },
       {
@@ -1267,8 +1267,8 @@
       {
         "title": "Lord Lebedev put his eight-bedroom mansion on the former royal hunting estate at Hampton Court up for £25",
         "summary": "",
-        "meta": "Tue 24 Nov",
-        "publishedAt": "2026-11-24T08:00:00+00:00",
+        "meta": "Thu 26 Nov",
+        "publishedAt": "2026-11-26T15:20:00+00:00",
         "source": "The Times of India",
         "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxOblNWa2tOdlhobmtYUWpPZ3Vpdm1nbks3NENWajZocDBDMnpHVmxabGJ1SzhYbVpsR0JxZ2dPeHVwckZOakxETGJkc0tDV1NSNE1xejRORWdwRXpJZGhRamFRdTJmdGZwTG1KQ0xnaHV1ZTdsaWEtRzBlX0R5cy1GZFpFTmFtekZvSkpFNk5BX2hsbXFFTWJVLTYwX0E0WW9rRE4wME84YldhOW5PNktyc2k2VHI2aUtGMS1VVkZhRE5UMkp6eE5uVi1HekVJSFVsMEJ3dnFOQlFRVzRPMUtNV2lyMzAzeFRrcUNVSS1IWFd6UjNaZDBXM2Z1bnpkbGo1V1FCYkN0TWlSOXNCbDI3MjFMeURUYVJ5V0YxcTJFRUFGM2VwbW42XzAzYjZHUHlkT2VMMk9EUUtEcHl3T1N5NnBtbGI3LW0tYzJ3X2hMNmNEWDFhOE4yQ2JOdXdvRmxxYUx4Y0RaRlVxbzBBX1ROYnNjamNVQzhBMG9sbmw5d1N0cm5W0gGKA0FVX3lxTE5zT3g2M2p2RF9XWFVhQVZyOVp2cV9fa0NzLTBEOE1lYXhEeE1FYzYtMTUxSGhVSUNVVllHNkFmN3laTlpkaEE4RVpPVEtOb193aUpSWXlCOW9tRTlQUTNiaWVjZDNiN21sVG9OVTFuVy01SUxzLXpBVWhiTkhtaUYzVFFzcVBYMEZYeVFwMDFaaDFJTjBpSTNZOGxwVnBBSWxCTFMydjJ2OE1QS1FlSWxnZ0VFWVptVjdpQ2ZtbFZ2SFltTTlPbnVWTjdkSGVKMGhlTE9ERE1BTjRlYzhUVDA2R1FvRHNPcS1ZTDktTmVHM2hQV2dLY2hJWVZocHpQUDZOcjE1WC0xaU9MRHhnX0pJX0tyZkRPYTBTWjJLQjludmhZdGVkWWdzS3FPQ3VXckN1SzRDZ0lyRWRmRjVsOVJtVEZOU05YZWVFUzJ5b2dDb0xDSFV3S0NqbjhpV0s0cmVFY3RVU1gzTG5OcG95a1cwSkF2RWdJRFBuWFYtTlJONDkwZGJQQ3p6YXc?oc=5",
         "contentType": "article",
