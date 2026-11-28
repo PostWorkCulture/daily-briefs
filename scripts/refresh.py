@@ -1890,6 +1890,19 @@ def resilient_section(section: str, build, minimum: int | None = None) -> list[d
     return merged
 
 
+def todays_tv_picks() -> tuple[list[dict], list[dict]]:
+    """Today's already-published TV Picks (and alternatives), if any."""
+    try:
+        previous = json.loads((DATA / "pete.json").read_text(encoding="utf-8"))
+    except Exception:
+        return [], []
+    picks = previous.get("watch") or []
+    today = NOW.date().isoformat()
+    if picks and all(str(p.get("generatedDate") or "") == today for p in picks):
+        return [dict(p) for p in picks], [dict(p) for p in previous.get("watchAlternatives") or []]
+    return [], []
+
+
 def build_profiles() -> dict[str, dict]:
     previous_position = previous_arsenal_position()
     wx = weather(); cal = calendar_events()
@@ -1947,6 +1960,11 @@ def build_profiles() -> dict[str, dict]:
         tonight = tonight_recommendations()
     except Exception:
         tonight = []
+    # TV Picks stay the same all day (28 Nov 2026): afternoon/evening editions keep
+    # the morning's picks and alternatives when they were generated today.
+    kept_watch, kept_alternatives = todays_tv_picks()
+    if kept_watch:
+        tonight = kept_watch
     try:
         from scripts.fun_activities import refresh_activities
     except ModuleNotFoundError:
@@ -1972,10 +1990,16 @@ def build_profiles() -> dict[str, dict]:
         if errors:
             raise RuntimeError(f"{profile} section content contract failed: {'; '.join(errors)}")
     def first(items, fallback): return items[0] if items else {"title": fallback, "summary": "", "meta": "", "source": "", "url": ""}
+    try:
+        from scripts.refresh_gate import edition_for
+    except ModuleNotFoundError:
+        from refresh_gate import edition_for
+    edition = edition_for(NOW) or {"date": NOW.date().isoformat(), "slot": "evening", "label": "Evening edition"}
+    edition = dict(edition, publishedAt=NOW.isoformat())
     refresh_status = {"date": NOW.date().isoformat(), "carriedSections": dict(CARRIED_SECTIONS)} if CARRIED_SECTIONS else None
     return {
-        "pete": {"updatedLabel": stamp, **({"refreshStatus": refresh_status} if refresh_status else {}), "worldFact": world_fact, "weather": wx, "calendar": cal, "arsenal": arsenal, "lead": first(ai or arsenal_news or local, "Your morning brief is ready."), "interests": [dict(first(ai, "AI updates"), section="AI"), dict(first(arsenal_news, "Arsenal"), section="Arsenal"), dict(first(local, "Local"), section="Local")], "watch": tonight, "sections": pete_sections},
-        "sofia": {"updatedLabel": stamp, **({"refreshStatus": refresh_status} if refresh_status else {}), "worldFact": world_fact, "weather": wx, "calendar": cal, "lead": first(sweden or local or tonight, "Your morning brief is ready."), "interests": [dict(first(sweden, "Sweden"), section="Sweden"), dict(first(local, "Local"), section="Local"), dict(first(tonight, "Tonight"), section="Watch")], "watch": tonight, "sections": sofia_sections},
+        "pete": {"updatedLabel": stamp, "edition": edition, **({"refreshStatus": refresh_status} if refresh_status else {}), "worldFact": world_fact, "weather": wx, "calendar": cal, "arsenal": arsenal, "lead": first(ai or arsenal_news or local, "Your morning brief is ready."), "interests": [dict(first(ai, "AI updates"), section="AI"), dict(first(arsenal_news, "Arsenal"), section="Arsenal"), dict(first(local, "Local"), section="Local")], "watch": tonight, **({"watchAlternatives": kept_alternatives} if kept_watch else {}), "sections": pete_sections},
+        "sofia": {"updatedLabel": stamp, "edition": edition, **({"refreshStatus": refresh_status} if refresh_status else {}), "worldFact": world_fact, "weather": wx, "calendar": cal, "lead": first(sweden or local or tonight, "Your morning brief is ready."), "interests": [dict(first(sweden, "Sweden"), section="Sweden"), dict(first(local, "Local"), section="Local"), dict(first(tonight, "Tonight"), section="Watch")], "watch": tonight, **({"watchAlternatives": kept_alternatives} if kept_watch else {}), "sections": sofia_sections},
     }
 
 

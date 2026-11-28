@@ -9,6 +9,10 @@ on:
     # these entries re-registers the cron after a repository visibility change.
     - cron: '0 4-6 * * *'
     - cron: '30 4-6 * * *'
+    # 28 Nov 2026: afternoon (12:30) and evening (17:30) London editions, with
+    # half-hourly retries; the gate skips a slot once it is published.
+    - cron: '30 11-13,16-18 * * *'
+    - cron: '0 12-13,17-18 * * *'
   workflow_dispatch:
   repository_dispatch:
     types: [morning_refresh, external_timer]

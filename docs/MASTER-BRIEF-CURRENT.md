@@ -1,10 +1,18 @@
 # MASTER BRIEF - CURRENT
 
-Version 7.6, 28 November 2026. Owner: Pete.
+Version 7.7, 28 November 2026. Owner: Pete.
 Repo: PostWorkCulture/daily-briefs
 Live: https://postworkculture.github.io/daily-briefs/
 
 This is the single source of truth. Preserve every requirement unless Pete explicitly supersedes it. Never change or remove an unrelated section, route, control, field, data source, link, colour treatment, or responsive behaviour. Flag conflicts before editing. Update this file and CHANGELOG.md after approved specification changes. Run QA-CHECKLIST.md after material work.
+
+## Morning, afternoon and evening editions (v7.7, 28 November 2026)
+
+- **Three full editions a day** (Europe/London): **Morning 05:00**, **Afternoon 12:30**, **Evening 17:30**. Each runs the whole pipeline (news, AI, Sweden, calendar, weather, Arsenal, story images, validation) with every rule unchanged; GMT/BST-safe UTC crons retry half-hourly, and the gate (`scripts/refresh_gate.py`) publishes each slot once. A failed edition leaves the previous one live (resilience rule). The **Fact of the day** and **TV Picks** stay the same all day: later editions reuse that day's fact (fact history) and that morning's picks and alternatives.
+- Profiles record `edition` {date, slot, label, publishedAt}; the dateline shows `Morning edition · 9:18am` (etc.) instead of the fixed `05:00 edition`. A page left open checks for a newer edition every 15 minutes (and when the tab is shown again) and re-renders without a reload; the greeting and summary follow the time of day.
+- Weather refreshes keep today's earlier hourly values (flagged `earlier`, labelled "earlier forecast") because the Met Office page drops past hours, so Your day always covers the whole day.
+- **Your day is interactive**: hover on desktop, tap on phone, or use the arrow keys to see a precise time (5-minute steps) with the Met Office temperature, condition and rain chance for that hour, plus any calendar event then.
+- Type: the greeting is `clamp(34px, 6vw, 64px)` (supersedes up to 112 px) and the menu items `clamp(22px, 3vw, 34px)`.
 
 ## Around the world tile removed (v7.6, 28 November 2026)
 

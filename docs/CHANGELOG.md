@@ -1,3 +1,11 @@
+## 28 November 2026: Morning, afternoon and evening editions; interactive Your day; smaller type (master brief v7.7)
+
+- **Pete**: "Go but obviously keep the fact of the day each day and TV picks. The text when the burger menu is way too big as so is the Good morning Pete. The weather diagram you should be able to hover over (click on phone) to see a precise time in the day."
+- **Editions**: `scripts/refresh_gate.py` gains `EDITIONS`/`edition_for()`/`published_edition()`; scheduled runs publish Morning 05:00, Afternoon 12:30 and Evening 17:30 (London) once each (`morning-refresh.yml` adds `30 11-13,16-18` and `0 12-13,17-18` UTC retries). `refresh.py` writes `edition` into both profiles and carries today's TV Picks/alternatives forward; `enrich_tv_picks.py` keeps today's picks (`todays_picks_already_published`). The fact of the day already reuses today's history row.
+- **Weather**: `keep_earlier_hours()` keeps today's past hourly values (flag `earlier`) across weather refreshes; `hourlyDate` added.
+- **Front end**: dateline shows the edition and time; the page checks for a newer edition every 15 minutes and on tab focus; greeting/summary update with the time of day. Your day scrubber (hover/tap/arrow keys). Greeting `clamp(34px,6vw,64px)`, menu items `clamp(22px,3vw,34px)`.
+- **Checks**: new gate, TV-keep and earlier-hours tests (221 tests). `responsive_ui_check.py` no longer requires a DeepSeek/Qwen/Moonshot story every day (Chinese-lab stories are optional; when present they must be at the bottom). Passes on mobile, desktop and widescreen.
+
 ## 28 November 2026: Around the world tile removed (master brief v7.6)
 
 - **Pete**: "Remove around the world next to Dida and just have the fact of the day at the bottom as it's duplicated."

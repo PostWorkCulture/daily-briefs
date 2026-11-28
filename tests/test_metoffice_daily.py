@@ -130,5 +130,16 @@ class MetOfficeDailyForecastTests(unittest.TestCase):
         self.assertEqual(metoffice.hourly_today(BeautifulSoup("<html></html>", "html.parser"), "2026-10-15"), [])
 
 
+    def test_earlier_hours_are_kept_for_the_same_day_only(self) -> None:
+        old = {"hourlyDate": "2026-11-28", "hourly": [{"time": "07:00", "temp": 6}, {"time": "12:00", "temp": 9}, {"time": "16:00", "temp": 10}]}
+        new = {"hourlyDate": "2026-11-28", "hourly": [{"time": "16:00", "temp": 11}, {"time": "17:00", "temp": 10}]}
+        merged = metoffice.keep_earlier_hours(old, new)
+        self.assertEqual([h["time"] for h in merged["hourly"]], ["07:00", "12:00", "16:00", "17:00"])
+        self.assertTrue(merged["hourly"][0]["earlier"])
+        self.assertEqual(merged["hourly"][2]["temp"], 11)
+        other_day = metoffice.keep_earlier_hours(dict(old, hourlyDate="2026-11-27"), new)
+        self.assertEqual([h["time"] for h in other_day["hourly"]], ["16:00", "17:00"])
+
+
 if __name__ == "__main__":
     unittest.main()

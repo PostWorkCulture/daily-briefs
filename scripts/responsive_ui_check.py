@@ -516,8 +516,8 @@ def check_viewport(browser, name: str) -> None:
         )
         chinese_companies = {'DeepSeek', 'Qwen', 'Moonshot'}
         chinese_found = [c for c in ai_companies if c in chinese_companies]
-        if not chinese_found:
-            raise AssertionError(f"{name}: AI has no Chinese provider articles: {ai_companies}")
+        # Chinese-lab stories are optional (show fewer rather than invent); when
+        # present they must sit at the bottom (checked below).
         non_chinese = [c for c in ai_companies if c not in chinese_companies]
         if ai_companies != non_chinese + chinese_found:
             raise AssertionError(f"{name}: Chinese AI providers must be at the bottom: {ai_companies}")

@@ -331,6 +331,21 @@ def best_outdoor(daily: list[dict], current_rain: int | None, current_condition:
     return {"label": label, "detail": detail, "source": "Met Office"}
 
 
+def keep_earlier_hours(previous: dict | None, fresh: dict) -> dict:
+    """The Met Office page drops hours that have passed. Keep today's earlier
+    hourly values from the previous refresh (flagged `earlier`) so the Your day
+    line still covers the whole day; never mixes different dates."""
+    previous = previous or {}
+    new_hours = fresh.get("hourly") or []
+    if not new_hours or previous.get("hourlyDate") != fresh.get("hourlyDate"):
+        return fresh
+    first = new_hours[0].get("time", "")
+    earlier = [dict(h, earlier=True) for h in previous.get("hourly") or [] if str(h.get("time", "")) < first]
+    if earlier:
+        fresh = dict(fresh, hourly=earlier + new_hours)
+    return fresh
+
+
 def met_weather() -> dict:
     try:
         r = requests.get(MET_URL, headers=UA, timeout=30)
@@ -358,6 +373,7 @@ def met_weather() -> dict:
             "currentRainChance": current_rain,
             "daily": daily[:7],
             "hourly": hourly,
+            "hourlyDate": NOW.date().isoformat(),
             "bestOutdoor": best_outdoor(daily, current_rain, current_condition),
             "source": "Met Office",
             "sourceUrl": MET_URL,

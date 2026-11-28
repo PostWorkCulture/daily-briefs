@@ -5,7 +5,7 @@ import argparse
 from copy import deepcopy
 from pathlib import Path
 
-from enrich_weather_metoffice import met_weather
+from enrich_weather_metoffice import keep_earlier_hours, met_weather
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -20,7 +20,7 @@ def merge_weather(fresh_weather: dict) -> None:
         # lightweight weather refresh only replaces live/current forecast data.
         existing_weather = payload.get("weather") or {}
         yesterday_extremes = existing_weather.get("yesterdayExtremes")
-        weather = deepcopy(fresh_weather)
+        weather = keep_earlier_hours(existing_weather, deepcopy(fresh_weather))
         weather.pop('yesterdayExtremes', None)
         if yesterday_extremes:
             weather["yesterdayExtremes"] = yesterday_extremes

@@ -43,12 +43,12 @@ Protected component colours are unchanged inside sheets and destinations: Arsena
 ### Type
 
 - Family: **Geist** (Google Fonts, weights 200–700) via `--sky-font`, with system-ui fallback. Applied to the whole app.
-- Greeting: weight 200, `clamp(46px, 11vw, 112px)`, line-height .98, tracking −0.045em.
+- Greeting: weight 200, `clamp(34px, 6vw, 64px)`, line-height 1.02, tracking −0.035em.
 - Dateline: 14 px/500; `05:00 edition` in `--sky-faint`.
 - Summary: `clamp(16px, 1.6vw, 20px)`/1.5, max 62ch.
 - Tile title: 13 px/600 uppercase, tracking .12em. Kicker: 12 px.
 - Big numbers (weather, league position): weight 200, tabular figures.
-- Menu items: weight 200, `clamp(34px, 6.2vw, 76px)`, tracking −0.035em; the active item is weight 400.
+- Menu items: weight 300, `clamp(22px, 3vw, 34px)`, tracking −0.02em; the active item is weight 400.
 
 ### Shape and depth
 
@@ -64,7 +64,7 @@ Tiles have a 24 px radius, `backdrop-filter: blur(22px) saturate(140%)`, a 1 px 
 ## 4. Components
 
 ### Header (`.sky-hero`)
-The dateline (`#briefDate` and `05:00 edition`), then the greeting `#greeting` (`Good morning|afternoon|evening, Name`: 05–12 morning, 12–18 afternoon, otherwise evening), then the summary `#skySummary`, a template of `{condition}, up to {high}°.` + `First up: {event} at {time}.` / `Today: {all-day event}.` / `Nothing in the calendar today.` + (Pete only) `Arsenal host|visit {opponent}, {date} {kickoff}.`. On ≤899 px the hero keeps 58 px of right padding for the menu button.
+The dateline (`#briefDate` and the edition, e.g. `Afternoon edition · 12:34pm`), then the greeting `#greeting` (`Good morning|afternoon|evening, Name`: 05–12 morning, 12–18 afternoon, otherwise evening), then the summary `#skySummary`, a template of `{condition}, up to {high}°.` + `First up: {event} at {time}.` / `Today: {all-day event}.` / `Nothing in the calendar today.` + (Pete only) `Arsenal host|visit {opponent}, {date} {kickoff}.`. On ≤899 px the hero keeps 58 px of right padding for the menu button.
 
 ### Your day (`#skyDayChart`)
 Drawn at the container's **real pixel width** (re-rendered on resize, with the draw-in animation only on first render), so type and strokes stay constant on every screen.
@@ -73,7 +73,8 @@ Drawn at the container's **real pixel width** (re-rendered on resize, with the d
 - Temperature: Met Office `weather.hourly` only, a Catmull-Rom white line (2.5 px) with a soft fill; the y range is padded by 1.5° (at least 4° span) so flat days stay calm. Max labelled above, min below.
 - Sunrise/Sunset: yellow 3.5 px dots with `Sunrise HH:MM` (just `HH:MM` when narrow).
 - **Heaviest rain**: only hours with a written rain/shower/drizzle/thunder condition whose chance is within 10 points of the day's peak (minimum 50%), contiguous around the peak. Shown as a fine 45° hatch with an `Heaviest rain` label at the top of the band.
-- Calendar bands (14 px pills), bin/birthday markers and the pulsing now dot as before. Type: hours 12 px, sun 12 px, temperatures 15 px/600, tags 11 px.
+- Calendar bands (14 px pills), bin/birthday markers and the pulsing now dot as before.
+- **Scrubber**: hover (desktop), tap (phone) or ←/→ keys show a white guide line, a dot on the curve and a white pill tooltip `HH:MM · T° · Condition · R% rain` (+ event titles; `earlier forecast` for kept past hours), in 5-minute steps; Esc, blur or tapping elsewhere hides it. Type: hours 12 px, sun 12 px, temperatures 15 px/600, tags 11 px.
 
 ### Tile (`.tile`)
 A header row (`.tile-head` with a title `<button class="tile-open">` and a kicker), a face (`.tile-face`), and a hidden `.tile-detail` whose children move into the sheet on open and back on close (event listeners survive). Clicking anywhere on the tile that is not a link, button or form control opens the sheet. Bento tiles never carry margins (legacy classes such as `.calendar-priority` are neutralised), so Weather's 2×2 edges line up exactly with Today above and Arsenal/Coming up below.
@@ -142,6 +143,8 @@ Counts scale with tile area. The effect pauses off-screen (IntersectionObserver)
 - Legacy stylesheets (`signal-grid.css`, `editorial-system.css`, …) still style destination pages and components inside sheets; `living-sky.css` loads last and overrides Home, the canvas and the navigation.
 
 ## 8. Design history
+
+- **v7.7, 28 Nov 2026**: edition label in the dateline; greeting reduced to max 64 px and menu items to max 34 px; Your day gains a hover/tap/keyboard time scrubber.
 
 - **v7.6, 28 Nov 2026**: Around the world tile removed (it duplicated the footer Fact of the day); Dida takes the full row with four pictures across on desktop.
 

@@ -95,3 +95,43 @@ class RefreshGateTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class EditionSlotTests(unittest.TestCase):
+    def root_with_edition(self, edition: dict | None, fact_date: str = "2026-11-28") -> Path:
+        temporary = tempfile.TemporaryDirectory()
+        self.addCleanup(temporary.cleanup)
+        root = Path(temporary.name)
+        (root / "data").mkdir()
+        for profile in ("pete", "sofia"):
+            payload = {"worldFact": {"date": fact_date}}
+            if edition:
+                payload["edition"] = edition
+            (root / "data" / f"{profile}.json").write_text(json.dumps(payload), encoding="utf-8")
+        return root
+
+    def test_edition_slots_follow_london_time(self) -> None:
+        from scripts.refresh_gate import edition_for
+        self.assertIsNone(edition_for(datetime(2026, 11, 28, 4, 59, tzinfo=LONDON)))
+        self.assertEqual(edition_for(datetime(2026, 11, 28, 5, 0, tzinfo=LONDON))["slot"], "morning")
+        self.assertEqual(edition_for(datetime(2026, 11, 28, 12, 29, tzinfo=LONDON))["slot"], "morning")
+        self.assertEqual(edition_for(datetime(2026, 11, 28, 12, 30, tzinfo=LONDON))["slot"], "afternoon")
+        self.assertEqual(edition_for(datetime(2026, 11, 28, 17, 30, tzinfo=LONDON))["label"], "Evening edition")
+        # BST: 16:30 UTC in summer is 17:30 London.
+        self.assertEqual(edition_for(datetime(2026, 7, 1, 16, 30, tzinfo=ZoneInfo("UTC")))["slot"], "evening")
+
+    def test_afternoon_runs_once_after_morning(self) -> None:
+        morning = self.root_with_edition({"date": "2026-11-28", "slot": "morning"})
+        run, _ = should_run_refresh("schedule", datetime(2026, 11, 28, 12, 30, tzinfo=LONDON), morning)
+        self.assertTrue(run)
+        afternoon = self.root_with_edition({"date": "2026-11-28", "slot": "afternoon"})
+        run, reason = should_run_refresh("schedule", datetime(2026, 11, 28, 13, 0, tzinfo=LONDON), afternoon)
+        self.assertFalse(run)
+        self.assertIn("afternoon edition", reason)
+
+    def test_legacy_file_counts_as_morning_edition(self) -> None:
+        root = self.root_with_edition(None)
+        run, _ = should_run_refresh("schedule", datetime(2026, 11, 28, 9, 0, tzinfo=LONDON), root)
+        self.assertFalse(run)
+        run, _ = should_run_refresh("schedule", datetime(2026, 11, 28, 18, 0, tzinfo=LONDON), root)
+        self.assertTrue(run)

@@ -318,6 +318,19 @@ class TvPickTests(unittest.TestCase):
         self.assertTrue(bool(item["summary"]))
 
 
+class TvPicksAllDayTests(unittest.TestCase):
+    def test_todays_picks_are_kept_for_later_editions(self) -> None:
+        import json, tempfile
+        from unittest.mock import patch
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            picks = [{"title": f"P{i}", "generatedDate": "2026-11-28"} for i in range(3)]
+            (folder / "pete.json").write_text(json.dumps({"watch": picks}))
+            with patch.object(tv, "DATA", folder):
+                self.assertTrue(tv.todays_picks_already_published(date(2026, 11, 28), [{"date": "2026-11-28", "titles": ["P0", "P1", "P2"]}]))
+                self.assertFalse(tv.todays_picks_already_published(date(2026, 11, 29), [{"date": "2026-11-28", "titles": []}]))
+
+
 if __name__ == "__main__":
     unittest.main()
 

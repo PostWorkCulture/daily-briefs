@@ -543,10 +543,29 @@ def parse_args() -> argparse.Namespace:
     return parser.parse_args()
 
 
+def todays_picks_already_published(day: date, history: list[dict[str, Any]]) -> bool:
+    """28 Nov 2026 (Pete): TV Picks stay the same all day; afternoon and evening
+    editions keep the morning's picks when they were generated today."""
+    path = DATA / "pete.json"
+    try:
+        picks = json.loads(path.read_text(encoding="utf-8")).get("watch") or []
+    except Exception:
+        return False
+    today = day.isoformat()
+    return (
+        len(picks) == PICK_COUNT
+        and all(p.get("generatedDate") == today for p in picks)
+        and bool(history) and history[-1].get("date") == today
+    )
+
+
 def main() -> None:
     args = parse_args()
     day = date.fromisoformat(args.date or os.getenv("TV_PICKS_DATE") or datetime.now(TZ).date().isoformat())
     history = load_history()
+    if todays_picks_already_published(day, history):
+        print(f"TV Picks: keeping today's ({day.isoformat()}) picks for this edition")
+        return
     candidates = fetch_candidates(day)
     picks = select_picks(candidates, day, history)
     seen = {item['title'].casefold() for item in picks}

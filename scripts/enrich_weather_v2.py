@@ -12,7 +12,7 @@ import requests
 from bs4 import BeautifulSoup
 from PIL import Image, ImageOps
 
-from enrich_weather_metoffice import met_weather, UA
+from enrich_weather_metoffice import keep_earlier_hours, met_weather, UA
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -557,7 +557,7 @@ def main() -> None:
     for name in ("pete", "sofia"):
         path = DATA / f"{name}.json"
         payload = json.loads(path.read_text(encoding="utf-8"))
-        payload["weather"] = wx
+        payload["weather"] = keep_earlier_hours(payload.get("weather"), wx)
         path.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print("Met Office weather + England-only yesterday extremes applied to Pete and Sofia")
 

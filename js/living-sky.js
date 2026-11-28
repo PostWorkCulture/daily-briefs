@@ -262,7 +262,61 @@
     }
     const note = pts.length >= 2 ? '' : '<p class="sky-day-note">Hourly Met Office temperatures are not in this edition.</p>';
     host.toggleAttribute('data-static', fromResize);
-    host.innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Your day from 06:00 to midnight"><title>Your day from 06:00 to midnight</title>${svg.join('')}</svg>${note}`;
+    svg.push(`<g class="day-scrub" visibility="hidden"><line y1="${top - 12}" y2="${bottom}"/><circle r="5"/></g>`);
+    host.innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" tabindex="0" aria-label="Your day from 06:00 to midnight. Hover, tap or use the arrow keys to see a time."><title>Your day from 06:00 to midnight</title>${svg.join('')}</svg><div class="day-tip" role="status" aria-live="polite" hidden></div>${note}`;
+    attachScrubber(host, { W, padX, top, bottom, hours, y, timed });
+  }
+
+  /* Hover (desktop), tap (phone) or arrow keys: a precise time with the Met
+     Office temperature, condition and rain chance for that hour, and any event. */
+  function attachScrubber(host, g) {
+    const svg = host.querySelector('svg'), tip = host.querySelector('.day-tip'), scrub = svg?.querySelector('.day-scrub');
+    if (!svg || !tip || !scrub) return;
+    const span = DAY_END - DAY_START;
+    const hourAt = px => DAY_START + ((px - g.padX) / (g.W - g.padX * 2)) * span;
+    const xAt = h => g.padX + ((h - DAY_START) / span) * (g.W - g.padX * 2);
+    let current = null;
+    const fmt = h => `${String(Math.floor(h) % 24).padStart(2, '0')}:${String(Math.round((h % 1) * 60) % 60).padStart(2, '0')}`;
+    function show(h) {
+      h = Math.min(DAY_END, Math.max(DAY_START, Math.round(h * 12) / 12)); // 5-minute steps
+      current = h;
+      const parts = [`<b>${fmt(h)}</b>`];
+      let cy = g.bottom;
+      if (g.hours.length >= 2 && h >= g.hours[0].h && h <= g.hours[g.hours.length - 1].h + 0.99) {
+        let i = 0;
+        while (i + 1 < g.hours.length && g.hours[i + 1].h <= h) i++;
+        const a = g.hours[i], b = g.hours[i + 1];
+        const t = b ? a.temp + (b.temp - a.temp) * Math.min(1, Math.max(0, (h - a.h) / (b.h - a.h))) : a.temp;
+        cy = g.y(t);
+        parts.push(`${Math.round(t)}°`);
+        if (a.condition) parts.push(esc(a.condition));
+        if (a.rainChance != null) parts.push(`${a.rainChance}% rain`);
+        if (a.earlier) parts.push('<span class="day-tip-event">earlier forecast</span>');
+      } else parts.push('No hourly forecast');
+      const ev = g.timed.filter(e => { const s = dateHour(evStart(e)), f = dateHour(evEnd(e)); return h >= s && h < Math.max(f, s + 0.25); });
+      ev.slice(0, 2).forEach(e => parts.push(`<span class="day-tip-event">${esc(strip(e.title))}</span>`));
+      const x = xAt(h);
+      scrub.setAttribute('visibility', 'visible');
+      scrub.querySelector('line').setAttribute('x1', x); scrub.querySelector('line').setAttribute('x2', x);
+      scrub.querySelector('circle').setAttribute('cx', x); scrub.querySelector('circle').setAttribute('cy', cy);
+      tip.innerHTML = parts.join(' · ');
+      tip.hidden = false;
+      const scale = svg.getBoundingClientRect().width / g.W;
+      const left = Math.min(Math.max(x * scale, 70), svg.getBoundingClientRect().width - 70);
+      tip.style.left = `${left}px`;
+      tip.style.top = `${Math.max(0, (cy * scale) - 14)}px`;
+    }
+    function hide() { current = null; tip.hidden = true; scrub.setAttribute('visibility', 'hidden'); }
+    const fromEvent = e => { const r = svg.getBoundingClientRect(); return hourAt(((e.clientX - r.left) / r.width) * g.W); };
+    svg.addEventListener('pointermove', e => { if (e.pointerType === 'mouse') show(fromEvent(e)); });
+    svg.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') hide(); });
+    svg.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') { show(fromEvent(e)); e.stopPropagation(); } });
+    svg.addEventListener('keydown', e => {
+      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); const base = current ?? Math.max(DAY_START, Math.min(DAY_END, dateHour(new Date()))); show(base + (e.key === 'ArrowRight' ? 1 : -1) * 0.5); }
+      else if (e.key === 'Escape') hide();
+    });
+    svg.addEventListener('blur', hide);
+    document.addEventListener('pointerdown', e => { if (!host.contains(e.target)) hide(); }, { passive: true });
   }
   if ('ResizeObserver' in window) {
     let pending = 0;
@@ -409,7 +463,26 @@
     const prefs = $('#tvPreferences');
     if (prefs) detail.append(prefs);
   }
+  const EDITION_SLOTS = [['Morning edition', 5, 0], ['Afternoon edition', 12, 30], ['Evening edition', 17, 30]];
+  function editionLabel(data) {
+    const refreshed = /refreshed\s+(\d{1,2}):(\d{2})\s*(am|pm)/i.exec(data.updatedLabel || '');
+    let label = data.edition?.label;
+    if (!label && refreshed) {
+      const h = (+refreshed[1] % 12) + (/pm/i.test(refreshed[3]) ? 12 : 0), m = +refreshed[2];
+      label = (EDITION_SLOTS.filter(([, sh, sm]) => h > sh || (h === sh && m >= sm)).pop() || EDITION_SLOTS[2])[0];
+    }
+    const time = data.edition?.publishedAt ? fmtTime(new Date(data.edition.publishedAt)) : refreshed ? `${refreshed[1]}:${refreshed[2]}${refreshed[3].toLowerCase()}` : '';
+    return [label || 'Morning edition', time].filter(Boolean).join(' · ');
+  }
+  function refreshGreeting(data) {
+    const el = $('#greeting');
+    if (el && typeof greetingPhrase === 'function' && typeof meta !== 'undefined') el.textContent = `${greetingPhrase()}, ${meta[appState()?.profile || 'pete']?.name || ''}`;
+    const summary = $('#skySummary');
+    if (summary && data) summary.textContent = summaryLine(data);
+  }
   function footer(data) {
+    const edition = document.querySelector('.sky-edition');
+    if (edition) edition.textContent = editionLabel(data);
     const el = $('#skyFooter');
     if (!el) return;
     const fact = data.worldFact || {};
@@ -586,5 +659,19 @@
   };
   document.addEventListener('brief-reminders-updated', () => { if (appState()?.data) { comingFace(); birthdayTile(); layout(); renderDay(appState().data, true); } });
   if (appState()?.data) render(appState().data);
-  setInterval(() => { if (appState()?.data && !document.hidden) { applySky(appState().data.weather); renderDay(appState().data, true); } }, 5 * 60000);
+  setInterval(() => { if (appState()?.data && !document.hidden) { applySky(appState().data.weather); renderDay(appState().data, true); refreshGreeting(appState().data); } }, 5 * 60000);
+  // Morning, afternoon and evening editions: a page left open picks up a newer
+  // edition by itself (checked every 15 minutes and when the tab is shown again).
+  async function checkForNewEdition() {
+    const st = appState();
+    if (!st?.data || document.hidden || sheet?.open) return;
+    try {
+      const res = await fetch(`data/${st.profile}.json?cb=${Date.now()}`, { cache: 'no-store' });
+      if (!res.ok) return;
+      const fresh = await res.json();
+      if (fresh.updatedLabel && fresh.updatedLabel !== st.data.updatedLabel && typeof window.loadProfile === 'function') window.loadProfile(st.profile);
+    } catch (_) { /* offline: keep the current edition */ }
+  }
+  setInterval(checkForNewEdition, 15 * 60000);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) { checkForNewEdition(); if (appState()?.data) refreshGreeting(appState().data); } });
 })();

@@ -37,6 +37,7 @@ Never record invented data, sources or test results. Mark anything unverified as
   - `js/living-sky.js` + `css/living-sky.css` (loaded last): the v7 Living sky Home, sky gradient, Your day line, bento tiles, detail sheets, footer Fact of the day, hidden white menu, back links and browser history.
 - **Data** (`data/`): `pete.json`, `sofia.json` (keys: `updatedLabel`, `worldFact`, `weather` incl. `daily`, `hourly`, `yesterdayExtremes`, `calendar`, `arsenal` (Pete only), `lead`, `interests`, `watch`, `watchAlternatives`, `sections` {AI, Arsenal news (Pete), Local news, Sweden (Sofia), Fun}, `refreshStatus`), `fact-catalog.json`, `fact-history.json`, `tv-picks-history.json`, `story-images.json`, `fun-catalog.json`, `occasions.json`, `calendar-colors.json`, `refresh-status.json`.
 - **Pipeline** (`scripts/run_refresh.py` orchestrates; a failing component is carried forward, never the whole edition):
+  0. `refresh_gate.py`: `edition_for()` → morning/afternoon/evening slot; scheduled runs publish each slot once (crons in `morning-refresh.yml`).
   1. `refresh.py`: news (Local, AI, Sweden, Arsenal news, Fun), calendar ICS, world fact, base weather, Arsenal block. Seven-day news window via `within_news_window()`. Feeds via `fetch_feed()` (browser UA, retries): `google_news()` plus `publisher_news(section)` from `PUBLISHER_FEEDS`; `report_feed_health()` emits warnings. No Bing.
   2. `enrich_weather_v2.py` → `enrich_weather_metoffice.met_weather()`: Met Office daily + `hourly_today()` + England extremes.
   3. `enrich_arsenal.py`, `finalize_arsenal.py`, `enrich_next_fixture.py`.
@@ -57,7 +58,7 @@ Never record invented data, sources or test results. Mark anything unverified as
 
 ## 5. Current state (update every session)
 
-- **Specification**: master brief v7.6 (28 Nov 2026): Around the world tile removed (fact only in the footer); Dida full row; playful Dida mosaic; Molesey/Hampton Court first in Local News. Claude/Anthropic-first AI; framed high-res Fact of the day. Living sky Home, hidden white menu, footer Fact of the day, publisher RSS feeds merged into news, canvas weather motion.
+- **Specification**: master brief v7.7 (28 Nov 2026): three daily editions (05:00/12:30/17:30), interactive Your day, smaller greeting and menu; Around the world tile removed (fact only in the footer); Dida full row; playful Dida mosaic; Molesey/Hampton Court first in Local News. Claude/Anthropic-first AI; framed high-res Fact of the day. Living sky Home, hidden white menu, footer Fact of the day, publisher RSS feeds merged into news, canvas weather motion.
 - **Branch**: all work is merged to `main` (latest code `ea875f6`, data `346d83a` on 28 Nov 2026); work branch `claude/amazing-hawking-r2kpol` mirrors it.
 - **GitHub Actions**: nothing ran between 18 Nov 12:52 UTC and 28 Nov; Pete changed the Actions permission on 28 Nov. Keep "Allow actions created by GitHub" enabled or checkout/setup-python and Pages fail. Scheduled 05:00 runs should resume from 29 Nov (not yet observed).
 - **Verified on live data (28 Nov, runs 402–405, UI check 309 green)**: Google News works with the browser UA and publisher feeds return items (no feed warnings); Local news 12; AI led by official Anthropic posts with no non-article pages; the fact of the day `al-ayyala-cultural-dance-uae` has a 2,200×1,466 picture; **Met Office hourly verified**: 17 hourly entries (07:00–23:00) with temperature, rain chance and condition from `<table class="forecast-table hourly-table">`.
@@ -69,6 +70,7 @@ Never record invented data, sources or test results. Mark anything unverified as
 
 ## 6. Decision log (Pete's decisions, newest first)
 
+- **28 Nov 2026 (v7.7)**: Go with morning, afternoon and evening editions, but keep the fact of the day and TV Picks the same each day. The menu text and the Good morning greeting were far too big. The Your day weather diagram should show a precise time on hover (tap on phone).
 - **28 Nov 2026 (v7.6)**: Remove Around the world next to Dida; just have the fact of the day at the bottom, as it was duplicated.
 - **28 Nov 2026 (v7.5)**: The Dida section should show more pictures (too much white space) and be super fun with dynamic moving effects.
 - **28 Nov 2026 (v7.4)**: Local news should give preference to any news or events in West or East Molesey or Hampton Court (shown first). The Your day graphic looked better on mobile than desktop (fixed: drawn at real pixel size). Desktop live link showed no news: fresh loads were fine; likely cached old scripts, so every changed script now has a new version tag.
