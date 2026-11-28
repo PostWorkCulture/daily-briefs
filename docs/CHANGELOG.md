@@ -1,3 +1,10 @@
+## 28 November 2026 (fix): fact picture check, Met Office step layout, UI check
+
+- **Run 403 failed (nothing published; the live site kept run 402's edition)**: the v7.3 fact-picture check downloaded Commons images with the browser user agent, which Wikimedia refuses, so all 15 candidates failed and `refresh.py` stopped. `download_fact_image()` now uses the descriptive `UA`. If no candidate's picture can be verified, the next fact publishes text-only with a `World fact picture` warning, and the validator warns instead of failing; a low-resolution picture is still never shown or cached.
+- **Met Office hourly**: run 402's diagnostic showed 130 `data-date` elements and no hourly table rows (a step layout). New `hourly_from_steps()` reads per-step elements (time, °, %, symbol alt) and needs at least 4 steps; the diagnostic now includes sample elements. Unverified against the live page.
+- **`scripts/responsive_ui_check.py`**: an empty in-window Fun catalogue is accepted as an honest empty state (the empty message must show); sale-card checks apply only when sale items are published.
+- **Tests**: 212 pass.
+
 ## 28 November 2026 (latest): Claude first, framed high-res Fact of the day (master brief v7.3)
 
 - **Pete**: "I only use Claude, so Claude and Anthropic AI stories should always have preference." "The fact of the day should always have a high res, visually stunning picture, perfectly framed next to it."

@@ -267,7 +267,8 @@ def download_fact_image(item: dict):
     src = str(item.get("image") or "")
     if not src.startswith("https://"):
         return None
-    response = requests.get(src, headers={**NEWS_HEADERS, "Accept": "image/avif,image/webp,image/*,*/*;q=0.8"}, timeout=30)
+    # Wikimedia requires a descriptive user agent; browser-like agents are refused (28 Nov 2026).
+    response = requests.get(src, headers={**UA, "Accept": "image/avif,image/webp,image/*,*/*;q=0.8"}, timeout=30)
     response.raise_for_status()
     return ImageOps.exif_transpose(Image.open(BytesIO(response.content))).convert("RGB")
 
@@ -1874,7 +1875,16 @@ def resilient_section(section: str, build, minimum: int | None = None) -> list[d
 
 def build_profiles() -> dict[str, dict]:
     previous_position = previous_arsenal_position()
-    wx = weather(); cal = calendar_events(); world_fact = world_fact_for_today(check_fact_image)
+    wx = weather(); cal = calendar_events()
+    try:
+        world_fact = world_fact_for_today(check_fact_image)
+    except RuntimeError as exc:
+        if "high-resolution picture" not in str(exc):
+            raise
+        # One failing component never stops publication: publish the next fact
+        # text-only (no low-resolution picture) and flag it loudly.
+        warn("World fact picture", f"{exc}; today's fact is published without a picture")
+        world_fact = world_fact_for_today()
     cache_world_fact_image(world_fact)
     try:
       frontier_ai = editorial_news(

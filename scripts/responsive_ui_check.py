@@ -526,8 +526,12 @@ def check_viewport(browser, name: str) -> None:
             raise AssertionError(f"{name}: Fun cards must not have icons")
         if page.locator('#view-fun .fun-tag').count() != 0:
             raise AssertionError(f"{name}: Fun cards must not have tags")
-        if page.locator('#view-fun .fun-sale-card').count() < 1:
+        # An empty in-window Fun catalogue is an honest empty state (master brief).
+        fun_published = page.evaluate("(state.data?.sections?.Fun || []).length")
+        if fun_published and page.locator('#view-fun .fun-sale-card').count() < 1 and page.evaluate("(state.data?.sections?.Fun || []).some(i => i.isSale || (i.tags || []).some(t => /^sales?$/i.test(t)))"):
             raise AssertionError(f"{name}: Fun has no sale cards at top")
+        if not fun_published and page.locator('#view-fun .empty').count() < 1:
+            raise AssertionError(f"{name}: empty Fun section shows no honest empty state")
 
         nav_click(page, "home")
         home_order = page.evaluate(
@@ -717,7 +721,7 @@ def check_viewport(browser, name: str) -> None:
         if page.locator('[data-view-target="career"]').count():
             raise AssertionError(f"{name}: Career navigation remains")
         cards = page.locator('#view-fun .fun-story')
-        if cards.count() < 1:
+        if cards.count() < 1 and page.evaluate("(state.data?.sections?.Fun || []).length") > 0:
             raise AssertionError(f"{name}: Fun has no activities")
         sales = page.locator('#view-fun .fun-sale-card')
         if sales.count() > 0 and cards.count() > 0:

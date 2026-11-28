@@ -136,7 +136,7 @@ def hourly_today(soup: BeautifulSoup, day: str | None = None) -> list[dict]:
                 for c in cells
             ]
     if not times or not temps:
-        return []
+        return hourly_from_steps(soup, day)
     out = []
     for i, time in enumerate(times):
         temp = temps[i] if i < len(temps) else None
@@ -151,6 +151,37 @@ def hourly_today(soup: BeautifulSoup, day: str | None = None) -> list[dict]:
     return out
 
 
+def hourly_from_steps(soup: BeautifulSoup, day: str) -> list[dict]:
+    """Second layout (seen 28 Nov 2026): each hourly step is its own element
+    carrying data-date, with the time, temperature, rain chance and a weather
+    symbol inside it. Only steps that state both a time and a temperature are used."""
+    out, seen = [], set()
+    for el in soup.find_all(attrs={"data-date": True}):
+        if str(el.get("data-date", ""))[:10] != day:
+            continue
+        text = clean(el.get_text(" ", strip=True))
+        attr_time = next((str(el.get(k)) for k in ("data-time", "data-hour", "data-step-time") if el.get(k)), "")
+        m_time = re.search(r"\b(\d{1,2}:\d{2})\b", attr_time) or re.search(r"\b(\d{1,2}:\d{2})\b", text)
+        stamp = str(el.get("data-date", ""))
+        if not m_time and re.search(r"T\d{2}:\d{2}", stamp):
+            m_time = re.search(r"T(\d{2}:\d{2})", stamp)
+        m_temp = re.search(r"(-?\d{1,2})\s*°", text)
+        if not m_time or not m_temp:
+            continue
+        time = m_time.group(1).zfill(5)
+        if time in seen or len(re.findall(r"\d{1,2}:\d{2}", text)) > 2:
+            continue  # a whole-day container, not a single step
+        seen.add(time)
+        rain = None
+        m_rain = re.search(r"(<\s*5|[≥>]?\s*\d{1,3})\s*%", text)
+        if m_rain:
+            rain = 4 if m_rain.group(1).startswith("<") else int(re.sub(r"\D", "", m_rain.group(1)))
+        img = el.find("img", alt=True)
+        condition = (condition_from(img["alt"]) if img else None) or condition_from(text)
+        out.append({"time": time, "temp": int(m_temp.group(1)), "rainChance": rain, "condition": condition})
+    return sorted(out, key=lambda h: h["time"]) if len(out) >= 4 else []
+
+
 def hourly_diagnostic(soup: BeautifulSoup, day: str | None = None) -> str:
     """Short description of the hourly table structure, logged when parsing fails."""
     day = day or NOW.date().isoformat()
@@ -161,7 +192,9 @@ def hourly_diagnostic(soup: BeautifulSoup, day: str | None = None) -> str:
     for row in (section.find_all("tr") if section else [])[:14]:
         cells = [clean(c.get_text(" ", strip=True))[:10] for c in row.find_all(["td", "th"])[:4]]
         rows.append(f"{'.'.join(row.get('class') or []) or '-'}={cells}")
-    return f"data-date sections={len(sections)} dates={dates} today={'yes' if section else 'no'} rows={rows}"[:900]
+    todays = [s for s in sections if str(s.get("data-date", ""))[:10] == day][:3]
+    samples = [f"<{el.name} {dict((k, (v if isinstance(v, str) else ' '.join(v))[:40]) for k, v in el.attrs.items())}> {clean(el.get_text(' ', strip=True))[:120]}" for el in todays]
+    return f"data-date sections={len(sections)} dates={dates} today={'yes' if section else 'no'} rows={rows} samples={samples}"[:1500]
 
 
 def daily_blocks(soup: BeautifulSoup) -> list[dict]:
