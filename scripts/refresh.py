@@ -684,6 +684,9 @@ AI_FINANCE_CHATTER = re.compile(r"\bstocks?\b|\bshares?\b|\bIPO\b|\brall(?:y|ied
 
 
 def ai_item_is_article(item: dict) -> bool:
+    # A headline needs at least three words (Google News sometimes yields "- Anthropic").
+    if len(re.findall(r"[A-Za-z0-9’']+", str(item.get("title") or ""))) < 3:
+        return False
     url = str(item.get("url") or "")
     if re.match(r"^https?://(?:www\.)?anthropic\.com/", url, re.I) and not ANTHROPIC_NEWS_PATH.match(url):
         return False

@@ -1,3 +1,9 @@
+## 28 November 2026 (fix): Met Office hourly table found, junk AI headline filtered
+
+- **Run 404 succeeded**: the fact of the day was replaced by `al-ayyala-cultural-dance-uae` with a 2,200×1,466 picture; AI leads with four official Anthropic posts; Local news 12. Its diagnostic revealed the Met Office layout: `<table class="forecast-table hourly-table" data-date=...>` with times `7am … 11pm` and a `Weather symbols and temperature` row; `hourly_today()` had looked only at the first element with today's date (a summary panel).
+- **`scripts/enrich_weather_metoffice.py`**: `hourly_today()` now selects today's `table`, understands `7am`/`12pm` times, and recognises rows by class or header text (time, weather symbols and temperature, feels-like skipped, chance of precipitation). Test built from the observed layout.
+- **AI**: headlines need at least three words (a Google News item titled "- Anthropic" was published); enforced in `ai_item_is_article()` and in the browser.
+
 ## 28 November 2026 (fix): Weather tile alignment
 
 - **Pete**: the Weather box was not aligned with the boxes to its right. Cause: the Today tile keeps the legacy `calendar-priority` class (for its renderers), whose `margin-top:18px` pushed it and the row below 18 px down. `css/living-sky.css` now zeroes margins on all bento tiles (`#skyBento>.tile{margin:0!important}`). Measured at 1,000 / 1,366 / 1,920 px: Weather, Today, Arsenal and Coming up share top and bottom edges.

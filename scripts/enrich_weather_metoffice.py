@@ -105,36 +105,57 @@ def _row_cells(row) -> list:
     return cells
 
 
+def _clock(text: str) -> str:
+    """'07:00', '7:00', '7am', '12pm' -> 'HH:MM'; '' when the text is not a time."""
+    t = text.strip().lower().replace(" ", "")
+    m = re.fullmatch(r"(\d{1,2}):(\d{2})", t)
+    if m:
+        return f"{int(m.group(1)):02d}:{m.group(2)}"
+    m = re.fullmatch(r"(\d{1,2})(am|pm)", t)
+    if m:
+        h = int(m.group(1)) % 12 + (12 if m.group(2) == "pm" else 0)
+        return f"{h:02d}:00"
+    return ""
+
+
 def hourly_today(soup: BeautifulSoup, day: str | None = None) -> list[dict]:
     """Hour-by-hour Met Office values for one date: time, temperature, rain chance
-    and written condition. Additive to the daily forecast; returns [] when the
-    hourly table cannot be read so nothing is ever guessed."""
+    and written condition. Reads the date's hourly table (28 Nov 2026 page:
+    <table class="forecast-table hourly-table" data-date=...>, times like '7am',
+    a 'Weather symbols and temperature' row). Rows are recognised by class or by
+    their header text. Returns [] rather than guessing."""
     day = day or NOW.date().isoformat()
-    section = next(
-        (s for s in soup.find_all(attrs={"data-date": True}) if str(s.get("data-date", ""))[:10] == day),
-        None,
-    )
-    if section is None:
-        return []
+    dated = [el for el in soup.find_all(attrs={"data-date": True}) if str(el.get("data-date", ""))[:10] == day]
+    table = next((el for el in dated if el.name == "table"), None) or next((el for el in dated if el.find("tr")), None)
+    if table is None:
+        return hourly_from_steps(soup, day)
     times: list[str] = []
     temps: list[int | None] = []
     rain: list[int | None] = []
     conditions: list[str | None] = []
-    for row in section.find_all("tr"):
+    for row in table.find_all("tr"):
         classes = " ".join(row.get("class") or []).lower()
+        all_cells = row.find_all(["td", "th"])
+        header = clean(all_cells[0].get_text(" ", strip=True)).lower() if all_cells else ""
         cells = _row_cells(row)
         texts = [clean(c.get_text(" ", strip=True)) for c in cells]
-        if not times and sum(bool(re.fullmatch(r"\d{1,2}:\d{2}", t)) for t in texts) >= 2:
-            times = [t.zfill(5) if re.fullmatch(r"\d{1,2}:\d{2}", t) else "" for t in texts]
-        elif "precipitation-chance" in classes:
-            rain = [4 if t.startswith("<") else (int(m.group(1)) if (m := re.fullmatch(r"[≥>]?\s*(\d+)%", t)) else None) for t in texts]
-        elif "temp" in classes and "feel" not in classes and not temps:
+        clocks = [_clock(t) for t in texts]
+        if not times and sum(bool(c) for c in clocks) >= 2:
+            times = clocks
+            continue
+        if "precipitation" in classes or "chance of" in header or "precipitation" in header:
+            rain = [4 if t.startswith("<") else (int(m.group(1)) if (m := re.search(r"(\d+)\s*%", t)) else None) for t in texts]
+            continue
+        is_temp = ("temp" in classes or "temperature" in header) and "feel" not in classes and "feel" not in header
+        if is_temp and not temps:
             temps = [int(m.group(1)) if (m := re.search(r"(-?\d+)\s*°", t)) else None for t in texts]
-        elif ("symbol" in classes or "weather-type" in classes) and not conditions:
-            conditions = [
+        if (is_temp or "symbol" in classes or "weather" in header) and not conditions:
+            found = [
                 (condition_from(img["alt"]) if (img := c.find("img", alt=True)) else None) or condition_from(c.get_text(" ", strip=True))
                 for c in cells
             ]
+            if any(found):
+                conditions = found
     if not times or not temps:
         return hourly_from_steps(soup, day)
     out = []

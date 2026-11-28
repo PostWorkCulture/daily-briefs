@@ -258,7 +258,7 @@
   function claudeFirst(items) {
     const finance = x => /\bstocks?\b|\bshares?\b|\bIPO\b|\brall(y|ied|ies)\b|\$\d|\bvaluation\b/i.test(x.title || '');
     const rank = x => (CLAUDE_RE.test(`${x.title} ${x.source} ${x.url}`) ? (/anthropic\.com\/(news|research|engineering)\//i.test(x.url || '') ? 0 : finance(x) ? 2 : 1) : 3);
-    const article = x => !(/^https?:\/\/(www\.)?anthropic\.com\//i.test(x.url || '') && !/anthropic\.com\/(news|research|engineering)\//i.test(x.url || ''))
+    const article = x => (String(x.title || '').match(/[A-Za-z0-9’']+/g) || []).length >= 3 && !(/^https?:\/\/(www\.)?anthropic\.com\//i.test(x.url || '') && !/anthropic\.com\/(news|research|engineering)\//i.test(x.url || ''))
       && !/stock price,? news,? (&|and )?quote|\(\d{3,5}\.(HK|SS|SZ|T|KS)\)|co-?founders? (&|and) executives/i.test(`${x.title} ${x.source}`);
     return (items || []).filter(article).map((x, i) => [x, i]).sort((a, b) => rank(a[0]) - rank(b[0]) || a[1] - b[1]).map(([x]) => x);
   }

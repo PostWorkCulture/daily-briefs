@@ -96,6 +96,23 @@ class MetOfficeDailyForecastTests(unittest.TestCase):
         self.assertEqual([h["rainChance"] for h in hourly], [4, 70, 95])
         self.assertEqual([h["condition"] for h in hourly], ["Overcast", "Light rain", "Sunny intervals"])
 
+    def test_hourly_table_layout_seen_28_nov_is_read(self) -> None:
+        html = (
+            '<div class="snapshot next-day" data-date="2026-11-28">Saturday 11°C Light rain Rain 50% at 8am</div>'
+            '<li class="day-tab active" data-date="2026-11-28">Today 11° 2°</li>'
+            '<table class="forecast-table hourly-table" data-date="2026-11-28">'
+            '<tr class="step-time"><th>Time</th><th>7am</th><th>8am</th><th>12pm</th><th>1pm</th></tr>'
+            '<tr><th>Weather symbols and temperature</th><td><img alt="Overcast">6°</td><td><img alt="Light rain">6°</td><td><img alt="Light rain">9°</td><td><img alt="Cloudy">11°</td></tr>'
+            '<tr><th>Feels like temperature</th><td>3°</td><td>3°</td><td>6°</td><td>8°</td></tr>'
+            '<tr class="precipitation-chance-row"><th>Chance of precipitation</th><td>&lt;5%</td><td>50%</td><td>30%</td><td>10%</td></tr>'
+            '</table>'
+        )
+        hourly = metoffice.hourly_today(BeautifulSoup(html, "html.parser"), "2026-11-28")
+        self.assertEqual([h["time"] for h in hourly], ["07:00", "08:00", "12:00", "13:00"])
+        self.assertEqual([h["temp"] for h in hourly], [6, 6, 9, 11])
+        self.assertEqual([h["rainChance"] for h in hourly], [4, 50, 30, 10])
+        self.assertEqual([h["condition"] for h in hourly], ["Overcast", "Light rain", "Light rain", "Cloudy"])
+
     def test_hourly_steps_layout_is_read(self) -> None:
         steps = "".join(
             f'<li class="step" data-date="2026-10-15T{h:02d}:00"><time>{h:02d}:00</time><img alt="Light rain"><span>{t}°</span><span>{r}%</span></li>'

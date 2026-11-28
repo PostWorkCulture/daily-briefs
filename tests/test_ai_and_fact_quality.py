@@ -26,6 +26,7 @@ class AiPreferenceTests(unittest.TestCase):
         self.assertFalse(refresh.ai_item_is_article(story("MiniMax Group Inc. (0100.HK) stock price, news, quote", "Yahoo Finance")))
         self.assertTrue(refresh.ai_item_is_article(story("Introducing Claude Opus 5.5", "Anthropic", "https://www.anthropic.com/news/claude-opus-5-5")))
         self.assertTrue(refresh.ai_item_is_article(story("Anthropic denies training Claude to sabotage users", "Unite.AI")))
+        self.assertFalse(refresh.ai_item_is_article(story("- Anthropic", "")))
 
     def test_claude_and_anthropic_always_lead_with_official_news_first(self):
         items = [
