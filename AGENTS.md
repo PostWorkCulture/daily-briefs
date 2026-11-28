@@ -2,7 +2,7 @@
 
 You are working on Pete's Daily Briefs project.
 
-The single source of truth is docs/MASTER-BRIEF-CURRENT.md in PostWorkCulture/daily-briefs. Read it and docs/CHANGELOG.md before planning or modifying the build. Use only PostWorkCulture/daily-briefs; the old Claude/API repository is obsolete.
+The single source of truth is docs/MASTER-BRIEF-CURRENT.md in PostWorkCulture/daily-briefs. Read CLAUDE.md (the knowledge bank), the master brief, DESIGN.md and docs/CHANGELOG.md before answering, planning or modifying the build. Use only PostWorkCulture/daily-briefs; the old Claude/API repository is obsolete.
 
 Never remove, rename, hide, reorder, restyle, or change an existing section, route, control, data source, content field, link, colour treatment, or responsive behaviour unless Pete explicitly requests it. A request about one component must not alter unrelated components.
 
@@ -12,7 +12,7 @@ Do not add branding, labels, taglines or other unrequested interface elements wi
 
 Before editing:
 
-1. Read the master brief and changelog.
+1. Read CLAUDE.md, the master brief, DESIGN.md and the changelog.
 2. Inspect the implementation and data.
 3. State the bounded scope and requirements at risk.
 
@@ -22,7 +22,7 @@ After editing:
 2. Test mobile and Chromebook/desktop.
 3. Run docs/QA-CHECKLIST.md.
 4. Report missing, unexpected, new, conflicting, and passed requirements.
-5. Update the changelog.
+5. Update the changelog, CLAUDE.md (current state and decision log) and DESIGN.md for any visual or interaction change.
 6. Update the master brief only for an approved specification change.
 
 Hard rules:

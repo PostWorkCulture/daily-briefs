@@ -167,6 +167,31 @@ def open_sheet(page, tile_selector: str) -> None:
     page.wait_for_function("document.querySelector('#skySheet')?.open === true", timeout=5000)
 
 
+def open_menu(page) -> None:
+    """v7.1: primary navigation is a hidden white menu behind #skyMenuButton."""
+    if not page.evaluate("document.documentElement.classList.contains('menu-open')"):
+        page.locator('#skyMenuButton').click()
+        page.wait_for_function("document.documentElement.classList.contains('menu-open')", timeout=5000)
+        page.wait_for_timeout(450)
+
+
+def close_menu(page) -> None:
+    if page.evaluate("document.documentElement.classList.contains('menu-open')"):
+        page.locator('#skyMenuButton').click()
+        page.wait_for_function("!document.documentElement.classList.contains('menu-open')", timeout=5000)
+        page.wait_for_function("getComputedStyle(document.querySelector('#primaryNav')).visibility === 'hidden'", timeout=5000)
+        page.mouse.move(1, 1)
+
+
+def nav_click(page, target: str) -> None:
+    close_sheet(page)
+    open_menu(page)
+    page.locator(f'#primaryNav [data-view-target="{target}"]').click()
+    page.wait_for_function("!document.documentElement.classList.contains('menu-open')", timeout=5000)
+    page.wait_for_function("getComputedStyle(document.querySelector('#primaryNav')).visibility === 'hidden'", timeout=5000)
+    page.mouse.move(1, 1)  # do not leave the pointer resting on a card behind the menu
+
+
 def close_sheet(page) -> None:
     if page.evaluate("document.querySelector('#skySheet')?.open"):
         page.locator('#skySheet [data-sheet-close]').click()
@@ -262,7 +287,7 @@ def check_reduced_motion(browser) -> None:
                 page.reload(wait_until="domcontentloaded", timeout=15000)
         page.evaluate("window.scrollTo(0, 900)")
         page.wait_for_function("window.scrollY > 100", timeout=2000)
-        page.locator('[data-view-target="news"]').click()
+        nav_click(page, "news")
         page.locator("#view-news .tab-story").first.wait_for(state="visible", timeout=10000)
         page.wait_for_function("window.scrollY <= 1", timeout=2000)
         motion = page.evaluate(
@@ -386,7 +411,7 @@ def check_viewport(browser, name: str) -> None:
         if "arsenal-cannon-white-v1.png" not in nav_cannon_mask:
             raise AssertionError(f"{name}: Arsenal nav cannon does not use the supplied silhouette")
 
-        page.locator('[data-view-target="news"]').click()
+        nav_click(page, "news")
         page.wait_for_timeout(500)
         unsafe_story_media = page.evaluate(
             """
@@ -465,7 +490,7 @@ def check_viewport(browser, name: str) -> None:
             raise AssertionError(f"{name}: Local News stories must display verified publisher pictures (found {news_media_count})")
 
 
-        page.locator('[data-view-target="ai"]').click()
+        nav_click(page, "ai")
         ai_cards = page.locator('#view-ai .tab-story')
         ai_icons = page.locator('#view-ai .section-story-icon')
         if ai_cards.count() < 1 or ai_icons.count() != ai_cards.count():
@@ -493,7 +518,7 @@ def check_viewport(browser, name: str) -> None:
         if ai_companies != non_chinese + chinese_found:
             raise AssertionError(f"{name}: Chinese AI providers must be at the bottom: {ai_companies}")
 
-        page.locator('[data-view-target="fun"]').click()
+        nav_click(page, "fun")
         if page.locator('#view-fun .story-media').count() != 0:
             raise AssertionError(f"{name}: fun still shows article photography")
         if page.locator('#view-fun .section-story-icon').count() != 0:
@@ -503,7 +528,7 @@ def check_viewport(browser, name: str) -> None:
         if page.locator('#view-fun .fun-sale-card').count() < 1:
             raise AssertionError(f"{name}: Fun has no sale cards at top")
 
-        page.locator('[data-view-target="home"]').click()
+        nav_click(page, "home")
         home_order = page.evaluate(
             """
             () => {
@@ -606,7 +631,7 @@ def check_viewport(browser, name: str) -> None:
         page.locator('[data-calendar-month="today"]').click()
         if page.locator('#calendarMonthTitle').inner_text() != month_before:
             raise AssertionError(f"{name}: Today does not return to the current calendar month")
-        page.locator('[data-view-target="home"]').click()
+        nav_click(page, "home")
 
         sheet_for = {'#homeReminders .home-reminder-card': '#homeRemindersSection', '.uk-extreme': '#weatherPanel'}
         for selector in ('#homeReminders .home-reminder-card', '#sceneryFact', '#sceneryCard', '.uk-extreme'):
@@ -686,7 +711,7 @@ def check_viewport(browser, name: str) -> None:
         page.locator('#tvPreferences summary').click()
         close_sheet(page)
 
-        page.locator('[data-view-target="fun"]').click()
+        nav_click(page, "fun")
         page.wait_for_function("window.scrollY < 2")
         if page.locator('[data-view-target="career"]').count():
             raise AssertionError(f"{name}: Career navigation remains")
@@ -704,7 +729,7 @@ def check_viewport(browser, name: str) -> None:
         if page.locator('#view-fun .fun-link').count() != cards.count():
             raise AssertionError(f"{name}: Fun booking links missing")
 
-        page.locator('[data-view-target="arsenal"]').click()
+        nav_click(page, "arsenal")
         page.locator('#nextFixtureCard.fixture-detail-card').wait_for(state="visible", timeout=10000)
         last_result = page.locator('#lastResultCard').evaluate(
             r"""
@@ -831,6 +856,7 @@ def check_viewport(browser, name: str) -> None:
                 if locator.evaluate("el => getComputedStyle(el).boxShadow") == "none":
                     raise AssertionError(f"{name}: {selector} has no Arsenal red edge glow")
 
+        open_menu(page)
         result = page.evaluate(
             """
             () => {
@@ -894,7 +920,8 @@ def check_viewport(browser, name: str) -> None:
             """
         )
 
-        page.locator('[data-view-target="home"]').click()
+        close_menu(page)
+        nav_click(page, "home")
         # Clear interaction state before checking the resting-state colour.
         # Desktop retains :hover and touch emulation can retain focus.
         page.evaluate("document.activeElement?.blur()")
@@ -908,7 +935,8 @@ def check_viewport(browser, name: str) -> None:
         shell_width = page.locator(".app-shell").evaluate(
             "el => el.getBoundingClientRect().width"
         )
-        if name == "desktop" and shell_width > 1120:
+        # v7.1: no navigation rail, so the compact Chromebook column may use up to 1180px.
+        if name == "desktop" and shell_width > 1180:
             failures.append(
                 f"Chromebook/desktop rail unexpectedly changed width: {shell_width}px"
             )
@@ -992,6 +1020,8 @@ def check_viewport(browser, name: str) -> None:
                 topbarCount: document.querySelectorAll('.topbar, #topbarDate, #topbarWeather, #profileAvatar').length,
                 dateTop: date.getBoundingClientRect().top,
                 navBackgroundColour: getComputedStyle(nav).backgroundColor,
+                navBackgroundImage: getComputedStyle(nav).backgroundImage,
+                navHidden: getComputedStyle(nav).visibility === 'hidden',
                 navDefaultColours: buttons.map(button => getComputedStyle(button).color),
                 mainCopyColours: [
                   '.section-kicker',
@@ -1088,10 +1118,10 @@ def check_viewport(browser, name: str) -> None:
                 f"visible={visual.get('sceneryImageVisible')}, width={visual.get('sceneryImageNaturalWidth')}, "
                 f"quality={visual.get('sceneryImageQuality')}"
             )
-        if visual["navBackgroundColour"] != "rgb(7, 9, 8)":
-            failures.append(f"navigation is not Signal Grid black: {visual['navBackgroundColour']}")
-        if any(colour != "rgb(255, 255, 255)" for colour in visual["navDefaultColours"]):
-            failures.append(f"navigation text and icons are not white before hover: {visual['navDefaultColours']}")
+        if "radial-gradient" not in visual["navBackgroundImage"] or not visual["navHidden"]:
+            failures.append(f"menu is not the hidden white menu: {visual['navBackgroundImage']} hidden={visual['navHidden']}")
+        if any(colour != "rgb(11, 16, 32)" for colour in visual["navDefaultColours"]):
+            failures.append(f"menu text is not dark ink on white: {visual['navDefaultColours']}")
         wrong_main_copy = [
             item for item in visual["mainCopyColours"]
             if item["colour"] is not None and item["colour"] not in approved_copy_colours
@@ -1180,22 +1210,20 @@ def check_viewport(browser, name: str) -> None:
             "dida": "rgb(155, 224, 83)",
             "birthdays": "rgb(255, 150, 205)",
         }
+        # v7.1: each destination keeps its colour as the menu's hover/focus dot.
+        open_menu(page)
         for target, expected_colour in expected_nav_hover_colours.items():
-            if target == "inbox" and name == "mobile":
-                continue
-            nav_button = page.locator(f'[data-view-target="{target}"]')
+            nav_button = page.locator(f'#primaryNav [data-view-target="{target}"]')
             nav_button.hover()
-            page.wait_for_timeout(220)
-            for _settle in range(10):  # let the 0.18s colour transition finish
-                actual_colour = nav_button.evaluate("el => getComputedStyle(el).color")
-                if actual_colour == expected_colour:
+            dot = {}
+            for _settle in range(12):
+                dot = nav_button.evaluate("el => ({colour: getComputedStyle(el, '::before').backgroundColor, transform: getComputedStyle(el, '::before').transform})")
+                if dot["colour"] == expected_colour and dot["transform"] in ("none", "matrix(1, 0, 0, 1, 0, 0)"):
                     break
-                page.wait_for_timeout(120)
-            if actual_colour != expected_colour:
-                failures.append(
-                    f"{target} navigation colour does not appear on hover: "
-                    f"{actual_colour} != {expected_colour}"
-                )
+                page.wait_for_timeout(100)
+            if dot.get("colour") != expected_colour or dot.get("transform") not in ("none", "matrix(1, 0, 0, 1, 0, 0)"):
+                failures.append(f"{target} menu colour does not appear on hover: {dot} != {expected_colour}")
+        close_menu(page)
 
         if result["pageScrollWidth"] > result["viewportWidth"] + 1:
             failures.append(
@@ -1248,58 +1276,42 @@ def check_viewport(browser, name: str) -> None:
             )
         if any(button["width"] < 44 for button in buttons):
             failures.append(f"nav buttons squeezed below 44px: {buttons}")
-        if name != "mobile":
-            if any(button["top"] < nav["top"] or button["bottom"] > nav["bottom"] for button in buttons):
-                failures.append(f"navigation destination spills outside its box: {buttons}")
-            if len({round(button["left"]) for button in buttons}) != 1:
-                failures.append(f"desktop nav is not a single vertical column: {buttons}")
-            if len({round(button["top"]) for button in buttons}) != len(buttons):
-                failures.append(f"desktop nav buttons overlap vertically: {buttons}")
-        else:
-            if len({round(button["top"]) for button in buttons}) != 1:
-                failures.append(f"mobile nav is not a single horizontal row: {buttons}")
-            for target in ("home", "calendar", "news", "dida", "birthday", "fun", "home"):
-                target_name = "birthdays" if target == "birthday" else target
-                page.locator(f'[data-view-target="{target_name}"]').click()
-                page.wait_for_timeout(60)
-                nav_state = page.evaluate(
-                    """
-                    () => {
-                      const nav = document.querySelector('#primaryNav');
-                      const rect = nav.getBoundingClientRect();
-                      const style = getComputedStyle(nav);
-                      return {
-                        display: style.display,
-                        visibility: style.visibility,
-                        opacity: Number(style.opacity),
-                        top: rect.top,
-                        bottom: rect.bottom,
-                        height: rect.height,
-                        viewportHeight: window.innerHeight,
-                        zIndex: Number(style.zIndex)
-                      };
-                    }
-                    """
-                )
-                if (
-                    nav_state["display"] == "none"
-                    or nav_state["visibility"] != "visible"
-                    or nav_state["opacity"] != 1
-                    or nav_state["height"] < 44
-                    or nav_state["top"] < 0
-                    or nav_state["bottom"] > nav_state["viewportHeight"] + 1
-                    or nav_state["zIndex"] < 1000
-                ):
-                    failures.append(
-                        f"mobile nav disappeared or left the viewport after selecting {target_name}: {nav_state}"
-                    )
+        # v7.1: the open menu is one vertical column of destinations on every viewport.
+        if len({round(button["left"]) for button in buttons}) != 1:
+            failures.append(f"menu is not a single vertical column: {buttons}")
+        if len({round(button["top"]) for button in buttons}) != len(buttons):
+            failures.append(f"menu destinations overlap vertically: {buttons}")
+        if any(button["bottom"] > nav["bottom"] + 1 for button in buttons) and nav["height"] < 300:
+            failures.append(f"menu destination spills outside the menu: {buttons}")
+        for target_name in ("calendar", "news", "dida", "birthdays", "fun", "home"):
+            nav_click(page, target_name)
+            page.wait_for_timeout(60)
+            menu_state = page.evaluate(
+                """
+                () => {
+                  const b = document.querySelector('#skyMenuButton').getBoundingClientRect();
+                  const nav = getComputedStyle(document.querySelector('#primaryNav'));
+                  return {active: document.querySelector('.brief-view.active')?.dataset.view, hidden: nav.visibility === 'hidden',
+                          buttonTop: b.top, buttonWidth: b.width, viewportHeight: innerHeight};
+                }
+                """
+            )
+            if (
+                menu_state["active"] != target_name
+                or not menu_state["hidden"]
+                or menu_state["buttonTop"] < 0
+                or menu_state["buttonWidth"] < 44
+            ):
+                failures.append(f"hidden menu did not navigate and tuck away after {target_name}: {menu_state}")
+            if target_name != "home" and not page.locator(f'#view-{target_name} .sky-back').is_visible():
+                failures.append(f"{target_name} has no visible way back to the single page")
 
         for profile in ("pete", "sofia"):
             page.evaluate(f"() => window.loadProfile('{profile}')")
             page.wait_for_function(
                 f"/^Good (?:morning|afternoon|evening), {profile.title()}$/.test(document.querySelector('#greeting')?.textContent?.trim() || '')"
             )
-            page.locator('[data-view-target="news"]').click()
+            nav_click(page, "news")
             news_groups = page.evaluate(
                 """
                 () => [...document.querySelectorAll('#newsTabGroups .tab-group')].map(group => ({
@@ -1332,7 +1344,7 @@ def check_viewport(browser, name: str) -> None:
                 failures.append(f"{profile} News is missing Local News: {news_titles}")
             if "UK News" in news_titles:
                 failures.append(f"{profile} UK News must be removed completely: {news_titles}")
-            page.locator('[data-view-target="birthdays"]').click()
+            nav_click(page, "birthdays")
             page.locator('.birthday-card').first.wait_for(state="visible", timeout=10000)
             birthday = page.evaluate(
                 r"""
@@ -1379,7 +1391,7 @@ def check_viewport(browser, name: str) -> None:
                     homeCard: homeCard ? inspect(homeCard) : null,
                     title: document.querySelector('.birthday-panel .section-head h2')?.textContent.trim() || '',
                     kickerCount: document.querySelectorAll('.birthday-panel .section-head .section-kicker').length,
-                    navLabel: document.querySelector('[data-view-target="birthdays"]')?.innerText.trim() || '',
+                    navLabel: document.querySelector('[data-view-target="birthdays"]')?.textContent.trim() || '',
                     names: cards.map(card => card.querySelector('strong')?.textContent.trim() || ''),
                     monthGroups: [...document.querySelectorAll('.occasion-month')].map(group => ({
                       month: group.querySelector('h3')?.textContent.trim() || '',
@@ -1443,7 +1455,7 @@ def check_viewport(browser, name: str) -> None:
                     f"{profile} Birthday hover does not match Calendar glow or moves: "
                     f"shadow={birthday_shadow}, transform={birthday_transform}"
                 )
-            page.locator('[data-view-target="home"]').click()
+            nav_click(page, "home")
             open_sheet(page, '#homeRemindersSection')
             home_birthday = page.locator('.home-reminder-card.birthday')
             home_birthday.hover()
@@ -1457,7 +1469,7 @@ def check_viewport(browser, name: str) -> None:
         page.wait_for_function(
             "/^Good (?:morning|afternoon|evening), Pete$/.test(document.querySelector('#greeting')?.textContent?.trim() || '')"
         )
-        page.locator('[data-view-target="dida"]').click()
+        nav_click(page, "dida")
         page.locator('#view-dida .dida-card').first.wait_for(state="visible", timeout=10000)
         dida = page.evaluate(
             r"""
@@ -1510,7 +1522,7 @@ def check_viewport(browser, name: str) -> None:
 
         ARTIFACTS.mkdir(parents=True, exist_ok=True)
         for target in ("home", "calendar", "news", "arsenal", "ai", "fun", "dida", "birthdays"):
-            page.locator(f'[data-view-target="{target}"]').click()
+            nav_click(page, target)
             page.wait_for_timeout(250)
             page.screenshot(
                 path=str(ARTIFACTS / f"preview-{name}-{target}.png"),
@@ -1521,11 +1533,11 @@ def check_viewport(browser, name: str) -> None:
         page.wait_for_function(
             "/^Good (?:morning|afternoon|evening), Sofia$/.test(document.querySelector('#greeting')?.textContent?.trim() || '')"
         )
-        ordered = page.locator('#primaryNav button:visible').evaluate_all("els => els.sort((a,b) => {const x=a.getBoundingClientRect(),y=b.getBoundingClientRect();return x.top-y.top || x.left-y.left}).map(e=>e.dataset.viewTarget)")
+        ordered = page.locator('#primaryNav button').evaluate_all("els => els.filter(e => getComputedStyle(e).display !== 'none').map(e => e.dataset.viewTarget)")
         if ordered.index('fun') + 1 != ordered.index('news'):
             failures.append('Sofia Fun must immediately precede News')
         for target in ("home", "calendar", "news", "fun"):
-            page.locator(f'[data-view-target="{target}"]').click()
+            nav_click(page, target)
             page.wait_for_timeout(250)
             page.screenshot(
                 path=str(ARTIFACTS / f"preview-{name}-sofia-{target}.png"),

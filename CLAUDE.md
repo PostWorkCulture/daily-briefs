@@ -1,0 +1,71 @@
+# CLAUDE.md: Daily Briefs knowledge bank
+
+This file is the central knowledge bank for Claude working on Pete's Daily Briefs. **Read it in full before answering any question or making any change**, then read the files it points to. Keep it current: every change that alters behaviour, design, data, process or a decision must update this file in the same commit.
+
+## 1. Read before answering (in this order)
+
+1. `AGENTS.md`: repository rules and hard rules (jobs, weather, Arsenal, links, no paid/AI APIs, Live briefs output).
+2. `docs/MASTER-BRIEF-CURRENT.md`: the specification and single source of truth. The newest dated section wins over older wording.
+3. `DESIGN.md`: the visual and interaction system (tokens, layout, components, motion, navigation).
+4. `docs/CHANGELOG.md`: newest entries first; read at least the last five.
+5. `docs/QA-CHECKLIST.md`: what must be checked after material work.
+
+If a request conflicts with the master brief, say so and wait for Pete. If the build conflicts with the brief, the brief wins.
+
+## 2. Keep this knowledge bank up to date
+
+After every change, in the same commit:
+
+| What changed | Update |
+| --- | --- |
+| Anything at all | `docs/CHANGELOG.md` (new dated entry at the top) and section 5 of this file if the state changed |
+| An approved specification change | `docs/MASTER-BRIEF-CURRENT.md` (bump the version) and section 6 here (decision log) |
+| Anything visual or interactive | `DESIGN.md` (tokens, component spec and its design history) |
+| A new QA expectation | `docs/QA-CHECKLIST.md` |
+| Files, scripts, pipeline or workflow | Section 3 or 4 here, and `README.md` |
+
+Never record invented data, sources or test results. Mark anything unverified as unverified.
+
+## 3. Project map
+
+- **Site**: static GitHub Pages app, no build step. `index.html` is the whole single page; `pete/` and `sofia/` redirect to `/?profile=pete|sofia&locked=1&icon=v3`.
+- **Live**: Pete https://postworkculture.github.io/daily-briefs/pete/ · Sofia https://postworkculture.github.io/daily-briefs/sofia/ (published from `main`).
+- **Front end** (`js/`, `css/`, loaded in order by `index.html`):
+  - `js/app.js`: global `state` (declared with `const`, so it is **not** `window.state`), profile loading, paywall gate, greeting, weather/calendar/Arsenal/TV renderers.
+  - Renderer patches: `weather-met.js` (icons and 7-day forecast), `weather-extremes.js`, `calendar-view.js` (month view), `home-reminders.js` (bins, clocks, festive, birthdays; exposes `window.briefReminders` and fires `brief-reminders-updated`), `tabs-dida.js` (News, AI, Fun, Dida views, `showBriefView`, 7-day `briefWithinWeek`), `tv-feedback.js`, `tonight-cleanup.js`, `tv-picks-artwork.js`, `scenery-facts.js`, `dida-activities.js`, `dida-library.js`, `hq-birthday-balloons.js`, `story-images-enhance.js`, `arsenal-result-image.js`.
+  - `js/living-sky.js` + `css/living-sky.css` (loaded last): the v7 Living sky Home, sky gradient, Your day line, bento tiles, detail sheets, Did you know, hidden white menu, back links and browser history.
+- **Data** (`data/`): `pete.json`, `sofia.json` (keys: `updatedLabel`, `worldFact`, `weather` incl. `daily`, `hourly`, `yesterdayExtremes`, `calendar`, `arsenal` (Pete only), `lead`, `interests`, `watch`, `watchAlternatives`, `sections` {AI, Arsenal news (Pete), Local news, Sweden (Sofia), Fun}, `refreshStatus`), `fact-catalog.json`, `fact-history.json`, `tv-picks-history.json`, `story-images.json`, `fun-catalog.json`, `occasions.json`, `calendar-colors.json`, `refresh-status.json`.
+- **Pipeline** (`scripts/run_refresh.py` orchestrates; a failing component is carried forward, never the whole edition):
+  1. `refresh.py`: news (Local, AI, Sweden, Arsenal news, Fun), calendar ICS, world fact, base weather, Arsenal block. Seven-day news window via `within_news_window()`.
+  2. `enrich_weather_v2.py` → `enrich_weather_metoffice.met_weather()`: Met Office daily + `hourly_today()` + England extremes.
+  3. `enrich_arsenal.py`, `finalize_arsenal.py`, `enrich_next_fixture.py`.
+  4. `enrich_tv_picks.py`: 3 picks, 1–2 documentaries, 6 alternatives.
+  5. `refresh_story_images.py`.
+  6. `validate_brief.py`: protected-rule gate.
+  - Runners: Windows task `DailyBriefMorningRefresh` (`scripts/daily_refresh_runner.ps1`) and GitHub Actions `Morning refresh` (backup). `refresh_weather_only.py` runs four times a day.
+- **Tests**: `python -m unittest discover -s tests -p 'test_*.py'` (200 tests at v7.1); `node --test tests/inbox-view.test.cjs`; `python scripts/responsive_ui_check.py` (Playwright, needs `python -m http.server 4173` running; it pins the browser clock to 09:00 on the edition date and opens the hidden menu and sheets through helpers `nav_click`, `open_menu`, `open_sheet`).
+
+## 4. Working notes for Claude sessions
+
+- The cloud sandbox cannot reach the Met Office, TVMaze images or Wikimedia Commons (proxy 403). Images from those hosts look broken in sandbox screenshots only. Do not claim the Met Office hourly parser is verified until a real refresh shows `weather.hourly`.
+- `pip install -r requirements.txt` fails on the system Python (sgmllib3k); use a venv: `python3 -m venv <scratch>/venv && <scratch>/venv/bin/pip install -r requirements.txt playwright==1.63.0`.
+- For Playwright through the sandbox proxy, launch Chromium with `proxy={'server': 'http://127.0.0.1:41817', 'bypass': '127.0.0.1,localhost'}`.
+- Preview a stale edition by installing the Playwright clock at that edition's morning; otherwise the seven-day news rule correctly empties the news tiles.
+- Work on the branch the session names; push only to it unless Pete explicitly allows `main`. Publishing live means merging to `main`.
+- After any build, refresh, deployment or QA task, end with the **Live briefs** section from `AGENTS.md`.
+
+## 5. Current state (update every session)
+
+- **Specification**: master brief v7.1 (28 Nov 2026). Living sky Home, hidden white menu, Did you know.
+- **Branch**: v7 and v7.1 work is on `claude/amazing-hawking-r2kpol`; merge to `main` is required to go live.
+- **Data freshness**: the newest committed edition is **18 November 2026**. No morning refresh has published since. Cause not yet investigated (the Windows runner is the primary runner; GitHub Actions is the backup). On stale data the seven-day rule leaves Local/AI/Sweden empty, and `validate_brief.py` fails (it did before v7 too).
+- **Open items**:
+  - Met Office hourly parsing (`hourly_today`) is unit-tested against a fixture only; confirm on the first real refresh.
+  - 74 of the unused fact-catalogue entries point at missing Commons files (12 Nov audit); Pete to decide.
+  - The UI check's Fun sale-card assertion fails on the stale 18 Nov data (pre-existing).
+
+## 6. Decision log (Pete's decisions, newest first)
+
+- **28 Nov 2026**: Greeting stays dynamic (Good morning/afternoon/evening). Replace the footer "fact of the day" with a section of simple, fascinating facts you click to find out more, with a small picture and effect ("Did you know?", drawn from already-published verified catalogue facts, excluding the last 30 days). Arsenal tile: last result for two days after a match, otherwise next fixture: approved. Navigation: an ultra-cool, white, dynamic, well-hidden menu; main navigation is by clicking through the single page. Publish when done. Keep detailed CLAUDE.md and DESIGN.md as the knowledge bank, read before answering.
+- **27 Nov 2026**: Living sky redesign (v7): sky gradient, Geist, template summary, Your day line, bento tiles with detail sheets, new Home order; remove Markets and UK News; Local/AI/Sweden last 7 days only; Local up to 12; TV Picks 3 with 1–2 documentaries, 6 alternatives.
+- Earlier decisions are recorded in `docs/CHANGELOG.md` and the master brief (for example 5 Nov resilient refresh, 28 Oct no paywalls, 24 Sep Career removed and Fun added, 15–16 Oct Anthropic-first AI and wild facts).

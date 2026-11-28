@@ -1,0 +1,142 @@
+# DESIGN.md: Daily Briefs design system
+
+The visual and interaction reference for the Daily Briefs. Read it with `CLAUDE.md` and the master brief before any visual work, and update it (including the history at the end) in the same commit as any visual or interaction change. The master brief defines *what* must exist; this file defines *how it looks and behaves*. Implementation lives in `css/living-sky.css` and `js/living-sky.js` unless noted.
+
+## 1. Principles
+
+- **Living sky**: the page is a sky that matches the real time of day and the written Met Office condition at KT8 2LE. Content floats on it as frosted glass.
+- **One single page**: Home is the brief. You navigate by tapping what you see (tiles → detail sheets → destination pages). The menu is a well-hidden fallback.
+- **Calm, light type**: Geist; huge light greeting, quiet uppercase labels, readable body sizes.
+- **Honest data**: if a value is missing the design leaves that part out or says so. Nothing is interpolated or invented (for example, no temperature curve without Met Office hourly values).
+- **Motion with meaning, never required**: everything still works, and nothing animates, under `prefers-reduced-motion`.
+
+## 2. Tokens
+
+### Sky palettes (`PALETTES` in `js/living-sky.js` → CSS variables)
+
+| Phase | When (sunrise/sunset computed for 51.401 N, −0.364 E) | `--sky-top` | `--sky-mid` | `--sky-bottom` | `--tile-tint` |
+| --- | --- | --- | --- | --- | --- |
+| `night` | before sunrise −90 min or after sunset +75 min | `#04050a` | `#0a0f1f` | `#151b30` | `rgba(120,140,210,.10)` |
+| `predawn` | sunrise −90 to −15 min | `#0b0d2e` | `#231e5a` | `#4a3b7c` | `rgba(140,120,230,.12)` |
+| `sunrise` | sunrise −15 to +60 min | `#26285c` | `#9a5a63` | `#f0a25a` | `rgba(255,170,100,.12)` |
+| `dayGrey` | daytime, cloud/overcast/rain/fog/snow | `#3c4b5f` | `#62748a` | `#8d9db0` | `rgba(170,195,220,.12)` |
+| `dayClear` | daytime, sunny / sunny intervals / partly cloudy | `#1f5596` | `#3f7fc0` | `#86b5e0` | `rgba(150,200,255,.12)` |
+| `dusk` | sunset −60 to +75 min | `#1b1636` | `#5e3557` | `#d77b55` | `rgba(255,150,110,.12)` |
+
+The condition comes from today's daily forecast (`weather.daily[today].condition`), else `weather.condition`. `html[data-sky]` and `html[data-weather]` expose the phase and kind. The sky re-evaluates every 5 minutes. The gradient is painted on a fixed `body::before` layer (works on iOS, where `background-attachment: fixed` is ignored).
+
+### Colour
+
+| Token | Value | Use |
+| --- | --- | --- |
+| `--sky-ink` | `#f6f8fb` | Greeting, date, tile titles, primary copy on the sky |
+| `--sky-soft` | `rgba(246,248,251,.72)` | Summary, secondary copy |
+| `--sky-faint` | `rgba(246,248,251,.5)` | Labels, kickers, metadata |
+| `--glass` | `rgba(10,14,26,.42)` | Tile base under the tint |
+| `--glass-edge` | `rgba(255,255,255,.14)` | The only tile "border": a 1 px inset shadow |
+| Menu ink | `#0b1020` | Menu text, close button background |
+| Menu surface | white with a faint radial wash of `--sky-bottom` | Menu background |
+| Destination colours | home `rgb(108,232,255)`, calendar `rgb(124,244,106)`, fun `rgb(212,216,213)`, news `rgb(140,185,255)`, arsenal `rgb(255,155,160)`, ai `rgb(235,170,255)`, dida `rgb(155,224,83)`, birthday `rgb(255,150,205)` | Menu hover/focus/active dot |
+
+Protected component colours are unchanged inside sheets and destinations: Arsenal red/navy/white, TV gold glow `rgb(255,212,119)`, calendar and birthday edge-glow `rgb(124,244,106)`, Coming up graphite `#0b0e0c` cards with supplied artwork, Fun poster themes.
+
+### Type
+
+- Family: **Geist** (Google Fonts, weights 200–700) via `--sky-font`, with system-ui fallback. Applied to the whole app.
+- Greeting: weight 200, `clamp(46px, 11vw, 112px)`, line-height .98, tracking −0.045em.
+- Dateline: 14 px/500; `05:00 edition` in `--sky-faint`.
+- Summary: `clamp(16px, 1.6vw, 20px)`/1.5, max 62ch.
+- Tile title: 13 px/600 uppercase, tracking .12em. Kicker: 12 px.
+- Big numbers (weather, league position): weight 200, tabular figures.
+- Menu items: weight 200, `clamp(34px, 6.2vw, 76px)`, tracking −0.035em; the active item is weight 400.
+
+### Shape and depth
+
+Tiles have a 24 px radius, `backdrop-filter: blur(22px) saturate(140%)`, a 1 px inset edge and a soft drop shadow. Sheets have a 28 px radius (a bottom sheet with top corners only at ≤560 px). Inner chips (forecast days, fact cards) have 16–18 px radii. The menu button is a 46 px circle.
+
+## 3. Layout
+
+- Shell: the existing `.app-shell` widths (compact ≤1180 px on Chromebook, fluid to 1,920 px on widescreen). No side rail and no bottom bar since v7.1.
+- **Bento grid** `#skyBento`: 4 columns (gap 16 px) above 820 px; 2 columns at ≤820 px; 1 column (gap 12 px) at ≤560 px. `grid-auto-flow: row dense`.
+- Spans (4-column): Weather 2×2 · Today 2×1 · Arsenal 1×1 · Coming up 1×1 (2×1 when Arsenal is hidden, `.tile-pair`) · Local news full · TV Picks full · Dida 2 · Around the world 2 · AI 2 (full when Sweden is hidden, `.tile-wide`) · Sweden 2 · Birthday full. At 2 columns every 2-wide tile becomes full width; at 1 column everything is full width.
+- **Home order**: header → Your day → bento (Weather, Today, Arsenal, Coming up, Local news, TV Picks, Dida, Around the world, AI, Sweden, Birthday) → Did you know? → footer (refresh time).
+
+## 4. Components
+
+### Header (`.sky-hero`)
+The dateline (`#briefDate` and `05:00 edition`), then the greeting `#greeting` (`Good morning|afternoon|evening, Name`: 05–12 morning, 12–18 afternoon, otherwise evening), then the summary `#skySummary`, a template of `{condition}, up to {high}°.` + `First up: {event} at {time}.` / `Today: {all-day event}.` / `Nothing in the calendar today.` + (Pete only) `Arsenal host|visit {opponent}, {date} {kickoff}.`. On ≤899 px the hero keeps 58 px of right padding for the menu button.
+
+### Your day (`#skyDayChart`, SVG 1000×190)
+- x axis 06:00–24:00 with 3-hourly gridlines and labels; night shading before sunrise and after sunset.
+- Temperature: Met Office `weather.hourly` only, as a Catmull-Rom smoothed white line (3 px) with a soft fill; max and min labelled. `pathLength=1` with a dash animation draws it in over 1.8 s.
+- Sunrise/sunset: yellow dots with `Sunrise HH:MM` / `Sunset HH:MM`.
+- Calendar: today's timed events as 16 px rounded bands in the event colour at .38 opacity, titled when wider than 70 units.
+- Rain: the run of hours with written rain/shower/drizzle/thunder conditions and the highest summed chance, hatched at 45° and labelled `Wettest`. Only when the hourly table has no conditions does a ≥60% chance qualify.
+- Markers: bin day (`Recycling day` / `Bins day`) and today's birthdays/anniversaries as pink pins.
+- Now: a dashed vertical line and a white dot on the curve (or baseline) with a 2.2 s pulse.
+- Without hourly temperatures: no curve, and the note `Hourly Met Office temperatures are not in this edition.`
+- ≤560 px: the chart keeps a 560 px minimum width and scrolls horizontally inside its own box.
+
+### Tile (`.tile`)
+A header row (`.tile-head` with a title `<button class="tile-open">` and a kicker), a face (`.tile-face`), and a hidden `.tile-detail` whose children move into the sheet on open and back on close (event listeners survive). Clicking anywhere on the tile that is not a link, button or form control opens the sheet.
+
+| Tile | Face | Sheet |
+| --- | --- | --- |
+| Weather | Big rolled temperature, icon (written condition), condition, High/Low, rain chance, next 3 days; motion layer | 7-day forecast `#forecastStrip`, Yesterday in England extremes, Met Office link |
+| Today | Today (up to 4) and Tomorrow (up to 3) with colour dots; past events dimmed | Month view button, two summary filters, event list |
+| Arsenal (Pete) | Last result if the match was within 2 days, else the next fixture; ordinal league position | Last result (score, scorers, summary, source), next fixture (stadium, TV, last meeting, source), position, `Open match centre` |
+| Coming up | Bin type, clocks, next festive date with countdowns | Supplied-artwork reminder cards, `Days out nearby` (Fun), `All birthdays` |
+| Local news | 6 headlines (2 columns) | Up to 12, `Open News` |
+| TV Picks | Exact-artwork cards (3), Hide | Picks with blurbs and links, hidden-picks restore panel |
+| Dida | Today's activity image and title | Two activity cards, `Open Dida` |
+| Around the world | Fact first, then the full-colour place image | Fact, place line, image, sources |
+| AI / Sweden | 4 headlines | Up to 10, `Open AI` / `Open News` |
+| Birthday (birthday month) | This month's people, date, milestone, countdown | Same list, `All birthdays` |
+
+### Detail sheet (`#skySheet`, `<dialog>`)
+Modal; `min(760px, 100% − 32px)` wide, ≤86 vh, centred; a bottom sheet at ≤560 px. Header with a 28 px light title and a 40 px round close button. Closes on Esc, the close button, a backdrop click, a destination button or the browser back button. Focus returns to the opener.
+
+### Did you know? (`#factsTile`, after the bento)
+Three cards a day. Each has a 64 px round thumbnail (Commons image at `width=480`) and a simple teaser (the first sentence) with `{place} · Find out more`. Hovering zooms the thumbnail (×1.15). Clicking opens the sheet with a 160 px round picture that slowly zooms out (9 s), the full fact, the place line, and `Find out more · {source} ↗` plus the photo credit. Source: `fact-catalog.json` entries listed in `fact-history.json` that are older than 30 days, not retired, with https sources and Commons images; the rotation is deterministic by date. A failed image becomes a soft sky-gradient disc.
+
+### Hidden white menu (`#skyMenuButton` + `#primaryNav`)
+- Trigger: a 46 px frosted circle (two white lines), fixed top right (safe-area aware). While scrolling down it tucks to 78% size at 40% opacity; scrolling up, hover or focus restores it. Open, it turns into a navy circle with a white ×.
+- Menu: a full-screen white surface with a faint wash of the current sky colour. Destinations are large light words in one left-aligned column, sliding up in sequence (45 ms stagger). The hover/focus/active state shows a 12 px dot in the destination colour; focus also underlines. Icons are hidden. Sofia's menu omits Arsenal; Inbox stays hidden.
+- Behaviour: choosing a destination closes the menu; Esc closes it; the page behind is `inert` while open.
+
+### Back link (`.sky-back`)
+`← Today's brief` frosted pill at the top of every destination page (not Home or Inbox). Destination changes push browser history (`#calendar`, `#news`, …), so the back button returns to the single page.
+
+## 5. Motion catalogue
+
+| Motion | Spec | Reduced motion |
+| --- | --- | --- |
+| Tile rise | translateY 18 px → 0 and fade, .7 s, 70 ms stagger + 150 ms | off |
+| Number roll | 0 → value, 900 ms ease-out cubic (`[data-roll]`) | value set immediately |
+| Day line draw | stroke-dashoffset 1 → 0, 1.8 s | drawn |
+| Now pulse | scale 1 → 3.2 and fade, 2.2 s infinite | hidden |
+| Weather motion | rain streaks .9 s, snow 6 s, sun glow 6 s alternate, fog drift 14 s; chosen from the written condition | off |
+| Sheet | fade/scale .32 s; slides up on mobile | off |
+| Menu | fade .35 s; items slide 22 px with stagger; dot scale .25 s | instant |
+| Fact thumbnails | zoom on hover .6 s; sheet image zoom 9 s | off |
+
+## 6. Accessibility
+
+- Every tile has a real title button; sheets are modal dialogs with labelled titles; focus returns to the opener.
+- Keyboard focus shows a visible white outline (navy in the menu, plus an underline).
+- Text on the sky stays light on dark glass; tile copy uses `--sky-ink`/`--sky-soft`. Contrast is checked by `responsive_ui_check.py`.
+- Tap targets are at least 44 px (menu items 48 px tall and 96 px minimum wide).
+- No essential information is conveyed by motion or colour alone.
+
+## 7. Files
+
+- `css/living-sky.css`: tokens, sky layer, header, Your day, bento, tiles, sheet, Did you know, menu, back link, motion, breakpoints.
+- `js/living-sky.js`: sun times, sky phase, summary, Your day SVG, tile faces, sheets, facts, menu, history.
+- `index.html`: Home markup (tiles, sheet dialog, menu button). Legacy containers keep their IDs so existing renderers still work.
+- Legacy stylesheets (`signal-grid.css`, `editorial-system.css`, …) still style destination pages and components inside sheets; `living-sky.css` loads last and overrides Home, the canvas and the navigation.
+
+## 8. Design history
+
+- **v7.1, 28 Nov 2026**: the hidden white menu replaces the Signal Grid black rail and mobile bottom bar; navigation is now by the page (sheet buttons, back links, browser history); Did you know? replaces the footer fact; the dynamic greeting is confirmed.
+- **v7.0, 27 Nov 2026**: Living sky replaces the Signal Grid Home: sky gradient, Geist, Your day line, bento tiles and detail sheets.
+- **v6.x, Sep–Nov 2026**: Signal Grid: near-black `#030504` canvas, graphite modules, warm-white `#F4F7F2` copy, signal-green date, a labelled black navigation rail and bottom bar, `Hey Pete` greeting at 36–68 px. Superseded on Home and in navigation by v7/v7.1; still the basis of destination-page components.

@@ -46,7 +46,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@200..700&display=swap">
-  <link rel="stylesheet" href="css/living-sky.css?v=20261127-v7">
+  <link rel="stylesheet" href="css/living-sky.css?v=20261128-v7-1">
 </head>
 <body>
   <main class="app-shell">
@@ -155,6 +155,11 @@
         </article>
       </div>
 
+      <section class="tile tile-facts" id="factsTile" data-tile="facts" aria-labelledby="factsTitle">
+        <header class="tile-head"><h2 id="factsTitle">Did you know?</h2><span class="tile-kicker">Tap to find out more</span></header>
+        <div class="sky-facts" id="skyFacts"></div>
+      </section>
+
       <footer class="sky-footer" id="skyFooter"></footer>
 
       <section hidden><div id="interestGrid"></div><div id="contentGroups"></div><article id="leadCard"><h3></h3><p></p></article></section>
@@ -234,6 +239,7 @@
     <div class="brief-view" id="view-inbox" data-view="inbox"></div>
   </main>
 
+  <button type="button" class="sky-menu-button" id="skyMenuButton" aria-controls="primaryNav" aria-expanded="false" aria-label="Open menu"><span></span><span></span></button>
   <nav class="bottom-nav" id="primaryNav" aria-label="Primary navigation">
     <button class="active" data-view-target="home" aria-current="page"><b class="home-brand-mark"><img class="nav-home-logo" src="assets/icons/daily-brief-signal-grid-master-v3.png" alt="" aria-hidden="true"></b>Home</button>
     <button data-view-target="calendar"><b><svg class="nav-calendar-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M7.5 3v4M16.5 3v4M3.5 9.5h17"/><path d="M7 13h2M11 13h2M15 13h2M7 17h2M11 17h2M15 17h2"/></svg></b>Calendar</button>
@@ -270,6 +276,6 @@
       <div class="sky-sheet-body" id="skySheetBody"></div>
     </div>
   </dialog>
-  <script src="js/living-sky.js?v=20261127-v7" defer></script>
+  <script src="js/living-sky.js?v=20261128-v7-1" defer></script>
 </body>
 </html>

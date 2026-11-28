@@ -257,11 +257,12 @@
   function newsRows(items, n) {
     return items.slice(0, n).map(item => `<a class="sky-story" href="${esc(item.url)}" target="_blank" rel="noopener noreferrer"><span class="sky-story-title">${esc(strip(item.title))}</span><span class="sky-story-meta">${esc([item.source, relTime(item.publishedAt)].filter(Boolean).join(' · '))}</span></a>`).join('');
   }
-  function newsTile(id, items, faceCount, empty) {
+  function newsTile(id, items, faceCount, empty, view, label) {
     const face = $(`#${id}Face`), detail = $(`#${id}Detail`);
     if (!face) return;
     face.innerHTML = items.length ? `<div class="sky-story-list">${newsRows(items, faceCount)}</div>` : `<p class="sky-empty">${empty}</p>`;
-    if (detail) detail.innerHTML = items.length ? `<div class="sky-story-list sheet-list">${newsRows(items, items.length)}</div>` : `<p class="sky-empty">${empty}</p>`;
+    const action = view ? `<div class="sheet-actions"><button type="button" data-goto-view="${view}">${label}</button></div>` : '';
+    if (detail) detail.innerHTML = (items.length ? `<div class="sky-story-list sheet-list">${newsRows(items, items.length)}</div>` : `<p class="sky-empty">${empty}</p>`) + action;
   }
   function weatherFace(wx = {}) {
     const face = $('#weatherFace');
@@ -320,6 +321,10 @@
       { d: clocks, t: 'Clocks go back', k: 'clocks' },
       { d: fest.date, t: fest.name, k: 'festive' }
     ].sort((a, b) => a.d - b.d);
+    const comingDetail = $('#homeRemindersSection .tile-detail');
+    if (comingDetail && !comingDetail.querySelector('.sheet-actions') && !openTile) {
+      comingDetail.insertAdjacentHTML('beforeend', '<div class="sheet-actions"><button type="button" data-goto-view="fun">Days out nearby</button><button type="button" data-goto-view="birthdays">All birthdays</button></div>');
+    }
     face.innerHTML = `<ul class="sky-coming">${rows.map(r => `<li class="coming-${r.k}"><b>${esc(r.t)}</b><span>${when(days(r.d))} · ${r.d.toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' })}</span></li>`).join('')}</ul>`;
   }
   function birthdayTile() {
@@ -364,10 +369,9 @@
   function footer(data) {
     const el = $('#skyFooter');
     if (!el) return;
-    const fact = data.worldFact || {};
     const refreshed = /refreshed\s+(.+)$/i.exec(data.updatedLabel || '');
     const date = String(data.updatedLabel || '').replace(/\s*·\s*refreshed\b.*$/i, '');
-    el.innerHTML = `${fact.id ? `<p class="sky-fact"><span>Fact of the day</span> <a href="${esc(fact.sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(fact.fact)}</a></p>` : ''}<p class="sky-refresh">${refreshed ? `Refreshed ${esc(refreshed[1])} · ${esc(date)}` : esc(date)}</p>`;
+    el.innerHTML = `<p class="sky-refresh">${refreshed ? `Refreshed ${esc(refreshed[1])} · ${esc(date)}` : esc(date)}</p>`;
   }
 
   /* ---------- Layout per profile ---------- */
@@ -416,6 +420,7 @@
     sheetBody.scrollTop = 0;
   }
   function restoreSheet() {
+    if (sheet?.classList.contains('is-fact')) { sheet.classList.remove('is-fact'); sheetBody.innerHTML = ''; lastFocus?.focus?.({ preventScroll: true }); return; }
     if (!openTile) return;
     const detail = openTile.querySelector('.tile-detail');
     while (sheetBody.firstChild) detail.append(sheetBody.firstChild);
@@ -440,6 +445,120 @@
     openSheet(tile);
   });
 
+  /* ---------- Did you know? ----------
+     Simple facts drawn only from the verified Around the world catalogue entries
+     that have already been published (fact-history.json), never today's or the
+     last 30 days', so the no-repeat queue for Around the world is untouched. */
+  let factPool = null;
+  async function loadFacts() {
+    if (factPool) return factPool;
+    try {
+      const [cat, hist] = await Promise.all([
+        fetch('data/fact-catalog.json', { cache: 'no-store' }).then(r => r.json()),
+        fetch('data/fact-history.json', { cache: 'no-store' }).then(r => r.json())
+      ]);
+      const byId = new Map((cat || []).map(f => [f.id, f]));
+      const cutoff = new Date(); cutoff.setDate(cutoff.getDate() - 30);
+      const cutKey = cutoff.toLocaleDateString('en-CA');
+      factPool = (hist.used || [])
+        .filter(h => h.date < cutKey)
+        .map(h => byId.get(h.id))
+        .filter(f => f && f.editorialStatus !== 'retired' && /^https:\/\//.test(f.sourceUrl || '') && /^https:\/\/commons\.wikimedia\.org\//.test(f.image || ''));
+    } catch (_) { factPool = []; }
+    return factPool;
+  }
+  function firstSentence(text = '') {
+    const m = String(text).match(/^.+?[.!?](?=\s|$)/);
+    return (m ? m[0] : String(text)).trim();
+  }
+  function smallImage(url) { return String(url).replace(/([?&])width=\d+/, '$1width=480'); }
+  function todaysFacts(pool, n = 3) {
+    if (!pool.length) return [];
+    const day = Math.floor(Date.UTC(new Date().getFullYear(), new Date().getMonth(), new Date().getDate()) / 86400000);
+    const step = pool.length > 7 ? 7 : 1;
+    const out = [];
+    for (let i = 0; out.length < Math.min(n, pool.length); i++) {
+      const f = pool[(day * n + i * step) % pool.length];
+      if (!out.includes(f)) out.push(f);
+      if (i > pool.length * 2) break;
+    }
+    return out;
+  }
+  async function renderFacts() {
+    const host = $('#skyFacts');
+    if (!host) return;
+    const facts = todaysFacts(await loadFacts());
+    const tile = $('#factsTile');
+    if (tile) tile.hidden = !facts.length;
+    host.innerHTML = facts.map((f, i) => `<button type="button" class="sky-fact-card" data-fact="${esc(f.id)}" style="--i:${i}"><span class="sky-fact-thumb"><img src="${esc(smallImage(f.image))}" alt="" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('no-img');this.remove()"></span><span class="sky-fact-copy"><b>${esc(firstSentence(f.fact))}</b><small>${esc(String(f.place || '').split('·')[0].trim())} · Find out more</small></span></button>`).join('');
+    host.onclick = e => {
+      const card = e.target.closest('[data-fact]');
+      if (!card) return;
+      const f = facts.find(x => x.id === card.dataset.fact);
+      if (f) openFactSheet(f, card);
+    };
+  }
+  function openFactSheet(f, origin) {
+    if (!sheet) return;
+    if (openTile) sheet.close();
+    lastFocus = origin;
+    openTile = null;
+    sheetTitle.textContent = 'Did you know?';
+    sheet.dataset.tile = 'fact';
+    sheetBody.innerHTML = `<figure class="fact-figure"><img src="${esc(smallImage(f.image))}" alt="${esc(`${f.place}, ${f.locationContext || f.country || ''}`)}" onerror="this.parentNode.classList.add('no-img');this.remove()"></figure><p class="sheet-big">${esc(f.fact)}</p><p>${esc([f.place, f.locationContext || f.country].filter(Boolean).join(' · '))}</p><p class="sheet-source"><a href="${esc(f.sourceUrl)}" target="_blank" rel="noopener noreferrer">Find out more · ${esc(f.source)} ↗</a>${f.photoCredit ? ` · Photo · ${esc(f.photoCredit)}` : ''}</p>`;
+    sheet.classList.add('is-fact');
+    if (typeof sheet.showModal === 'function') sheet.showModal(); else sheet.setAttribute('open', '');
+  }
+
+  /* ---------- Hidden white menu ---------- */
+  const menuButton = $('#skyMenuButton'), nav = $('#primaryNav');
+  function setMenu(open) {
+    if (!menuButton || !nav) return;
+    document.documentElement.classList.toggle('menu-open', open);
+    menuButton.setAttribute('aria-expanded', String(open));
+    menuButton.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    const shell = $('.app-shell');
+    if (shell) shell.inert = open;
+    [...nav.querySelectorAll('button')].forEach((b, i) => b.style.setProperty('--n', i));
+    if (open) setTimeout(() => nav.querySelector('button:not([hidden]).active, button:not([hidden])')?.focus({ preventScroll: true }), 30);
+    else if (nav.contains(document.activeElement)) menuButton.focus({ preventScroll: true });
+  }
+  if (menuButton && nav) {
+    menuButton.addEventListener('click', () => setMenu(!document.documentElement.classList.contains('menu-open')));
+    nav.addEventListener('click', e => { if (e.target.closest('[data-view-target]')) setTimeout(() => setMenu(false), 0); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && document.documentElement.classList.contains('menu-open')) setMenu(false); });
+    let lastY = scrollY;
+    addEventListener('scroll', () => {
+      const y = scrollY;
+      document.documentElement.classList.toggle('menu-tucked', y > 140 && y > lastY);
+      lastY = y;
+    }, { passive: true });
+  }
+
+  /* ---------- Page navigation: history + back links ---------- */
+  const activeView = () => document.querySelector('.brief-view.active')?.dataset.view || 'home';
+  function recordView() {
+    const v = activeView();
+    if ((history.state?.view || 'home') === v) return;
+    const url = location.pathname + location.search + (v === 'home' ? '' : `#${v}`);
+    history.pushState({ view: v }, '', url);
+  }
+  history.replaceState({ view: activeView() }, '', location.href);
+  document.addEventListener('click', e => {
+    if (e.target.closest('[data-view-target],[data-goto-view],[data-open-calendar],[data-sky-home]')) setTimeout(recordView, 0);
+  });
+  addEventListener('popstate', e => {
+    if (sheet?.open) sheet.close();
+    setMenu(false);
+    window.showBriefView?.(e.state?.view || 'home');
+  });
+  document.querySelectorAll('.brief-view:not(#view-home)').forEach(view => {
+    if (view.querySelector('.sky-back') || view.id === 'view-inbox') return;
+    view.insertAdjacentHTML('afterbegin', '<button type="button" class="sky-back" data-sky-home>← Today’s brief</button>');
+  });
+  document.addEventListener('click', e => { if (e.target.closest('[data-sky-home]')) window.showBriefView?.('home'); });
+  window.livingSkyMenu = setMenu;
+
   /* ---------- Render ---------- */
   function render(data = appState()?.data) {
     if (!data) return;
@@ -450,9 +569,10 @@
     todayFace(data.calendar);
     arsenalTile(data.arsenal);
     comingFace();
-    newsTile('local', newest(withinWeek(data.sections?.['Local news'])).slice(0, 12), 6, 'No local stories from the last seven days.');
-    newsTile('ai', withinWeek(data.sections?.AI).slice(0, 10), 4, 'No AI stories from the last seven days.');
-    newsTile('sweden', newest(withinWeek(data.sections?.Sweden)).slice(0, 10), 4, 'No Sweden stories from the last seven days.');
+    newsTile('local', newest(withinWeek(data.sections?.['Local news'])).slice(0, 12), 6, 'No local stories from the last seven days.', 'news', 'Open News');
+    newsTile('ai', withinWeek(data.sections?.AI).slice(0, 10), 4, 'No AI stories from the last seven days.', 'ai', 'Open AI');
+    newsTile('sweden', newest(withinWeek(data.sections?.Sweden)).slice(0, 10), 4, 'No Sweden stories from the last seven days.', 'news', 'Open News');
+    renderFacts();
     didaTile();
     worldDetail(data.worldFact);
     birthdayTile();

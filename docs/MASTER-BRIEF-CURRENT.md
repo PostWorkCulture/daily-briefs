@@ -1,10 +1,20 @@
 # MASTER BRIEF - CURRENT
 
-Version 7.0, 27 November 2026. Owner: Pete.
+Version 7.1, 28 November 2026. Owner: Pete.
 Repo: PostWorkCulture/daily-briefs
 Live: https://postworkculture.github.io/daily-briefs/
 
 This is the single source of truth. Preserve every requirement unless Pete explicitly supersedes it. Never change or remove an unrelated section, route, control, field, data source, link, colour treatment, or responsive behaviour. Flag conflicts before editing. Update this file and CHANGELOG.md after approved specification changes. Run QA-CHECKLIST.md after material work.
+
+## Living sky navigation and facts (v7.1, 28 November 2026)
+
+Pete's decisions on the v7 preview. These supersede the older navigation requirements below (Signal Grid black navigation, labelled desktop rail, fixed mobile bottom bar, navigation hover text colours, Home `Daily Briefs` nav mark visibility).
+
+- **Greeting** stays dynamic: `Good morning` / `Good afternoon` / `Good evening`, then the name.
+- **Navigation**: main navigation is by clicking the single page: tile title or tile → detail sheet → destination button (`Month view`, `Open match centre`, `Days out nearby`, `All birthdays`, `Open News`, `Open AI`, `Open Dida`), and a `← Today's brief` link at the top of every destination. Destination changes are recorded in browser history so the back button returns to the brief. The primary navigation becomes an ultra-cool, white, dynamic, well-hidden menu behind a small frosted corner button: a full-screen white surface, large light destination names that slide in, and each destination's existing colour kept as its hover/focus/active dot. It hides Arsenal for Sofia and keeps Inbox hidden. Every destination stays reachable.
+- **Did you know?**: the footer fact of the day is replaced by a section of three simple, fascinating facts a day, each with a small round picture. Clicking one opens a sheet with the full fact, a slowly zooming picture, its place and a `Find out more` link to the verified source. Facts come only from verified Around the world catalogue entries already published (`fact-history.json`) more than 30 days ago and not retired, so the Around the world no-repeat queue is untouched. The footer keeps the refresh time.
+- **Arsenal tile**: approved as built: the last result for two days after a match, otherwise the next fixture, plus league position only.
+- **Knowledge bank**: `CLAUDE.md` (project knowledge, current state and decision log) and `DESIGN.md` (design system and design history) are read before answering and updated with every change, alongside this brief and the changelog.
 
 ## Living sky (v7, 27 November 2026)
 
@@ -15,8 +25,8 @@ Pete approved a front-end and content-rules redesign of both briefs. Where this 
 - **Summary**: one line under the greeting, built by template from today's written weather and high, the first calendar event today, and (Pete only) the next Arsenal fixture. No AI or paid API.
 - **Your day**: a 06:00–midnight line: Met Office hourly temperatures drawn as a smooth line that draws itself in; sunrise/sunset labels; today's timed calendar events as soft bands; the heaviest-rain window hatched (written rain/shower/drizzle/thunder conditions; ≥60% chance only when the hourly table has no conditions); bin day and birthdays as markers; a pulsing now dot. When hourly temperatures are missing the line is omitted with an honest note, never interpolated or invented.
 - **Bento grid** of frosted-glass tiles (backdrop blur, 24 px radius, no borders except a faint 1 px edge): 4 columns on desktop, 2 at ≤820 px, 1 at ≤560 px. Tapping a tile (or its title button) expands it into a detail sheet. Numbers roll in, tiles rise in sequence, and the Weather tile has subtle rain/sun/fog motion matching the written condition. All motion is off under `prefers-reduced-motion`. No build step: plain HTML/CSS/JS (`css/living-sky.css`, `js/living-sky.js`).
-- **Home order**: 1 header + greeting + summary; 2 Your day; 3 Weather (2×2, Met Office KT8 2LE; sheet holds the 7-day forecast and Yesterday in England extremes); 4 Today (2×1, Google Calendar today + tomorrow; sheet holds the two summary filters and Month view); 5 Arsenal (Pete only; next fixture, or the last result within two days of the match, plus league position only; sheet links to the match centre); 6 Coming up (bins, clocks, seasonal; sheet holds the supplied-artwork cards); 7 Local news (full width); 8 TV Picks (3, full width); 9 Dida (2×1); 10 Around the world (2×1, fact first then image); 11 AI and Sweden (2×1 each; Sweden is Sofia-only, so Pete's AI spans the row); 12 Birthday (only in a month with a birthday); 13 footer with the fact of the day and the refresh time.
-- **Navigation and destinations**: the primary navigation and every destination (Calendar, Fun, News, Arsenal, AI, Dida, Birthday) are unchanged and remain reachable.
+- **Home order**: 1 header + greeting + summary; 2 Your day; 3 Weather (2×2, Met Office KT8 2LE; sheet holds the 7-day forecast and Yesterday in England extremes); 4 Today (2×1, Google Calendar today + tomorrow; sheet holds the two summary filters and Month view); 5 Arsenal (Pete only; next fixture, or the last result within two days of the match, plus league position only; sheet links to the match centre); 6 Coming up (bins, clocks, seasonal; sheet holds the supplied-artwork cards); 7 Local news (full width); 8 TV Picks (3, full width); 9 Dida (2×1); 10 Around the world (2×1, fact first then image); 11 AI and Sweden (2×1 each; Sweden is Sofia-only, so Pete's AI spans the row); 12 Birthday (only in a month with a birthday); 13 footer with the refresh time (v7.1: the fact of the day became the Did you know? section above it).
+- **Navigation and destinations**: every destination (Calendar, Fun, News, Arsenal, AI, Dida, Birthday) remains reachable. v7.1 moves the primary navigation into a hidden white menu and makes the page itself the main navigation.
 - **Removed**: Markets (no Markets section existed in the build at v7; none may be added) and the UK-wide news section, including its refresh pipeline.
 - **News window**: Local, AI and Sweden publish only stories from the last seven days, at refresh, in carried top-ups and again in the browser. The window is never widened to pad a section; fewer stories are shown instead.
 - **Local news**: up to 12 stories (was 16 with a minimum of 10).

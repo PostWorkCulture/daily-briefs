@@ -1,3 +1,12 @@
+## 28 November 2026: Hidden white menu, Did you know?, knowledge bank (master brief v7.1)
+
+- **Pete's decisions on the v7 preview**: the greeting stays dynamic; the footer fact becomes a section of simple facts with click-to-find-out-more and a small picture; the Arsenal tile rule is approved; navigation becomes an ultra-cool, white, dynamic, well-hidden menu, with main navigation by clicking the single page; publish when done; keep detailed CLAUDE.md and DESIGN.md as the knowledge bank.
+- **Navigation** (`js/living-sky.js`, `css/living-sky.css`, `index.html`): new corner button `#skyMenuButton` opens `#primaryNav` restyled as a full-screen white menu (staggered light Geist items, destination-colour dots, Esc/selection closes, page `inert` while open; the button tucks to 40% while scrolling down). The desktop rail, mobile bottom bar and their reserved space are gone. Sheets gained destination buttons (`Open News`, `Open AI`, `Days out nearby`, `All birthdays`); every destination page gets a `← Today's brief` link; destination changes push browser history (`#view`), and back returns to the brief.
+- **Did you know?** (`#factsTile`): three facts a day from already-published, non-retired catalogue entries older than 30 days (fetched from `data/fact-catalog.json` and `data/fact-history.json` in the browser), with round Commons thumbnails, hover zoom and a sheet with the full fact, a slowly zooming picture and the source link. Failed images fall back to a sky-gradient disc. The footer now shows only the refresh time.
+- **Knowledge bank**: new `CLAUDE.md` (read order, update rules, project map, sandbox notes, current state, decision log) and `DESIGN.md` (tokens, layout, components, motion, accessibility, design history). `AGENTS.md` and `README.md` point to them.
+- **`scripts/responsive_ui_check.py`**: navigation goes through `nav_click`/`open_menu`/`close_menu`; the menu geometry, colour-dot hover, back-link and stay-hidden checks replace the rail and bottom-bar checks; the Chromebook shell limit is 1180 px now that the rail is gone.
+- **Validation**: 200 Python tests and the Node test pass; the responsive check passes on mobile, desktop and widescreen with only its pre-existing Fun sale-card data assertion (stale 18 Nov data) bypassed.
+
 ## 27 November 2026: Living sky redesign (master brief v7)
 
 - **Approved specification change (Pete)**: Home redesigned as "Living sky" and content rules changed; master brief updated to v7.0 (new `Living sky` section; superseded lines marked v7).

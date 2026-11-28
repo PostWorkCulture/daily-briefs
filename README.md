@@ -7,6 +7,8 @@ A responsive personal morning dashboard with separate personalised briefs for Pe
 
 ## Specification and process
 
+- Knowledge bank for Claude (read first, keep current): [CLAUDE.md](CLAUDE.md)
+- Design system: [DESIGN.md](DESIGN.md)
 - Master brief (single source of truth): [docs/MASTER-BRIEF-CURRENT.md](docs/MASTER-BRIEF-CURRENT.md)
 - Repository rules for AI assistants: [AGENTS.md](AGENTS.md) (ChatGPT copy: [docs/PROJECT-INSTRUCTIONS.md](docs/PROJECT-INSTRUCTIONS.md))
 - QA checklist: [docs/QA-CHECKLIST.md](docs/QA-CHECKLIST.md)
@@ -31,7 +33,7 @@ A responsive personal morning dashboard with separate personalised briefs for Pe
 1. `refresh.py` – news, AI, Sweden, Fun, calendar, Around-the-world fact, base weather and Arsenal block
 2. `enrich_weather_v2.py` – Met Office forecast and England temperature extremes with exact-place photos
 3. `enrich_arsenal.py`, `finalize_arsenal.py`, `enrich_next_fixture.py` – latest result, trusted transfers, next fixture
-4. `enrich_tv_picks.py` – five documentary-led TV Picks from TVMaze
+4. `enrich_tv_picks.py` – three TV Picks (1–2 documentaries) from TVMaze
 5. `refresh_story_images.py` – exact publisher images for stories (orphaned cached images are pruned)
 6. `validate_brief.py` – protected-rule validator; the final gate before commit
 
