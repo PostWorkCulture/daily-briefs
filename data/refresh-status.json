@@ -1,7 +1,13 @@
 {
-  "date": "2026-11-18",
-  "degraded": false,
-  "carriedForward": {},
-  "toppedUpSections": {},
-  "failedSteps": {}
+  "date": "2026-11-28",
+  "degraded": true,
+  "carriedForward": {
+    "arsenal.lastResult": "latest result incomplete (summary, stadium)"
+  },
+  "toppedUpSections": {
+    "Arsenal news": "0 fresh item(s), 7 carried from the previous edition"
+  },
+  "failedSteps": {
+    "finalize_arsenal.py": "finalize_arsenal.py exited 1:     main()\n  File \"/home/runner/work/daily-briefs/daily-briefs/scripts/finalize_arsenal.py\", line 1003, in main\n    apply_last_result_fallback(payload)\n  File \"/home/runner/work/daily-briefs/daily-briefs/scripts/finalize_arsenal.py\", line 870, in apply_last_result_fallback\n    raise RuntimeError(\nRuntimeError: Arsenal lastResult is incomplete; refusing to publish without summary, stadium; parsed result={\"date\": \"2026-11-24T20:00:00+00:00\", \"dateLabel\": \"Tue 24 Nov\", \"opponent\": \"Borussia Dortmund\", \"arsenalScore\": 1, \"opponentScore\": 1, \"result\": \"1–1\", \"source\": \"Sky Sports\", \"url\": \"https://www.skysports.com/football/arsenal-vs-borussia-dortmund/6670705101591423232\"}"
+  }
 }
