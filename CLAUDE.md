@@ -58,19 +58,14 @@ Never record invented data, sources or test results. Mark anything unverified as
 ## 5. Current state (update every session)
 
 - **Specification**: master brief v7.3 (28 Nov 2026). Claude/Anthropic-first AI; framed high-res Fact of the day. Living sky Home, hidden white menu, footer Fact of the day, publisher RSS feeds merged into news, canvas weather motion.
-- **Branch**: v7 and v7.1 merged to `main` on 28 Nov 2026 (fast-forward to `ffe6c91`, Pete's "merge"); work branch `claude/amazing-hawking-r2kpol`.
-- **GitHub Actions**: nothing ran between 18 Nov 12:52 UTC and 28 Nov (Actions was effectively off); Pete changed the Actions permission on 28 Nov and run 401 succeeded. Keep "Allow actions created by GitHub" enabled or checkout/setup-python and Pages will fail.
-- **Data freshness**: Actions was re-enabled by Pete on 28 Nov (must allow GitHub-created actions); run 401 published the 28 Nov edition. Scheduled runs should resume from the next 05:00.
+- **Branch**: all work is merged to `main` (latest code `ea875f6`, data `346d83a` on 28 Nov 2026); work branch `claude/amazing-hawking-r2kpol` mirrors it.
+- **GitHub Actions**: nothing ran between 18 Nov 12:52 UTC and 28 Nov; Pete changed the Actions permission on 28 Nov. Keep "Allow actions created by GitHub" enabled or checkout/setup-python and Pages fail. Scheduled 05:00 runs should resume from 29 Nov (not yet observed).
+- **Verified on live data (28 Nov, runs 402–405, UI check 309 green)**: Google News works with the browser UA and publisher feeds return items (no feed warnings); Local news 12; AI led by official Anthropic posts with no non-article pages; the fact of the day `al-ayyala-cultural-dance-uae` has a 2,200×1,466 picture; **Met Office hourly verified**: 17 hourly entries (07:00–23:00) with temperature, rain chance and condition from `<table class="forecast-table hourly-table">`.
+- **Lessons**: Wikimedia needs the descriptive `UA`; news sites need the browser UA (`NEWS_HEADERS`). Tests must patch `google_news` and `publisher_news`.
 - **Open items**:
-  - Met Office hourly parsing (`hourly_today`) returned nothing on the 28 Nov refresh: the live page structure differs from the fixture. `met_weather()` now logs `::warning title=Met Office hourly not parsed::` with the table structure; read it from the next run's log and fix the parser.
-  - 28 Nov refresh: Google News returned no entries to the GitHub runner (Local 0, Arsenal news 0 fresh, AI only from OpenAI's feed). Fixed by browser-UA fetching with retries plus publisher RSS feeds (`PUBLISHER_FEEDS`); the publisher feed URLs were not reachable from the sandbox and are unverified until a run's warnings show which return items.
-  - Arsenal last result (24 Nov, 1–1 v Dortmund) lacked summary/stadium, so it was carried forward from 18 Nov.
-  - Run 403 (28 Nov) failed: the new picture check fetched Commons with a browser user agent, which Wikimedia refuses, so every candidate failed and the refresh stopped. Fixed: Commons always uses the descriptive `UA`; no verifiable picture → fact text-only + warning, never a stopped edition. Lesson: **Wikimedia needs the descriptive UA; news sites need the browser UA.**
-  - Met Office hourly: run 404's samples showed the hourly data is a `<table class="forecast-table hourly-table" data-date=…>` with `7am`-style times; `hourly_today()` now targets it (fixed 28 Nov; confirm `weather.hourly` is non-empty after the next run). `hourly_from_steps()` remains a fallback.
-  - Run 404: fact replaced by `al-ayyala-cultural-dance-uae` (2,200×1,466 picture); AI led by 4 official Anthropic posts.
-  - Run 402 (28 Nov) confirmed Google News works again with the browser user agent (10 AI stories, 5 Anthropic). It picked `gagaku-imperial-court-music`, whose Commons picture is only 429×189; v7.3 selection now rejects such facts. 11+ catalogue facts are known to be undersized (12 Nov audit).
-  - 74 of the unused fact-catalogue entries point at missing Commons files (12 Nov audit); Pete to decide.
-  - The UI check's Fun sale-card assertion fails on the stale 18 Nov data (pre-existing).
+  - Arsenal last result (24 Nov, 1–1 v Dortmund) lacks summary/stadium in the sources, so the 18 Nov result is carried forward until the sources supply them.
+  - Fun is empty: no catalogue events fall in the window; `data/fun-catalog.json` needs new verified events (catalogue maintenance).
+  - Fact catalogue: 74 unused entries point at missing Commons files and 11+ are undersized (12 Nov audit); the picture check now skips them, but the reserve of usable facts is smaller than the 90 "unused" reported. Pete to decide on replenishment.
 
 ## 6. Decision log (Pete's decisions, newest first)
 

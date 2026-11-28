@@ -1,3 +1,7 @@
+## 28 November 2026 (verified): hourly temperatures live
+
+- Run 405 (push `ea875f6`) published 17 Met Office hourly entries (07:00–23:00, temperature, rain chance, condition), so the Your day line now draws its temperature curve and wettest-window hatching from real data. AI is led by four official Anthropic posts with no headline-less items. Responsive UI check 309 passed. CLAUDE.md current state updated.
+
 ## 28 November 2026 (fix): Met Office hourly table found, junk AI headline filtered
 
 - **Run 404 succeeded**: the fact of the day was replaced by `al-ayyala-cultural-dance-uae` with a 2,200×1,466 picture; AI leads with four official Anthropic posts; Local news 12. Its diagnostic revealed the Met Office layout: `<table class="forecast-table hourly-table" data-date=...>` with times `7am … 11pm` and a `Weather symbols and temperature` row; `hourly_today()` had looked only at the first element with today's date (a summary panel).
