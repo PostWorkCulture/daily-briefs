@@ -1,10 +1,10 @@
 {
-  "updatedLabel": "Saturday, 28 November 2026 · refreshed 5:53pm",
+  "updatedLabel": "Saturday, 28 November 2026 · refreshed 6:57pm",
   "edition": {
     "date": "2026-11-28",
     "slot": "evening",
     "label": "Evening edition",
-    "publishedAt": "2026-11-28T17:53:25.838051+00:00"
+    "publishedAt": "2026-11-28T18:57:33.320882+00:00"
   },
   "worldFact": {
     "id": "al-ayyala-cultural-dance-uae",
@@ -29,14 +29,14 @@
     "temp": "10°",
     "summary": "Light rain",
     "condition": "Light rain",
-    "currentRainChance": 30,
+    "currentRainChance": 90,
     "daily": [
       {
         "date": "2026-11-28",
         "high": 11,
-        "low": 5,
-        "summary": "Heavy rain",
-        "condition": "Heavy rain",
+        "low": 4,
+        "summary": "Light rain",
+        "condition": "Light rain",
         "rainChance": 95,
         "source": "Met Office"
       },
@@ -44,8 +44,8 @@
         "date": "2026-11-29",
         "high": 10,
         "low": 6,
-        "summary": "Sunny",
-        "condition": "Sunny",
+        "summary": "Mist",
+        "condition": "Mist",
         "rainChance": 30,
         "source": "Met Office"
       },
@@ -55,13 +55,13 @@
         "low": 11,
         "summary": "Cloudy",
         "condition": "Cloudy",
-        "rainChance": 70,
+        "rainChance": 60,
         "source": "Met Office"
       },
       {
         "date": "2026-12-01",
         "high": 13,
-        "low": 11,
+        "low": 12,
         "summary": "Light rain",
         "condition": "Light rain",
         "rainChance": 70,
@@ -69,11 +69,11 @@
       },
       {
         "date": "2026-12-02",
-        "high": 12,
+        "high": 13,
         "low": 2,
         "summary": "Light rain",
         "condition": "Light rain",
-        "rainChance": 90,
+        "rainChance": 80,
         "source": "Met Office"
       },
       {
@@ -100,7 +100,8 @@
         "time": "17:00",
         "temp": 10,
         "rainChance": 95,
-        "condition": "Heavy rain"
+        "condition": "Heavy rain",
+        "earlier": true
       },
       {
         "time": "18:00",
@@ -123,26 +124,26 @@
       {
         "time": "21:00",
         "temp": 11,
-        "rainChance": 40,
-        "condition": "Cloudy"
-      },
-      {
-        "time": "22:00",
-        "temp": 11,
         "rainChance": 30,
         "condition": "Cloudy"
       },
       {
+        "time": "22:00",
+        "temp": 10,
+        "rainChance": 20,
+        "condition": "Mist"
+      },
+      {
         "time": "23:00",
-        "temp": 11,
-        "rainChance": 40,
-        "condition": "Cloudy"
+        "temp": 10,
+        "rainChance": 30,
+        "condition": "Mist"
       }
     ],
     "hourlyDate": "2026-11-28",
     "bestOutdoor": {
       "label": "Check hourly Met Office forecast",
-      "detail": "Heavy rain expected · rain chance around 95%",
+      "detail": "Light rain expected · rain chance around 95%",
       "source": "Met Office"
     },
     "source": "Met Office",
@@ -219,21 +220,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "Taylor Coming",
-      "summary": "",
-      "url": "",
-      "start": "2026-11-29T00:00:00+00:00",
-      "end": "2026-11-30T00:00:00+00:00",
-      "date": "2026-11-29",
-      "time": "All day",
-      "allDay": true,
-      "color": null,
-      "colorId": null,
-      "googleEventId": "6ph36dj165h62b9m60q3ib9k6hhj4bb2c9h3cb9g71hm2c1o64rmcphicc",
-      "calendarColorSource": "calendar-default",
-      "feed": "4886e929"
-    },
-    {
       "title": "Football 10-11am",
       "summary": "",
       "url": "",
@@ -246,6 +232,21 @@
       "colorId": "10",
       "googleEventId": "c9h34e3560o6cbb5c5gj2b9kc9i38b9ocgrj4b9g6gs64c9jcpijed9hco",
       "calendarColorSource": "google",
+      "feed": "4886e929"
+    },
+    {
+      "title": "Taylor Coming",
+      "summary": "",
+      "url": "",
+      "start": "2026-11-29T00:00:00+00:00",
+      "end": "2026-11-30T00:00:00+00:00",
+      "date": "2026-11-29",
+      "time": "All day",
+      "allDay": true,
+      "color": null,
+      "colorId": null,
+      "googleEventId": "6ph36dj165h62b9m60q3ib9k6hhj4bb2c9h3cb9g71hm2c1o64rmcphicc",
+      "calendarColorSource": "calendar-default",
       "feed": "4886e929"
     },
     {
@@ -324,21 +325,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "See Kate and Family",
-      "summary": "",
-      "url": "",
-      "start": "2026-12-06T00:00:00+00:00",
-      "end": "2026-12-07T00:00:00+00:00",
-      "date": "2026-12-06",
-      "time": "All day",
-      "allDay": true,
-      "color": "#ff887c",
-      "colorId": "4",
-      "googleEventId": "chgj4dr468sjabb56go38b9k60o38b9o6lijib9jc9j3gc326cpj8dr6ck",
-      "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
-    {
       "title": "Football 10-11am",
       "summary": "",
       "url": "",
@@ -350,6 +336,21 @@
       "color": "#51b749",
       "colorId": "10",
       "googleEventId": "6os6cc9lcdij6b9gc4qj0b9k6lh34b9p6sojeb9j6go3cp1i6or66d1k6c",
+      "calendarColorSource": "google",
+      "feed": "4886e929"
+    },
+    {
+      "title": "See Kate and Family",
+      "summary": "",
+      "url": "",
+      "start": "2026-12-06T00:00:00+00:00",
+      "end": "2026-12-07T00:00:00+00:00",
+      "date": "2026-12-06",
+      "time": "All day",
+      "allDay": true,
+      "color": "#ff887c",
+      "colorId": "4",
+      "googleEventId": "chgj4dr468sjabb56go38b9k60o38b9o6lijib9jc9j3gc326cpj8dr6ck",
       "calendarColorSource": "google",
       "feed": "4886e929"
     },
@@ -474,21 +475,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "FULL DAYS",
-      "summary": "",
-      "url": "",
-      "start": "2026-12-21T00:00:00+00:00",
-      "end": "2027-01-01T00:00:00+00:00",
-      "date": "2026-12-21",
-      "time": "All day",
-      "allDay": true,
-      "color": "#7ae7bf",
-      "colorId": "2",
-      "googleEventId": "3v3g7b8i8ak713e7kb0udbupru",
-      "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
-    {
       "title": "XMAS BREAK",
       "summary": "",
       "url": "",
@@ -501,6 +487,21 @@
       "colorId": null,
       "googleEventId": "6o0e4m1jmitqlmslvre7r3rbf6",
       "calendarColorSource": "calendar-default",
+      "feed": "4886e929"
+    },
+    {
+      "title": "FULL DAYS",
+      "summary": "",
+      "url": "",
+      "start": "2026-12-21T00:00:00+00:00",
+      "end": "2027-01-01T00:00:00+00:00",
+      "date": "2026-12-21",
+      "time": "All day",
+      "allDay": true,
+      "color": "#7ae7bf",
+      "colorId": "2",
+      "googleEventId": "3v3g7b8i8ak713e7kb0udbupru",
+      "calendarColorSource": "google",
       "feed": "4886e929"
     },
     {
@@ -595,22 +596,22 @@
     }
   ],
   "lead": {
-    "title": "Swedes soar to Single Mixed victory at Kontiolahti as Greenland stuns the field",
+    "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
     "summary": "",
     "meta": "Sat 28 Nov",
-    "publishedAt": "2026-11-28T16:20:43+00:00",
-    "source": "International Biathlon Union",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQkl2cnEtTmxvcHZLeTlRY1UySGctNlNlVXR5aUt3Uk5QUzdXT2VxUWJ2X202eEdiTkFubkYzRFNfTl9udzVFdDlfdkJaRFZBUXc5b0hyQ1Q1T2VScnF1MkxzVU16LV8xdVVpRS1udnB0QzZGaGFILUxLUjdqMFRZTXNDQ1ZGd2lkOUpxdmhQeGtsakhBTnNj?oc=5",
+    "publishedAt": "2026-11-28T16:18:58+00:00",
+    "source": "BBC",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvT1FOQmo4SjREMzdZSnF0eGlhbnBhNlJZQ3VtNVdMX0lReUlfQmtydnBUczNqMk0yd3MwZE84bFg0N28zZmRGS0hva0s2VC1INGFIMlBUTjJtQU0?oc=5",
     "contentType": "article"
   },
   "interests": [
     {
-      "title": "Swedes soar to Single Mixed victory at Kontiolahti as Greenland stuns the field",
+      "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
       "summary": "",
       "meta": "Sat 28 Nov",
-      "publishedAt": "2026-11-28T16:20:43+00:00",
-      "source": "International Biathlon Union",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQkl2cnEtTmxvcHZLeTlRY1UySGctNlNlVXR5aUt3Uk5QUzdXT2VxUWJ2X202eEdiTkFubkYzRFNfTl9udzVFdDlfdkJaRFZBUXc5b0hyQ1Q1T2VScnF1MkxzVU16LV8xdVVpRS1udnB0QzZGaGFILUxLUjdqMFRZTXNDQ1ZGd2lkOUpxdmhQeGtsakhBTnNj?oc=5",
+      "publishedAt": "2026-11-28T16:18:58+00:00",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvT1FOQmo4SjREMzdZSnF0eGlhbnBhNlJZQ3VtNVdMX0lReUlfQmtydnBUczNqMk0yd3MwZE84bFg0N28zZmRGS0hva0s2VC1INGFIMlBUTjJtQU0?oc=5",
       "contentType": "article",
       "section": "Sweden"
     },
@@ -886,6 +887,24 @@
   "sections": {
     "Sweden": [
       {
+        "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
+        "summary": "",
+        "meta": "Sat 28 Nov",
+        "publishedAt": "2026-11-28T16:18:58+00:00",
+        "source": "BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvT1FOQmo4SjREMzdZSnF0eGlhbnBhNlJZQ3VtNVdMX0lReUlfQmtydnBUczNqMk0yd3MwZE84bFg0N28zZmRGS0hva0s2VC1INGFIMlBUTjJtQU0?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Pre-season: Our game-by-game guide",
+        "summary": "",
+        "meta": "Sat 28 Nov",
+        "publishedAt": "2026-11-28T09:18:14+00:00",
+        "source": "Manchester United",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeUFJWFpGSWJmaVVDUWh2cjRRR0h3ejJNdDZxQTd0ZEVEc1NoZ19lelRDQWVtYnhxWDBRVXlLclZ5QlUtMnZYWk54THJnS19jREhhcjM3YUZEVmdHczdvUHRwTy1GQXpIWlR2YUdiTUxqREFrVldZUmROSEcxSVZkaEtQd3JzUQ?oc=5",
+        "contentType": "article"
+      },
+      {
         "title": "Swedes soar to Single Mixed victory at Kontiolahti as Greenland stuns the field",
         "summary": "",
         "meta": "Sat 28 Nov",
@@ -895,12 +914,12 @@
         "contentType": "article"
       },
       {
-        "title": "New Swedish clinic offers autism and ADHD reassessments",
+        "title": "Sweden's barriers against the far right continue to crumble",
         "summary": "",
         "meta": "Sat 28 Nov",
-        "publishedAt": "2026-11-28T16:12:29+00:00",
-        "source": "BBC",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9uM0VFcnNYUjBISkFOMTdwaU83V1NzTlgtSTBvejVTLXpWQVNYSkNyT2V5bEZkT3E4TFJsWWs3SUlDWmNPN2N3bVhUSUxPQjhhemUtTXk2RFU?oc=5",
+        "publishedAt": "2026-11-28T13:20:04+00:00",
+        "source": "Le Monde.fr",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVEc4cUZYdFV5RmVaa0J0LUdqdjhXQkJlQVZmcXNicHdLYkVYdXdmaHJ3NjVmcjl5SExJYVZQRGVMc0NCeHB0YkFqSmw1bWRMSC1tYURCOG5PNHdmLXY3N3I1WTNMellSdTh3Yk5DR2ZieW5wMm9YYjUzWEdibG04TlNvekJuY1R6akZtVExHYUExSG4yVzFKWWZZNE82N1hoQVpQcTJDNVZlSUxCN2RwSmlHbG5sSGlHX0stVHVOeG1kcEI4d1BIcGVpWG5wQQ?oc=5",
         "contentType": "article"
       },
       {
@@ -910,24 +929,6 @@
         "publishedAt": "2026-11-28T13:51:22+00:00",
         "source": "International Ski and Snowboard Federation (FIS)",
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONm5zT1BHR3Q4MHg0Y1J0aDJjS3cydUZVNWZqWDRBMERHX2c4YUJVRWhfaURMWEszTXc2N1Jxc19LMzBKYV9zZGhKcE1nZUxNdDQzSTFkcVhsSWkzV0U4OExYQ3pXWFhyMktTd2hFekpWWWJubElCSFhzOVJLb1hCZzI4cGpheEhWUmc3NjBKbjAxcWNPVGlyTklnQ1VMWmMxTndVMUN4cDFtaFU?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
-        "summary": "",
-        "meta": "Sat 28 Nov",
-        "publishedAt": "2026-11-28T00:05:17+00:00",
-        "source": "BBC",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GNTFubERSZWNUbjRSRFBtemtGWlotekZDb1hFN3V5X1RNYTZDd2FESTgweFBNY1dnZmotVE5sM1FONFVKcTNJeFB6SlJwQjhmVGhUd2djX1A4S0xraWc?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Sweden's barriers against the far right continue to crumble",
-        "summary": "",
-        "meta": "Sat 28 Nov",
-        "publishedAt": "2026-11-28T13:20:04+00:00",
-        "source": "Le Monde.fr",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVEc4cUZYdFV5RmVaa0J0LUdqdjhXQkJlQVZmcXNicHdLYkVYdXdmaHJ3NjVmcjl5SExJYVZQRGVMc0NCeHB0YkFqSmw1bWRMSC1tYURCOG5PNHdmLXY3N3I1WTNMellSdTh3Yk5DR2ZieW5wMm9YYjUzWEdibG04TlNvekJuY1R6akZtVExHYUExSG4yVzFKWWZZNE82N1hoQVpQcTJDNVZlSUxCN2RwSmlHbG5sSGlHX0stVHVOeG1kcEI4d1BIcGVpWG5wQQ?oc=5",
         "contentType": "article"
       }
     ],
@@ -1079,42 +1080,6 @@
     ],
     "AI": [
       {
-        "title": "Migrating our Messages API to Rust",
-        "summary": "",
-        "meta": "Wed 25 Nov",
-        "publishedAt": "2026-11-25T17:15:45+00:00",
-        "source": "Anthropic",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91blh2eENvd0hsR25fTlhrSkktUlc3djUxb3NYdGo2dm1maGJfZlhvU3NhSS1rWk45WDczZnpiUzVrOEFWVVA1aDRfSXo3YkpfY0RuSzdESDVlU1FqN1VBV1N3Mm5ZdTQ?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Measuring and mitigating agent sandbox escape with Siren",
-        "summary": "",
-        "meta": "Tue 24 Nov",
-        "publishedAt": "2026-11-24T18:04:55+00:00",
-        "source": "Anthropic",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fZjR4dUV6eU1kNy1Ub1BpVmxfRXA2c3A5cU5rX2RZZFY3aU1WRGloYkUxZ1pqQmltVjQtTXFDYjhPLXJDbVlBYWxuTC1qQ2JJQW9OeEoyUQ?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Anthropic in London: AI and Science",
-        "summary": "",
-        "meta": "Tue 24 Nov",
-        "publishedAt": "2026-11-24T07:48:30+00:00",
-        "source": "Anthropic",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QV0g3WHluSnFnU1Y2QWlHSkx5RTZwd25fZEhkM28wZ3U2S0pFczdhQUZBOHFibVh1N2kyUWIyMjdIVUtld0EyeDg3Q2cyNWZUQi1BMFBWTWE2bmJKYkdGS0xzNGdZeHFyVVVDa0QzaENYU0xSZXc?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Working with AI",
-        "summary": "",
-        "meta": "Mon 23 Nov",
-        "publishedAt": "2026-11-23T21:12:08+00:00",
-        "source": "Anthropic",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QQWdUV21Fa2dHR25yU2RLd3Exd0ZQc3RERzMyZFBtWWhxS0NQZjlWR21rWXZqa3FYbmRlZEhPRGhXb19XR3UtTWd3YTdDR3JwM05VTzZoaW82UDdGQWNF?oc=5",
-        "contentType": "article"
-      },
-      {
         "title": "Claude AI Responds to Chamath Palihapitiya’s Claim That AI Could Break Bitcoin",
         "summary": "",
         "meta": "Sat 28 Nov",
@@ -1133,12 +1098,48 @@
         "contentType": "article"
       },
       {
-        "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+        "title": "I tried using a local AI model to build an offline Raspberry Pi project and it worked—but I won't be cancelling Claude",
         "summary": "",
         "meta": "Sat 28 Nov",
-        "publishedAt": "2026-11-28T17:46:47+00:00",
-        "source": "TechCrunch",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYXlkSGhKOTM2S0Fpam5NTHpISGlrT2RIYmg5OTNkRmRZa3BLd09JLUdobmxmXzdBX1lGM3c5VGlLcUEtYWJnZXZYeWlLSXk1cGRJS2VCMjFoZFg1SmJBWllmZXhiU0h6STJhZ29IX0lZVDFWczhQVXltTHRMdFJJN1Z6ZmgzXzNkVXNKUjl6Sl90Y3oyR1pmemtkMzdBS1YxbDBUTHhQLXk?oc=5",
+        "publishedAt": "2026-11-28T15:30:15+00:00",
+        "source": "How-To Geek",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbnNpbkVRTVFySWhnUm9uVldHcFdpa0hpVnZNWkd6MzRYWXRMME5UTTBYY1BwYkZ4WjJGWjFBVG5GV08ybGFOdnk0aXktSjBCZXJUY3BNN09qRXdianhSTWxiMS1peWg2cXkxa2stckZOYUU4dElwZ3hhVmpQR3FEYkZ3bHNfOUJUZUdVSDhMdlM0VE9aeDY2b1RlbWx3VmpjMjF4c3pQTjdQalhUM09VeUtaa0lRdWtCc2djU3pGYnluY0pXS25jSjBzVmFaU1g0aU91QktmOTBrUzg?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Anthropic worker claims to have solved Holy Grail of math problems with help of AI",
+        "summary": "",
+        "meta": "Sat 28 Nov",
+        "publishedAt": "2026-11-28T14:55:00+00:00",
+        "source": "The North State Journal",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PejQ0YUxtbGhZVHR0ZmVQa2s5bWZiTHVBMDdSaFpGSk1TZGU3X0FwR1NQRHR6TEo2UE1HX0lnVzdZX1lDWkxNbGswWnVpVzJQXzQ0djlSa2N1RVNneWlUSWJ3VVFuQWNsUWYzZlk0eVBmZ0dRZndJN3N6QXFyUQ?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
+        "summary": "",
+        "meta": "Sat 28 Nov",
+        "publishedAt": "2026-11-28T13:42:00+00:00",
+        "source": "The Decoder",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX0VVZE5zb1RYVG1SQmxtcjhZMUZ1Q0c1aktCNUdSY1hxU2hzOHZTMnNiR2lQZjdneGxyaHBqUWFKa3FCUHNCb1BoVzY3Zkg4ZGJuazhoLUdVaU9BOGRjcUdJelVOVFZQRVltQ3VWNU01MDNWVUk2OXVfMVlDRS1tMWt2WWlQMEp2S01xNDVVX1RYcVJXNk9QTnl5QkpWcHlITWVCYkNyZ3pKRnpQaGtrZ2xOYklvdlJTNUg1TG1R?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+        "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and bui",
+        "meta": "Sat 28 Nov",
+        "publishedAt": "2026-11-28T18:54:58+00:00",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+        "contentType": "article"
+      },
+      {
+        "title": "OpenAI’s Countersuit Reveals the 1 Thing Apple Is Most Afraid Of",
+        "summary": "",
+        "meta": "Sat 28 Nov",
+        "publishedAt": "2026-11-28T18:47:45+00:00",
+        "source": "Inc.com",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcFhMTEotdDZxeUl3TjlxaVhBQUJBRWpsRmxlbmN3UFNEZE5IUmh6UGk5dzBqa2J6dmo3MkZMUWF3UjdVVUZ0Q3p1LWRPWkhVbGJtd0tMM0puVDlLSmE4a0NlZXp2VGNQSmVpaG9FLXo2ZDdoVTlHb3hycFBjZ2VtVWsyZkRydUx4MUdVNGJUZFFteWVfdW1HUUlRY3Q5ejQ1WXpqQmF3?oc=5",
         "contentType": "article"
       },
       {
