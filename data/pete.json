@@ -1,18 +1,5 @@
 {
-  "updatedLabel": "Saturday, 28 November 2026 · refreshed 6:50am",
-  "refreshStatus": {
-    "date": "2026-11-28",
-    "degraded": true,
-    "carriedForward": {
-      "arsenal.lastResult": "latest result incomplete (summary, stadium)"
-    },
-    "toppedUpSections": {
-      "Arsenal news": "0 fresh item(s), 7 carried from the previous edition"
-    },
-    "failedSteps": {
-      "finalize_arsenal.py": "finalize_arsenal.py exited 1:     main()\n  File \"/home/runner/work/daily-briefs/daily-briefs/scripts/finalize_arsenal.py\", line 1003, in main\n    apply_last_result_fallback(payload)\n  File \"/home/runner/work/daily-briefs/daily-briefs/scripts/finalize_arsenal.py\", line 870, in apply_last_result_fallback\n    raise RuntimeError(\nRuntimeError: Arsenal lastResult is incomplete; refusing to publish without summary, stadium; parsed result={\"date\": \"2026-11-24T20:00:00+00:00\", \"dateLabel\": \"Tue 24 Nov\", \"opponent\": \"Borussia Dortmund\", \"arsenalScore\": 1, \"opponentScore\": 1, \"result\": \"1–1\", \"source\": \"Sky Sports\", \"url\": \"https://www.skysports.com/football/arsenal-vs-borussia-dortmund/6670705101591423232\"}"
-    }
-  },
+  "updatedLabel": "Saturday, 28 November 2026 · refreshed 7:03am",
   "worldFact": {
     "id": "gagaku-imperial-court-music",
     "editorialPriority": "human-first",
@@ -34,7 +21,7 @@
     "temp": "6°",
     "summary": "Overcast",
     "condition": "Overcast",
-    "currentRainChance": 10,
+    "currentRainChance": 50,
     "daily": [
       {
         "date": "2026-11-28",
@@ -435,21 +422,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "XMAS BREAK",
-      "summary": "",
-      "url": "",
-      "start": "2026-12-21T00:00:00+00:00",
-      "end": "2027-01-01T00:00:00+00:00",
-      "date": "2026-12-21",
-      "time": "All day",
-      "allDay": true,
-      "color": null,
-      "colorId": null,
-      "googleEventId": "6o0e4m1jmitqlmslvre7r3rbf6",
-      "calendarColorSource": "calendar-default",
-      "feed": "4886e929"
-    },
-    {
       "title": "FULL DAYS",
       "summary": "",
       "url": "",
@@ -465,17 +437,17 @@
       "feed": "4886e929"
     },
     {
-      "title": "FULL DAY",
+      "title": "XMAS BREAK",
       "summary": "",
       "url": "",
-      "start": "2026-12-24T00:00:00+00:00",
-      "end": "2026-12-25T00:00:00+00:00",
-      "date": "2026-12-24",
+      "start": "2026-12-21T00:00:00+00:00",
+      "end": "2027-01-01T00:00:00+00:00",
+      "date": "2026-12-21",
       "time": "All day",
       "allDay": true,
       "color": null,
       "colorId": null,
-      "googleEventId": "ckojipb1cos68b9l6kpm8b9k65i36bb26som6b9o6ph3idj2cco32cr564",
+      "googleEventId": "6o0e4m1jmitqlmslvre7r3rbf6",
       "calendarColorSource": "calendar-default",
       "feed": "4886e929"
     },
@@ -491,6 +463,21 @@
       "color": null,
       "colorId": null,
       "googleEventId": "60qmccpp6th6ab9p6dj62b9k6tgjcbb268qm6bb370rj8cr2ccp3eo9n6c",
+      "calendarColorSource": "calendar-default",
+      "feed": "4886e929"
+    },
+    {
+      "title": "FULL DAY",
+      "summary": "",
+      "url": "",
+      "start": "2026-12-24T00:00:00+00:00",
+      "end": "2026-12-25T00:00:00+00:00",
+      "date": "2026-12-24",
+      "time": "All day",
+      "allDay": true,
+      "color": null,
+      "colorId": null,
+      "googleEventId": "ckojipb1cos68b9l6kpm8b9k65i36bb26som6b9o6ph3idj2cco32cr564",
       "calendarColorSource": "calendar-default",
       "feed": "4886e929"
     },
@@ -610,48 +597,48 @@
     "played": 11,
     "news": [
       {
-        "title": "Should Arsenal look younger when they strengthen? - Arsenal squad age analysed",
+        "title": "Black Friday is here: Save up to 50%",
         "summary": "",
-        "meta": "Wed 18 Nov",
-        "publishedAt": "2026-11-18T11:35:14+00:00",
-        "source": "Sky Sports",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSlNrQm1LdlBXNFJfYUtzdzB4M3kxWkx3V3NiREF0TkN0SUxnU2hIdzRmZ0lWNnUzRG1hcGQtVlJLeXNycU5NUXBhd2FVQUVucUJVQV93VnRKbERaZi1Gb1FtU0lYX0cxbEZWeXBoLXVGRGpuZ1l4Z3lOaVN2WWNCM2xyOWtvWVFEZ3poOWNjaVdjeksxSWN5SjAzTW9KRmF3dktKNnpJbWpLdy1Jb2JBVU5LZnRsdExGa1E0bVNaaS1XelU?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Arsenal's Kai Havertz wrongly denied penalty vs. Hull - KMI panel",
-        "summary": "",
-        "meta": "Wed 18 Nov",
-        "publishedAt": "2026-11-18T11:22:00+00:00",
-        "source": "ESPN",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOWJRZlZhRFJINDRBeWVUNWVqNEdrMVVjMDhsRmhpa0NvZlM5eEVPMEFNZUNFRUJHakhJRFg5MHNYUElHMHNVTHcwYllKbjM2ZU04ZFhZUzJlOTFEdUhxaXJUaF9qVXk2MTZJTk9aRGdKQjhOQTk3VmxVeF9PcHJFV2VLa2NydFRVVUk3YU1NNEN1dw?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Arsenal legend and double winner Peter Storey dies aged 81",
-        "summary": "",
-        "meta": "Wed 18 Nov",
-        "publishedAt": "2026-11-18T11:08:27+00:00",
-        "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZHUtd3liRl8wUjdSTGhhWTlrVDVxZ21XYmlpZ3YtQ1Y3dnFlc3FodDFYbTBkanZqb1BrQ055U0xZOEZ4R2RzMGxGQTBnYi1yeWRaWHBCMFVrS2R4aHN2cmJmZHhLYXZLMVhtRzdCNDAzQTE2NExHQmtKVlAySDNuSnk5WS04b3hnMkJlX25YMHlBQQ?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "‘Arsenal should have been awarded a penalty’ in Hull win as Premier League panel confirm incorrect offside",
-        "summary": "",
-        "meta": "Wed 18 Nov",
-        "publishedAt": "2026-11-18T10:36:09+00:00",
-        "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOFJEZVhoR0Y3S2FSN1A2dlh1b29mZy1HSGFQdFVncVl5WHlRSFZYQ2Q1TVROeFBNcExLd2VGcXp2bGN0VEJZelFoVUNEU3EtODdBYk1HR2w3WmNEclMxMlRWaXVMU1hHdHZxTUEtUks4RlNsaXc3aDRZOFdYeExYRl9jMFlXdVEyUFlkSm9mTzBYNWZOT0RGZVg1OE9yZ2FzRzlMenJwRHlNZFI3VF9hZkNRYmh2NFUy?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Odegaard inspires Norway fightback",
-        "summary": "",
-        "meta": "Wed 18 Nov",
-        "publishedAt": "2026-11-18T09:39:28+00:00",
+        "meta": "Sat 28 Nov",
+        "publishedAt": "2026-11-28T02:57:05+00:00",
         "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOFNsdDhhNFBZeFlOdGxMRFpSRmpNRVctZmNDMnlRZkNjSEFoU1ROME1DNUQyQVN2NWxmMVhrNnJfZDk1ZXh6M0hqLVlXZmRnQmowQUxKTWp1SVVYdlo3NkFjUE0zU3lFZ0ZDdGQ4c08xRDE2STNBUVhPMktRbkc5TzNB?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZjlGd0lkQXZGQTJSLUJXbzJCS2hGUlBfb2VaX093VFdGX2JDUldZRmxWUjZ2UWVnUjNKWjktLXpJdjZRdmFXU3k4dFR0ZEIySTZNTi13dDBVQUNsTk5FYkxDRWxyOFBJdnVGd3lRYXNfbm5kclFCZE1JdGlmRnV2R1ZB?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Arsenal selection boost confirmed ahead of Man City showdown after Mikel Arteta update",
+        "summary": "",
+        "meta": "Sat 28 Nov",
+        "publishedAt": "2026-11-28T02:27:32+00:00",
+        "source": "London Evening Standard",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWi03aUhsZElwbU9ZR2V1STQtMGowQUZlSm5aQlN4N2t3ekc3MWtuNXNEMEdjRElmVWxMczBiVVJXVG5fYzB0Y1IxYktYeXJNYzZ0UjhyWDFCS2ZsRlJKRjRUX2tqaW9IWWVXQnV6ejU3QnFoWFg1czlmcHNWbWFrdW8ycjFLMFJCU0owN1hXbG5fSjhwYk5FeHN5YldDU2lZUTdJbW1n?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Every word of Mikel Arteta's pre-Man City press conference",
+        "summary": "",
+        "meta": "Fri 27 Nov",
+        "publishedAt": "2026-11-27T14:51:33+00:00",
+        "source": "Arsenal.com",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWnA3YnFQcEl1VVVTZGprOE1DTXVGdnZMMi1RUy1JX0FCVUd4UTJOZHotODRTMlI0TGdHZXlyM0tWb1FFdHFTcFBkLUprbmdZeVhJdHlad01EQlFjclBSWjFxOFZlY01TRW9zdEJ0bk9PeE8xTW9rTko5dDlKQ0IwZXlKS0pOMFJGZ3hrS2ZXellvbHM?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Arteta sets Arsenal 100-point Premier League target to emulate Manchester City",
+        "summary": "",
+        "meta": "Fri 27 Nov",
+        "publishedAt": "2026-11-27T22:30:00+00:00",
+        "source": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWFVlc19RUVhLVW9JcWtrelhJQ3o4NDlOcVJPd2dyZVVIWDVJNDItUmZFcTNqdDVrS25OQWsyQ1c0cGZPQWhYRHJ0bnZzOWgxZmN0bkpRZXRLZXNPb1FPYS1BZ1hEeXhrSDFuc18tRk1OVGhxQW5fbzdwTzktQUxud2lqcUtibWhIZ1BiOWN4ODQ2WkhSTzRaSjJMWUxSckVZc3VVZDFoR0dhMldIaXNma1BFNXE4aElmZWVzT2VFZXhaVnJuVEE?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Arteta reveals conditions for January transfer as Arsenal track Nusa",
+        "summary": "",
+        "meta": "Sat 28 Nov",
+        "publishedAt": "2026-11-28T05:07:40+00:00",
+        "source": "London Evening Standard",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM2xDXzc2akc2WXNJY0pWcXkxRENPQmVwQ0Jsc2pzd2xRQ1VQc3NVZmp1cG5fZXBnMXpSM3VuUDU3cTQ3YzdBa1BEWjRLWGZyVEthektkRnBPSGdVdzBXYWhxbzFpMm9qcTktNmlmVFJGeGJxOVA2YmpyampaY21ObDMwN3JnOF9ycU0zaFVEZF9VZzJTQ24zbUFydHRSLVRQNkE?oc=5",
         "contentType": "article"
       }
     ],
@@ -663,45 +650,142 @@
       "ESPN"
     ],
     "scope": "Arsenal men's first team · all competitions",
-    "transfers": [],
-    "transferRumours": []
+    "transfers": [
+      {
+        "title": "Declan Rice contract: Arsenal midfielder verbally agrees new deal with the Premier League champions",
+        "summary": "",
+        "meta": "Tue 17 Nov",
+        "publishedAt": "2026-11-17T08:00:00+00:00",
+        "source": "Sky Sports",
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNanlSenFWRHJRRUZLYV9ZeVFBV244UG8wd1ZrVmtvUUIxNU1mX1hibmkwcC04TFl6OGJsNUd0akI4Z2dRQ004WWo0eWZ4NFBVTFVYSlUzd1hYc044aUJpRTAwcEgxOW5xNDdZc0E3ZFo5bHJ6azdWVDZIT3d3SUpLNEVpal9HdVVrc0dkTmVaVVVtRWVaZlh3WEQ0M1RIZW5mTmFkWVptdmRnLURuVWdpUnN0NENVanZORGxRR3I2dkRYNER1SGNneER6YXpEUktoMUluVFk1MjgxZTlLX3dEVW9INHc5LVhWN1RGQXVKckZZMjNpVUVV?oc=5",
+        "contentType": "transfer-update",
+        "trust": "Trusted report"
+      },
+      {
+        "title": "Arsenal transfer news: David Raya, Jurrien Timber and Piero Hincapie close to finalising new contracts",
+        "summary": "",
+        "meta": "Tue 17 Nov",
+        "publishedAt": "2026-11-17T08:00:00+00:00",
+        "source": "Sky Sports",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQU5LWElwcU92cDdLM0lGckd5VzdxRHoxV1gtbGRyekhPWnNwMkZJN0p0WWEzSzNxZE9RZU5nMzkyNlVZU2hyWXR6eW5aMkVTX1JhVVhUSm1PcVM2Y1ljZFNXUmRmWTVCY1B4bVdxLWxoMWlJSEJ5MkN2NTRsQVFxYXFlYV9tOWtmbVplX296eU4xLVVDYUlsbE1wTGxVMHZpTjJOZElDQXFHbTFpTExQR3YwSmh1Mm5qck1lbHIyVlVzdWRlTlVGWjZsZDNtWGktOEgxbVl3SGZ1ajctdlNNSlJRcw?oc=5",
+        "contentType": "transfer-update",
+        "trust": "Trusted report"
+      }
+    ],
+    "transferRumours": [
+      {
+        "title": "Mikel Arteta confirmed that David Raya is training ahead of Manchester City's visit on Sunday. As you can imagine, there was not a lot else he was willing to say about the injury to his No.1.",
+        "summary": "",
+        "meta": "Fri 27 Nov",
+        "publishedAt": "2026-11-27T13:59:03+00:00",
+        "source": "James Benge",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VdXBlLWR6YUFZUktiUEtCZXpLOFVjOHdmMmhaY2JDMS1XMC1fenp5VXhtNWpqNDl0b0REM19qdEMwQ01GUHJzZER6WlVOWFhkbE9fX2s3akFCSm44QXFhUA?oc=5",
+        "contentType": "transfer-rumour",
+        "trust": "Unconfirmed",
+        "speculative": true,
+        "sourceType": "X",
+        "confidence": "Arsenal specialist",
+        "sourceUrl": "https://x.com/jamesbenge"
+      },
+      {
+        "title": "One of the quiet themes of Arsenal’s season has been a notable upswing in how often they are shooting from range. When those shots are hit as well as Viktor Gyokeres’ it’s spectacular but are other premature efforts a waste of better build up? https://t.co/w1c0",
+        "summary": "",
+        "meta": "Tue 24 Nov",
+        "publishedAt": "2026-11-24T23:40:20+00:00",
+        "source": "James Benge",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rUW1VdDdaY3k3TG15MkQ5ME10QVJsLTlWUk55bzZVb1pNc3NLTk02dzVxVmw3NmFCTDJoXzdkRk5XVm90RU1OQ0Z2ZEp2eDRlcGpWeEg4UWtqOW56VFZHLQ?oc=5",
+        "contentType": "transfer-rumour",
+        "trust": "Unconfirmed",
+        "speculative": true,
+        "sourceType": "X",
+        "confidence": "Arsenal specialist",
+        "sourceUrl": "https://x.com/jamesbenge"
+      },
+      {
+        "title": "🚨❓ Mikel Arteta: “We do not have any update on David Raya yet”.",
+        "summary": "",
+        "meta": "Tue 24 Nov",
+        "publishedAt": "2026-11-24T22:43:53+00:00",
+        "source": "Fabrizio Romano",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83VFpGUW9KSnR4cnRsbEFHZncwWEMtUlAyZGpoSGl1MUNkMFlWSWpka2wtMllzY0Znd2NfODhtUF96THZweWRKNVFWVHkzdHZWNHEzWVpUMldCSV9tM3o5TG9scWxvdw?oc=5",
+        "contentType": "transfer-rumour",
+        "trust": "Unconfirmed",
+        "speculative": true,
+        "sourceType": "X",
+        "confidence": "Established reporter",
+        "sourceUrl": "https://x.com/FabrizioRomano"
+      },
+      {
+        "title": "Arteta says there is no update on David Raya.",
+        "summary": "",
+        "meta": "Tue 24 Nov",
+        "publishedAt": "2026-11-24T22:25:20+00:00",
+        "source": "James Benge",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBbmdPZnVRSWJPZkhvX3dVeE14MzlMQ05BQnZfVnJvSmxFckpXNHNGOVZKWFJFMDFrY3BwNE1sSndxSnptNDk1ZUluNTZmRy03bmdKdUhFZG5qalE1VG5Zag?oc=5",
+        "contentType": "transfer-rumour",
+        "trust": "Unconfirmed",
+        "speculative": true,
+        "sourceType": "X",
+        "confidence": "Arsenal specialist",
+        "sourceUrl": "https://x.com/jamesbenge"
+      },
+      {
+        "title": "🍿🏆 Arsenal and Borussia Dortmund share points! Who’s your Man of the Match?",
+        "summary": "",
+        "meta": "Tue 24 Nov",
+        "publishedAt": "2026-11-24T21:57:07+00:00",
+        "source": "Fabrizio Romano",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EYWZjRmZiZm1IZHhjLV9XSDM0a20yZWwzWFpYSkFoaEZWcTFKbm4xQXVXSXJWa3BMems0UUpXQjhTN0VldlVhSXFMZk9RR0NZc21OTGVjOHlDTHhka2lkLUhIeUk0QQ?oc=5",
+        "contentType": "transfer-rumour",
+        "trust": "Unconfirmed",
+        "speculative": true,
+        "sourceType": "X",
+        "confidence": "Established reporter",
+        "sourceUrl": "https://x.com/FabrizioRomano"
+      }
+    ]
   },
   "lead": {
-    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-    "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-    "meta": "Tue 24 Nov",
-    "publishedAt": "2026-11-24T13:00:00+00:00",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+    "title": "Grand Theft Anthropic: how GTA can inspire a fightback against AI",
+    "summary": "",
+    "meta": "Sat 28 Nov",
+    "publishedAt": "2026-11-28T07:00:00+00:00",
+    "source": "The Guardian",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRXpqUk5GVF9OdDBLMHdCMjNEeGpCRmItZEtDUzV2c21SeEluQURfUTFtaF9SUm1sNFlGM1NOeTU3ODJIcFBjdUVwXy1RY3YtRFdoOWdvYnVIMmNGdUlFaFc4dkxad3YxRWhOenhFVVdZMzMwemJrU2daQzhXeW5wcWI2UFRxa0tzT2dtMjcyT09LWklmNllvZEpRb2xEZzA0SlE?oc=5",
     "contentType": "article"
   },
   "interests": [
     {
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "meta": "Tue 24 Nov",
-      "publishedAt": "2026-11-24T13:00:00+00:00",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "title": "Grand Theft Anthropic: how GTA can inspire a fightback against AI",
+      "summary": "",
+      "meta": "Sat 28 Nov",
+      "publishedAt": "2026-11-28T07:00:00+00:00",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRXpqUk5GVF9OdDBLMHdCMjNEeGpCRmItZEtDUzV2c21SeEluQURfUTFtaF9SUm1sNFlGM1NOeTU3ODJIcFBjdUVwXy1RY3YtRFdoOWdvYnVIMmNGdUlFaFc4dkxad3YxRWhOenhFVVdZMzMwemJrU2daQzhXeW5wcWI2UFRxa0tzT2dtMjcyT09LWklmNllvZEpRb2xEZzA0SlE?oc=5",
       "contentType": "article",
       "section": "AI"
     },
     {
-      "title": "Should Arsenal look younger when they strengthen? - Arsenal squad age analysed",
+      "title": "Black Friday is here: Save up to 50%",
       "summary": "",
-      "meta": "Wed 18 Nov",
-      "publishedAt": "2026-11-18T11:35:14+00:00",
-      "source": "Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSlNrQm1LdlBXNFJfYUtzdzB4M3kxWkx3V3NiREF0TkN0SUxnU2hIdzRmZ0lWNnUzRG1hcGQtVlJLeXNycU5NUXBhd2FVQUVucUJVQV93VnRKbERaZi1Gb1FtU0lYX0cxbEZWeXBoLXVGRGpuZ1l4Z3lOaVN2WWNCM2xyOWtvWVFEZ3poOWNjaVdjeksxSWN5SjAzTW9KRmF3dktKNnpJbWpLdy1Jb2JBVU5LZnRsdExGa1E0bVNaaS1XelU?oc=5",
+      "meta": "Sat 28 Nov",
+      "publishedAt": "2026-11-28T02:57:05+00:00",
+      "source": "Arsenal.com",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZjlGd0lkQXZGQTJSLUJXbzJCS2hGUlBfb2VaX093VFdGX2JDUldZRmxWUjZ2UWVnUjNKWjktLXpJdjZRdmFXU3k4dFR0ZEIySTZNTi13dDBVQUNsTk5FYkxDRWxyOFBJdnVGd3lRYXNfbm5kclFCZE1JdGlmRnV2R1ZB?oc=5",
       "contentType": "article",
       "section": "Arsenal"
     },
     {
-      "title": "Local",
+      "title": "Major high street chain to close Teddington store with 30% discount for shoppers",
       "summary": "",
-      "meta": "",
-      "source": "",
-      "url": "",
+      "meta": "Sat 28 Nov",
+      "publishedAt": "2026-11-28T00:07:51+00:00",
+      "source": "Teddington Nub News",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdGs1Ujg2aVNvUnRyam5jdDlNNGdlMTJVeFN0bHJyaXQ2c2JTdEtfUHctck5jS0hiVWdiLXUyXzBZX25kMkp5S3llTnFhQndudG5PMGJ5OVduZWtIcWxVc2tuY2oyMTctZmVrNWN5U1EtVzlzUzVvUVFfel91RHJIMExZLVhfdnBFVG5Ca1M0dFpNS2RwbFJLX1NwOFBIZFQxSDBiZU00RVUzMVhIZHpZaGJhZUhCTmpWQWgzYVRLNVpTLUJHWVN6RDZB?oc=5",
+      "contentType": "article",
+      "localPublication": true,
+      "familyActivity": false,
+      "homeArea": false,
       "section": "Local"
     }
   ],
@@ -785,126 +869,328 @@
   "sections": {
     "AI": [
       {
-        "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-        "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-        "meta": "Tue 24 Nov",
-        "publishedAt": "2026-11-24T13:00:00+00:00",
-        "source": "OpenAI",
-        "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-        "contentType": "article"
-      },
-      {
-        "title": "Searching for distant planets with Astra",
-        "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-        "meta": "Tue 24 Nov",
-        "publishedAt": "2026-11-24T11:00:00+00:00",
-        "source": "OpenAI",
-        "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-        "contentType": "article"
-      },
-      {
-        "title": "How Intentful uses dots to make more time for growth",
-        "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-        "meta": "Tue 24 Nov",
-        "publishedAt": "2026-11-24T00:00:00+00:00",
-        "source": "OpenAI",
-        "url": "https://openai.com/business/customer-stories/intentful-dots",
-        "contentType": "article"
-      },
-      {
-        "title": "How iFood scales coding agents across 15,000 repositories",
+        "title": "Grand Theft Anthropic: how GTA can inspire a fightback against AI",
         "summary": "",
-        "meta": "Tue 24 Nov",
-        "publishedAt": "2026-11-24T00:00:00+00:00",
-        "source": "OpenAI",
-        "url": "https://openai.com/business/customer-stories/ifood",
+        "meta": "Sat 28 Nov",
+        "publishedAt": "2026-11-28T07:00:00+00:00",
+        "source": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRXpqUk5GVF9OdDBLMHdCMjNEeGpCRmItZEtDUzV2c21SeEluQURfUTFtaF9SUm1sNFlGM1NOeTU3ODJIcFBjdUVwXy1RY3YtRFdoOWdvYnVIMmNGdUlFaFc4dkxad3YxRWhOenhFVVdZMzMwemJrU2daQzhXeW5wcWI2UFRxa0tzT2dtMjcyT09LWklmNllvZEpRb2xEZzA0SlE?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Clay helps sales teams win with Codex and ChatGPT",
-        "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-        "meta": "Tue 24 Nov",
-        "publishedAt": "2026-11-24T00:00:00+00:00",
-        "source": "OpenAI",
-        "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+        "title": "Anthropic Denies Training Claude to Sabotage Users’ Work",
+        "summary": "",
+        "meta": "Sat 28 Nov",
+        "publishedAt": "2026-11-28T03:57:06+00:00",
+        "source": "Unite.AI",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZVVrZjVETkxxZmtrc3kyRnl1azF0MTlQQXpHOW9WY0JxRFJTR29TNVQ1NjJ6ZWV4dEhWZkdTQ1hOZG5RX2g0NzhKbkRVNDdPMnpiVGp3MV9TbGxqNW9TbTZfU3RVME9DYlVjbFZlYjM1VkFEVm82bnIxSi1uUEg4LUp5TQ?oc=5",
         "contentType": "article"
       },
       {
-        "title": "OpenAI and Cisco introduce Shirudo",
-        "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-        "meta": "Mon 23 Nov",
-        "publishedAt": "2026-11-23T21:20:00+00:00",
-        "source": "OpenAI",
-        "url": "https://openai.com/index/introducing-shirudo",
+        "title": "Here's Why Anthropic Stock Rallied on Friday -- and Why Wall Street Analysts Say It's Still a Buy Right Now",
+        "summary": "",
+        "meta": "Sat 28 Nov",
+        "publishedAt": "2026-11-28T02:15:00+00:00",
+        "source": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX0tBaVVMMEhVcW8xV0hHZkMtTHdtcmd6QXBGTnhnd1NobXRYa0hwcThnR3hjTGFoWHZRaDhYeVIzc0RacTN2WExzVHQ5MWFidmtRbkNwQkNCMDYwcnZsTE9ka01uMG1XMVA3NTRZcUIwT2hiWkczRVJnNG50NDlPOGo0VllVUGpCM0ZxQzNZZS15Q0VIOEVFbWhQeTF6cW8?oc=5",
         "contentType": "article"
+      },
+      {
+        "title": "Anthropic Shares Climb 11% to $91.88, Reclaiming $83 IPO Price After Rocky First Week",
+        "summary": "",
+        "meta": "Fri 27 Nov",
+        "publishedAt": "2026-11-27T23:35:00+00:00",
+        "source": "BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwRWFqUkE3UG5PV3B6Y0pCUy1SYkFDZUVUUjQ0QmtVMDVpUUY5MVlmSHI1WVpwSEhTd0FiZ3hIXzRYbzNZd25VYW5vanFiZlg2aWk1UFNxaTN3OWs5cS1Xd3Q0ZVdPNjdhR1FQazR0TUZyemxZZ3c?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Co-Founders & Executives",
+        "summary": "",
+        "meta": "Fri 27 Nov",
+        "publishedAt": "2026-11-27T23:27:33+00:00",
+        "source": "Anthropic",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd2o0MlBsWFhmdC1MV1pfa2c4QzEyYkdiM0owWWRvM2RvYkk4LW5QTUtXanRIMnpZU2NDTnF3S2l2cURIU21makt1LUtzOHBtSHJDLUVtRGM3b2RRcmJMcFNyOVhpOC1jX24xQlZPYVdsYWxtenNnTGw0SVh5UjdidnEwM1FaV0h0c3E1bEVSYXlVdw?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "OpenAI countersues Apple, accusing it of stealing device secrets and pressuring shared suppliers",
+        "summary": "",
+        "meta": "Sat 28 Nov",
+        "publishedAt": "2026-11-28T05:37:43+00:00",
+        "source": "Dealroom",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMHlkUTF0eE1lQ1p4dXhZWnF3dGtuazE1ekFzMWRPb2N5a3p3dXpDMG00ZmktNTVIaXgxODNjLWpzbVBDcVctdU8xT1d0SnhUVllfTWNiTERWZDlpbTZvTy12cGZ6bVR3WjVzR2l0M2R6SHd5d3JETEo0SHprdVpYMjUzUDVyRDBqNjFnemlwWFM3S2VfblpuZUdxTlVHRmp3RzZod01FMHQxdGRxSTdHc0huX3gyRDZhNWVYWC1IcE55TEI4SncwQw?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "DeepSeek AI Model Shows Resistance to Shutdown, Raising Control Concerns",
+        "summary": "",
+        "meta": "Sat 28 Nov",
+        "publishedAt": "2026-11-28T05:37:10+00:00",
+        "source": "KuCoin",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd19tUFBEa3RzZHJYQmd6VURiZGNaZlVYaGw2dW8tQUJpQldyTE5XQzlOY1RXMHQ0Nnd5cTJrMTV6QmppakdtbGtmOXZEemJqbmVXN2xWYm5FaFoxZ0pXMUZ6bjFKbGt6MlhCaUdWVkplTnZBRllFenhuQ2NGN1N2UDlPUHlEcU54R3JEVzk4ZE1ZcGRyTFByTHNpRTBnLXkxaXlHMXBzS20?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "MiniMax Group Inc. (0100.HK) stock price, news, quote and history",
+        "summary": "",
+        "meta": "Fri 27 Nov",
+        "publishedAt": "2026-11-27T09:25:55+00:00",
+        "source": "Yahoo Finance Australia",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZTDUtbHJ5WHNMZlF2ZC1kNHVQb0VwMGJybjBwbXFBVnQ2VnlJRWFnNm0xTXFVakNwcmRuc0hjRkZ0XzdPR3NHSWYyeVVNVFBiMXdwQ1NB?oc=5",
+        "contentType": "article",
+        "liveChineseLab": true
+      },
+      {
+        "title": "Tencent Hunyuan Releases Hy3D 3.6 for Professional High-Poly 3D Assets",
+        "summary": "",
+        "meta": "Fri 27 Nov",
+        "publishedAt": "2026-11-27T07:20:05+00:00",
+        "source": "Pandaily",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QMkUtM21UOERWYm1LZjVsNVJZaFNfSzFRdHFoZDdEUUR3REw0SDdOMFVVeFh5YVg5MXkzdWRWZkZMX2ZlLUJKSENyYUN1aUpyQVlZSWVGRDRNalpMSVViMlVhSmllbDluT2hITmZCSzZOemswTGVV?oc=5",
+        "contentType": "article",
+        "liveChineseLab": true
+      },
+      {
+        "title": "Moonshot AI Opens Applications for the Kimi for Science Research Program",
+        "summary": "",
+        "meta": "Fri 27 Nov",
+        "publishedAt": "2026-11-27T07:20:05+00:00",
+        "source": "Pandaily",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByNV9ILUpRaVg5X1FDQXVDN0xSU0FuMXlrbVpEbFhRZG81LU40eVVCN0FpLVNTQnZiYXByaVB6T2dDSmpDVWZWU2hOM2xhU3huQy04TlgxOTY1V3l0cXZ4ZzNlZF9zRVhyX2N3dG9MSmQ?oc=5",
+        "contentType": "article",
+        "liveChineseLab": true
       }
     ],
     "Arsenal news": [
       {
-        "title": "Should Arsenal look younger when they strengthen? - Arsenal squad age analysed",
+        "title": "Black Friday is here: Save up to 50%",
         "summary": "",
-        "meta": "Wed 18 Nov",
-        "publishedAt": "2026-11-18T11:35:14+00:00",
-        "source": "Sky Sports",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSlNrQm1LdlBXNFJfYUtzdzB4M3kxWkx3V3NiREF0TkN0SUxnU2hIdzRmZ0lWNnUzRG1hcGQtVlJLeXNycU5NUXBhd2FVQUVucUJVQV93VnRKbERaZi1Gb1FtU0lYX0cxbEZWeXBoLXVGRGpuZ1l4Z3lOaVN2WWNCM2xyOWtvWVFEZ3poOWNjaVdjeksxSWN5SjAzTW9KRmF3dktKNnpJbWpLdy1Jb2JBVU5LZnRsdExGa1E0bVNaaS1XelU?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Arsenal's Kai Havertz wrongly denied penalty vs. Hull - KMI panel",
-        "summary": "",
-        "meta": "Wed 18 Nov",
-        "publishedAt": "2026-11-18T11:22:00+00:00",
-        "source": "ESPN",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOWJRZlZhRFJINDRBeWVUNWVqNEdrMVVjMDhsRmhpa0NvZlM5eEVPMEFNZUNFRUJHakhJRFg5MHNYUElHMHNVTHcwYllKbjM2ZU04ZFhZUzJlOTFEdUhxaXJUaF9qVXk2MTZJTk9aRGdKQjhOQTk3VmxVeF9PcHJFV2VLa2NydFRVVUk3YU1NNEN1dw?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Arsenal legend and double winner Peter Storey dies aged 81",
-        "summary": "",
-        "meta": "Wed 18 Nov",
-        "publishedAt": "2026-11-18T11:08:27+00:00",
-        "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZHUtd3liRl8wUjdSTGhhWTlrVDVxZ21XYmlpZ3YtQ1Y3dnFlc3FodDFYbTBkanZqb1BrQ055U0xZOEZ4R2RzMGxGQTBnYi1yeWRaWHBCMFVrS2R4aHN2cmJmZHhLYXZLMVhtRzdCNDAzQTE2NExHQmtKVlAySDNuSnk5WS04b3hnMkJlX25YMHlBQQ?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "‘Arsenal should have been awarded a penalty’ in Hull win as Premier League panel confirm incorrect offside",
-        "summary": "",
-        "meta": "Wed 18 Nov",
-        "publishedAt": "2026-11-18T10:36:09+00:00",
-        "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOFJEZVhoR0Y3S2FSN1A2dlh1b29mZy1HSGFQdFVncVl5WHlRSFZYQ2Q1TVROeFBNcExLd2VGcXp2bGN0VEJZelFoVUNEU3EtODdBYk1HR2w3WmNEclMxMlRWaXVMU1hHdHZxTUEtUks4RlNsaXc3aDRZOFdYeExYRl9jMFlXdVEyUFlkSm9mTzBYNWZOT0RGZVg1OE9yZ2FzRzlMenJwRHlNZFI3VF9hZkNRYmh2NFUy?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Odegaard inspires Norway fightback",
-        "summary": "",
-        "meta": "Wed 18 Nov",
-        "publishedAt": "2026-11-18T09:39:28+00:00",
+        "meta": "Sat 28 Nov",
+        "publishedAt": "2026-11-28T02:57:05+00:00",
         "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOFNsdDhhNFBZeFlOdGxMRFpSRmpNRVctZmNDMnlRZkNjSEFoU1ROME1DNUQyQVN2NWxmMVhrNnJfZDk1ZXh6M0hqLVlXZmRnQmowQUxKTWp1SVVYdlo3NkFjUE0zU3lFZ0ZDdGQ4c08xRDE2STNBUVhPMktRbkc5TzNB?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZjlGd0lkQXZGQTJSLUJXbzJCS2hGUlBfb2VaX093VFdGX2JDUldZRmxWUjZ2UWVnUjNKWjktLXpJdjZRdmFXU3k4dFR0ZEIySTZNTi13dDBVQUNsTk5FYkxDRWxyOFBJdnVGd3lRYXNfbm5kclFCZE1JdGlmRnV2R1ZB?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Declan Rice contract: Arsenal midfielder verbally agrees new deal with the Premier League champions",
+        "title": "Arsenal selection boost confirmed ahead of Man City showdown after Mikel Arteta update",
         "summary": "",
-        "meta": "Wed 18 Nov",
-        "publishedAt": "2026-11-18T09:24:09+00:00",
-        "source": "Sky Sports",
-        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNanlSenFWRHJRRUZLYV9ZeVFBV244UG8wd1ZrVmtvUUIxNU1mX1hibmkwcC04TFl6OGJsNUd0akI4Z2dRQ004WWo0eWZ4NFBVTFVYSlUzd1hYc044aUJpRTAwcEgxOW5xNDdZc0E3ZFo5bHJ6azdWVDZIT3d3SUpLNEVpal9HdVVrc0dkTmVaVVVtRWVaZlh3WEQ0M1RIZW5mTmFkWVptdmRnLURuVWdpUnN0NENVanZORGxRR3I2dkRYNER1SGNneER6YXpEUktoMUluVFk1MjgxZTlLX3dEVW9INHc5LVhWN1RGQXVKckZZMjNpVUVV?oc=5",
+        "meta": "Sat 28 Nov",
+        "publishedAt": "2026-11-28T02:27:32+00:00",
+        "source": "London Evening Standard",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWi03aUhsZElwbU9ZR2V1STQtMGowQUZlSm5aQlN4N2t3ekc3MWtuNXNEMEdjRElmVWxMczBiVVJXVG5fYzB0Y1IxYktYeXJNYzZ0UjhyWDFCS2ZsRlJKRjRUX2tqaW9IWWVXQnV6ejU3QnFoWFg1czlmcHNWbWFrdW8ycjFLMFJCU0owN1hXbG5fSjhwYk5FeHN5YldDU2lZUTdJbW1n?oc=5",
         "contentType": "article"
       },
       {
-        "title": "How to watch Newcastle United v Arsenal live on TV",
+        "title": "Every word of Mikel Arteta's pre-Man City press conference",
         "summary": "",
-        "meta": "Wed 18 Nov",
-        "publishedAt": "2026-11-18T08:06:44+00:00",
+        "meta": "Fri 27 Nov",
+        "publishedAt": "2026-11-27T14:51:33+00:00",
         "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYzgwMFg0Mjg2TWtIalhNdDRQMl9vV0x0d2dya1FYa2pOTFBOcHZhRlhCLThzNi1DV3lIbEtFRklWRWhvNE5jTWVoMkI4R0o2TjhkMEdBdmhtajRKVFdYbWN6V0w1ODJnTmxZRGFBaUdMYUdlbEVHLUdTeDkzSGg5WDRaeHBad0w1Z3h5ZUd3clNmWkRBWTFB?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWnA3YnFQcEl1VVVTZGprOE1DTXVGdnZMMi1RUy1JX0FCVUd4UTJOZHotODRTMlI0TGdHZXlyM0tWb1FFdHFTcFBkLUprbmdZeVhJdHlad01EQlFjclBSWjFxOFZlY01TRW9zdEJ0bk9PeE8xTW9rTko5dDlKQ0IwZXlKS0pOMFJGZ3hrS2ZXellvbHM?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Arteta sets Arsenal 100-point Premier League target to emulate Manchester City",
+        "summary": "",
+        "meta": "Fri 27 Nov",
+        "publishedAt": "2026-11-27T22:30:00+00:00",
+        "source": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWFVlc19RUVhLVW9JcWtrelhJQ3o4NDlOcVJPd2dyZVVIWDVJNDItUmZFcTNqdDVrS25OQWsyQ1c0cGZPQWhYRHJ0bnZzOWgxZmN0bkpRZXRLZXNPb1FPYS1BZ1hEeXhrSDFuc18tRk1OVGhxQW5fbzdwTzktQUxud2lqcUtibWhIZ1BiOWN4ODQ2WkhSTzRaSjJMWUxSckVZc3VVZDFoR0dhMldIaXNma1BFNXE4aElmZWVzT2VFZXhaVnJuVEE?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Arteta reveals conditions for January transfer as Arsenal track Nusa",
+        "summary": "",
+        "meta": "Sat 28 Nov",
+        "publishedAt": "2026-11-28T05:07:40+00:00",
+        "source": "London Evening Standard",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM2xDXzc2akc2WXNJY0pWcXkxRENPQmVwQ0Jsc2pzd2xRQ1VQc3NVZmp1cG5fZXBnMXpSM3VuUDU3cTQ3YzdBa1BEWjRLWGZyVEthektkRnBPSGdVdzBXYWhxbzFpMm9qcTktNmlmVFJGeGJxOVA2YmpyampaY21ObDMwN3JnOF9ycU0zaFVEZF9VZzJTQ24zbUFydHRSLVRQNkE?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Arsenal XI vs Man City: Raya injury latest, predicted lineup and team news",
+        "summary": "",
+        "meta": "Fri 27 Nov",
+        "publishedAt": "2026-11-27T20:51:36+00:00",
+        "source": "London Evening Standard",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOU2x4bVk2YWFHa1U2Y05HUzlIXzR3bkJIZjJPeDNBZTIxb2FSc0JqZzZjTnB5cThhdTlVRWlNdDVaTkNydnlnX0Q1VkJ2TjlQU05NUHF4ZUdjQkJPSm9RUXRqaEU2Qm1wZmxTLTgwb3lNRFFPaEx2VFdFYkQ4OHBaTGpSMjJqcjFSZHNPTWNjcGdFUlVaNjVPY0Y3TXZwTWhrN0lGYnVPRFMxbW9kMkZRcGdCRzFLMTdUSllHS21lcDR0OHBMTUM2c1FCUzkxVmxFVFZuRURtWDBxQ0EzbmNCNTNBaFgxTUk4LVZLS3Z3?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Arteta on whether Raya or Saka will be fit to face Man City",
+        "summary": "",
+        "meta": "Fri 27 Nov",
+        "publishedAt": "2026-11-27T14:50:22+00:00",
+        "source": "Arsenal.com",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZzhNRkFDcGRIR1Y3RlBILTZNUC1UMERaaktmVHRKWWtValJWaUlwcTVuWjRJS2JOZWpkVDY4M3BOU20zcF9zNGplNjUtSGtDRGxDNWhXMXdXTWNld2NYem55eWtRdzhxSXRKd05zNnBRdmp1ZGxRa2NaUVlpYTdMT2sycGt4c2k3aGh6bnF5TjVueDR6cWNraXhsWUR6S2VMemI4?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Wilshere v Ramsey - Arsenal legends treading similar managerial paths",
+        "summary": "Eighteen years after making their Premier League debuts two minutes apart, Jack Wilshere and Aaron Ramsey meet as managers.",
+        "meta": "Fri 27 Nov",
+        "publishedAt": "2026-11-27T22:58:49+00:00",
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cm1dvn9w1px4o?at_medium=RSS&at_campaign=rss",
+        "contentType": "article"
+      },
+      {
+        "title": "'I am not a magician' - what can Maresca's Man City learn from watertight Arsenal?",
+        "summary": "Manchester City's leaky defence faces one of the most difficult games of the season with a trip to watertight Arsenal, aiming to put right their patchy recent form.",
+        "meta": "Fri 27 Nov",
+        "publishedAt": "2026-11-27T14:37:58+00:00",
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cknv47dee54zo?at_medium=RSS&at_campaign=rss",
         "contentType": "article"
       }
     ],
-    "Local news": [],
+    "Local news": [
+      {
+        "title": "Major high street chain to close Teddington store with 30% discount for shoppers",
+        "summary": "",
+        "meta": "Sat 28 Nov",
+        "publishedAt": "2026-11-28T00:07:51+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdGs1Ujg2aVNvUnRyam5jdDlNNGdlMTJVeFN0bHJyaXQ2c2JTdEtfUHctck5jS0hiVWdiLXUyXzBZX25kMkp5S3llTnFhQndudG5PMGJ5OVduZWtIcWxVc2tuY2oyMTctZmVrNWN5U1EtVzlzUzVvUVFfel91RHJIMExZLVhfdnBFVG5Ca1M0dFpNS2RwbFJLX1NwOFBIZFQxSDBiZU00RVUzMVhIZHpZaGJhZUhCTmpWQWgzYVRLNVpTLUJHWVN6RDZB?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Should you make a Will and Lasting Power of Attorney at the same time? A Teddington guide",
+        "summary": "",
+        "meta": "Fri 27 Nov",
+        "publishedAt": "2026-11-27T17:43:33+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPd1hnSXZmZXV5ekRGTkR5R0dMdnlQeE5BYTZEVHJlNmVIdkZwcERGcjc5LWdEbXc2VVFueGJ3aXluLUV4TU1ZSTREMEEzZDFPNzRQU3dYaDlmZENWUW1qakRqTlFDLUY5LWx4TGZwMUowd2lkeGkxd21RblFyNU11Q3Z6MFJMSlRDVGF2Qi11WnNoVkdJaXdnOVBHbUVVME14Y2dFX3FTRHhfSGZvd0Z6b3d3SWhLQ0E4dTFvdmxxZmIwRmhxZHh6RnoxaUQ5R08zTzBCbmZZMFBRd1ZMLUI0NFhEOG0xNHJBbFlfV2gxZGw?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "IN PICTURES: Thousands attend Teddington’s annual Christmas Lights Up event",
+        "summary": "",
+        "meta": "Fri 27 Nov",
+        "publishedAt": "2026-11-27T17:17:23+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxON0VzejdfM2Q3emkwajdwbVhGc3ZnZlVTUko2YkNwOWJGbUdqRUZIWktNb01QTU1DZHpLZmQyakw4TldQTjdvU1JMRmdpamZxMzRocVEyekRQcjVEX1FuTXhTakx1bjkwRHY1eE9HemVtQzZ1akpyalAtcnowRFlxclFFNGhyOXE5WjRmR19US1pWcG11anBYc2ktOHpRS2N2d3A5NGJ2N01EMzhEQ211aVRnOW5vUHVpTnNkNnhmR0s0WGM3QmEzemJqU1ltVEMz?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": true,
+        "homeArea": false
+      },
+      {
+        "title": "How two rabbits inspired a Surbiton family’s photo jewellery business",
+        "summary": "",
+        "meta": "Fri 27 Nov",
+        "publishedAt": "2026-11-27T15:10:49+00:00",
+        "source": "Kingston Nub News",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRmIyQTl4NktGcy1qNDFPanY0WExOTEZzWEZWSXE0eWN0Vk94eGpDNjJFenFFaTVyUFdzX2tEY3Z5Y05ibVVDVmF4M0ZOMHJjTUY1WmtWc0pwendLbThWMjhjSEsxTDFvUWk1d0l2NFktQlZZMXFDbTg4OGg1UTBUeHplRUp6SmQ2TTFCSjJSdzBsV3VVSW9hNFJzN0M3QmNfOXBWVXYwa3BrTE9HVGJIbmowbWF1ZkNZQVJaOERn?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Hundreds of cycling Santas to ride through Hampton to deliver gifts for local children",
+        "summary": "",
+        "meta": "Fri 27 Nov",
+        "publishedAt": "2026-11-27T14:32:23+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdWhENmRpUVlUenhRVGF4TnNFM3ZBR3YwQWJ6ZG1nd3Raakp4RnF1X2JvQmx5WVRGMU80MjdRRGNHY1FCRE1pcVpjZkVpYWd2S2N1THdOUzV2UW1pQ2lqakMweHViMzV2WU0yd0RueC1ZeTJzaGVaemI0aGI3UXRJMGhydW54QU5VakVyZ2x4WlZQNHhibVlhb0JzLWZPSElkSHlteWJUN1MxRExrcU93?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Kingston road to close for three months during gas mains works",
+        "summary": "",
+        "meta": "Fri 27 Nov",
+        "publishedAt": "2026-11-27T05:00:00+00:00",
+        "source": "Surrey Comet",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNT1lZcTRPUXViZEg0ZzV1QVRXUlFQSkFQbzNqdnMxbFkzR0IzaTRuN1BMYzlYQ3pEa1pCRVM2UXNRb1ZGYURnc0lJcGRMMVVpVGtwZXZtak5tRnNIdnFMaGdHZGJNbTQ4MlI1TUZWMXJ5YmNLR1RJdjlxdXhCdENleW9WWDB0aUtnRllYYlBB?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Former Teddington bank transforms into spacious veterinary practice with separate cat and dog wards",
+        "summary": "",
+        "meta": "Thu 26 Nov",
+        "publishedAt": "2026-11-26T16:17:56+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQa1VOSXhUNWxOMi1yMGdaVThKcVk1QmZRREFlY1BPcVdCVm5SWGdkb3pkQmExQkRnbVFheG1UZWRCUGt1cVItVklndGM2UjNpZFRYOS15a0RHbGM3eTh3WXVhUXNiRnNhTlNVTkF4SzdyWEJvY0lRTXdkdVhnWE52blNCNkRadTBHa0NwdldDVDFTTkUzVXJXc1dSNTZkc1NKUy13VmlyZ3hBU2l0QjhlaXNvM0RLZjhsZEp3RTB6QkxyWGVGSERWQnpwQTFfc1RlMXdoblJTbTZWc29jN0hvZEhVTWY?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Shop Local in Teddington | After School",
+        "summary": "",
+        "meta": "Thu 26 Nov",
+        "publishedAt": "2026-11-26T16:04:02+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZSFNPSzExb3BSZ2RqS0pJeUtXT2pmNk84V2tpdVVQNmQtQlh6bEUwV0pBS3JFXzhDN0Z4M2NkRC1wbmhJWUtNZTF1dzl0NWR5cnEtaVI3RXNaeUlPbVhyN2d3?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "“𝗜𝘁’𝘀 𝗴𝗼𝗼𝗱 𝘁𝗼 𝗸𝗲𝗲𝗽 𝗮 𝗰𝗹𝗲𝗮𝗻 𝘀𝗵𝗲𝗲𝘁” | Gary Warren post – Walton & Hersham (H)",
+        "summary": "",
+        "meta": "Wed 25 Nov",
+        "publishedAt": "2026-11-25T20:34:03+00:00",
+        "source": "Weston-super-Mare AFC",
+        "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPRkNMTUdYejVacnlvNkVLM1E1TEtrQ0MyVmZDZWlENlAtaU1ibjRsRlF3OHZzT1FMM3gtNHlUblVacDVsMWVUUEwxSFVSdFV3N2wwaEYxTW1NVjNMQ2RUNGNIcU9XRHBGbjlMUHcyVFI5REtvMXVOOThwRFhOUmtVekZjX0lkbmo2OWdUdnVwU3B5eV9oNjZiaC14NUJCeFo2RnpfOXlkSkZoTUF6WTFqVzlTdjBmMHJjOURUMlYxNC0wYlhnb1NRdmdCMl9XTk1jaWVGVTJ2ZUV4Y1BSX3hnUkJmdnVHUURjRjZ1Z0hzUGk4d1NDY2lkaGtyeVNsSkhZNGItZ3hfS2JiMGJMY2hydnM4WjlpQVF4NzJwMEJ4UFdQMWZDdmtheVQ0UXhESFQw?oc=5",
+        "contentType": "article",
+        "localPublication": false,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Esher RFC",
+        "summary": "",
+        "meta": "Wed 25 Nov",
+        "publishedAt": "2026-11-25T10:07:14+00:00",
+        "source": "Surrey Live",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45dVlUeVV5Yjh5VmVkTjc2UnktdlRJOGR0dTR6UGhVeUNYcUZ4bWR2aDJIdXk3Yno1RGxkVENMMjNHZlk3RExfSWRkR1pzeHN4VnZUNzdhZ3ZGaHVxajQzdzZmX0xBdlhSRW9RLUxn?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Kingston market traders get boost ahead of Christmas",
+        "summary": "",
+        "meta": "Mon 23 Nov",
+        "publishedAt": "2026-11-23T17:34:40+00:00",
+        "source": "Kingston Nub News",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRTJlSXgtT2FKQmNNbzRQRWg3Zl9wakZEb2llWWtJZl9La1dJWkVHOVZVRVNBSTU3SVVHMkVrUmJacFlHUHRHQzVwTmZJOVB5dUhGcDJYRUxUWlAycVZtU1lDMDczUXVJVkx0MGFHYVpIV2d1ZGdteTJsd3B0V19rMl83YlNyUXI5Ymx3OVZ1OTQ0bXR3UUpzRUxYZEFvbmJqb1JQdXZSOUlzNWFzdFpmV1E5dHRoSnh4dE55c3dlcFlNcGlCMlpWUldn?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": true,
+        "homeArea": false
+      },
+      {
+        "title": "Love Island, Big Brother and Traitors stars descend on Hampton Court Palace for star-studded Christmas ice rink VIP launch!",
+        "summary": "",
+        "meta": "Sat 21 Nov",
+        "publishedAt": "2026-11-21T12:46:31+00:00",
+        "source": "London Daily News",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSFBXSGE1Rjlwby1Yc3ctZ2NGOXZIMGQ4V3doMzVYd2MtYWxyWHRTMm80ZUthU0dMYjIxeG1vNG5KWVZyUHFaTV9FS0FaSnVXTXZKYlJsTVBMYXk1SUQ1cG56NGNhclFVZ0h3d3dCNnlMWE1ZX2Y1dUk3d2JRMHZkcnY2ck51ckp1VDVzV0VPTmZVNk9CZ3UyVW9UY0VnS2pqLXhQLU9NcTRyN2swTk9sellNUHc3OTZsWUNfM0k1NWVRSXB5WXV3Ymo0d0tqRGx0YVJfMS1PVGpEUlgzc0ExZnNkVzZ2Zw?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": true,
+        "homeArea": false
+      }
+    ],
     "Fun": []
   },
   "watchAlternatives": [
@@ -1060,5 +1346,16 @@
       "generatedDate": "2026-11-28",
       "preferenceScore": 422.9
     }
-  ]
+  ],
+  "refreshStatus": {
+    "date": "2026-11-28",
+    "degraded": true,
+    "carriedForward": {
+      "arsenal.lastResult": "latest result incomplete (summary, stadium)"
+    },
+    "toppedUpSections": {},
+    "failedSteps": {
+      "finalize_arsenal.py": "finalize_arsenal.py exited 1:     main()\n  File \"/home/runner/work/daily-briefs/daily-briefs/scripts/finalize_arsenal.py\", line 1003, in main\n    apply_last_result_fallback(payload)\n  File \"/home/runner/work/daily-briefs/daily-briefs/scripts/finalize_arsenal.py\", line 870, in apply_last_result_fallback\n    raise RuntimeError(\nRuntimeError: Arsenal lastResult is incomplete; refusing to publish without summary, stadium; parsed result={\"date\": \"2026-11-24T20:00:00+00:00\", \"dateLabel\": \"Tue 24 Nov\", \"opponent\": \"Borussia Dortmund\", \"arsenalScore\": 1, \"opponentScore\": 1, \"result\": \"1–1\", \"source\": \"Sky Sports\", \"url\": \"https://www.skysports.com/football/arsenal-vs-borussia-dortmund/6670705101591423232\"}"
+    }
+  }
 }
