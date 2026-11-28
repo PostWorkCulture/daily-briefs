@@ -90,14 +90,14 @@ A header row (`.tile-head` with a title `<button class="tile-open">` and a kicke
 | TV Picks | Exact-artwork cards (3), Hide | Picks with blurbs and links, hidden-picks restore panel |
 | Dida | Today's activity image and title | Two activity cards, `Open Dida` |
 | Around the world | Fact first, then the full-colour place image | Fact, place line, image, sources |
-| AI / Sweden | 4 headlines | Up to 10, `Open AI` / `Open News` |
+| AI / Sweden | 4 headlines; AI always Claude/Anthropic first (official news, other reporting, stock items), non-article pages hidden | Up to 10, `Open AI` / `Open News` |
 | Birthday (birthday month) | This month's people, date, milestone, countdown | Same list, `All birthdays` |
 
 ### Detail sheet (`#skySheet`, `<dialog>`)
 Modal; `min(760px, 100% − 32px)` wide, ≤86 vh, centred; a bottom sheet at ≤560 px. Header with a 28 px light title and a 40 px round close button. Closes on Esc, the close button, a backdrop click, a destination button or the browser back button. Focus returns to the opener.
 
 ### Footer (`#skyFooter`)
-`Fact of the day` (12 px uppercase label) and today's Around the world fact as a link to its verified source, then `Refreshed {time} · {date}` in `--sky-faint`. (v7.1's Did you know? section was removed in v7.2.)
+**Fact of the day card** (`figure.sky-fact`): a glass card (24 px radius, same glass as tiles). On desktop it is a 7/5 grid, with the photo on the left filling its cell (`object-fit: cover`, centred, min-height 320 px) and the copy on the right, vertically centred. Copy: a 12 px uppercase `Fact of the day` label, the fact as a link to its verified source (weight 300, `clamp(18px, 1.7vw, 24px)`, line-height 1.4), and a 12 px faint place line with the photo credit. At ≤820 px the photo sits above the copy at 16:10. The picture fades in (.8 s) from scale 1.04 to 1 once it has loaded at ≥1,600 × 900, and zooms gently (1.025) on hover; otherwise the card is text-only. The source is the cached `assets/scenery/world-fact.webp` (≥2,200 × 1,000, enforced by the refresh and validator). Then `Refreshed {time} · {date}` in `--sky-faint`.
 
 ### Weather motion (`js/sky-weather-fx.js`)
 A canvas inside `.wx-motion`, behind the Weather face, sized with device-pixel-ratio scaling (capped at 2). The profile comes from the written condition only:
@@ -144,6 +144,8 @@ Counts scale with tile area. The effect pauses off-screen (IntersectionObserver)
 - Legacy stylesheets (`signal-grid.css`, `editorial-system.css`, …) still style destination pages and components inside sheets; `living-sky.css` loads last and overrides Home, the canvas and the navigation.
 
 ## 8. Design history
+
+- **v7.3, 28 Nov 2026**: the Fact of the day becomes a framed photo card (7/5 desktop, stacked mobile) with a guaranteed high-resolution picture; the AI tile always lists Claude/Anthropic first and hides non-article pages.
 
 - **v7.2, 28 Nov 2026**: Did you know? removed; the footer shows the Fact of the day again. The CSS stripe weather motion (slanted against the icon) is replaced by a canvas particle system.
 

@@ -57,7 +57,7 @@ Never record invented data, sources or test results. Mark anything unverified as
 
 ## 5. Current state (update every session)
 
-- **Specification**: master brief v7.2 (28 Nov 2026). Living sky Home, hidden white menu, footer Fact of the day, publisher RSS feeds merged into news, canvas weather motion.
+- **Specification**: master brief v7.3 (28 Nov 2026). Claude/Anthropic-first AI; framed high-res Fact of the day. Living sky Home, hidden white menu, footer Fact of the day, publisher RSS feeds merged into news, canvas weather motion.
 - **Branch**: v7 and v7.1 merged to `main` on 28 Nov 2026 (fast-forward to `ffe6c91`, Pete's "merge"); work branch `claude/amazing-hawking-r2kpol`.
 - **GitHub Actions**: nothing ran between 18 Nov 12:52 UTC and 28 Nov (Actions was effectively off); Pete changed the Actions permission on 28 Nov and run 401 succeeded. Keep "Allow actions created by GitHub" enabled or checkout/setup-python and Pages will fail.
 - **Data freshness**: Actions was re-enabled by Pete on 28 Nov (must allow GitHub-created actions); run 401 published the 28 Nov edition. Scheduled runs should resume from the next 05:00.
@@ -65,11 +65,13 @@ Never record invented data, sources or test results. Mark anything unverified as
   - Met Office hourly parsing (`hourly_today`) returned nothing on the 28 Nov refresh: the live page structure differs from the fixture. `met_weather()` now logs `::warning title=Met Office hourly not parsed::` with the table structure; read it from the next run's log and fix the parser.
   - 28 Nov refresh: Google News returned no entries to the GitHub runner (Local 0, Arsenal news 0 fresh, AI only from OpenAI's feed). Fixed by browser-UA fetching with retries plus publisher RSS feeds (`PUBLISHER_FEEDS`); the publisher feed URLs were not reachable from the sandbox and are unverified until a run's warnings show which return items.
   - Arsenal last result (24 Nov, 1–1 v Dortmund) lacked summary/stadium, so it was carried forward from 18 Nov.
+  - Run 402 (28 Nov) confirmed Google News works again with the browser user agent (10 AI stories, 5 Anthropic). It picked `gagaku-imperial-court-music`, whose Commons picture is only 429×189; v7.3 selection now rejects such facts. 11+ catalogue facts are known to be undersized (12 Nov audit).
   - 74 of the unused fact-catalogue entries point at missing Commons files (12 Nov audit); Pete to decide.
   - The UI check's Fun sale-card assertion fails on the stale 18 Nov data (pre-existing).
 
 ## 6. Decision log (Pete's decisions, newest first)
 
+- **28 Nov 2026 (latest)**: Pete only uses Claude: Claude and Anthropic AI stories always have preference. The fact of the day must always have a high-res, visually stunning picture, perfectly framed next to it.
 - **28 Nov 2026 (later)**: Remove Did you know?; keep just the fact of the day. AI news must not be empty (it was, because Google News failed). Never use Bing; use other story sources (publishers' own feeds). The desktop rain effect looked out of line; make it a much more dynamic, high-quality effect.
 - **28 Nov 2026**: Greeting stays dynamic (Good morning/afternoon/evening). Replace the footer "fact of the day" with a section of simple, fascinating facts you click to find out more, with a small picture and effect ("Did you know?", drawn from already-published verified catalogue facts, excluding the last 30 days). Arsenal tile: last result for two days after a match, otherwise next fixture: approved. Navigation: an ultra-cool, white, dynamic, well-hidden menu; main navigation is by clicking through the single page. Publish when done. Keep detailed CLAUDE.md and DESIGN.md as the knowledge bank, read before answering.
 - **27 Nov 2026**: Living sky redesign (v7): sky gradient, Geist, template summary, Your day line, bento tiles with detail sheets, new Home order; remove Markets and UK News; Local/AI/Sweden last 7 days only; Local up to 12; TV Picks 3 with 1–2 documentaries, 6 alternatives.

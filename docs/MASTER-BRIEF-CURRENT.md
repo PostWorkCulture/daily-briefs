@@ -1,10 +1,15 @@
 # MASTER BRIEF - CURRENT
 
-Version 7.2, 28 November 2026. Owner: Pete.
+Version 7.3, 28 November 2026. Owner: Pete.
 Repo: PostWorkCulture/daily-briefs
 Live: https://postworkculture.github.io/daily-briefs/
 
 This is the single source of truth. Preserve every requirement unless Pete explicitly supersedes it. Never change or remove an unrelated section, route, control, field, data source, link, colour treatment, or responsive behaviour. Flag conflicts before editing. Update this file and CHANGELOG.md after approved specification changes. Run QA-CHECKLIST.md after material work.
+
+## Claude first and a stunning fact picture (v7.3, 28 November 2026)
+
+- **AI**: Pete only uses Claude, so Anthropic/Claude stories always lead AI, in the refresh and again in the browser: official anthropic.com news/research/engineering first, then other Claude/Anthropic reporting, then Anthropic stock-market items, then everyone else (up to 7 Anthropic/Claude stories). Pages that are not articles are rejected: anthropic.com product/company/careers pages and finance quote pages (for example `stock price, news, quote`).
+- **Fact of the day** (footer): always shown with a high-resolution, visually striking picture of the exact place, framed beside the fact on desktop (7/5 split, photo left) and above it on mobile (16:10), with a soft fade-in. Selection downloads and measures each candidate's picture and skips any fact whose picture is missing or below 2,200 × 1,000; if today's fact fails, it is replaced. `validate_brief.py` refuses an edition whose cached fact picture is below 2,200 × 1,000. The browser shows the picture only once it has loaded at ≥1,600 × 900; otherwise the fact stays text-only.
 
 ## Fact of the day, news sources and weather motion (v7.2, 28 November 2026)
 

@@ -252,6 +252,17 @@
     host.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Your day from 06:00 to midnight"><title>Your day from 06:00 to midnight</title>${svg.join('')}</svg>${note}`;
   }
 
+  /* Pete only uses Claude: Anthropic/Claude stories always lead the AI tile
+     (official anthropic.com news first), keeping the refresh order otherwise. */
+  const CLAUDE_RE = /\b(?:anthropic|claude)\b/i;
+  function claudeFirst(items) {
+    const finance = x => /\bstocks?\b|\bshares?\b|\bIPO\b|\brall(y|ied|ies)\b|\$\d|\bvaluation\b/i.test(x.title || '');
+    const rank = x => (CLAUDE_RE.test(`${x.title} ${x.source} ${x.url}`) ? (/anthropic\.com\/(news|research|engineering)\//i.test(x.url || '') ? 0 : finance(x) ? 2 : 1) : 3);
+    const article = x => !(/^https?:\/\/(www\.)?anthropic\.com\//i.test(x.url || '') && !/anthropic\.com\/(news|research|engineering)\//i.test(x.url || ''))
+      && !/stock price,? news,? (&|and )?quote|\(\d{3,5}\.(HK|SS|SZ|T|KS)\)|co-?founders? (&|and) executives/i.test(`${x.title} ${x.source}`);
+    return (items || []).filter(article).map((x, i) => [x, i]).sort((a, b) => rank(a[0]) - rank(b[0]) || a[1] - b[1]).map(([x]) => x);
+  }
+
   /* ---------- Tile faces ---------- */
   function rollAttr(n) { return Number.isFinite(+n) ? ` data-roll="${+n}"` : ''; }
   function newsRows(items, n) {
@@ -372,7 +383,23 @@
     const fact = data.worldFact || {};
     const refreshed = /refreshed\s+(.+)$/i.exec(data.updatedLabel || '');
     const date = String(data.updatedLabel || '').replace(/\s*·\s*refreshed\b.*$/i, '');
-    el.innerHTML = `${fact.id ? `<p class="sky-fact"><span>Fact of the day</span> <a href="${esc(fact.sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(fact.fact)}</a></p>` : ''}<p class="sky-refresh">${refreshed ? `Refreshed ${esc(refreshed[1])} · ${esc(date)}` : esc(date)}</p>`;
+    const pic = fact.localImage || '';
+    el.innerHTML = `${fact.id ? `<figure class="sky-fact${pic ? ' has-pic' : ''}">${pic ? `<a class="sky-fact-media" href="${esc(fact.sourceUrl)}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img alt="" decoding="async" loading="lazy" data-src="${esc(pic)}"></a>` : ''}<figcaption class="sky-fact-copy"><span>Fact of the day</span><a href="${esc(fact.sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(fact.fact)}</a><small>${esc([fact.place, fact.locationContext || fact.country].filter(Boolean).join(' · '))}${fact.photoCredit ? ` · Photo ${esc(fact.photoCredit)}` : ''}</small></figcaption></figure>` : ''}<p class="sky-refresh">${refreshed ? `Refreshed ${esc(refreshed[1])} · ${esc(date)}` : esc(date)}</p>`;
+  }
+
+  /* The fact picture appears only once it has loaded at high resolution; a small
+     or failed image leaves the fact text-only rather than showing a poor picture. */
+  function loadFactPicture() {
+    const img = document.querySelector('.sky-fact-media img[data-src]');
+    if (!img) return;
+    const probe = new Image();
+    probe.onload = () => {
+      if (probe.naturalWidth >= 1600 && probe.naturalHeight >= 900) { img.src = probe.src; img.closest('.sky-fact')?.classList.add('pic-ready'); }
+      else img.closest('.sky-fact')?.classList.remove('has-pic');
+    };
+    probe.onerror = () => img.closest('.sky-fact')?.classList.remove('has-pic');
+    probe.src = img.dataset.src;
+    img.removeAttribute('data-src');
   }
 
   /* ---------- Layout per profile ---------- */
@@ -505,12 +532,13 @@
     arsenalTile(data.arsenal);
     comingFace();
     newsTile('local', newest(withinWeek(data.sections?.['Local news'])).slice(0, 12), 6, 'No local stories from the last seven days.', 'news', 'Open News');
-    newsTile('ai', withinWeek(data.sections?.AI).slice(0, 10), 4, 'No AI stories from the last seven days.', 'ai', 'Open AI');
+    newsTile('ai', claudeFirst(withinWeek(data.sections?.AI)).slice(0, 10), 4, 'No AI stories from the last seven days.', 'ai', 'Open AI');
     newsTile('sweden', newest(withinWeek(data.sections?.Sweden)).slice(0, 10), 4, 'No Sweden stories from the last seven days.', 'news', 'Open News');
     didaTile();
     worldDetail(data.worldFact);
     birthdayTile();
     footer(data);
+    loadFactPicture();
     layout();
     renderDay(data);
     riseTiles();

@@ -1,3 +1,12 @@
+## 28 November 2026 (latest): Claude first, framed high-res Fact of the day (master brief v7.3)
+
+- **Pete**: "I only use Claude, so Claude and Anthropic AI stories should always have preference." "The fact of the day should always have a high res, visually stunning picture, perfectly framed next to it."
+- **Run 402** confirmed the v7.2 Google News fix (AI 10 stories, 5 Anthropic/Claude) but published an Anthropic company page (`Co-Founders & Executives`), a Yahoo Finance quote page, and a fact (`gagaku-imperial-court-music`) whose picture is only 429×189.
+- **`scripts/refresh.py`**: `ANTHROPIC_AI_MAX` 5 → 7; `anthropic_first()` ranks official anthropic.com news/research/engineering first, then other Claude/Anthropic reporting, then stock-market chatter; `ai_item_is_article()` rejects anthropic.com non-news pages and finance quote pages before ranking, at assembly and for carried items (`SECTION_SCOPE_CHECKS["AI"]`). Fact selection takes `check_fact_image`: candidates (up to 15) are downloaded and measured; below 2,200×1,000 or missing → skipped with a warning; today's fact is replaced if its picture fails; no qualifying candidate → refuses rather than publish low-res. `cache_world_fact_image()` reuses the checked download and refuses small pictures.
+- **`scripts/validate_brief.py`**: the cached fact picture must exist and be ≥2,200×1,000.
+- **Front end**: the footer Fact of the day is a framed glass card with the picture beside it (stacked on mobile), shown only after a high-resolution load. The AI tile sorts Claude/Anthropic first and hides non-article pages in the browser too.
+- **Tests**: new `tests/test_ai_and_fact_quality.py` (7 tests). 211 tests pass.
+
 ## 28 November 2026 (later): Fact of the day back, news sources hardened, new weather motion (master brief v7.2)
 
 - **First refresh since 18 Nov** (run 401, manual dispatch after Actions was re-enabled) published 28 Nov, but Google News returned no entries to the runner: Local news 0, Arsenal news 0 fresh (7 carried), AI only 6 OpenAI feed items (no Anthropic), and Met Office hourly values were empty. The Arsenal last result (24 Nov v Dortmund) lacked summary/stadium and was carried forward.

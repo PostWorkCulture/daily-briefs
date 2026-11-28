@@ -255,7 +255,42 @@ JOB_DIRECTORY_TITLE = re.compile(
 JOB_SCHEMA_FIELDS = frozenset({"company", "salary", "postedDate", "location", "sector", "aiRelated"})
 
 
-def world_fact_for_today() -> dict:
+# 28 Nov 2026: the fact of the day must always have a high-resolution picture.
+# Selection now downloads and checks each candidate's image (>= 2,200 x 1,000)
+# and skips facts whose picture is missing or too small.
+FACT_IMAGE_MIN = (2200, 1000)
+FACT_IMAGE_CHECK_LIMIT = 15
+_FACT_IMAGES: dict[str, "Image.Image"] = {}
+
+
+def download_fact_image(item: dict):
+    src = str(item.get("image") or "")
+    if not src.startswith("https://"):
+        return None
+    response = requests.get(src, headers={**NEWS_HEADERS, "Accept": "image/avif,image/webp,image/*,*/*;q=0.8"}, timeout=30)
+    response.raise_for_status()
+    return ImageOps.exif_transpose(Image.open(BytesIO(response.content))).convert("RGB")
+
+
+def check_fact_image(item: dict) -> bool:
+    """True when the fact's picture downloads at the minimum resolution; keeps it for caching."""
+    fid = str(item.get("id") or "")
+    if fid in _FACT_IMAGES:
+        return True
+    try:
+        image = download_fact_image(item)
+    except Exception as exc:
+        warn("World fact image", f"{fid}: picture unavailable ({type(exc).__name__}); fact skipped")
+        return False
+    if image is None or image.width < FACT_IMAGE_MIN[0] or image.height < FACT_IMAGE_MIN[1]:
+        size = f"{image.width}x{image.height}" if image is not None else "none"
+        warn("World fact image", f"{fid}: picture is {size}, below {FACT_IMAGE_MIN[0]}x{FACT_IMAGE_MIN[1]}; fact skipped")
+        return False
+    _FACT_IMAGES[fid] = image
+    return True
+
+
+def world_fact_for_today(image_check=None) -> dict:
     try:
         catalog = json.loads(FACT_CATALOG.read_text(encoding="utf-8"))
     except Exception as exc:
@@ -295,6 +330,13 @@ def world_fact_for_today() -> dict:
 
     today = NOW.date().isoformat()
     today_row = next((row for row in used if row.get("date") == today), None)
+    if today_row and image_check is not None:
+        current = next((item for item in catalog if item["id"] == today_row["id"]), None)
+        if current is None or not image_check(current):
+            # Today's fact cannot be shown with a high-resolution picture: replace it.
+            used.remove(today_row)
+            used_ids = [str(row.get("id") or "") for row in used]
+            today_row = None
     if today_row:
         selected_id = today_row["id"]
     else:
@@ -312,10 +354,15 @@ def world_fact_for_today() -> dict:
         previous = next((item for item in catalog if item["id"] == previous_id), None)
         previous_category = str((previous or {}).get("category") or "").casefold()
         # Avoid two consecutive days of the same kind of fact when another is available.
-        selected = next(
-            (item for item in pool if str(item.get("category") or "").casefold() != previous_category),
-            pool[0] if pool else None,
-        )
+        ordered = [item for item in pool if str(item.get("category") or "").casefold() != previous_category]
+        ordered += [item for item in pool if item not in ordered]
+        ordered += [item for item in human_first if item not in ordered]
+        if image_check is None:
+            selected = ordered[0] if ordered else None
+        else:
+            selected = next((item for item in ordered[:FACT_IMAGE_CHECK_LIMIT] if image_check(item)), None)
+            if selected is None and ordered:
+                raise RuntimeError("No unused human-first fact has a high-resolution picture; refusing to publish a low-resolution fact")
         if selected is None:
             raise RuntimeError("Human-first fact catalogue exhausted; refusing to publish a general fallback")
         selected_id = selected["id"]
@@ -335,6 +382,13 @@ def cache_world_fact_image(fact: dict) -> None:
         return
     output = SCENERY_IMAGE_DIR / "world-fact.webp"
     SCENERY_IMAGE_DIR.mkdir(parents=True, exist_ok=True)
+    preloaded = _FACT_IMAGES.get(str(fact.get("id") or ""))
+    if preloaded is not None:
+        preloaded.save(output, "WEBP", quality=88, method=6)
+        digest = hashlib.sha256(output.read_bytes()).hexdigest()[:12]
+        fact["localImage"] = f"assets/scenery/world-fact.webp?v={digest}"
+        fact["imageWidth"], fact["imageHeight"] = preloaded.width, preloaded.height
+        return
     try:
         response = requests.get(
             src,
@@ -343,7 +397,9 @@ def cache_world_fact_image(fact: dict) -> None:
         )
         response.raise_for_status()
         image = ImageOps.exif_transpose(Image.open(BytesIO(response.content))).convert("RGB")
-        image.save(output, "WEBP", quality=85, method=6)
+        if image.width < FACT_IMAGE_MIN[0] or image.height < FACT_IMAGE_MIN[1]:
+            raise ValueError(f"picture is {image.width}x{image.height}, below {FACT_IMAGE_MIN[0]}x{FACT_IMAGE_MIN[1]}")
+        image.save(output, "WEBP", quality=88, method=6)
     except Exception as exc:
         # Never pair today's fact with yesterday's photo: drop the stale cache
         # so the card shows no image rather than the wrong place.
@@ -615,7 +671,22 @@ GOOGLE_MINOR = re.compile(
     re.I,
 )
 GOOGLE_AI_MAX = 2
-ANTHROPIC_AI_MAX = 5
+ANTHROPIC_AI_MAX = 7  # 28 Nov 2026: Pete only uses Claude; Anthropic/Claude stories always lead AI.
+# Pages that are not news articles: anthropic.com product/company pages and finance quote pages.
+ANTHROPIC_NEWS_PATH = re.compile(r"^https?://(?:www\.)?anthropic\.com/(?:news|research|engineering)/", re.I)
+AI_NON_ARTICLE = re.compile(
+    r"stock price,? news,? (?:&|and )?quote|\bshare price (?:today|chart)\b|\(\d{3,5}\.(?:HK|SS|SZ|T|KS)\)|"
+    r"\bco-?founders? (?:&|and) executives\b|\bcareers?\b at anthropic",
+    re.I,
+)
+AI_FINANCE_CHATTER = re.compile(r"\bstocks?\b|\bshares?\b|\bIPO\b|\brall(?:y|ied|ies)\b|\$\d|\bvaluation\b|\bmarket cap\b", re.I)
+
+
+def ai_item_is_article(item: dict) -> bool:
+    url = str(item.get("url") or "")
+    if re.match(r"^https?://(?:www\.)?anthropic\.com/", url, re.I) and not ANTHROPIC_NEWS_PATH.match(url):
+        return False
+    return not AI_NON_ARTICLE.search(f"{item.get('title', '')} {item.get('source', '')}")
 
 
 def ai_text(item: dict) -> str:
@@ -645,7 +716,15 @@ def anthropic_first(items: list[dict]) -> list[dict]:
     def newest(group: list[dict]) -> list[dict]:
         return sorted(group, key=lambda x: str(x.get("publishedAt") or ""), reverse=True)
 
-    anthropic = dedupe_ai_stories(newest([x for x in items if is_anthropic_ai(x)]))[:ANTHROPIC_AI_MAX]
+    def anthropic_rank(group: list[dict]) -> list[dict]:
+        # Official Anthropic news first, then product and company reporting, then stock-market chatter.
+        group = newest(group)
+        return sorted(group, key=lambda x: (
+            0 if ANTHROPIC_NEWS_PATH.match(str(x.get("url") or "")) or str(x.get("source") or "").casefold() == "anthropic" else 1,
+            1 if AI_FINANCE_CHATTER.search(str(x.get("title") or "")) else 0,
+        ))
+
+    anthropic = dedupe_ai_stories(anthropic_rank([x for x in items if is_anthropic_ai(x)]))[:ANTHROPIC_AI_MAX]
     google = dedupe_ai_stories(newest([x for x in items if is_google_ai(x) and google_major_announcement(x)]))[:GOOGLE_AI_MAX]
     others = newest([x for x in items if not is_anthropic_ai(x) and not is_google_ai(x)])
     return dedupe_ai_stories(anthropic + google + others)
@@ -1722,6 +1801,7 @@ def arsenal_snapshot(news: list[dict], transfers: list[dict], transfer_rumours: 
 SECTION_MINIMUMS = {"Local news": LOCAL_NEWS_LIMIT, "AI": 3, "Arsenal news": 3, "Sweden": 3}
 SECTION_SCOPE_CHECKS = {
     "Local news": lambda item: local_news_item_is_in_scope(item),
+    "AI": lambda item: ai_item_is_article(item),
 }
 CARRIED_SECTIONS: dict[str, str] = {}
 
@@ -1794,11 +1874,11 @@ def resilient_section(section: str, build, minimum: int | None = None) -> list[d
 
 def build_profiles() -> dict[str, dict]:
     previous_position = previous_arsenal_position()
-    wx = weather(); cal = calendar_events(); world_fact = world_fact_for_today()
+    wx = weather(); cal = calendar_events(); world_fact = world_fact_for_today(check_fact_image)
     cache_world_fact_image(world_fact)
     try:
       frontier_ai = editorial_news(
-        anthropic_first(
+        anthropic_first([x for x in
             merge_news(
                 google_news(f'site:anthropic.com when:{NEWS_WINDOW_DAYS}d', 12, NEWS_WINDOW_DAYS),
                 google_news('(Anthropic OR "Claude AI" OR "Claude Opus" OR "Claude Sonnet" OR "Claude Haiku" OR "Claude Code") when:4d', 16, 4),
@@ -1809,6 +1889,7 @@ def build_profiles() -> dict[str, dict]:
                 publisher_news("AI", 8, NEWS_WINDOW_DAYS),
                 limit=80,
             )
+            if ai_item_is_article(x)]
         ),
         7,
       )
@@ -1820,7 +1901,7 @@ def build_profiles() -> dict[str, dict]:
             chinese_ai = live_chinese_ai()
         except Exception:
             chinese_ai = previous_chinese_ai()
-        return dedupe_ai_stories(frontier_ai[:7] + chinese_ai)[:10]
+        return [x for x in dedupe_ai_stories(frontier_ai[:7] + chinese_ai) if ai_item_is_article(x)][:10]
     ai = resilient_section("AI", frontier_and_chinese_ai)
     arsenal_news = resilient_section("Arsenal news", lambda: first_team_arsenal_news(merge_news(google_news('Arsenal FC when:3d', 8, 3), publisher_news("Arsenal news", 8, 3), limit=24)))
     try:

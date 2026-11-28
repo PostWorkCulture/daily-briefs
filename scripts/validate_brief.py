@@ -122,6 +122,11 @@ for profile in ('pete','sofia'):
     assert fact.get('date')==history[-1].get('date'), f'{profile}: current fact date does not match history'
     assert str(fact.get('sourceUrl') or '').startswith('https://'), f'{profile}: fact has no verified source'
     assert str(fact.get('image') or '').startswith('https://'), f'{profile}: fact has no matched image'
+    local_image=str(fact.get('localImage') or '').split('?',1)[0]
+    assert local_image and Path(local_image).exists(), f'{profile}: fact of the day has no cached high-resolution picture'
+    from PIL import Image as _Image
+    with _Image.open(local_image) as _pic:
+        assert _pic.width>=2200 and _pic.height>=1000, f'{profile}: fact of the day picture is only {_pic.width}x{_pic.height} (needs 2200x1000)'
     assert str(fact.get('locationContext') or '').strip(), f'{profile}: fact has no country/region context'
     catalog_fact=next(item for item in catalog if item.get('id')==fact.get('id'))
     assert catalog_fact.get('editorialStatus')!='retired', f'{profile}: retired fact was published'
