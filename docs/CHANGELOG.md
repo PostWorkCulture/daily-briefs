@@ -1,3 +1,9 @@
+## 28 November 2026: Playful Dida tile (master brief v7.5)
+
+- **Pete**: "The Dida section could show more/more pictures as there's lots of white space - this should be a super fun section with dynamic moving effects too."
+- `js/living-sky.js` `didaTile()` now renders all four of today's activities (from the Dida page's own cards) as a 2×2 mosaic with colour-framed 16:9 illustrations, colourful titles and a `Today's adventure` badge; the sheet shows all four with steps. `css/living-sky.css`: staggered bobbing, slow picture drift, springy hover lift/tilt, rising confetti bubbles in the activity colours; all off under reduced motion. Around the world centres its fact vertically when the row grows.
+- **Validation**: responsive UI check passes on mobile, desktop and widescreen.
+
 ## 28 November 2026: Molesey and Hampton Court first, Your day redrawn, cache-busting (master brief v7.4)
 
 - **Pete**: "Local news should give preference to any news, events in West or East Molesey or Hampton Court." The home-area pattern now includes Hampton Court; a Hampton Court search was added; `home_area_first()` puts home-area stories first (newest first), then the rest newest first, in `refresh.py` (selection, top-up, final gate), `validate_brief.py`, the News view (`tabs-dida.js`) and the Home tile. This replaces the strict newest-to-oldest display rule.

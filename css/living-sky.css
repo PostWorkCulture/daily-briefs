@@ -151,15 +151,35 @@ html body #tvTile .watch-card:first-child b{font-size:19px!important}
 .sky-tv-list small{color:#ffd477;font-size:12px}
 .sky-tv-list a{color:var(--sky-ink);font-size:13px;margin-left:6px}
 
-/* Dida */
-.dida-face{display:grid;grid-template-columns:minmax(0,120px) minmax(0,1fr);gap:16px;align-items:center}
-.dida-face img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:16px}
-.dida-face-kicker{margin:0;font-size:12px;color:var(--sky-faint)}
-.dida-face-title{margin:4px 0 0;font-size:20px;font-weight:500;line-height:1.25}
+/* Dida (v7.5): playful mosaic of today's four activities */
+.tile-dida{overflow:hidden}
+.dida-play{position:relative;height:100%}
+.dida-mosaic{position:relative;z-index:1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.dida-mini{margin:0;display:flex;flex-direction:column;gap:8px;transform-origin:50% 80%;
+  animation:dida-bob 5.5s ease-in-out infinite;animation-delay:calc(var(--i) * -1.3s)}
+.dida-mini-art{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:rgba(255,255,255,.08);
+  box-shadow:0 0 0 2px color-mix(in srgb,var(--c) 55%,transparent),0 10px 24px rgba(0,0,0,.22);
+  transition:transform .45s cubic-bezier(.34,1.56,.64,1),box-shadow .3s}
+.dida-mini-art img{width:100%;height:100%;object-fit:cover;display:block;animation:dida-drift 14s ease-in-out infinite alternate;animation-delay:calc(var(--i) * -3.5s)}
+.dida-mini:hover .dida-mini-art{transform:translateY(-6px) rotate(calc((var(--i) - 1.5) * 1.4deg)) scale(1.04);box-shadow:0 0 0 3px var(--c),0 18px 34px rgba(0,0,0,.3)}
+.dida-mini figcaption{display:flex;flex-direction:column;gap:3px;min-width:0}
+.dida-mini figcaption b{font-size:15px;font-weight:600;line-height:1.25;color:var(--c);text-shadow:0 1px 10px rgba(0,0,0,.25)}
+.dida-mini-badge{position:absolute;left:10px;top:10px;box-shadow:0 4px 14px rgba(0,0,0,.25);font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#0b1020;background:var(--c);padding:3px 8px;border-radius:999px}
+.dida-confetti{position:absolute;inset:-20px -20px -20px -20px;z-index:0;pointer-events:none;overflow:hidden}
+.dida-confetti i{position:absolute;left:var(--x);bottom:-20px;width:var(--s);height:var(--s);border-radius:50%;background:var(--c);opacity:0;
+  animation:dida-rise var(--d) linear infinite;animation-delay:var(--delay)}
+.dida-confetti i:nth-child(3n){border-radius:3px;transform:rotate(20deg)}
+@keyframes dida-bob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-5px) rotate(calc((var(--i) - 1.5) * .6deg))}}
+@keyframes dida-drift{from{transform:scale(1.02) translateX(-1.5%)}to{transform:scale(1.08) translateX(1.5%)}}
+@keyframes dida-rise{0%{transform:translateY(0) rotate(0);opacity:0}12%{opacity:.55}85%{opacity:.35}100%{transform:translateY(-420px) rotate(240deg);opacity:0}}
+@media(max-width:560px){.dida-mosaic{gap:10px}.dida-mini figcaption b{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.dida-mini,.dida-mini-art img,.dida-confetti i{animation:none!important}.dida-confetti{display:none}.dida-mini-art{transition:none}}
 
 /* Around the world (fact first, full-colour image) */
 html body #sceneryPanel.tile{display:flex!important;grid-template-columns:none!important}
-#sceneryPanel .world-face{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+#sceneryPanel .world-face{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;align-items:stretch}
+html body #sceneryPanel .scenery-card{height:100%!important}
+html body #sceneryPanel .scenery-fact{display:flex!important;flex-direction:column;justify-content:center;gap:6px}
 html body #sceneryPanel .scenery-fact{margin:0!important;min-height:0!important;padding:4px!important;border-color:transparent!important;border-radius:12px!important;background:none!important;color:inherit;text-decoration:none;display:block}
 html body #sceneryPanel .scenery-fact span{color:var(--sky-faint)!important;font-size:11px;letter-spacing:.1em}
 html body #sceneryPanel .scenery-fact p{color:var(--sky-ink)!important;font-size:15px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}

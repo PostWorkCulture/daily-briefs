@@ -86,7 +86,7 @@ A header row (`.tile-head` with a title `<button class="tile-open">` and a kicke
 | Coming up | Bin type, clocks, next festive date with countdowns | Supplied-artwork reminder cards, `Days out nearby` (Fun), `All birthdays` |
 | Local news | 6 headlines (2 columns) | Up to 12, `Open News` |
 | TV Picks | Exact-artwork cards (3), Hide | Picks with blurbs and links, hidden-picks restore panel |
-| Dida | Today's activity image and title | Two activity cards, `Open Dida` |
+| Dida | 2×2 mosaic of today's four activities (16:9 illustrations framed in each activity colour, colourful titles, `Today's adventure` badge on the first); cards bob (5.5 s, staggered), pictures drift (14 s), hover lifts and tilts with a springy ease; confetti bubbles in the activity colours rise behind | All four activity cards with steps, `Open Dida` |
 | Around the world | Fact first, then the full-colour place image | Fact, place line, image, sources |
 | AI / Sweden | 4 headlines; AI always Claude/Anthropic first (official news, other reporting, stock items), non-article pages hidden | Up to 10, `Open AI` / `Open News` |
 | Birthday (birthday month) | This month's people, date, milestone, countdown | Same list, `All birthdays` |
@@ -123,6 +123,7 @@ Counts scale with tile area. The effect pauses off-screen (IntersectionObserver)
 | Now pulse | scale 1 → 3.2 and fade, 2.2 s infinite | hidden |
 | Weather motion | canvas particles (see Weather motion); chosen from the written condition | off |
 | Sheet | fade/scale .32 s; slides up on mobile | off |
+| Dida | cards bob 5.5 s staggered; pictures drift 14 s; confetti rises 7–13 s; hover lift/tilt .45 s spring | off |
 | Menu | fade .35 s; items slide 22 px with stagger; dot scale .25 s | instant |
 
 ## 6. Accessibility
@@ -142,6 +143,8 @@ Counts scale with tile area. The effect pauses off-screen (IntersectionObserver)
 - Legacy stylesheets (`signal-grid.css`, `editorial-system.css`, …) still style destination pages and components inside sheets; `living-sky.css` loads last and overrides Home, the canvas and the navigation.
 
 ## 8. Design history
+
+- **v7.5, 28 Nov 2026**: Dida becomes a playful four-picture mosaic with bobbing cards, drifting pictures and rising confetti; Around the world centres its fact vertically when the row is taller.
 
 - **v7.4, 28 Nov 2026**: Your day is redrawn at real pixel size (desktop no longer scales the type and lines up), the rain hatching marks only the heaviest hours, and calendar-band space appears only when there are timed events.
 

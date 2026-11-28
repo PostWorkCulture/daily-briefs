@@ -371,15 +371,25 @@
     $('#birthdayFace').innerHTML = `<ul class="sky-birthdays">${list.map(row).join('')}</ul>`;
     $('#birthdayDetail').innerHTML = `<ul class="sky-birthdays">${list.map(row).join('')}</ul><div class="sheet-actions"><button type="button" data-goto-view="birthdays">All birthdays</button></div>`;
   }
+  /* Dida (v7.5): all four of today's activities as a playful picture mosaic.
+     The pictures are the original clay/storybook illustrations (not photos of
+     Dida), shown at their native 16:9 like the Dida page. */
   function didaTile() {
-    const card = $('#didaContent .dida-card');
+    const cards = [...document.querySelectorAll('#didaContent .dida-card')];
     const face = $('#didaFace'), detail = $('#didaDetail');
     if (!face) return;
-    if (!card) { face.innerHTML = '<p class="sky-empty">Today’s activity is loading.</p>'; return; }
-    const img = card.querySelector('img'), title = card.querySelector('.dida-card-title')?.textContent || '';
-    face.innerHTML = `<div class="dida-face">${img ? `<img src="${esc(img.getAttribute('src'))}" alt="${esc(img.alt)}" loading="lazy">` : ''}<div><p class="dida-face-kicker">Today’s idea</p><p class="dida-face-title">${esc(title)}</p></div></div>`;
-    const cards = [...document.querySelectorAll('#didaContent .dida-card')].slice(0, 2).map(c => c.outerHTML).join('');
-    detail.innerHTML = `<div class="dida-grid sheet-dida">${cards}</div><div class="sheet-actions"><button type="button" data-goto-view="dida">Open Dida</button></div>`;
+    if (!cards.length) { face.innerHTML = '<p class="sky-empty">Today’s activities are loading.</p>'; return; }
+    const acts = cards.slice(0, 4).map(card => ({
+      src: card.querySelector('img')?.getAttribute('src') || '',
+      alt: card.querySelector('img')?.alt || '',
+      title: card.querySelector('.dida-card-title')?.textContent.trim() || '',
+      colour: card.querySelector('.dida-card-title')?.style.color || '#ffd166'
+    }));
+    const palette = acts.map(a => a.colour);
+    const confetti = Array.from({ length: 16 }, (_, i) =>
+      `<i style="--c:${esc(palette[i % palette.length])};--x:${(i * 61) % 100}%;--d:${(7 + (i * 37) % 7).toFixed(1)}s;--delay:${((i * 53) % 70) / 10}s;--s:${6 + (i * 29) % 9}px"></i>`).join('');
+    face.innerHTML = `<div class="dida-play"><div class="dida-confetti" aria-hidden="true">${confetti}</div><div class="dida-mosaic">${acts.map((a, i) => `<figure class="dida-mini" style="--c:${esc(a.colour)};--i:${i}"><div class="dida-mini-art">${a.src ? `<img src="${esc(a.src)}" alt="${esc(a.alt)}" loading="lazy" decoding="async">` : ''}${i === 0 ? '<span class="dida-mini-badge">Today’s adventure</span>' : ''}</div><figcaption><b>${esc(a.title)}</b></figcaption></figure>`).join('')}</div></div>`;
+    detail.innerHTML = `<div class="dida-grid sheet-dida">${cards.slice(0, 4).map(c => c.outerHTML).join('')}</div><div class="sheet-actions"><button type="button" data-goto-view="dida">Open Dida</button></div>`;
   }
   function worldDetail(fact = {}) {
     const detail = $('#worldDetail');

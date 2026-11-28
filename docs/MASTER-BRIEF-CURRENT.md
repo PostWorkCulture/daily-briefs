@@ -1,10 +1,14 @@
 # MASTER BRIEF - CURRENT
 
-Version 7.4, 28 November 2026. Owner: Pete.
+Version 7.5, 28 November 2026. Owner: Pete.
 Repo: PostWorkCulture/daily-briefs
 Live: https://postworkculture.github.io/daily-briefs/
 
 This is the single source of truth. Preserve every requirement unless Pete explicitly supersedes it. Never change or remove an unrelated section, route, control, field, data source, link, colour treatment, or responsive behaviour. Flag conflicts before editing. Update this file and CHANGELOG.md after approved specification changes. Run QA-CHECKLIST.md after material work.
+
+## Playful Dida tile (v7.5, 28 November 2026)
+
+- The Home **Dida** tile shows all four of today's activities as a 2×2 picture mosaic (the original clay/storybook illustrations at their native 16:9, each framed in its activity colour with its colourful title; the first badged `Today's adventure`). It is a super-fun section: cards float and bob gently on a stagger, pictures drift slowly, cards lift and tilt on hover, and soft confetti bubbles in the activity colours rise behind them. All motion is off under reduced motion. The sheet shows all four activities with their steps and `Open Dida`. Dida photographs supplied by Pete remain protected and are not used here.
 
 ## Molesey and Hampton Court first (v7.4, 28 November 2026)
 
