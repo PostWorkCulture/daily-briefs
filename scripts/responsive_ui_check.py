@@ -560,7 +560,8 @@ def check_viewport(browser, name: str) -> None:
         )
         if not valid_bin_copy:
             raise AssertionError(f"{name}: Bin Day reminder copy is unclear: {bin_reminder_text}")
-        location_text = page.locator('#sceneryCountry').inner_text()
+        # v7.6: Around the world tile removed; the footer Fact of the day carries the place line.
+        location_text = page.locator('.sky-fact-copy small').inner_text()
         location_place, separator, location_region = location_text.partition('·')
         if not separator or not location_place.strip() or not location_region.strip():
             raise AssertionError(f"{name}: Fact location lacks wider country/region context: {location_text}")
@@ -642,7 +643,7 @@ def check_viewport(browser, name: str) -> None:
         nav_click(page, "home")
 
         sheet_for = {'#homeReminders .home-reminder-card': '#homeRemindersSection', '.uk-extreme': '#weatherPanel'}
-        for selector in ('#homeReminders .home-reminder-card', '#sceneryFact', '#sceneryCard', '.uk-extreme'):
+        for selector in ('#homeReminders .home-reminder-card', '.uk-extreme'):
             if selector in sheet_for:
                 open_sheet(page, sheet_for[selector])
             else:
@@ -936,7 +937,7 @@ def check_viewport(browser, name: str) -> None:
         page.mouse.move(1, 1)
         page.wait_for_timeout(250)
         page.wait_for_function(
-            "() => !document.querySelector('#sceneryImage')?.hidden && document.querySelector('#sceneryImage')?.naturalWidth > 0",
+            "() => document.querySelector('.sky-fact.pic-ready .sky-fact-media img')?.naturalWidth > 0",
             timeout=5000,
         )
         failures = []
@@ -959,8 +960,8 @@ def check_viewport(browser, name: str) -> None:
               const htmlStyle = getComputedStyle(document.documentElement);
               const bodyStyle = getComputedStyle(document.body);
               const rgb = htmlStyle.backgroundColor.match(/\d+(?:\.\d+)?/g)?.slice(0, 3).map(Number) || [0, 0, 0];
-              const fact = document.querySelector('#sceneryFact');
-              const image = document.querySelector('#sceneryCard');
+              const fact = document.querySelector('.sky-fact-copy');
+              const image = document.querySelector('.sky-fact-media');
               const greeting = document.querySelector('#greeting');
               const date = document.querySelector('#briefDate');
               const nav = document.querySelector('#primaryNav');
@@ -982,7 +983,6 @@ def check_viewport(browser, name: str) -> None:
                 '#greeting',
                 '#homeRemindersSection .tile-head h2',
                 '#calendarSection .tile-head h2',
-                '#sceneryPanel .tile-head h2',
                 '#tvTile .tile-head h2',
                 '#view-news > .tab-panel > .section-head h2',
                 '#view-news .tab-group > h3',
@@ -1002,10 +1002,10 @@ def check_viewport(browser, name: str) -> None:
                 skyLayer: getComputedStyle(document.body, '::before').backgroundImage,
                 skyPhase: document.documentElement.dataset.sky || '',
                 bodyBackgroundColor: bodyStyle.backgroundColor,
-                factBeforeImage: Boolean(fact.compareDocumentPosition(image) & Node.DOCUMENT_POSITION_FOLLOWING),
-                factText: document.querySelector('#sceneryFactText')?.textContent?.trim() || '',
-                factHref: fact?.getAttribute('href') || '',
-                factLabel: document.querySelector('#sceneryFactLabel')?.textContent?.trim() || '',
+                factAndImage: Boolean(fact && image),
+                factText: document.querySelector('.sky-fact-copy a')?.textContent?.trim() || '',
+                factHref: fact?.querySelector('a')?.getAttribute('href') || '',
+                factLabel: document.querySelector('.sky-fact-copy span')?.textContent?.trim() || '',
                 weatherCards: weatherCards.map(card => ({
                   classes: card.className,
                   backgroundImage: getComputedStyle(card.querySelector('.uk-extreme-photo')).backgroundImage,
@@ -1018,10 +1018,10 @@ def check_viewport(browser, name: str) -> None:
                 canvasTitleColours: canvasTitles.map(node => getComputedStyle(node).color),
                 canvasTitleContrasts: canvasTitles.map(node => contrast(parseRgb(getComputedStyle(node).color), rgb)),
                 weatherTitleColour: getComputedStyle(document.querySelector('#weatherPanel .tile-head h2 .tile-open')).color,
-                sceneryImageFilter: getComputedStyle(document.querySelector('#sceneryImage')).filter,
-                sceneryImageVisible: !document.querySelector('#sceneryImage')?.hidden,
-                sceneryImageNaturalWidth: document.querySelector('#sceneryImage')?.naturalWidth || 0,
-                sceneryImageQuality: document.querySelector('#sceneryImage')?.dataset.quality || '',
+                sceneryImageFilter: getComputedStyle(document.querySelector('.sky-fact-media img')).filter,
+                sceneryImageVisible: !!document.querySelector('.sky-fact.pic-ready'),
+                sceneryImageNaturalWidth: document.querySelector('.sky-fact-media img')?.naturalWidth || 0,
+                sceneryImageQuality: document.querySelector('.sky-fact')?.className || '',
                 tvArtworkFilters: [...document.querySelectorAll('#watchStrip .watch-card.artwork')]
                   .map(card => getComputedStyle(card).filter),
                 heroBrandCount: document.querySelectorAll('.hero .hero-brand').length,
@@ -1035,7 +1035,7 @@ def check_viewport(browser, name: str) -> None:
                   '.section-kicker',
                   '.forecast-day small',
                   '.calendar-row p',
-                  '#sceneryFactText'
+                  '.sky-fact-copy a'
                 ].map(selector => ({
                   selector,
                   colour: document.querySelector(selector)
@@ -1081,13 +1081,13 @@ def check_viewport(browser, name: str) -> None:
             failures.append("duplicate topbar date, weather or profile text remains")
         if visual["dateTop"] > 48:
             failures.append(f"main date is not the first compact line: top={visual['dateTop']}")
-        if not visual["factBeforeImage"]:
-            failures.append("insane fact does not appear before its image")
+        if not visual["factAndImage"]:
+            failures.append("Fact of the day card lacks its text or picture")
         if not visual["factText"] or visual["factText"].startswith("Loading"):
             failures.append("daily world fact did not render")
         if not visual["factHref"].startswith("https://"):
             failures.append("daily world fact has no verified source link")
-        if not visual["factLabel"].startswith("Insane fact of the day"):
+        if visual["factLabel"] != "Fact of the day":
             failures.append(f"fact lead label changed: {visual['factLabel']}")
         if len(visual["weatherCards"]) != 2:
             failures.append(f"hottest and coldest weather image cards are not both present: {visual['weatherCards']}")
@@ -1339,8 +1339,13 @@ def check_viewport(browser, name: str) -> None:
             if any(colour not in approved_copy_colours for colour in news_copy_colours):
                 failures.append(f"{profile} News copy is outside the approved Signal Grid ink palette: {news_copy_colours}")
             news_card = page.locator('#newsTabGroups .tab-story').first
-            news_card.hover()
-            page.wait_for_timeout(250)
+            for _attempt in range(4):
+                news_card.scroll_into_view_if_needed()
+                page.wait_for_timeout(300)
+                news_card.hover()
+                page.wait_for_timeout(250)
+                if news_card.evaluate("el => el.matches(':hover')"):
+                    break
             news_shadow = news_card.evaluate("el => getComputedStyle(el).boxShadow")
             news_transform = news_card.evaluate("el => getComputedStyle(el).transform")
             if "124, 244, 106" not in news_shadow or news_transform != "none":

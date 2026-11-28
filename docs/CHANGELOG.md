@@ -1,3 +1,9 @@
+## 28 November 2026: Around the world tile removed (master brief v7.6)
+
+- **Pete**: "Remove around the world next to Dida and just have the fact of the day at the bottom as it's duplicated."
+- `index.html`: the `#sceneryPanel` tile is removed (`scenery-facts.js` stays loaded and is a no-op without its elements). `css/living-sky.css`: Dida spans the full row with four pictures across above 820 px. The fact selection, history and picture rules are unchanged; the fact shows once, in the footer card.
+- `scripts/responsive_ui_check.py`: fact assertions now target the footer Fact of the day card (text, source link, place line, picture loaded, full colour); the News hover check retries until the pointer is on the card (same as Birthday). Passes on mobile, desktop and widescreen.
+
 ## 28 November 2026: Playful Dida tile (master brief v7.5)
 
 - **Pete**: "The Dida section could show more/more pictures as there's lots of white space - this should be a super fun section with dynamic moving effects too."

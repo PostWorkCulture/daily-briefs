@@ -75,7 +75,7 @@ After every material change, report: Missing; Unexpectedly changed; Newly added;
 - [ ] An image-verified desktop lead places media left and copy right; mobile keeps lead media above its copy.
 - [ ] News and Arsenal media blocks appear only after the exact publisher image loads and decodes at 1,200 × 675 or larger; failed or slow images leave a text-only story with no empty dark slab.
 - [ ] On mobile, only an image-verified lead uses full-width media; later verified images use compact thumbnails.
-- [ ] Around the world leads with its sourced fact and then its precisely matched linked image.
+- [ ] There is no Around the world tile; the daily fact appears once, as the footer Fact of the day card with its matched high-resolution picture.
 - [ ] Around the world imagery and all three TV Pick artworks render in full colour with no grayscale filter.
 - [ ] The current fact is human-first, genuinely unusual, source-verified, unused, not retired, and drawn from the people, population, traditions, records, or music range.
 - [ ] Every current and catalogue fact shows a useful `place/area · country/region` location line.

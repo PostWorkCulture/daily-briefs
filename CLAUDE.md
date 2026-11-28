@@ -57,7 +57,7 @@ Never record invented data, sources or test results. Mark anything unverified as
 
 ## 5. Current state (update every session)
 
-- **Specification**: master brief v7.5 (28 Nov 2026): playful Dida mosaic; Molesey/Hampton Court first in Local News. Claude/Anthropic-first AI; framed high-res Fact of the day. Living sky Home, hidden white menu, footer Fact of the day, publisher RSS feeds merged into news, canvas weather motion.
+- **Specification**: master brief v7.6 (28 Nov 2026): Around the world tile removed (fact only in the footer); Dida full row; playful Dida mosaic; Molesey/Hampton Court first in Local News. Claude/Anthropic-first AI; framed high-res Fact of the day. Living sky Home, hidden white menu, footer Fact of the day, publisher RSS feeds merged into news, canvas weather motion.
 - **Branch**: all work is merged to `main` (latest code `ea875f6`, data `346d83a` on 28 Nov 2026); work branch `claude/amazing-hawking-r2kpol` mirrors it.
 - **GitHub Actions**: nothing ran between 18 Nov 12:52 UTC and 28 Nov; Pete changed the Actions permission on 28 Nov. Keep "Allow actions created by GitHub" enabled or checkout/setup-python and Pages fail. Scheduled 05:00 runs should resume from 29 Nov (not yet observed).
 - **Verified on live data (28 Nov, runs 402–405, UI check 309 green)**: Google News works with the browser UA and publisher feeds return items (no feed warnings); Local news 12; AI led by official Anthropic posts with no non-article pages; the fact of the day `al-ayyala-cultural-dance-uae` has a 2,200×1,466 picture; **Met Office hourly verified**: 17 hourly entries (07:00–23:00) with temperature, rain chance and condition from `<table class="forecast-table hourly-table">`.
@@ -69,6 +69,7 @@ Never record invented data, sources or test results. Mark anything unverified as
 
 ## 6. Decision log (Pete's decisions, newest first)
 
+- **28 Nov 2026 (v7.6)**: Remove Around the world next to Dida; just have the fact of the day at the bottom, as it was duplicated.
 - **28 Nov 2026 (v7.5)**: The Dida section should show more pictures (too much white space) and be super fun with dynamic moving effects.
 - **28 Nov 2026 (v7.4)**: Local news should give preference to any news or events in West or East Molesey or Hampton Court (shown first). The Your day graphic looked better on mobile than desktop (fixed: drawn at real pixel size). Desktop live link showed no news: fresh loads were fine; likely cached old scripts, so every changed script now has a new version tag.
 - **28 Nov 2026 (latest)**: Pete only uses Claude: Claude and Anthropic AI stories always have preference. The fact of the day must always have a high-res, visually stunning picture, perfectly framed next to it.

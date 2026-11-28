@@ -58,7 +58,7 @@ Tiles have a 24 px radius, `backdrop-filter: blur(22px) saturate(140%)`, a 1 px 
 
 - Shell: the existing `.app-shell` widths (compact ≤1180 px on Chromebook, fluid to 1,920 px on widescreen). No side rail and no bottom bar since v7.1.
 - **Bento grid** `#skyBento`: 4 columns (gap 16 px) above 820 px; 2 columns at ≤820 px; 1 column (gap 12 px) at ≤560 px. `grid-auto-flow: row dense`.
-- Spans (4-column): Weather 2×2 · Today 2×1 · Arsenal 1×1 · Coming up 1×1 (2×1 when Arsenal is hidden, `.tile-pair`) · Local news full · TV Picks full · Dida 2 · Around the world 2 · AI 2 (full when Sweden is hidden, `.tile-wide`) · Sweden 2 · Birthday full. At 2 columns every 2-wide tile becomes full width; at 1 column everything is full width.
+- Spans (4-column): Weather 2×2 · Today 2×1 · Arsenal 1×1 · Coming up 1×1 (2×1 when Arsenal is hidden, `.tile-pair`) · Local news full · TV Picks full · Dida full row (4 pictures across; 2×2 at ≤820 px) · AI 2 (full when Sweden is hidden, `.tile-wide`) · Sweden 2 · Birthday full. At 2 columns every 2-wide tile becomes full width; at 1 column everything is full width.
 - **Home order**: header → Your day → bento (Weather, Today, Arsenal, Coming up, Local news, TV Picks, Dida, Around the world, AI, Sweden, Birthday) → footer (Fact of the day, refresh time).
 
 ## 4. Components
@@ -87,7 +87,6 @@ A header row (`.tile-head` with a title `<button class="tile-open">` and a kicke
 | Local news | 6 headlines (2 columns) | Up to 12, `Open News` |
 | TV Picks | Exact-artwork cards (3), Hide | Picks with blurbs and links, hidden-picks restore panel |
 | Dida | 2×2 mosaic of today's four activities (16:9 illustrations framed in each activity colour, colourful titles, `Today's adventure` badge on the first); cards bob (5.5 s, staggered), pictures drift (14 s), hover lifts and tilts with a springy ease; confetti bubbles in the activity colours rise behind | All four activity cards with steps, `Open Dida` |
-| Around the world | Fact first, then the full-colour place image | Fact, place line, image, sources |
 | AI / Sweden | 4 headlines; AI always Claude/Anthropic first (official news, other reporting, stock items), non-article pages hidden | Up to 10, `Open AI` / `Open News` |
 | Birthday (birthday month) | This month's people, date, milestone, countdown | Same list, `All birthdays` |
 
@@ -143,6 +142,8 @@ Counts scale with tile area. The effect pauses off-screen (IntersectionObserver)
 - Legacy stylesheets (`signal-grid.css`, `editorial-system.css`, …) still style destination pages and components inside sheets; `living-sky.css` loads last and overrides Home, the canvas and the navigation.
 
 ## 8. Design history
+
+- **v7.6, 28 Nov 2026**: Around the world tile removed (it duplicated the footer Fact of the day); Dida takes the full row with four pictures across on desktop.
 
 - **v7.5, 28 Nov 2026**: Dida becomes a playful four-picture mosaic with bobbing cards, drifting pictures and rising confetti; Around the world centres its fact vertically when the row is taller.
 

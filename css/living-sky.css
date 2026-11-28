@@ -152,7 +152,8 @@ html body #tvTile .watch-card:first-child b{font-size:19px!important}
 .sky-tv-list a{color:var(--sky-ink);font-size:13px;margin-left:6px}
 
 /* Dida (v7.5): playful mosaic of today's four activities */
-.tile-dida{overflow:hidden}
+.tile-dida{overflow:hidden;grid-column:1/-1!important}
+@media(min-width:821px){.tile-dida .dida-mosaic{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .dida-play{position:relative;height:100%}
 .dida-mosaic{position:relative;z-index:1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .dida-mini{margin:0;display:flex;flex-direction:column;gap:8px;transform-origin:50% 80%;

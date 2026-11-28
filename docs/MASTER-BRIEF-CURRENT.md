@@ -1,10 +1,14 @@
 # MASTER BRIEF - CURRENT
 
-Version 7.5, 28 November 2026. Owner: Pete.
+Version 7.6, 28 November 2026. Owner: Pete.
 Repo: PostWorkCulture/daily-briefs
 Live: https://postworkculture.github.io/daily-briefs/
 
 This is the single source of truth. Preserve every requirement unless Pete explicitly supersedes it. Never change or remove an unrelated section, route, control, field, data source, link, colour treatment, or responsive behaviour. Flag conflicts before editing. Update this file and CHANGELOG.md after approved specification changes. Run QA-CHECKLIST.md after material work.
+
+## Around the world tile removed (v7.6, 28 November 2026)
+
+- The Home **Around the world** tile is removed because it duplicated the footer **Fact of the day** (same fact, same picture). The daily fact, its rules (human-first, wild-first, no-repeat history, verified source, high-resolution exact-place picture, `place · country/region` line) and its selection are unchanged; it now appears only as the Fact of the day card at the bottom of Home (picture beside the fact on desktop, above it on mobile). This supersedes the older Around the world layout rules (title, fact-first DOM order, 4/8 package). **Dida** now spans the full row, with its four pictures side by side on desktop (2×2 at ≤820 px).
 
 ## Playful Dida tile (v7.5, 28 November 2026)
 
@@ -102,7 +106,7 @@ Pete and Sofia each have a personal brief. The Pete/Sofia toggle is removed from
 ## Current structure
 
 Primary views: Home, Calendar, Fun, News, Arsenal, AI, Dida, Birthday.
-Home (v7): header, Your day, Weather, Today, Arsenal (Pete), Coming up, Local news, TV Picks, Dida, Around the world, AI, Sweden (Sofia), Birthday (birthday month), footer. See Living sky.
+Home (v7.6): header, Your day, Weather, Today, Arsenal (Pete), Coming up, Local news, TV Picks, Dida, AI, Sweden (Sofia), Birthday (birthday month), footer Fact of the day. See Living sky.
 Do not remove, duplicate, or silently reorder them. Calendar stays above Arsenal in any shared flow.
 
 ## Fun: local family activities
