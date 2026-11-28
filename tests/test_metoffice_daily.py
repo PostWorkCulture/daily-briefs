@@ -141,5 +141,20 @@ class MetOfficeDailyForecastTests(unittest.TestCase):
         self.assertEqual([h["time"] for h in other_day["hourly"]], ["16:00", "17:00"])
 
 
+    def test_refresh_carries_todays_hourly_for_the_merge(self) -> None:
+        import json, tempfile
+        from datetime import datetime
+        from unittest.mock import patch
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import refresh
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            (folder / "pete.json").write_text(json.dumps({"weather": {"hourlyDate": "2026-11-28", "hourly": [{"time": "07:00", "temp": 6}]}}))
+            with patch.object(refresh, "DATA", folder), patch.object(refresh, "NOW", datetime(2026, 11, 28, 17, tzinfo=refresh.TZ)):
+                self.assertEqual(refresh.carry_todays_hourly({"temp": "9°"})["hourly"][0]["time"], "07:00")
+            with patch.object(refresh, "DATA", folder), patch.object(refresh, "NOW", datetime(2026, 11, 29, 5, tzinfo=refresh.TZ)):
+                self.assertNotIn("hourly", refresh.carry_todays_hourly({"temp": "9°"}))
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -1,3 +1,7 @@
+## 28 November 2026 (fix): keep earlier hours through the full refresh
+
+- Afternoon edition verified (run 410: `edition` afternoon, same fact and TV Picks as the morning). Its `weather.hourly` started at 17:00 because `refresh.py` replaced the weather block before `enrich_weather_v2.py` could merge in the morning's hours. New `carry_todays_hourly()` in `refresh.py` keeps today's hourly values for the merge. Test added.
+
 ## 28 November 2026: Morning, afternoon and evening editions; interactive Your day; smaller type (master brief v7.7)
 
 - **Pete**: "Go but obviously keep the fact of the day each day and TV picks. The text when the burger menu is way too big as so is the Good morning Pete. The weather diagram you should be able to hover over (click on phone) to see a precise time in the day."

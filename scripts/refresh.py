@@ -1890,6 +1890,16 @@ def resilient_section(section: str, build, minimum: int | None = None) -> list[d
     return merged
 
 
+def carry_todays_hourly(wx: dict) -> dict:
+    try:
+        previous = (json.loads((DATA / "pete.json").read_text(encoding="utf-8")).get("weather") or {})
+    except Exception:
+        return wx
+    if previous.get("hourlyDate") == NOW.date().isoformat() and previous.get("hourly"):
+        wx = dict(wx, hourly=previous["hourly"], hourlyDate=previous["hourlyDate"])
+    return wx
+
+
 def todays_tv_picks() -> tuple[list[dict], list[dict]]:
     """Today's already-published TV Picks (and alternatives), if any."""
     try:
@@ -1906,6 +1916,9 @@ def todays_tv_picks() -> tuple[list[dict], list[dict]]:
 def build_profiles() -> dict[str, dict]:
     previous_position = previous_arsenal_position()
     wx = weather(); cal = calendar_events()
+    # Keep today's Met Office hourly values so enrich_weather_v2's merge can retain
+    # hours that have passed (the Met Office page drops them later in the day).
+    wx = carry_todays_hourly(wx)
     try:
         world_fact = world_fact_for_today(check_fact_image)
     except RuntimeError as exc:
