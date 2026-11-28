@@ -1,6 +1,6 @@
 ## 28 November 2026: Claude-first AI is now newest first (master brief v7.8)
 
-- **Pete**: "There is no way there is no AI news for 3 days." The evening edition held fresh stories (Karpathy/Claude Code, a Claude response story, the OpenAI–Apple countersuit, DeepSeek), but `anthropic_first()` and the browser's `claudeFirst()` pinned Anthropic's own posts (23–25 Nov) above them, so the AI tile opened with 3–5-day-old items. Both now order the Claude/Anthropic group newest first (stock chatter last). Test updated; 224 tests pass.
+- **Pete**: "There is no way there is no AI news for 3 days." The evening edition held fresh stories (Karpathy/Claude Code, a Claude response story, the OpenAI–Apple countersuit, DeepSeek), but `anthropic_first()` and the browser's `claudeFirst()` pinned Anthropic's own posts (23–25 Nov) above them, so the AI tile opened with 3–5-day-old items. Both now order the Claude/Anthropic group newest first (stock chatter last). Test updated; 220 tests pass.
 
 ## 28 November 2026 (fix): keep earlier hours through the full refresh
 
