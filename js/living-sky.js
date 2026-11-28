@@ -276,7 +276,7 @@
       <p class="wx-range">${day ? `High <b${rollAttr(day.high)}>${day.high}</b>° · Low <b${rollAttr(day.low)}>${day.low ?? '—'}</b>°` : ''}${day?.rainChance != null ? ` · Rain chance ${day.rainChance}%` : ''}</p>
       <div class="wx-next">${next.map(d => `<div><span>${new Date(`${d.date}T12:00:00`).toLocaleDateString('en-GB', { weekday: 'short' })}</span>${typeof window.weatherIcon === 'function' ? window.weatherIcon(d.condition || d.summary, 'small') : ''}<b>${d.high}°</b><small>${esc(d.condition || '')}</small></div>`).join('')}</div>`;
     const motion = $('#weatherPanel .wx-motion');
-    if (motion) motion.className = `wx-motion wx-${skyKind(cond)}`;
+    if (motion) { motion.className = `wx-motion wx-${skyKind(cond)}`; window.skyWeatherFx?.set(motion, cond); }
     const link = $('#weatherSourceLink');
     if (link && /^https:\/\/weather\.metoffice\.gov\.uk\//.test(wx.sourceUrl || '')) link.href = wx.sourceUrl;
   }
@@ -369,9 +369,10 @@
   function footer(data) {
     const el = $('#skyFooter');
     if (!el) return;
+    const fact = data.worldFact || {};
     const refreshed = /refreshed\s+(.+)$/i.exec(data.updatedLabel || '');
     const date = String(data.updatedLabel || '').replace(/\s*·\s*refreshed\b.*$/i, '');
-    el.innerHTML = `<p class="sky-refresh">${refreshed ? `Refreshed ${esc(refreshed[1])} · ${esc(date)}` : esc(date)}</p>`;
+    el.innerHTML = `${fact.id ? `<p class="sky-fact"><span>Fact of the day</span> <a href="${esc(fact.sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(fact.fact)}</a></p>` : ''}<p class="sky-refresh">${refreshed ? `Refreshed ${esc(refreshed[1])} · ${esc(date)}` : esc(date)}</p>`;
   }
 
   /* ---------- Layout per profile ---------- */
@@ -420,7 +421,6 @@
     sheetBody.scrollTop = 0;
   }
   function restoreSheet() {
-    if (sheet?.classList.contains('is-fact')) { sheet.classList.remove('is-fact'); sheetBody.innerHTML = ''; lastFocus?.focus?.({ preventScroll: true }); return; }
     if (!openTile) return;
     const detail = openTile.querySelector('.tile-detail');
     while (sheetBody.firstChild) detail.append(sheetBody.firstChild);
@@ -444,71 +444,6 @@
     if (e.target.closest('a,button,input,select,summary,details,dialog,[tabindex]')) return;
     openSheet(tile);
   });
-
-  /* ---------- Did you know? ----------
-     Simple facts drawn only from the verified Around the world catalogue entries
-     that have already been published (fact-history.json), never today's or the
-     last 30 days', so the no-repeat queue for Around the world is untouched. */
-  let factPool = null;
-  async function loadFacts() {
-    if (factPool) return factPool;
-    try {
-      const [cat, hist] = await Promise.all([
-        fetch('data/fact-catalog.json', { cache: 'no-store' }).then(r => r.json()),
-        fetch('data/fact-history.json', { cache: 'no-store' }).then(r => r.json())
-      ]);
-      const byId = new Map((cat || []).map(f => [f.id, f]));
-      const cutoff = new Date(); cutoff.setDate(cutoff.getDate() - 30);
-      const cutKey = cutoff.toLocaleDateString('en-CA');
-      factPool = (hist.used || [])
-        .filter(h => h.date < cutKey)
-        .map(h => byId.get(h.id))
-        .filter(f => f && f.editorialStatus !== 'retired' && /^https:\/\//.test(f.sourceUrl || '') && /^https:\/\/commons\.wikimedia\.org\//.test(f.image || ''));
-    } catch (_) { factPool = []; }
-    return factPool;
-  }
-  function firstSentence(text = '') {
-    const m = String(text).match(/^.+?[.!?](?=\s|$)/);
-    return (m ? m[0] : String(text)).trim();
-  }
-  function smallImage(url) { return String(url).replace(/([?&])width=\d+/, '$1width=480'); }
-  function todaysFacts(pool, n = 3) {
-    if (!pool.length) return [];
-    const day = Math.floor(Date.UTC(new Date().getFullYear(), new Date().getMonth(), new Date().getDate()) / 86400000);
-    const step = pool.length > 7 ? 7 : 1;
-    const out = [];
-    for (let i = 0; out.length < Math.min(n, pool.length); i++) {
-      const f = pool[(day * n + i * step) % pool.length];
-      if (!out.includes(f)) out.push(f);
-      if (i > pool.length * 2) break;
-    }
-    return out;
-  }
-  async function renderFacts() {
-    const host = $('#skyFacts');
-    if (!host) return;
-    const facts = todaysFacts(await loadFacts());
-    const tile = $('#factsTile');
-    if (tile) tile.hidden = !facts.length;
-    host.innerHTML = facts.map((f, i) => `<button type="button" class="sky-fact-card" data-fact="${esc(f.id)}" style="--i:${i}"><span class="sky-fact-thumb"><img src="${esc(smallImage(f.image))}" alt="" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('no-img');this.remove()"></span><span class="sky-fact-copy"><b>${esc(firstSentence(f.fact))}</b><small>${esc(String(f.place || '').split('·')[0].trim())} · Find out more</small></span></button>`).join('');
-    host.onclick = e => {
-      const card = e.target.closest('[data-fact]');
-      if (!card) return;
-      const f = facts.find(x => x.id === card.dataset.fact);
-      if (f) openFactSheet(f, card);
-    };
-  }
-  function openFactSheet(f, origin) {
-    if (!sheet) return;
-    if (openTile) sheet.close();
-    lastFocus = origin;
-    openTile = null;
-    sheetTitle.textContent = 'Did you know?';
-    sheet.dataset.tile = 'fact';
-    sheetBody.innerHTML = `<figure class="fact-figure"><img src="${esc(smallImage(f.image))}" alt="${esc(`${f.place}, ${f.locationContext || f.country || ''}`)}" onerror="this.parentNode.classList.add('no-img');this.remove()"></figure><p class="sheet-big">${esc(f.fact)}</p><p>${esc([f.place, f.locationContext || f.country].filter(Boolean).join(' · '))}</p><p class="sheet-source"><a href="${esc(f.sourceUrl)}" target="_blank" rel="noopener noreferrer">Find out more · ${esc(f.source)} ↗</a>${f.photoCredit ? ` · Photo · ${esc(f.photoCredit)}` : ''}</p>`;
-    sheet.classList.add('is-fact');
-    if (typeof sheet.showModal === 'function') sheet.showModal(); else sheet.setAttribute('open', '');
-  }
 
   /* ---------- Hidden white menu ---------- */
   const menuButton = $('#skyMenuButton'), nav = $('#primaryNav');
@@ -572,7 +507,6 @@
     newsTile('local', newest(withinWeek(data.sections?.['Local news'])).slice(0, 12), 6, 'No local stories from the last seven days.', 'news', 'Open News');
     newsTile('ai', withinWeek(data.sections?.AI).slice(0, 10), 4, 'No AI stories from the last seven days.', 'ai', 'Open AI');
     newsTile('sweden', newest(withinWeek(data.sections?.Sweden)).slice(0, 10), 4, 'No Sweden stories from the last seven days.', 'news', 'Open News');
-    renderFacts();
     didaTile();
     worldDetail(data.worldFact);
     birthdayTile();

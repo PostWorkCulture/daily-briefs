@@ -59,7 +59,7 @@ Tiles have a 24 px radius, `backdrop-filter: blur(22px) saturate(140%)`, a 1 px 
 - Shell: the existing `.app-shell` widths (compact ≤1180 px on Chromebook, fluid to 1,920 px on widescreen). No side rail and no bottom bar since v7.1.
 - **Bento grid** `#skyBento`: 4 columns (gap 16 px) above 820 px; 2 columns at ≤820 px; 1 column (gap 12 px) at ≤560 px. `grid-auto-flow: row dense`.
 - Spans (4-column): Weather 2×2 · Today 2×1 · Arsenal 1×1 · Coming up 1×1 (2×1 when Arsenal is hidden, `.tile-pair`) · Local news full · TV Picks full · Dida 2 · Around the world 2 · AI 2 (full when Sweden is hidden, `.tile-wide`) · Sweden 2 · Birthday full. At 2 columns every 2-wide tile becomes full width; at 1 column everything is full width.
-- **Home order**: header → Your day → bento (Weather, Today, Arsenal, Coming up, Local news, TV Picks, Dida, Around the world, AI, Sweden, Birthday) → Did you know? → footer (refresh time).
+- **Home order**: header → Your day → bento (Weather, Today, Arsenal, Coming up, Local news, TV Picks, Dida, Around the world, AI, Sweden, Birthday) → footer (Fact of the day, refresh time).
 
 ## 4. Components
 
@@ -96,8 +96,16 @@ A header row (`.tile-head` with a title `<button class="tile-open">` and a kicke
 ### Detail sheet (`#skySheet`, `<dialog>`)
 Modal; `min(760px, 100% − 32px)` wide, ≤86 vh, centred; a bottom sheet at ≤560 px. Header with a 28 px light title and a 40 px round close button. Closes on Esc, the close button, a backdrop click, a destination button or the browser back button. Focus returns to the opener.
 
-### Did you know? (`#factsTile`, after the bento)
-Three cards a day. Each has a 64 px round thumbnail (Commons image at `width=480`) and a simple teaser (the first sentence) with `{place} · Find out more`. Hovering zooms the thumbnail (×1.15). Clicking opens the sheet with a 160 px round picture that slowly zooms out (9 s), the full fact, the place line, and `Find out more · {source} ↗` plus the photo credit. Source: `fact-catalog.json` entries listed in `fact-history.json` that are older than 30 days, not retired, with https sources and Commons images; the rotation is deterministic by date. A failed image becomes a soft sky-gradient disc.
+### Footer (`#skyFooter`)
+`Fact of the day` (12 px uppercase label) and today's Around the world fact as a link to its verified source, then `Refreshed {time} · {date}` in `--sky-faint`. (v7.1's Did you know? section was removed in v7.2.)
+
+### Weather motion (`js/sky-weather-fx.js`)
+A canvas inside `.wx-motion`, behind the Weather face, sized with device-pixel-ratio scaling (capped at 2). The profile comes from the written condition only:
+- **Rain**: three depth layers. Drops are gradient streaks 6–32 px long, 520–1,280 px/s, falling 0.2 rad from vertical and drifting left like the icon's drops. Front drops splash as elliptical ripples with two droplets. 4–7 glass beads trickle with pauses and faint trails. Drop counts: drizzle 120, light 130, rain/showers 200, heavy 280, thunder 300 plus a soft blue-white glow at most about once every 7 s.
+- **Snow**: soft radial flakes with sway (60/100/150 for light/normal/heavy).
+- **Fog**: 7 large drifting, breathing elliptical blobs. **Cloud**: 5 slow blobs near the top.
+- **Sun**: a warm corner glow, 9 slowly rotating soft rays and floating dust; sunny intervals add 3 slow clouds.
+Counts scale with tile area. The effect pauses off-screen (IntersectionObserver) and in hidden tabs; it never starts, and the canvas is hidden, under reduced motion.
 
 ### Hidden white menu (`#skyMenuButton` + `#primaryNav`)
 - Trigger: a 46 px frosted circle (two white lines), fixed top right (safe-area aware). While scrolling down it tucks to 78% size at 40% opacity; scrolling up, hover or focus restores it. Open, it turns into a navy circle with a white ×.
@@ -115,10 +123,9 @@ Three cards a day. Each has a 64 px round thumbnail (Commons image at `width=480
 | Number roll | 0 → value, 900 ms ease-out cubic (`[data-roll]`) | value set immediately |
 | Day line draw | stroke-dashoffset 1 → 0, 1.8 s | drawn |
 | Now pulse | scale 1 → 3.2 and fade, 2.2 s infinite | hidden |
-| Weather motion | rain streaks .9 s, snow 6 s, sun glow 6 s alternate, fog drift 14 s; chosen from the written condition | off |
+| Weather motion | canvas particles (see Weather motion); chosen from the written condition | off |
 | Sheet | fade/scale .32 s; slides up on mobile | off |
 | Menu | fade .35 s; items slide 22 px with stagger; dot scale .25 s | instant |
-| Fact thumbnails | zoom on hover .6 s; sheet image zoom 9 s | off |
 
 ## 6. Accessibility
 
@@ -130,12 +137,15 @@ Three cards a day. Each has a 64 px round thumbnail (Commons image at `width=480
 
 ## 7. Files
 
-- `css/living-sky.css`: tokens, sky layer, header, Your day, bento, tiles, sheet, Did you know, menu, back link, motion, breakpoints.
-- `js/living-sky.js`: sun times, sky phase, summary, Your day SVG, tile faces, sheets, facts, menu, history.
+- `css/living-sky.css`: tokens, sky layer, header, Your day, bento, tiles, sheet, footer, menu, back link, motion, breakpoints.
+- `js/living-sky.js`: sun times, sky phase, summary, Your day SVG, tile faces, sheets, footer fact, menu, history.
+- `js/sky-weather-fx.js`: canvas weather motion.
 - `index.html`: Home markup (tiles, sheet dialog, menu button). Legacy containers keep their IDs so existing renderers still work.
 - Legacy stylesheets (`signal-grid.css`, `editorial-system.css`, …) still style destination pages and components inside sheets; `living-sky.css` loads last and overrides Home, the canvas and the navigation.
 
 ## 8. Design history
+
+- **v7.2, 28 Nov 2026**: Did you know? removed; the footer shows the Fact of the day again. The CSS stripe weather motion (slanted against the icon) is replaced by a canvas particle system.
 
 - **v7.1, 28 Nov 2026**: the hidden white menu replaces the Signal Grid black rail and mobile bottom bar; navigation is now by the page (sheet buttons, back links, browser history); Did you know? replaces the footer fact; the dynamic greeting is confirmed.
 - **v7.0, 27 Nov 2026**: Living sky replaces the Signal Grid Home: sky gradient, Geist, Your day line, bento tiles and detail sheets.

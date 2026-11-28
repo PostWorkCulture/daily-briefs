@@ -102,8 +102,9 @@ def check_icon_metadata_files() -> None:
             raise AssertionError(f"{profile} must contain exactly three TV Picks")
         if any(pick.get("interestLane") not in allowed_tv_lanes for pick in tv_picks):
             raise AssertionError(f"{profile} TV Picks contain an item outside Pete's strict interests: {tv_picks}")
-        if sum(pick.get("interestLane") == "dark-documentary" for pick in tv_picks) < 3:
-            raise AssertionError(f"{profile} TV Picks are not documentary-led: {tv_picks}")
+        doc_count = sum(pick.get("interestLane") == "dark-documentary" for pick in tv_picks)
+        if not (1 <= doc_count <= 2 or (legacy_edition and doc_count >= 3)):
+            raise AssertionError(f"{profile} TV Picks must include 1-2 documentaries (v7): {doc_count}")
         extremes = (profile_data.get("weather") or {}).get("yesterdayExtremes") or {}
         for kind in ("hot", "cold"):
             photo = ((extremes.get(kind) or {}).get("photo") or {})

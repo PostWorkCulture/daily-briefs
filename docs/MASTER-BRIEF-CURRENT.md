@@ -1,10 +1,16 @@
 # MASTER BRIEF - CURRENT
 
-Version 7.1, 28 November 2026. Owner: Pete.
+Version 7.2, 28 November 2026. Owner: Pete.
 Repo: PostWorkCulture/daily-briefs
 Live: https://postworkculture.github.io/daily-briefs/
 
 This is the single source of truth. Preserve every requirement unless Pete explicitly supersedes it. Never change or remove an unrelated section, route, control, field, data source, link, colour treatment, or responsive behaviour. Flag conflicts before editing. Update this file and CHANGELOG.md after approved specification changes. Run QA-CHECKLIST.md after material work.
+
+## Fact of the day, news sources and weather motion (v7.2, 28 November 2026)
+
+- **Did you know? removed** (Pete: not needed). The footer shows today's **Fact of the day** (the Around the world fact, linked to its verified source) above the refresh time. The v7.1 Did you know? bullet below is superseded.
+- **News sources**: Google News is fetched with a browser user agent and retries, and failures are reported as workflow warnings. Publishers' own RSS feeds are merged into every news section every morning: Local (Surrey Comet, Richmond and Twickenham Times, Surrey Live, BBC Surrey, BBC London), AI (The Guardian AI, The Verge AI, TechCrunch AI), Arsenal news (BBC Sport Arsenal, The Guardian Arsenal), Sweden (The Guardian Sweden). All items still pass the section's scope, paywall, content-type and seven-day rules. **Bing is never used** (Pete).
+- **Weather tile motion**: a high-quality canvas effect driven by the written Met Office condition: layered rain falling at the icon's angle with splashes and glass beads (intensity from drizzle/light/moderate/heavy; thunderstorms add a soft, infrequent glow), drifting snow, layered fog, slow clouds, and sun rays with dust. It pauses off-screen and in hidden tabs, and is off under reduced motion.
 
 ## Living sky navigation and facts (v7.1, 28 November 2026)
 

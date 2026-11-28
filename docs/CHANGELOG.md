@@ -1,3 +1,11 @@
+## 28 November 2026 (later): Fact of the day back, news sources hardened, new weather motion (master brief v7.2)
+
+- **First refresh since 18 Nov** (run 401, manual dispatch after Actions was re-enabled) published 28 Nov, but Google News returned no entries to the runner: Local news 0, Arsenal news 0 fresh (7 carried), AI only 6 OpenAI feed items (no Anthropic), and Met Office hourly values were empty. The Arsenal last result (24 Nov v Dortmund) lacked summary/stadium and was carried forward.
+- **`scripts/refresh.py`**: new `fetch_feed()` (browser user agent, Accept-Language, three attempts with backoff on 429/5xx). `google_news()` uses it and records failures. New `PUBLISHER_FEEDS` + `publisher_news()` merge publishers' own RSS into Local (Surrey Comet, Richmond and Twickenham Times, Surrey Live, BBC Surrey, BBC London), AI (Guardian AI, The Verge AI, TechCrunch AI), Arsenal news (BBC Sport, Guardian) and Sweden (Guardian). `rss()` also uses `fetch_feed()`. `report_feed_health()` writes `::warning`s naming failed queries/feeds. A briefly added Bing fallback was removed before release at Pete's request; no Bing source is used. Feed URLs were unreachable from the build sandbox and are unverified until the next run's warnings.
+- **`scripts/enrich_weather_metoffice.py`**: logs `Met Office hourly not parsed` with the live table structure when `hourly_today()` finds nothing.
+- **Front end**: Did you know? removed (markup, JS, CSS); the footer Fact of the day is restored. New `js/sky-weather-fx.js` canvas weather motion replaces the CSS stripes (see DESIGN.md).
+- **Tests**: new `tests/test_news_feed_fallback.py` (browser headers and age limit, failure reporting, publisher feeds filling Local when Google is down, no Bing requests); Local tests patch `publisher_news`. 204 tests pass.
+
 ## 28 November 2026: Hidden white menu, Did you know?, knowledge bank (master brief v7.1)
 
 - **Pete's decisions on the v7 preview**: the greeting stays dynamic; the footer fact becomes a section of simple facts with click-to-find-out-more and a small picture; the Arsenal tile rule is approved; navigation becomes an ultra-cool, white, dynamic, well-hidden menu, with main navigation by clicking the single page; publish when done; keep detailed CLAUDE.md and DESIGN.md as the knowledge bank.

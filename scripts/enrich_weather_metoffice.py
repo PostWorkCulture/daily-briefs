@@ -151,6 +151,19 @@ def hourly_today(soup: BeautifulSoup, day: str | None = None) -> list[dict]:
     return out
 
 
+def hourly_diagnostic(soup: BeautifulSoup, day: str | None = None) -> str:
+    """Short description of the hourly table structure, logged when parsing fails."""
+    day = day or NOW.date().isoformat()
+    sections = soup.find_all(attrs={"data-date": True})
+    dates = sorted({str(s.get("data-date", ""))[:10] for s in sections})[:4]
+    section = next((s for s in sections if str(s.get("data-date", ""))[:10] == day), None)
+    rows = []
+    for row in (section.find_all("tr") if section else [])[:14]:
+        cells = [clean(c.get_text(" ", strip=True))[:10] for c in row.find_all(["td", "th"])[:4]]
+        rows.append(f"{'.'.join(row.get('class') or []) or '-'}={cells}")
+    return f"data-date sections={len(sections)} dates={dates} today={'yes' if section else 'no'} rows={rows}"[:900]
+
+
 def daily_blocks(soup: BeautifulSoup) -> list[dict]:
     hourly_rain = hourly_peak_rain(soup)
     # Forecast-day cards have headings such as “Today” or “Mon 17 Aug”.
@@ -272,6 +285,9 @@ def met_weather() -> dict:
         text = clean(soup.get_text(" ", strip=True))
         temp, current_condition, current_rain = parse_current(text)
         daily = daily_blocks(soup) or summary_fallback(text)
+        hourly = hourly_today(soup)
+        if not hourly:
+            print(f"::warning title=Met Office hourly not parsed::{hourly_diagnostic(soup)}")
 
         if not daily and current_condition is None:
             raise ValueError("Met Office forecast could not be parsed")
@@ -287,7 +303,7 @@ def met_weather() -> dict:
             "condition": current_condition or "Forecast",
             "currentRainChance": current_rain,
             "daily": daily[:7],
-            "hourly": hourly_today(soup),
+            "hourly": hourly,
             "bestOutdoor": best_outdoor(daily, current_rain, current_condition),
             "source": "Met Office",
             "sourceUrl": MET_URL,

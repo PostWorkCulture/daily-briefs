@@ -435,9 +435,95 @@ def weather() -> dict:
         return {"temp": "—", "summary": "Weather unavailable", "daily": [], "bestOutdoor": {}, "error": str(exc)}
 
 
+# 28 Nov 2026: Google News silently returned no entries to the GitHub runner
+# (feedparser's default user agent, no status check), which emptied Local, Sweden,
+# Anthropic and Arsenal news. Feeds are now fetched with a browser user agent and
+# retries, failures are counted and reported, and publishers' own RSS feeds
+# (PUBLISHER_FEEDS) are merged into every news section so one aggregator cannot
+# empty the brief. Pete does not want Bing used as a source.
+NEWS_HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+    "Accept": "application/rss+xml, application/xml;q=0.9, text/xml;q=0.8, */*;q=0.5",
+    "Accept-Language": "en-GB,en;q=0.9",
+}
+FEED_HEALTH: dict[str, list[str]] = {"google_failed": [], "publisher_failed": []}
+
+# Publishers' own RSS feeds, merged with Google News results. Every item still
+# passes the section's scope, paywall, content-type and seven-day rules.
+PUBLISHER_FEEDS: dict[str, tuple[tuple[str, str], ...]] = {
+    "Local news": (
+        ("https://www.surreycomet.co.uk/news/rss/", "Surrey Comet"),
+        ("https://www.richmondandtwickenhamtimes.co.uk/news/rss/", "Richmond and Twickenham Times"),
+        ("https://www.getsurrey.co.uk/news/?service=rss", "Surrey Live"),
+        ("https://feeds.bbci.co.uk/news/england/surrey/rss.xml", "BBC News"),
+        ("https://feeds.bbci.co.uk/news/england/london/rss.xml", "BBC News"),
+    ),
+    "AI": (
+        ("https://www.theguardian.com/technology/artificialintelligenceai/rss", "The Guardian"),
+        ("https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", "The Verge"),
+        ("https://techcrunch.com/category/artificial-intelligence/feed/", "TechCrunch"),
+    ),
+    "Arsenal news": (
+        ("https://feeds.bbci.co.uk/sport/football/teams/arsenal/rss.xml", "BBC Sport"),
+        ("https://www.theguardian.com/football/arsenal/rss", "The Guardian"),
+    ),
+    "Sweden": (
+        ("https://www.theguardian.com/world/sweden/rss", "The Guardian"),
+    ),
+}
+
+
+def publisher_news(section: str, limit: int = 12, max_age_days: int = 7) -> list[dict]:
+    """Items from the section's publisher feeds; a failing feed is skipped and reported."""
+    items: list[dict] = []
+    for url, name in PUBLISHER_FEEDS.get(section, ()):
+        got = rss(url, name, limit, max_age_days)
+        if not got:
+            FEED_HEALTH["publisher_failed"].append(f"{name} ({section})")
+        items.extend(got)
+    return items
+
+
+def fetch_feed(url: str, attempts: int = 3):
+    """Return (parsed feed or None, status text). Retries transient failures."""
+    import time
+    status = ""
+    for attempt in range(attempts):
+        try:
+            response = requests.get(url, headers=NEWS_HEADERS, timeout=20)
+        except Exception as exc:  # network error
+            status = f"{type(exc).__name__}"
+            time.sleep(1 + attempt)
+            continue
+        status = str(response.status_code)
+        if response.status_code == 200 and response.content:
+            return feedparser.parse(response.content), status
+        if response.status_code in (429, 500, 502, 503, 504):
+            time.sleep(2 * (attempt + 1))
+            continue
+        break
+    return None, status
+
+
+def _news_item(title: str, source: str, link: str, published: str, max_age_days: int) -> dict | None:
+    published_at = ""
+    try:
+        dt = dateparser.parse(published).astimezone(TZ)
+        if NOW - dt > timedelta(days=max_age_days):
+            return None
+        meta = safe_strftime(dt, "%a %-d %b")
+        published_at = dt.isoformat()
+    except Exception:
+        meta = "Recent"
+    return {"title": title.strip(), "summary": "", "meta": meta, "publishedAt": published_at, "source": source.strip(), "url": link, "contentType": "article"}
+
+
 def google_news(query: str, limit: int = 6, max_age_days: int = 4) -> list[dict]:
     url = f"https://news.google.com/rss/search?q={quote_plus(query)}&hl=en-GB&gl=GB&ceid=GB:en"
-    feed = feedparser.parse(url)
+    feed, status = fetch_feed(url)
+    if not feed or not feed.entries:
+        FEED_HEALTH["google_failed"].append(f"{status or 'empty'}: {query[:60]}")
+        return []
     out, seen = [], set()
     for entry in feed.entries[:limit * 5]:
         raw = clean_html(entry.get("title", ""))
@@ -447,24 +533,29 @@ def google_news(query: str, limit: int = 6, max_age_days: int = 4) -> list[dict]
         key = re.sub(r"\W+", "", title.lower())[:120]
         if not key or key in seen:
             continue
-        published_at = ""
-        try:
-            dt = dateparser.parse(entry.get("published", "")).astimezone(TZ)
-            if NOW - dt > timedelta(days=max_age_days):
-                continue
-            meta = safe_strftime(dt, "%a %-d %b")
-            published_at = dt.isoformat()
-        except Exception:
-            meta = "Recent"
+        item = _news_item(title, source, entry.get("link", ""), entry.get("published", ""), max_age_days)
+        if item is None:
+            continue
         seen.add(key)
-        out.append({"title": title.strip(), "summary": "", "meta": meta, "publishedAt": published_at, "source": source.strip(), "url": entry.get("link", ""), "contentType": "article"})
+        out.append(item)
         if len(out) >= limit:
             break
     return out
 
 
+def report_feed_health() -> None:
+    failed, publishers = FEED_HEALTH["google_failed"], FEED_HEALTH["publisher_failed"]
+    if failed:
+        warn("Google News unavailable", f"{len(failed)} quer(ies) returned nothing ({'; '.join(failed[:3])})")
+    if publishers:
+        warn("Publisher feeds empty", "; ".join(sorted(set(publishers))))
+
+
 def rss(url: str, section: str, limit: int = 6, max_age_days: int = 4) -> list[dict]:
-    feed = feedparser.parse(url); items = []; seen = set()
+    feed, _status = fetch_feed(url)
+    items = []; seen = set()
+    if not feed:
+        return items
     for entry in feed.entries[:limit * 4]:
         title = clean_html(entry.get("title", "")); key = re.sub(r"\W+", "", title.lower())[:120]
         if not title or key in seen: continue
@@ -1029,7 +1120,7 @@ def local_news() -> list[dict]:
                 *LOCAL_NEWS_FAMILY_QUERIES,
             ),
         ))
-    candidates = merge_news(*groups, limit=512)
+    candidates = merge_news(*groups, publisher_news("Local news", 40, days), limit=512)
     scoped = [item for item in within_news_window(candidates) if local_news_item_is_in_scope(item)]
     return select_local_news(scoped, LOCAL_NEWS_LIMIT)
 
@@ -1715,7 +1806,8 @@ def build_profiles() -> dict[str, dict]:
                 rss('https://blog.google/technology/ai/rss/', 'Google', 6, 7),
                 rss('https://openai.com/news/rss.xml', 'OpenAI', 6, 7),
                 google_news('("Google DeepMind" OR Gemini OR OpenAI OR "AI model") when:3d', 12, 3),
-                limit=60,
+                publisher_news("AI", 8, NEWS_WINDOW_DAYS),
+                limit=80,
             )
         ),
         7,
@@ -1730,7 +1822,7 @@ def build_profiles() -> dict[str, dict]:
             chinese_ai = previous_chinese_ai()
         return dedupe_ai_stories(frontier_ai[:7] + chinese_ai)[:10]
     ai = resilient_section("AI", frontier_and_chinese_ai)
-    arsenal_news = resilient_section("Arsenal news", lambda: first_team_arsenal_news(google_news('Arsenal FC when:3d', 8, 3)))
+    arsenal_news = resilient_section("Arsenal news", lambda: first_team_arsenal_news(merge_news(google_news('Arsenal FC when:3d', 8, 3), publisher_news("Arsenal news", 8, 3), limit=24)))
     try:
         transfers = arsenal_transfer_updates()
     except Exception:
@@ -1752,7 +1844,7 @@ def build_profiles() -> dict[str, dict]:
     except ModuleNotFoundError:
         from fun_activities import refresh_activities
     fun = resilient_section("Fun", lambda: refresh_activities(NOW.date()), minimum=0)
-    sweden = resilient_section("Sweden", lambda: editorial_news(google_news('(Sweden OR Swedish) news when:4d', 7, 4), 7))
+    sweden = resilient_section("Sweden", lambda: editorial_news(merge_news(google_news('(Sweden OR Swedish) news when:4d', 7, 4), publisher_news("Sweden", 7, 4), limit=20), 7))
 
     # Final paywall gate: nothing behind a subscription reaches either brief.
     ai, arsenal_news, local, sweden = (without_paywalled(x) for x in (ai, arsenal_news, local, sweden))
@@ -1763,6 +1855,7 @@ def build_profiles() -> dict[str, dict]:
         if isinstance(arsenal.get(key), list):
             arsenal[key] = without_paywalled(arsenal[key])
 
+    report_feed_health()
     stamp = safe_strftime(NOW, "%A, %-d %B %Y · refreshed %-I:%M%p").replace("AM", "am").replace("PM", "pm")
     pete_sections = {"AI": ai, "Arsenal news": arsenal_news, "Local news": local, "Fun": fun}
     sofia_sections = {"Sweden": sweden, "Local news": local, "AI": ai, "Fun": fun}

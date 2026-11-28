@@ -19,7 +19,9 @@ After every material change, report: Missing; Unexpectedly changed; Newly added;
 - [ ] Responsive smoke test passes.
 - [ ] v7.1: every destination is reachable by clicking the page (tile sheets' destination buttons) and has a visible `← Today's brief` link; the browser back button returns to the brief.
 - [ ] v7.1: the white menu is hidden behind the corner button, opens full-screen with all destinations (no Arsenal for Sofia, no Inbox), shows each destination's colour dot on hover/focus, closes on selection and Esc, and the corner button never overlaps the date or greeting.
-- [ ] Did you know? shows three facts with small pictures; each opens a sheet with the full fact and a working source link; none is today's Around the world fact or from the last 30 days.
+- [ ] The footer shows today's Fact of the day linked to its verified source, then the refresh time; there is no Did you know? section.
+- [ ] The Weather tile motion matches the written condition (rain angle matches the icon, no rain for probability alone), pauses off-screen and is absent under reduced motion.
+- [ ] Refresh warnings name any Google News or publisher feed that returned nothing; no Bing source appears anywhere.
 - [ ] The selected Signal Grid mark renders in the Home nav and decodes from immutable v3 favicon, Apple touch, Android, maskable, manifest, and link-preview paths.
 - [ ] Supplied Coming up artwork matches recycling, general and garden waste, clocks, Halloween, and Christmas; embedded stale dates, countdowns, and fake controls are not visible.
 - [ ] General-bin weeks read `General & garden waste` and `Put out both bins`, without repetitive collection wording.

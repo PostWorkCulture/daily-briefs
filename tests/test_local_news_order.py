@@ -86,7 +86,8 @@ class LocalNewsOrderTests(unittest.TestCase):
         }
 
         now = refresh.datetime(2026, 8, 25, 12, tzinfo=refresh.TZ)
-        with patch.object(refresh, "google_news", return_value=[rejected, *accepted]), patch.object(refresh, "NOW", now):
+        with patch.object(refresh, "google_news", return_value=[rejected, *accepted]), patch.object(refresh, "NOW", now), \
+                patch.object(refresh, "publisher_news", return_value=[]):
             result = refresh.local_news()
 
         self.assertEqual(len(result), 12)
@@ -119,7 +120,8 @@ class LocalNewsOrderTests(unittest.TestCase):
         def fake_google_news(query, limit=6, max_age_days=4):
             queries.append((query, max_age_days))
             return [*stale, *fresh]
-        with patch.object(refresh, "google_news", side_effect=fake_google_news), patch.object(refresh, "NOW", now):
+        with patch.object(refresh, "google_news", side_effect=fake_google_news), patch.object(refresh, "NOW", now), \
+                patch.object(refresh, "publisher_news", return_value=[]):
             result = refresh.local_news()
         self.assertEqual([item["title"] for item in result], ["Teddington library reopens"])
         self.assertTrue(queries and all(days == 7 and "when:7d" in query for query, days in queries))
