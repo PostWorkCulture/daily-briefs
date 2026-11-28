@@ -1,3 +1,7 @@
+## 28 November 2026 (fix): Weather tile alignment
+
+- **Pete**: the Weather box was not aligned with the boxes to its right. Cause: the Today tile keeps the legacy `calendar-priority` class (for its renderers), whose `margin-top:18px` pushed it and the row below 18 px down. `css/living-sky.css` now zeroes margins on all bento tiles (`#skyBento>.tile{margin:0!important}`). Measured at 1,000 / 1,366 / 1,920 px: Weather, Today, Arsenal and Coming up share top and bottom edges.
+
 ## 28 November 2026 (fix): fact picture check, Met Office step layout, UI check
 
 - **Run 403 failed (nothing published; the live site kept run 402's edition)**: the v7.3 fact-picture check downloaded Commons images with the browser user agent, which Wikimedia refuses, so all 15 candidates failed and `refresh.py` stopped. `download_fact_image()` now uses the descriptive `UA`. If no candidate's picture can be verified, the next fact publishes text-only with a `World fact picture` warning, and the validator warns instead of failing; a low-resolution picture is still never shown or cached.

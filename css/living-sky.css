@@ -63,6 +63,8 @@ body button,body input,body select{font-family:inherit}
   transition:box-shadow .2s ease,background-color .2s ease}
 .tile:hover,.tile:focus-within{box-shadow:inset 0 0 0 1px rgba(255,255,255,.32),0 12px 44px rgba(0,0,0,.22)}
 .tile[hidden]{display:none!important}
+/* Legacy section classes kept for their renderers (e.g. .calendar-priority) must not offset tiles. */
+html body #skyBento>.tile{margin:0!important;align-self:stretch}
 .sky-ready .tile{animation:sky-rise .7s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0) * 70ms + 150ms)}
 .tile-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;position:relative;z-index:1}
 .tile-head h2{margin:0;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}

@@ -78,7 +78,7 @@ The dateline (`#briefDate` and `05:00 edition`), then the greeting `#greeting` (
 - ≤560 px: the chart keeps a 560 px minimum width and scrolls horizontally inside its own box.
 
 ### Tile (`.tile`)
-A header row (`.tile-head` with a title `<button class="tile-open">` and a kicker), a face (`.tile-face`), and a hidden `.tile-detail` whose children move into the sheet on open and back on close (event listeners survive). Clicking anywhere on the tile that is not a link, button or form control opens the sheet.
+A header row (`.tile-head` with a title `<button class="tile-open">` and a kicker), a face (`.tile-face`), and a hidden `.tile-detail` whose children move into the sheet on open and back on close (event listeners survive). Clicking anywhere on the tile that is not a link, button or form control opens the sheet. Bento tiles never carry margins (legacy classes such as `.calendar-priority` are neutralised), so Weather's 2×2 edges line up exactly with Today above and Arsenal/Coming up below.
 
 | Tile | Face | Sheet |
 | --- | --- | --- |
