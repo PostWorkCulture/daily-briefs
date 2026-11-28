@@ -157,25 +157,40 @@
     }
     return d;
   }
+  /* The heaviest-rain window: written rain/shower/drizzle/thunder hours whose
+     chance is within 10 points of the day's peak (never below 50%), contiguous
+     around the peak hour. Without written conditions, chance alone (>= 60%). */
   function wettestWindow(hours) {
-    const wet = h => /rain|shower|drizzle|thunder/i.test(h.condition || '');
+    const wetText = h => /rain|shower|drizzle|thunder/i.test(h.condition || '');
     const hasConditions = hours.some(h => h.condition);
-    const qualifies = h => (hasConditions ? wet(h) : (h.rainChance ?? 0) >= 60);
-    let best = null, run = null;
-    hours.forEach((h, i) => {
-      if (qualifies(h)) {
-        run = run || { from: i, to: i, score: 0 };
-        run.to = i; run.score += (h.rainChance ?? 50);
-        if (!best || run.score > best.score) best = { ...run };
-      } else run = null;
-    });
-    return best;
+    const wet = h => (hasConditions ? wetText(h) : (h.rainChance ?? 0) >= 60);
+    const candidates = hours.map((h, i) => [h, i]).filter(([h]) => wet(h));
+    if (!candidates.length) return null;
+    const chance = h => (h.rainChance ?? 50);
+    const [, peakIndex] = candidates.reduce((best, cur) => (chance(cur[0]) > chance(best[0]) ? cur : best));
+    const threshold = Math.max(50, chance(hours[peakIndex]) - 10);
+    const heavy = i => i >= 0 && i < hours.length && wet(hours[i]) && chance(hours[i]) >= threshold;
+    if (!heavy(peakIndex)) return null;
+    let from = peakIndex, to = peakIndex;
+    while (heavy(from - 1)) from--;
+    while (heavy(to + 1)) to++;
+    return { from, to };
   }
-  function renderDay(data) {
+  let dayData = null, dayWidth = 0;
+  function renderDay(data, fromResize = false) {
     const host = $('#skyDayChart');
     if (!host) return;
-    const W = 1000, H = 190, top = 34, bottom = 128, bandY = 146;
-    const x = h => ((Math.min(Math.max(h, DAY_START), DAY_END) - DAY_START) / (DAY_END - DAY_START)) * W;
+    dayData = data;
+    // Drawn at real pixel size so type and strokes stay constant on every screen.
+    const W = Math.max(280, Math.round(host.clientWidth || 0) || 1000);
+    dayWidth = W;
+    const narrow = W < 560;
+    const timed = eventsOn(data.calendar, new Date()).filter(e => !e.allDay);
+    const H = (narrow ? 170 : 222) + (timed.length ? 26 : 0);
+    const padX = narrow ? 10 : 16;
+    const top = 40, bottom = H - (timed.length ? 62 : 36), bandY = bottom + 12, hoursY = H - 6;
+    const x = h => padX + ((Math.min(Math.max(h, DAY_START), DAY_END) - DAY_START) / (DAY_END - DAY_START)) * (W - padX * 2);
+    const clampX = (v, half) => Math.min(Math.max(v, padX + half), W - padX - half);
     const now = new Date();
     const { sunrise, sunset } = sunTimes(now);
     const hours = (data.weather?.hourly || [])
@@ -183,49 +198,47 @@
       .filter(h => h.h != null && h.h >= DAY_START - 1 && typeof h.temp === 'number');
     const inDay = hours.filter(h => h.h >= DAY_START);
     const temps = hours.map(h => h.temp);
-    const lo = Math.min(...temps) - 1, hi = Math.max(...temps) + 1;
-    const y = t => bottom - ((t - lo) / Math.max(hi - lo, 1)) * (bottom - top);
+    const lo = Math.min(...temps) - 1.5, hi = Math.max(...temps) + 1.5;
+    const y = t => bottom - ((t - lo) / Math.max(hi - lo, 4)) * (bottom - top);
     const pts = hours.map(h => [x(h.h), y(h.temp)]);
     const svg = [];
-    svg.push(`<defs><linearGradient id="dayFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><pattern id="rainHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#9fd3ff" stroke-width="2.2" stroke-opacity=".55"/></pattern></defs>`);
-    // night shading
+    svg.push(`<defs><linearGradient id="dayFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".2"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><linearGradient id="nightL" x1="0" x2="1"><stop offset="0" stop-color="#000014" stop-opacity=".22"/><stop offset="1" stop-color="#000014" stop-opacity=".1"/></linearGradient><linearGradient id="nightR" x1="0" x2="1"><stop offset="0" stop-color="#000014" stop-opacity=".1"/><stop offset="1" stop-color="#000014" stop-opacity=".24"/></linearGradient><pattern id="rainHatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#a9d8ff" stroke-width="1.4" stroke-opacity=".5"/></pattern></defs>`);
     const sr = dateHour(sunrise), ss = dateHour(sunset);
-    if (sr > DAY_START) svg.push(`<rect class="day-night" x="0" y="0" width="${x(sr).toFixed(1)}" height="${bandY - 8}"/>`);
-    if (ss < DAY_END) svg.push(`<rect class="day-night" x="${x(ss).toFixed(1)}" y="0" width="${(W - x(ss)).toFixed(1)}" height="${bandY - 8}"/>`);
-    // hour grid
-    for (let h = DAY_START; h <= DAY_END; h += 3) {
-      svg.push(`<line class="day-grid" x1="${x(h)}" x2="${x(h)}" y1="${top - 14}" y2="${bandY - 8}"/>`);
-      svg.push(`<text class="day-hour" x="${x(h)}" y="${H - 2}" text-anchor="${h === DAY_START ? 'start' : h === DAY_END ? 'end' : 'middle'}">${String(h % 24).padStart(2, '0')}:00</text>`);
+    if (sr > DAY_START) svg.push(`<rect class="day-night" x="${padX}" y="${top - 12}" width="${(x(sr) - padX).toFixed(1)}" height="${bottom - top + 12}" rx="6" fill="url(#nightL)"/>`);
+    if (ss < DAY_END) svg.push(`<rect class="day-night" x="${x(ss).toFixed(1)}" y="${top - 12}" width="${(W - padX - x(ss)).toFixed(1)}" height="${bottom - top + 12}" rx="6" fill="url(#nightR)"/>`);
+    const step = narrow ? 6 : 3;
+    for (let h = DAY_START; h <= DAY_END; h += step) {
+      svg.push(`<line class="day-grid" x1="${x(h).toFixed(1)}" x2="${x(h).toFixed(1)}" y1="${top - 12}" y2="${bottom}"/>`);
+      svg.push(`<text class="day-hour" x="${x(h).toFixed(1)}" y="${hoursY}" text-anchor="${h === DAY_START ? 'start' : h === DAY_END ? 'end' : 'middle'}">${String(h % 24).padStart(2, '0')}:00</text>`);
     }
-    // wettest window
     const wet = wettestWindow(inDay);
     if (wet) {
       const a = x(inDay[wet.from].h - 0.5), b = x(inDay[wet.to].h + 0.5);
-      svg.push(`<rect class="day-rain" x="${a.toFixed(1)}" y="${top - 14}" width="${(b - a).toFixed(1)}" height="${bandY - 8 - top + 14}" fill="url(#rainHatch)"><title>Wettest spell ${inDay[wet.from].time}–${String(Math.floor(inDay[wet.to].h + 1) % 24).padStart(2, '0')}:00</title></rect>`);
-      svg.push(`<text class="day-tag" x="${((a + b) / 2).toFixed(1)}" y="${top - 18}" text-anchor="middle">Wettest</text>`);
+      const endLabel = `${String(Math.floor(inDay[wet.to].h + 1) % 24).padStart(2, '0')}:00`;
+      svg.push(`<rect class="day-rain" x="${a.toFixed(1)}" y="${top - 12}" width="${(b - a).toFixed(1)}" height="${bottom - top + 12}" rx="4" fill="url(#rainHatch)"><title>Heaviest rain ${inDay[wet.from].time}–${endLabel}</title></rect>`);
+      svg.push(`<text class="day-tag" x="${clampX((a + b) / 2, 40).toFixed(1)}" y="${top + 4}" text-anchor="middle">Heaviest rain</text>`);
     }
-    // calendar bands
-    eventsOn(data.calendar, now).filter(e => !e.allDay).forEach((e, i) => {
+    timed.forEach(e => {
       const a = x(dateHour(evStart(e))), b = Math.max(x(dateHour(evEnd(e))), a + 6);
-      if (b <= 0 || a >= W) return;
+      if (b <= padX || a >= W - padX) return;
       const colour = e.color || '#ffffff';
-      svg.push(`<g class="day-event"><rect x="${a.toFixed(1)}" y="${bandY + (i % 2) * 0}" width="${(b - a).toFixed(1)}" height="16" rx="8" fill="${esc(colour)}"/>${b - a > 70 ? `<text x="${(a + 8).toFixed(1)}" y="${bandY + 12}">${esc(strip(e.title).slice(0, Math.floor((b - a) / 7)))}</text>` : ''}<title>${esc(evLabel(e))} · ${esc(strip(e.title))}</title></g>`);
+      svg.push(`<g class="day-event"><rect x="${a.toFixed(1)}" y="${bandY}" width="${(b - a).toFixed(1)}" height="14" rx="7" fill="${esc(colour)}"/>${b - a > 64 ? `<text x="${(a + 8).toFixed(1)}" y="${bandY + 11}">${esc(strip(e.title).slice(0, Math.floor((b - a - 12) / 6.5)))}</text>` : ''}<title>${esc(evLabel(e))} · ${esc(strip(e.title))}</title></g>`);
     });
-    // temperature line
     if (pts.length >= 2) {
       const path = smoothPath(pts);
-      svg.push(`<path class="day-area" d="${path} L${pts[pts.length - 1][0].toFixed(1)},${bandY - 8} L${pts[0][0].toFixed(1)},${bandY - 8} Z" fill="url(#dayFill)"/>`);
+      svg.push(`<path class="day-area" d="${path} L${pts[pts.length - 1][0].toFixed(1)},${bottom} L${pts[0][0].toFixed(1)},${bottom} Z" fill="url(#dayFill)"/>`);
       svg.push(`<path class="day-line" pathLength="1" d="${path}"/>`);
       const max = inDay.reduce((m, h) => (h.temp > m.temp ? h : m), inDay[0] || hours[0]);
       const min = inDay.reduce((m, h) => (h.temp < m.temp ? h : m), inDay[0] || hours[0]);
-      [[max, -10], [min, 20]].forEach(([h, dy]) => { if (h) svg.push(`<text class="day-temp" x="${x(h.h).toFixed(1)}" y="${(y(h.temp) + dy).toFixed(1)}" text-anchor="middle">${h.temp}°</text>`); });
+      if (max) svg.push(`<text class="day-temp" x="${clampX(x(max.h), 14).toFixed(1)}" y="${(y(max.temp) - 10).toFixed(1)}" text-anchor="middle">${max.temp}°</text>`);
+      if (min && min !== max) svg.push(`<text class="day-temp" x="${clampX(x(min.h), 14).toFixed(1)}" y="${(y(min.temp) + 20).toFixed(1)}" text-anchor="middle">${min.temp}°</text>`);
     }
-    // sun labels
     [['Sunrise', sunrise, sr], ['Sunset', sunset, ss]].forEach(([label, d, h]) => {
       if (h < DAY_START || h > DAY_END) return;
-      svg.push(`<g class="day-sun"><circle cx="${x(h).toFixed(1)}" cy="${top - 14}" r="4"/><text x="${x(h).toFixed(1)}" y="${top - 22}" text-anchor="middle">${label} ${fmtTime(d)}</text></g>`);
+      const text = narrow ? fmtTime(d) : `${label} ${fmtTime(d)}`;
+      const cx = x(h);
+      svg.push(`<g class="day-sun"><circle cx="${cx.toFixed(1)}" cy="${top - 12}" r="3.5"/><text x="${clampX(cx, narrow ? 18 : 44).toFixed(1)}" y="${top - 20}" text-anchor="middle">${text}</text></g>`);
     });
-    // markers: bin day and birthdays today
     const markers = [];
     const rem = window.briefReminders;
     if (rem) {
@@ -234,22 +247,31 @@
       (rem.sortedOccasions(now) || []).filter(o => sameDay(o.nextDate, now)).forEach(o => markers.push(`${o.name}’s ${rem.typeLabel(o).toLowerCase()}`));
     }
     markers.forEach((m, i) => {
-      const mx = x(DAY_START + 0.35 + i * 2.6);
-      svg.push(`<g class="day-marker"><path d="M${mx} ${bandY - 10} l-5 -9 h10 z"/><text x="${mx + 9}" y="${bandY - 12}">${esc(m)}</text></g>`);
+      const mx = x(DAY_START + 0.4 + i * (narrow ? 5 : 3));
+      svg.push(`<g class="day-marker"><path d="M${mx.toFixed(1)} ${bottom - 4} l-4 -8 h8 z"/><text x="${(mx + 8).toFixed(1)}" y="${bottom - 5}">${esc(m)}</text></g>`);
     });
-    // now dot
     const nh = dateHour(now);
     if (nh >= DAY_START && nh <= DAY_END) {
-      let ny = bandY - 8;
+      let ny = bottom;
       if (pts.length >= 2) {
         const after = hours.findIndex(h => h.h >= nh);
         if (after > 0) { const a = hours[after - 1], b = hours[after]; ny = y(a.temp + (b.temp - a.temp) * ((nh - a.h) / (b.h - a.h))); }
         else if (after === 0) ny = y(hours[0].temp); else ny = y(hours[hours.length - 1].temp);
       }
-      svg.push(`<g class="day-now"><line x1="${x(nh).toFixed(1)}" x2="${x(nh).toFixed(1)}" y1="${top - 14}" y2="${bandY - 8}"/><circle class="day-now-pulse" cx="${x(nh).toFixed(1)}" cy="${ny.toFixed(1)}" r="7"/><circle class="day-now-dot" cx="${x(nh).toFixed(1)}" cy="${ny.toFixed(1)}" r="5"/></g>`);
+      svg.push(`<g class="day-now"><line x1="${x(nh).toFixed(1)}" x2="${x(nh).toFixed(1)}" y1="${top - 12}" y2="${bottom}"/><circle class="day-now-pulse" cx="${x(nh).toFixed(1)}" cy="${ny.toFixed(1)}" r="6"/><circle class="day-now-dot" cx="${x(nh).toFixed(1)}" cy="${ny.toFixed(1)}" r="4.5"/></g>`);
     }
     const note = pts.length >= 2 ? '' : '<p class="sky-day-note">Hourly Met Office temperatures are not in this edition.</p>';
-    host.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Your day from 06:00 to midnight"><title>Your day from 06:00 to midnight</title>${svg.join('')}</svg>${note}`;
+    host.toggleAttribute('data-static', fromResize);
+    host.innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Your day from 06:00 to midnight"><title>Your day from 06:00 to midnight</title>${svg.join('')}</svg>${note}`;
+  }
+  if ('ResizeObserver' in window) {
+    let pending = 0;
+    new ResizeObserver(entries => {
+      const w = Math.round(entries[0].contentRect.width);
+      if (!dayData || Math.abs(w - dayWidth) < 4) return;
+      cancelAnimationFrame(pending);
+      pending = requestAnimationFrame(() => renderDay(dayData, true));
+    }).observe(document.getElementById('skyDayChart') || document.body);
   }
 
   /* Pete only uses Claude: Anthropic/Claude stories always lead the AI tile
@@ -531,7 +553,7 @@
     todayFace(data.calendar);
     arsenalTile(data.arsenal);
     comingFace();
-    newsTile('local', newest(withinWeek(data.sections?.['Local news'])).slice(0, 12), 6, 'No local stories from the last seven days.', 'news', 'Open News');
+    newsTile('local', (window.briefHomeAreaFirst || newest)(withinWeek(data.sections?.['Local news'])).slice(0, 12), 6, 'No local stories from the last seven days.', 'news', 'Open News');
     newsTile('ai', claudeFirst(withinWeek(data.sections?.AI)).slice(0, 10), 4, 'No AI stories from the last seven days.', 'ai', 'Open AI');
     newsTile('sweden', newest(withinWeek(data.sections?.Sweden)).slice(0, 10), 4, 'No Sweden stories from the last seven days.', 'news', 'Open News');
     didaTile();
@@ -552,7 +574,7 @@
     if (typeof base === 'function') base(data, profile);
     render(data);
   };
-  document.addEventListener('brief-reminders-updated', () => { if (appState()?.data) { comingFace(); birthdayTile(); layout(); renderDay(appState().data); } });
+  document.addEventListener('brief-reminders-updated', () => { if (appState()?.data) { comingFace(); birthdayTile(); layout(); renderDay(appState().data, true); } });
   if (appState()?.data) render(appState().data);
-  setInterval(() => { if (appState()?.data && !document.hidden) { applySky(appState().data.weather); renderDay(appState().data); } }, 5 * 60000);
+  setInterval(() => { if (appState()?.data && !document.hidden) { applySky(appState().data.weather); renderDay(appState().data, true); } }, 5 * 60000);
 })();

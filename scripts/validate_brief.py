@@ -87,8 +87,8 @@ for profile in ('pete','sofia'):
                 published=published.replace(tzinfo=ZoneInfo('Europe/London'))
             assert now_london-published<=timedelta(days=NEWS_WINDOW_DAYS), f'{profile}: {section_name} story is older than {NEWS_WINDOW_DAYS} days: {item.get("title")}'
     assert all(local_news_item_is_in_scope(item) for item in local_items), f'{profile}: Local News contains a story outside the approved KT8 area'
-    local_dates=[str(item.get('publishedAt') or '') for item in local_items]
-    assert local_dates==sorted(local_dates,reverse=True), f'{profile}: Local News is not newest first'
+    from scripts.refresh import home_area_first
+    assert [i.get('url') for i in local_items]==[i.get('url') for i in home_area_first(local_items)], f'{profile}: Local News is not Molesey/Hampton Court first, then newest first'
 
 tv_history=json.loads(Path('data/tv-picks-history.json').read_text()).get('days') or []
 assert tv_history and ('watch' in carried or tv_history[-1].get('date')==today), 'TV Picks history was not updated today'

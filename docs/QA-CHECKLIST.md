@@ -89,7 +89,7 @@ After every material change, report: Missing; Unexpectedly changed; Newly added;
 - [ ] TV Picks contain no reality programme or Gary Barlow, and no nature, travel, gardening, medical, food, light crime-comedy, routine enforcement, lifestyle, or generic documentary filler.
 - [ ] Recent-title avoidance is a soft freshness preference and never displaces a stronger on-profile programme.
 - [ ] BBC iPlayer, Channel 4 and Netflix receive first platform preference when equally strong current picks are available.
-- [ ] Local News is rendered newest to oldest after merging every configured local search.
+- [ ] Local News shows West/East Molesey and Hampton Court stories first (newest first among them), then the rest newest first.
 - [ ] Every Local News story has headline or summary evidence for the approved KT8 cluster; broad Surrey, Elmbridge, or London references and foreign/unrelated namesakes are rejected. Only stories from the last seven days are eligible; the window and geography are never widened to pad the section.
 - [ ] Local News shows up to 12 stories (fewer when the seven-day window is short), prioritises named local publications and family or child activities, and excludes routine sports results unless the item covers an opening, major change, or major event.
 - [ ] Local, AI and Sweden contain only stories published in the last seven days, at refresh, in carried top-ups and in the browser; the UK News section is gone.

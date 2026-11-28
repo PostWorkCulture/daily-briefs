@@ -442,7 +442,10 @@ def check_viewport(browser, name: str) -> None:
               const expected = [...(state.data?.sections?.['Local news'] || [])]
                 .filter(item => !whatsOnRegex.test(`${item.title||''} ${item.summary||''}`))
                 .filter(item => (Date.parse(item.publishedAt || '') || 0) >= cutoff)
-                .sort((a,b) => (Date.parse(b.publishedAt || '') || 0) - (Date.parse(a.publishedAt || '') || 0))
+                .sort((a,b) => {
+                  const home = x => /\b(?:west\s+molesey|east\s+molesey|molesey|hurst\s+(?:park|pool)|molesey\s+(?:heath|lock|boat\s+club)|apps\s+court\s+farm|imber\s+court|hampton\s+court)\b/i.test(`${x.title||''} ${x.summary||''}`) ? 0 : 1;
+                  return home(a) - home(b) || (Date.parse(b.publishedAt || '') || 0) - (Date.parse(a.publishedAt || '') || 0);
+                })
                 .slice(0, 12)
                 .map(item => item.title);
               const group = [...document.querySelectorAll('#newsTabGroups .tab-group')]
@@ -453,7 +456,7 @@ def check_viewport(browser, name: str) -> None:
             """
         )
         if local_news_order["actual"] != local_news_order["expected"]:
-            raise AssertionError(f"{name}: Local News is not rendered newest first: {local_news_order}")
+            raise AssertionError(f"{name}: Local News is not Molesey/Hampton Court first, then newest first: {local_news_order}")
         # v7: up to 12 stories from the last seven days; fewer is correct, never padded.
         if len(local_news_order["actual"]) > 12:
             raise AssertionError(f"{name}: Local News must show at most 12 stories: {len(local_news_order['actual'])}")

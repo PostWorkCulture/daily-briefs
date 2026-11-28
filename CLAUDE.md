@@ -57,7 +57,7 @@ Never record invented data, sources or test results. Mark anything unverified as
 
 ## 5. Current state (update every session)
 
-- **Specification**: master brief v7.3 (28 Nov 2026). Claude/Anthropic-first AI; framed high-res Fact of the day. Living sky Home, hidden white menu, footer Fact of the day, publisher RSS feeds merged into news, canvas weather motion.
+- **Specification**: master brief v7.4 (28 Nov 2026): Molesey/Hampton Court first in Local News. Claude/Anthropic-first AI; framed high-res Fact of the day. Living sky Home, hidden white menu, footer Fact of the day, publisher RSS feeds merged into news, canvas weather motion.
 - **Branch**: all work is merged to `main` (latest code `ea875f6`, data `346d83a` on 28 Nov 2026); work branch `claude/amazing-hawking-r2kpol` mirrors it.
 - **GitHub Actions**: nothing ran between 18 Nov 12:52 UTC and 28 Nov; Pete changed the Actions permission on 28 Nov. Keep "Allow actions created by GitHub" enabled or checkout/setup-python and Pages fail. Scheduled 05:00 runs should resume from 29 Nov (not yet observed).
 - **Verified on live data (28 Nov, runs 402–405, UI check 309 green)**: Google News works with the browser UA and publisher feeds return items (no feed warnings); Local news 12; AI led by official Anthropic posts with no non-article pages; the fact of the day `al-ayyala-cultural-dance-uae` has a 2,200×1,466 picture; **Met Office hourly verified**: 17 hourly entries (07:00–23:00) with temperature, rain chance and condition from `<table class="forecast-table hourly-table">`.
@@ -69,6 +69,7 @@ Never record invented data, sources or test results. Mark anything unverified as
 
 ## 6. Decision log (Pete's decisions, newest first)
 
+- **28 Nov 2026 (v7.4)**: Local news should give preference to any news or events in West or East Molesey or Hampton Court (shown first). The Your day graphic looked better on mobile than desktop (fixed: drawn at real pixel size). Desktop live link showed no news: fresh loads were fine; likely cached old scripts, so every changed script now has a new version tag.
 - **28 Nov 2026 (latest)**: Pete only uses Claude: Claude and Anthropic AI stories always have preference. The fact of the day must always have a high-res, visually stunning picture, perfectly framed next to it.
 - **28 Nov 2026 (later)**: Remove Did you know?; keep just the fact of the day. AI news must not be empty (it was, because Google News failed). Never use Bing; use other story sources (publishers' own feeds). The desktop rain effect looked out of line; make it a much more dynamic, high-quality effect.
 - **28 Nov 2026**: Greeting stays dynamic (Good morning/afternoon/evening). Replace the footer "fact of the day" with a section of simple, fascinating facts you click to find out more, with a small picture and effect ("Did you know?", drawn from already-published verified catalogue facts, excluding the last 30 days). Arsenal tile: last result for two days after a match, otherwise next fixture: approved. Navigation: an ultra-cool, white, dynamic, well-hidden menu; main navigation is by clicking through the single page. Publish when done. Keep detailed CLAUDE.md and DESIGN.md as the knowledge bank, read before answering.

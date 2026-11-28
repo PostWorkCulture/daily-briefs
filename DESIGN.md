@@ -66,16 +66,14 @@ Tiles have a 24 px radius, `backdrop-filter: blur(22px) saturate(140%)`, a 1 px 
 ### Header (`.sky-hero`)
 The dateline (`#briefDate` and `05:00 edition`), then the greeting `#greeting` (`Good morning|afternoon|evening, Name`: 05–12 morning, 12–18 afternoon, otherwise evening), then the summary `#skySummary`, a template of `{condition}, up to {high}°.` + `First up: {event} at {time}.` / `Today: {all-day event}.` / `Nothing in the calendar today.` + (Pete only) `Arsenal host|visit {opponent}, {date} {kickoff}.`. On ≤899 px the hero keeps 58 px of right padding for the menu button.
 
-### Your day (`#skyDayChart`, SVG 1000×190)
-- x axis 06:00–24:00 with 3-hourly gridlines and labels; night shading before sunrise and after sunset.
-- Temperature: Met Office `weather.hourly` only, as a Catmull-Rom smoothed white line (3 px) with a soft fill; max and min labelled. `pathLength=1` with a dash animation draws it in over 1.8 s.
-- Sunrise/sunset: yellow dots with `Sunrise HH:MM` / `Sunset HH:MM`.
-- Calendar: today's timed events as 16 px rounded bands in the event colour at .38 opacity, titled when wider than 70 units.
-- Rain: the run of hours with written rain/shower/drizzle/thunder conditions and the highest summed chance, hatched at 45° and labelled `Wettest`. Only when the hourly table has no conditions does a ≥60% chance qualify.
-- Markers: bin day (`Recycling day` / `Bins day`) and today's birthdays/anniversaries as pink pins.
-- Now: a dashed vertical line and a white dot on the curve (or baseline) with a 2.2 s pulse.
-- Without hourly temperatures: no curve, and the note `Hourly Met Office temperatures are not in this edition.`
-- ≤560 px: the chart keeps a 560 px minimum width and scrolls horizontally inside its own box.
+### Your day (`#skyDayChart`)
+Drawn at the container's **real pixel width** (re-rendered on resize, with the draw-in animation only on first render), so type and strokes stay constant on every screen.
+- Height: 222 px desktop / 170 px at <560 px, plus 26 px only when today has timed calendar events. Side padding 16 px (10 px narrow); labels are clamped inside the edges.
+- x axis 06:00–24:00; grid and labels every 3 h (every 6 h at <560 px). Night before sunrise and after sunset is a soft rounded gradient panel.
+- Temperature: Met Office `weather.hourly` only, a Catmull-Rom white line (2.5 px) with a soft fill; the y range is padded by 1.5° (at least 4° span) so flat days stay calm. Max labelled above, min below.
+- Sunrise/Sunset: yellow 3.5 px dots with `Sunrise HH:MM` (just `HH:MM` when narrow).
+- **Heaviest rain**: only hours with a written rain/shower/drizzle/thunder condition whose chance is within 10 points of the day's peak (minimum 50%), contiguous around the peak. Shown as a fine 45° hatch with an `Heaviest rain` label at the top of the band.
+- Calendar bands (14 px pills), bin/birthday markers and the pulsing now dot as before. Type: hours 12 px, sun 12 px, temperatures 15 px/600, tags 11 px.
 
 ### Tile (`.tile`)
 A header row (`.tile-head` with a title `<button class="tile-open">` and a kicker), a face (`.tile-face`), and a hidden `.tile-detail` whose children move into the sheet on open and back on close (event listeners survive). Clicking anywhere on the tile that is not a link, button or form control opens the sheet. Bento tiles never carry margins (legacy classes such as `.calendar-priority` are neutralised), so Weather's 2×2 edges line up exactly with Today above and Arsenal/Coming up below.
@@ -144,6 +142,8 @@ Counts scale with tile area. The effect pauses off-screen (IntersectionObserver)
 - Legacy stylesheets (`signal-grid.css`, `editorial-system.css`, …) still style destination pages and components inside sheets; `living-sky.css` loads last and overrides Home, the canvas and the navigation.
 
 ## 8. Design history
+
+- **v7.4, 28 Nov 2026**: Your day is redrawn at real pixel size (desktop no longer scales the type and lines up), the rain hatching marks only the heaviest hours, and calendar-band space appears only when there are timed events.
 
 - **v7.3, 28 Nov 2026**: the Fact of the day becomes a framed photo card (7/5 desktop, stacked mobile) with a guaranteed high-resolution picture; the AI tile always lists Claude/Anthropic first and hides non-article pages.
 

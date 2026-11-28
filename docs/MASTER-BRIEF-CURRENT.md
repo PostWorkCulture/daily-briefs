@@ -1,10 +1,14 @@
 # MASTER BRIEF - CURRENT
 
-Version 7.3, 28 November 2026. Owner: Pete.
+Version 7.4, 28 November 2026. Owner: Pete.
 Repo: PostWorkCulture/daily-briefs
 Live: https://postworkculture.github.io/daily-briefs/
 
 This is the single source of truth. Preserve every requirement unless Pete explicitly supersedes it. Never change or remove an unrelated section, route, control, field, data source, link, colour treatment, or responsive behaviour. Flag conflicts before editing. Update this file and CHANGELOG.md after approved specification changes. Run QA-CHECKLIST.md after material work.
+
+## Molesey and Hampton Court first (v7.4, 28 November 2026)
+
+- **Local News** gives preference to news and events in West Molesey, East Molesey and Hampton Court (and existing Molesey landmarks: Hurst Park/Pool, Molesey Heath/Lock/Boat Club, Apps Court Farm, Imber Court). They are selected first, and they are **displayed first** (newest first among them), followed by all other local stories newest first. This supersedes the older "final display order strictly newest to oldest" rule. A dedicated Hampton Court search was added. Enforced in `refresh.py` (`home_area_first`), `validate_brief.py`, the News view and the Home tile.
 
 ## Claude first and a stunning fact picture (v7.3, 28 November 2026)
 

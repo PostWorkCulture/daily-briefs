@@ -70,6 +70,7 @@ LOCAL_NEWS_HOME_QUERIES = (
     'site:bbc.co.uk/news ("East Molesey" OR "West Molesey" OR Molesey)',
     'site:surreycomet.co.uk ("West Molesey" OR "East Molesey" OR Molesey)',
     'site:surreylive.news ("West Molesey" OR "East Molesey" OR Molesey)',
+    '"Hampton Court" (Palace OR festival OR event OR bridge OR station OR green OR "ice rink" OR show)',
 )
 LOCAL_NEWS_QUERIES = (
     '("Kingston upon Thames" OR "Kingston Surrey" OR Surbiton)',
@@ -103,7 +104,7 @@ LOCAL_NEWS_PLACE_EVIDENCE = (
     re.compile(r"\bhurst\s+(?:park|pool)\b|\bmolesey\s+(?:heath|lock|boat\s+club)\b|\bapps\s+court\s+farm\b|\bimber\s+court\b", re.I),
 )
 LOCAL_HOME_AREA_PLACES = re.compile(
-    r"\b(?:west\s+molesey|east\s+molesey|molesey|hurst\s+(?:park|pool)|molesey\s+(?:heath|lock|boat\s+club)|apps\s+court\s+farm|imber\s+court)\b",
+    r"\b(?:west\s+molesey|east\s+molesey|molesey|hurst\s+(?:park|pool)|molesey\s+(?:heath|lock|boat\s+club)|apps\s+court\s+farm|imber\s+court|hampton\s+court)\b",
     re.I,
 )
 LOCAL_NEWS_FALSE_LOCATIONS = re.compile(
@@ -1071,6 +1072,19 @@ def local_family_activity_item(item: dict) -> bool:
         r"adults?[- ]only|over[- ]18|nightclubs?|club night|beer festival|cocktail|bottomless brunch", text, re.I))
 
 
+def home_area_first(items: list[dict]) -> list[dict]:
+    """28 Nov 2026 (Pete): West/East Molesey and Hampton Court news and events lead
+    Local News; each group is newest first."""
+    return sorted(items, key=lambda item: (0 if local_home_area_item(item) else 1, _neg_time(item)))
+
+
+def _neg_time(item: dict) -> float:
+    try:
+        return -datetime.fromisoformat(str(item.get("publishedAt") or "").replace("Z", "+00:00")).timestamp()
+    except ValueError:
+        return 0.0
+
+
 def select_local_news(items: list[dict], limit: int = 12) -> list[dict]:
     """Prioritise home area (Molesey), local publications and family activities, with hub balancing."""
     scoped = [item for item in items if local_news_item_is_in_scope(item)]
@@ -1186,7 +1200,7 @@ def select_local_news(items: list[dict], limit: int = 12) -> list[dict]:
         item["localPublication"] = local_publication_item(item)
         item["familyActivity"] = local_family_activity_item(item)
         item["homeArea"] = local_home_area_item(item)
-    return newest_news(selected, limit)
+    return home_area_first(newest_news(selected, limit))
 
 
 def local_news() -> list[dict]:
@@ -1865,7 +1879,7 @@ def resilient_section(section: str, build, minimum: int | None = None) -> list[d
         return fresh
     merged = fresh + carried
     if section == "Local news":
-        merged = sorted(merged, key=lambda item: str(item.get("publishedAt") or ""), reverse=True)[:LOCAL_NEWS_LIMIT]
+        merged = home_area_first(merged)[:LOCAL_NEWS_LIMIT]
     elif section != "Fun":
         merged = newest_first(merged)
     CARRIED_SECTIONS[section] = (
@@ -1944,7 +1958,7 @@ def build_profiles() -> dict[str, dict]:
     ai, arsenal_news, local, sweden = (without_paywalled(x) for x in (ai, arsenal_news, local, sweden))
     # Final seven-day gate for Local, AI and Sweden (fresh and carried items alike).
     ai, local, sweden = (within_news_window(x) for x in (ai, local, sweden))
-    local = local[:LOCAL_NEWS_LIMIT]
+    local = home_area_first(local)[:LOCAL_NEWS_LIMIT]
     for key in ("news", "transfers", "transferRumours"):
         if isinstance(arsenal.get(key), list):
             arsenal[key] = without_paywalled(arsenal[key])

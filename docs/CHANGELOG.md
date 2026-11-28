@@ -1,3 +1,10 @@
+## 28 November 2026: Molesey and Hampton Court first, Your day redrawn, cache-busting (master brief v7.4)
+
+- **Pete**: "Local news should give preference to any news, events in West or East Molesey or Hampton Court." The home-area pattern now includes Hampton Court; a Hampton Court search was added; `home_area_first()` puts home-area stories first (newest first), then the rest newest first, in `refresh.py` (selection, top-up, final gate), `validate_brief.py`, the News view (`tabs-dida.js`) and the Home tile. This replaces the strict newest-to-oldest display rule.
+- **Pete**: "The your day graphic appears a lot better on mobile than desktop." The SVG was a fixed 1000×190 drawing stretched to the page, so desktop scaled type and strokes up (350 px tall on widescreen) and the wettest hatch covered ~11 hours. Now drawn at the real pixel width with constant type, fixed height, tighter heaviest-rain window, soft night panels, and no empty event band.
+- **Pete**: "My live link on desktop shows no news." A fresh load of the live code and data shows 6 local and 4 AI stories on Home and 12/10 in the News/AI views. Several changed scripts (`app.js`, `tabs-dida.js`, `home-reminders.js`, `tv-feedback.js`, `tonight-cleanup.js`) still had old `?v=` tags, so a browser could mix cached old code with new; every changed script and style now carries `?v=20261128-v7-5`.
+- **Validation**: 214 tests; `responsive_ui_check.py` passes on mobile, desktop and widescreen with no bypasses.
+
 ## 28 November 2026 (verified): hourly temperatures live
 
 - Run 405 (push `ea875f6`) published 17 Met Office hourly entries (07:00–23:00, temperature, rain chance, condition), so the Your day line now draws its temperature curve and wettest-window hatching from real data. AI is led by four official Anthropic posts with no headline-less items. Responsive UI check 309 passed. CLAUDE.md current state updated.

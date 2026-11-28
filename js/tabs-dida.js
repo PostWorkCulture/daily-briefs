@@ -239,6 +239,10 @@
   // v7: Local, AI and Sweden show only stories from the last seven days.
   function withinWeek(items){const cutoff=Date.now()-7*86400000;return (items||[]).filter(item=>{const t=Date.parse(item?.publishedAt||'');return Number.isFinite(t)&&t>=cutoff&&t<=Date.now()+6*3600000})}
   window.briefWithinWeek=withinWeek;
+  // 28 Nov 2026 (Pete): West/East Molesey and Hampton Court lead Local News; each group newest first.
+  const HOME_AREA=/\b(?:west\s+molesey|east\s+molesey|molesey|hurst\s+(?:park|pool)|molesey\s+(?:heath|lock|boat\s+club)|apps\s+court\s+farm|imber\s+court|hampton\s+court)\b/i;
+  function homeAreaFirst(items){const home=x=>HOME_AREA.test(`${x.title||''} ${x.summary||''}`)?0:1;return [...(items||[])].sort((a,b)=>home(a)-home(b)||(Date.parse(b.publishedAt||'')||0)-(Date.parse(a.publishedAt||'')||0))}
+  window.briefHomeAreaFirst=homeAreaFirst;
   function newestFirst(items){return [...(items||[])].sort((a,b)=>(Date.parse(b.publishedAt||'')||0)-(Date.parse(a.publishedAt||'')||0))}
 
   function didaIcon(name){
@@ -312,7 +316,7 @@
     const news=[];
     if(profile==='sofia'&&data.sections?.Sweden?.length)news.push(['Sweden',deduplicateNews(withinWeek(data.sections.Sweden)).slice(0,10)]);
     const whatsOnRegex=/\b(?:what['’]?s\s+(?:going\s+)?on|what\s+is\s+(?:going\s+)?on|things\s+to\s+do)\b/i;
-    const localNews=deduplicateNews(newestFirst(withinWeek(data.sections?.['Local news']).filter(item=>!whatsOnRegex.test(`${item.title||''} ${item.summary||''}`)))).slice(0,12);
+    const localNews=deduplicateNews(homeAreaFirst(withinWeek(data.sections?.['Local news']).filter(item=>!whatsOnRegex.test(`${item.title||''} ${item.summary||''}`)))).slice(0,12);
     news.push(['Local News',localNews]);
     document.getElementById('newsTabGroups').innerHTML=news.map(x=>group(x[0],x[1])).join('');
     document.getElementById('aiTabGroups').innerHTML=group('',aiOrder(withinWeek(data.sections?.AI)).slice(0,10),'ai');

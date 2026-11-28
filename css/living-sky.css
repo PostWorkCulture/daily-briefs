@@ -33,22 +33,25 @@ body button,body input,body select{font-family:inherit}
 /* ---------- Your day ---------- */
 .sky-day{margin:30px 0 22px}
 .sky-label{margin:0 0 8px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--sky-faint)}
-.sky-day-chart svg{display:block;width:100%;height:auto;overflow:visible}
-.sky-day-chart text{font-family:var(--sky-font);fill:var(--sky-soft);font-size:15px}
-.day-hour{fill:var(--sky-faint)!important;font-size:14px!important;font-variant-numeric:tabular-nums}
+.sky-day-chart svg{display:block;overflow:visible}
+.sky-day-chart{position:relative}
+.sky-day-chart svg{width:100%;height:auto}
+.sky-day-chart text{font-family:var(--sky-font);fill:var(--sky-soft);font-size:13px}
+.sky-day-chart[data-static] .day-line{animation:none!important}
+.day-hour{fill:var(--sky-faint)!important;font-size:12px!important;font-variant-numeric:tabular-nums}
 .day-grid{stroke:rgba(255,255,255,.08);stroke-width:1}
-.day-night{fill:rgba(0,0,10,.22)}
-.day-line{fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:0}
+.day-night{stroke:none}
+.day-line{fill:none;stroke:#fff;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:0}
 .sky-ready .day-line{animation:sky-draw 1.8s cubic-bezier(.4,0,.2,1) both .2s}
 .day-area{opacity:.9}
-.day-temp{fill:var(--sky-ink)!important;font-weight:600;font-size:17px!important}
+.day-temp{fill:var(--sky-ink)!important;font-weight:600;font-size:15px!important}
 .day-sun circle{fill:#ffd27a}
-.day-sun text{fill:#ffe2a8!important;font-size:13px!important}
-.day-tag{fill:#bfe2ff!important;font-size:12px!important;letter-spacing:.06em}
-.day-event rect{opacity:.38}
-.day-event text{fill:var(--sky-ink)!important;font-size:12px!important}
+.day-sun text{fill:#ffe2a8!important;font-size:12px!important}
+.day-tag{fill:#cfe8ff!important;font-size:11px!important;letter-spacing:.04em}
+.day-event rect{opacity:.42}
+.day-event text{fill:var(--sky-ink)!important;font-size:11px!important}
 .day-marker path{fill:#ffb2d0}
-.day-marker text{fill:#ffd6e6!important;font-size:12px!important}
+.day-marker text{fill:#ffd6e6!important;font-size:11px!important}
 .day-now line{stroke:rgba(255,255,255,.35);stroke-dasharray:3 4}
 .day-now-dot{fill:#fff}
 .day-now-pulse{fill:#fff;opacity:.5;transform-box:fill-box;transform-origin:center;animation:sky-pulse 2.2s ease-out infinite}
@@ -229,8 +232,6 @@ html body #sceneryPanel .scenery-card{height:auto!important;min-height:200px!imp
   html body #tvTile .watch-card,html body #tvTile .watch-card:first-child{min-height:210px!important}
   .sky-sheet{width:100%;max-width:100%;margin:auto 0 0;border-radius:28px 28px 0 0;max-height:88vh}
   .sky-sheet[open]{animation-name:sky-sheet-up}
-  .sky-day-chart{overflow-x:auto;margin:0 -2px}
-  .sky-day-chart svg{min-width:560px}
 }
 @media(max-width:899px){.sky-footer{padding-bottom:24px}}
 
