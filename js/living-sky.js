@@ -474,8 +474,8 @@
       const h = (+refreshed[1] % 12) + (/pm/i.test(refreshed[3]) ? 12 : 0), m = +refreshed[2];
       label = (EDITION_SLOTS.filter(([, sh, sm]) => h > sh || (h === sh && m >= sm)).pop() || EDITION_SLOTS[2])[0];
     }
-    const time = data.edition?.publishedAt ? fmtTime(new Date(data.edition.publishedAt)) : refreshed ? `${refreshed[1]}:${refreshed[2]}${refreshed[3].toLowerCase()}` : '';
-    return [label || 'Morning edition', time].filter(Boolean).join(' · ');
+    // 29 Nov 2026 (Pete): the edition name only, no time.
+    return label || 'Morning edition';
   }
   function refreshGreeting(data) {
     const el = $('#greeting');

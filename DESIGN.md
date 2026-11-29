@@ -44,7 +44,7 @@ Protected component colours are unchanged inside sheets and destinations: Arsena
 
 - Family: **Geist** (Google Fonts, weights 200–700) via `--sky-font`, with system-ui fallback. Applied to the whole app.
 - Greeting: weight 200, `clamp(34px, 6vw, 64px)`, line-height 1.02, tracking −0.035em.
-- Dateline: 14 px/500; `05:00 edition` in `--sky-faint`.
+- Dateline: 14 px/500; the edition name only (`Morning edition`, `Afternoon edition`, `Evening edition`; no time since v7.12) in `--sky-faint`.
 - Summary: `clamp(16px, 1.6vw, 20px)`/1.5, max 62ch.
 - Tile title: 13 px/600 uppercase, tracking .12em. Kicker: 12 px.
 - Big numbers (weather, league position): weight 200, tabular figures.
@@ -145,6 +145,8 @@ Counts scale with tile area. The effect pauses off-screen (IntersectionObserver)
 - Legacy stylesheets (`signal-grid.css`, `editorial-system.css`, …) still style destination pages and components inside sheets; `living-sky.css` loads last and overrides Home, the canvas and the navigation.
 
 ## 8. Design history
+
+- **v7.12, 29 Nov 2026**: the dateline shows the edition name without its publish time.
 
 - **v7.10, 29 Nov 2026**: Geography quiz tile (full row after Dida): three questions with glass answer buttons, green/red reveal and explanation.
 

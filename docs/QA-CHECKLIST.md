@@ -17,7 +17,7 @@ After every material change, report: Missing; Unexpectedly changed; Newly added;
 - [ ] Mobile has no overflow, clipping, or unusable navigation.
 - [ ] Chromebook/desktop has an intentional larger-screen layout.
 - [ ] Responsive smoke test passes.
-- [ ] Morning (05:00), afternoon (12:30) and evening (17:30) editions publish once each; the dateline names the edition and time; the fact of the day and TV Picks are identical across a day's editions.
+- [ ] Morning (05:00), afternoon (12:30) and evening (17:30) editions publish once each; the dateline names the edition only (`Evening edition`, no time, v7.12); the fact of the day and TV Picks are identical across a day's editions.
 - [ ] Your day shows a precise time with temperature, condition and rain chance on hover/tap/arrow keys, and covers the whole day after later weather refreshes.
 - [ ] v7.1: every destination is reachable by clicking the page (tile sheets' destination buttons) and has a visible `← Today's brief` link; the browser back button returns to the brief.
 - [ ] v7.1: the white menu is hidden behind the corner button, opens full-screen with all destinations (no Arsenal for Sofia, no Inbox), shows each destination's colour dot on hover/focus, closes on selection and Esc, and the corner button never overlaps the date or greeting.
@@ -32,7 +32,7 @@ After every material change, report: Missing; Unexpectedly changed; Newly added;
 - [ ] Coming up text remains wholly inside the left graphite column and does not overlap the right-side artwork.
 - [ ] `prefers-reduced-motion` disables scripted smooth scrolling, navigation animation, and visible transition duration; keyboard focus retains a real outline.
 - [ ] v7 Living sky: the full-page gradient follows time of day and the written Met Office condition (pre-dawn indigo, sunrise amber, overcast grey-blue, dusk warm, night near-black) and every tile picks up its tint; greeting, date and tile titles stay light and readable on every sky.
-- [ ] Header shows the date and `05:00 edition`, then the huge light Geist greeting (`Good morning/afternoon/evening, Pete|Sofia`), then the template summary (weather + first calendar event + next Arsenal game for Pete only).
+- [ ] Header shows the date and the edition name (e.g. `Morning edition`, no time), then the huge light Geist greeting (`Good morning/afternoon/evening, Pete|Sofia`), then the template summary (weather + first calendar event + next Arsenal game for Pete only).
 - [ ] Your day line runs 06:00–midnight: real Met Office hourly temperatures only (an honest note when absent), sunrise/sunset labels, timed calendar events as bands, wettest window hatched only from written rain/shower conditions, bin day and birthday markers, pulsing now dot.
 - [ ] Home order (v7.10): header, Your day, Weather (2×2), Today (2×1), Coming up, Arsenal (Pete only), Local news (full), AI, Sweden (Sofia only), TV Picks (3, full), Dida, Geography (full), Birthday (birthday month only), footer (fact of the day, refresh time).
 - [ ] Geography shows the same 3 questions for Pete and Sofia, a new set each London day; a tap reveals the right answer, an explanation and a working Wikipedia link; answers survive a reload; `python -m unittest tests.test_geo_quiz` passes. Markets and UK News do not appear.

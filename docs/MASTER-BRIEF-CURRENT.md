@@ -1,10 +1,14 @@
 # MASTER BRIEF - CURRENT
 
-Version 7.11, 29 November 2026. Owner: Pete.
+Version 7.12, 29 November 2026. Owner: Pete.
 Repo: PostWorkCulture/daily-briefs
 Live: https://postworkculture.github.io/daily-briefs/
 
 This is the single source of truth. Preserve every requirement unless Pete explicitly supersedes it. Never change or remove an unrelated section, route, control, field, data source, link, colour treatment, or responsive behaviour. Flag conflicts before editing. Update this file and CHANGELOG.md after approved specification changes. Run QA-CHECKLIST.md after material work.
+
+## Edition label without time (v7.12, 29 November 2026)
+
+- Pete: "Remove times from e.g. evening edition." The dateline shows only the edition name (`Morning edition`, `Afternoon edition`, `Evening edition`), not its publish time. The footer `Refreshed {time}` line is unchanged.
 
 ## Most recent articles first (v7.11, 29 November 2026)
 

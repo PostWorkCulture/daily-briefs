@@ -1,3 +1,8 @@
+## 29 November 2026: Edition label without time (master brief v7.12)
+
+- **Pete**: "Remove times from e.g. evening edition." `editionLabel()` in `js/living-sky.js` now returns the edition name only (was `Evening edition · 17:53`). Footer refresh time unchanged.
+- **Merged to `main`** with v7.10 (Geography quiz) and v7.11 (newest first), at Pete's go-ahead.
+
 ## 29 November 2026: Most recent articles first (master brief v7.11)
 
 - **Pete**: "Ensure that most recent articles are listed first."
