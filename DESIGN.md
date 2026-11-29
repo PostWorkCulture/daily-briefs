@@ -59,7 +59,7 @@ Tiles have a 24 px radius, `backdrop-filter: blur(22px) saturate(140%)`, a 1 px 
 - Shell: the existing `.app-shell` widths (compact ≤1180 px on Chromebook, fluid to 1,920 px on widescreen). No side rail and no bottom bar since v7.1.
 - **Bento grid** `#skyBento`: 4 columns (gap 16 px) above 820 px; 2 columns at ≤820 px; 1 column (gap 12 px) at ≤560 px. `grid-auto-flow: row dense`.
 - Spans (4-column): Weather 2×2 · Today 2×1 · Arsenal 1×1 · Coming up 1×1 (2×1 when Arsenal is hidden, `.tile-pair`) · Local news full · TV Picks full · Dida full row (4 pictures across; 2×2 at ≤820 px) · AI 2 (full when Sweden is hidden, `.tile-wide`) · Sweden 2 · Birthday full. At 2 columns every 2-wide tile becomes full width; at 1 column everything is full width.
-- **Home order**: header → Your day → bento (Weather, Today, Coming up, Arsenal, Local news, AI, Sweden, TV Picks, Dida, Birthday; v7.9, 29 Nov 2026: Coming up before Arsenal, AI above TV Picks) → footer (Fact of the day, refresh time).
+- **Home order**: header → Your day → bento (Weather, Today, Coming up, Arsenal, Local news, AI, Sweden, TV Picks, Dida, Geography, Birthday; v7.9, 29 Nov 2026: Coming up before Arsenal, AI above TV Picks) → footer (Fact of the day, refresh time).
 
 ## 4. Components
 
@@ -89,6 +89,7 @@ A header row (`.tile-head` with a title `<button class="tile-open">` and a kicke
 | TV Picks | Exact-artwork cards (3), Hide | Picks with blurbs and links, hidden-picks restore panel |
 | Dida | 2×2 mosaic of today's four activities (16:9 illustrations framed in each activity colour, colourful titles, `Today's adventure` badge on the first); cards bob (5.5 s, staggered), pictures drift (14 s), hover lifts and tilts with a springy ease; confetti bubbles in the activity colours rise behind | All four activity cards with steps, `Open Dida` |
 | AI / Sweden | 4 headlines; AI always Claude/Anthropic first, newest first (stock items last in that group), non-article pages hidden | Up to 10, `Open AI` / `Open News` |
+| Geography (both profiles, full row) | 3 multiple-choice questions side by side (stacked at ≤820 px): numbered question, 2×2 answer buttons (44 px min). A tap locks the question: the right answer turns green, a wrong pick red, then a one-line explanation and `Wikipedia ↗` fade in. Kicker reads `3 questions a day`, then `2/3 today · 4-day streak` | Yesterday's answers with explanations and sources |
 | Birthday (birthday month) | This month's people, date, milestone, countdown | Same list, `All birthdays` |
 
 ### Detail sheet (`#skySheet`, `<dialog>`)
@@ -139,10 +140,15 @@ Counts scale with tile area. The effect pauses off-screen (IntersectionObserver)
 - `css/living-sky.css`: tokens, sky layer, header, Your day, bento, tiles, sheet, footer, menu, back link, motion, breakpoints.
 - `js/living-sky.js`: sun times, sky phase, summary, Your day SVG, tile faces, sheets, footer fact, menu, history.
 - `js/sky-weather-fx.js`: canvas weather motion.
+- `js/geo-quiz.js` + `css/geo-quiz.css`: Geography quiz tile (questions from `data/geo-quiz.json`).
 - `index.html`: Home markup (tiles, sheet dialog, menu button). Legacy containers keep their IDs so existing renderers still work.
 - Legacy stylesheets (`signal-grid.css`, `editorial-system.css`, …) still style destination pages and components inside sheets; `living-sky.css` loads last and overrides Home, the canvas and the navigation.
 
 ## 8. Design history
+
+- **v7.10, 29 Nov 2026**: Geography quiz tile (full row after Dida): three questions with glass answer buttons, green/red reveal and explanation.
+
+- **v7.9, 29 Nov 2026**: Home order changed: Coming up before Arsenal, AI (and Sweden) above TV Picks.
 
 - **v7.7, 28 Nov 2026**: edition label in the dateline; greeting reduced to max 64 px and menu items to max 34 px; Your day gains a hover/tap/keyboard time scrubber.
 

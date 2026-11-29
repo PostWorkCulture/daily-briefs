@@ -1,3 +1,9 @@
+## 29 November 2026: Geography quiz (master brief v7.10)
+
+- **Pete**: "I want a section in both briefs to help learn geography, possibly 3 questions each day."
+- New `data/geo-quiz.json` (174 hand-written questions, each with an explanation and a Wikipedia link), `js/geo-quiz.js`, `css/geo-quiz.css`, and a `#geoTile` in `index.html` after Dida. Same 3 questions for both profiles each London day; answers and streak in `localStorage` (per device).
+- **Validation**: new `tests/test_geo_quiz.py` (catalogue shape, 4 distinct options, explanation, Wikipedia source); 222 tests pass. Playwright: answering, persistence after reload, sheet, no horizontal overflow on desktop and mobile, no page errors; `responsive_ui_check.py` passes on mobile, desktop and widescreen. The Wikipedia links could not be opened from the sandbox (proxy 403): unverified.
+
 ## 29 November 2026: Home order, Coming up before Arsenal, AI above TV Picks (master brief v7.9)
 
 - **Pete**: "Move AI section above tv picks. Coming up before arsenal."

@@ -1,10 +1,16 @@
 # MASTER BRIEF - CURRENT
 
-Version 7.9, 29 November 2026. Owner: Pete.
+Version 7.10, 29 November 2026. Owner: Pete.
 Repo: PostWorkCulture/daily-briefs
 Live: https://postworkculture.github.io/daily-briefs/
 
 This is the single source of truth. Preserve every requirement unless Pete explicitly supersedes it. Never change or remove an unrelated section, route, control, field, data source, link, colour treatment, or responsive behaviour. Flag conflicts before editing. Update this file and CHANGELOG.md after approved specification changes. Run QA-CHECKLIST.md after material work.
+
+## Geography quiz (v7.10, 29 November 2026)
+
+- Pete: "I want a section in both briefs to help learn geography, possibly 3 questions each day." Both briefs gain a full-width **Geography** tile on Home after Dida (before Birthday). It shows 3 multiple-choice questions (4 answers each), the same for Pete and Sofia, changing each London day.
+- Questions come in a fixed order from the curated bank `data/geo-quiz.json` (174 questions, 58 days, then it repeats). Each has one right answer, three wrong ones, a one-line explanation and a Wikipedia source link. Only stable, uncontested facts (no disputed capitals, rivers or rankings). No AI or paid API.
+- Tapping an answer locks that question, shows right/wrong, the explanation and the source. Answers, today's score and the daily streak are kept in the browser on that device only. The tile's sheet shows yesterday's questions with their answers.
 
 ## Home order: Coming up before Arsenal, AI above TV Picks (v7.9, 29 November 2026)
 

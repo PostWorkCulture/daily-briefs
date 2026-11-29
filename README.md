@@ -20,7 +20,7 @@ A responsive personal morning dashboard with separate personalised briefs for Pe
 | --- | --- |
 | `index.html`, `pete/`, `sofia/` | Static front end; the profile folders are locked routes onto the same app |
 | `js/`, `css/` | Browser code and styles, loaded by `index.html` (no build step) |
-| `data/` | Published JSON: `pete.json`, `sofia.json`, fact catalogue and history, TV Picks history, story-image rules, `refresh-status.json` |
+| `data/` | Published JSON: `pete.json`, `sofia.json`, fact catalogue and history, Geography quiz bank (`geo-quiz.json`), TV Picks history, story-image rules, `refresh-status.json` |
 | `assets/` | Images: brand icons (`icons/`, with editable sources in `icons/masters/`), cached news images, weather-extreme and world-fact pictures, Dida illustrations, AI company logos |
 | `scripts/` | Refresh pipeline (see below); `scripts/tools/` holds one-off generators and `scripts/integrations/` the Google Apps Script calendar sync |
 | `tests/` | Python unit tests (`python -m unittest discover -s tests -p 'test_*.py'`) and a Node test (`node --test tests/inbox-view.test.cjs`) |
