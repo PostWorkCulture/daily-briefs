@@ -1,10 +1,15 @@
 # MASTER BRIEF - CURRENT
 
-Version 7.10, 29 November 2026. Owner: Pete.
+Version 7.11, 29 November 2026. Owner: Pete.
 Repo: PostWorkCulture/daily-briefs
 Live: https://postworkculture.github.io/daily-briefs/
 
 This is the single source of truth. Preserve every requirement unless Pete explicitly supersedes it. Never change or remove an unrelated section, route, control, field, data source, link, colour treatment, or responsive behaviour. Flag conflicts before editing. Update this file and CHANGELOG.md after approved specification changes. Run QA-CHECKLIST.md after material work.
+
+## Most recent articles first (v7.11, 29 November 2026)
+
+- Pete: "Ensure that most recent articles are listed first." Every news list, on Home and on its page, is newest first: AI (every group), Sweden, Local News and Arsenal Club news (the five items are now ordered newest first instead of in source order; their lead/support/stream roles follow that order). Transfer watch and Reporter watch were already newest first.
+- Pete's standing preferences still lead, newest first inside each group: Molesey/Hampton Court stories lead Local News (v7.4); Claude/Anthropic stories lead AI (v7.8), then Google/DeepMind, other labs, and Chinese labs last (the existing AI tiers, now also on the Home tile).
 
 ## Geography quiz (v7.10, 29 November 2026)
 

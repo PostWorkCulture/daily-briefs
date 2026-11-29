@@ -1,3 +1,9 @@
+## 29 November 2026: Most recent articles first (master brief v7.11)
+
+- **Pete**: "Ensure that most recent articles are listed first."
+- Found out of order: the Home AI tile kept non-Claude stories in refresh order; the Sweden list on the News page and Arsenal Club news kept source order. Now all newest first (`js/living-sky.js` `claudeFirst()` also uses the AI page's tiers; `js/tabs-dida.js` Sweden; `js/app.js` Club news). Molesey/Hampton Court-first and Claude-first groups are kept, newest first within them. Script version tags bumped.
+- **Validation**: Playwright read the displayed order of every list against `publishedAt` on the 28 Nov data (Pete and Sofia): all newest first within their groups, no page errors. 222 tests and `responsive_ui_check.py` (mobile, desktop, widescreen) pass.
+
 ## 29 November 2026: Geography quiz (master brief v7.10)
 
 - **Pete**: "I want a section in both briefs to help learn geography, possibly 3 questions each day."

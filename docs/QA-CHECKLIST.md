@@ -22,7 +22,8 @@ After every material change, report: Missing; Unexpectedly changed; Newly added;
 - [ ] v7.1: every destination is reachable by clicking the page (tile sheets' destination buttons) and has a visible `← Today's brief` link; the browser back button returns to the brief.
 - [ ] v7.1: the white menu is hidden behind the corner button, opens full-screen with all destinations (no Arsenal for Sofia, no Inbox), shows each destination's colour dot on hover/focus, closes on selection and Esc, and the corner button never overlaps the date or greeting.
 - [ ] The footer Fact of the day shows a high-resolution (≥2,200 × 1,000 cached) place picture framed beside the fact on desktop and above it on mobile, linked to its verified source; there is no Did you know? section.
-- [ ] AI lists Anthropic/Claude stories first (official anthropic.com news first) and contains no anthropic.com company/product pages or stock-quote pages.
+- [ ] v7.11: every news list (Home tiles, News, AI, Sweden, Arsenal Club news) is newest first within its groups (Molesey/Hampton Court first in Local; Claude/Anthropic first in AI).
+- [ ] AI lists Anthropic/Claude stories first, newest first and contains no anthropic.com company/product pages or stock-quote pages.
 - [ ] The Weather tile motion matches the written condition (rain angle matches the icon, no rain for probability alone), pauses off-screen and is absent under reduced motion.
 - [ ] Refresh warnings name any Google News or publisher feed that returned nothing; no Bing source appears anywhere.
 - [ ] The selected Signal Grid mark renders in the Home nav and decodes from immutable v3 favicon, Apple touch, Android, maskable, manifest, and link-preview paths.

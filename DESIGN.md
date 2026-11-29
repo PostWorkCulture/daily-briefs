@@ -88,7 +88,7 @@ A header row (`.tile-head` with a title `<button class="tile-open">` and a kicke
 | Local news | 6 headlines (2 columns) | Up to 12, `Open News` |
 | TV Picks | Exact-artwork cards (3), Hide | Picks with blurbs and links, hidden-picks restore panel |
 | Dida | 2×2 mosaic of today's four activities (16:9 illustrations framed in each activity colour, colourful titles, `Today's adventure` badge on the first); cards bob (5.5 s, staggered), pictures drift (14 s), hover lifts and tilts with a springy ease; confetti bubbles in the activity colours rise behind | All four activity cards with steps, `Open Dida` |
-| AI / Sweden | 4 headlines; AI always Claude/Anthropic first, newest first (stock items last in that group), non-article pages hidden | Up to 10, `Open AI` / `Open News` |
+| AI / Sweden | 4 headlines, newest first; AI always Claude/Anthropic first (stock items last in that group), then Google/DeepMind, other labs, Chinese labs, each newest first; non-article pages hidden | Up to 10, `Open AI` / `Open News` |
 | Geography (both profiles, full row) | 3 multiple-choice questions side by side (stacked at ≤820 px): numbered question, 2×2 answer buttons (44 px min). A tap locks the question: the right answer turns green, a wrong pick red, then a one-line explanation and `Wikipedia ↗` fade in. Kicker reads `3 questions a day`, then `2/3 today · 4-day streak` | Yesterday's answers with explanations and sources |
 | Birthday (birthday month) | This month's people, date, milestone, countdown | Same list, `All birthdays` |
 

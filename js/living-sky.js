@@ -328,17 +328,18 @@
     }).observe(document.getElementById('skyDayChart') || document.body);
   }
 
-  /* Pete only uses Claude: Anthropic/Claude stories always lead the AI tile
-     (official anthropic.com news first), keeping the refresh order otherwise. */
+  /* Pete only uses Claude: Anthropic/Claude stories always lead the AI tile.
+     Every group is newest first (29 Nov 2026); other labs follow in the AI
+     page's tiers (Google/DeepMind, then the rest, Chinese labs last). */
   const CLAUDE_RE = /\b(?:anthropic|claude)\b/i;
   function claudeFirst(items) {
     const finance = x => /\bstocks?\b|\bshares?\b|\bIPO\b|\brall(y|ied|ies)\b|\$\d|\bvaluation\b/i.test(x.title || '');
-    const rank = x => (CLAUDE_RE.test(`${x.title} ${x.source} ${x.url}`) ? (finance(x) ? 1 : 0) : 2);
+    const other = x => /\b(?:google|deepmind|gemini|gemma)\b/i.test(`${x.title} ${x.source}`) ? 2 : /\b(?:deepseek|qwen|alibaba|moonshot|kimi|baidu|ernie|zhipu|minimax|01\.ai)\b/i.test(`${x.title} ${x.source} ${x.summary || ''}`) ? 4 : 3;
+    const rank = x => (CLAUDE_RE.test(`${x.title} ${x.source} ${x.url}`) ? (finance(x) ? 1 : 0) : other(x));
     const time = x => Date.parse(x.publishedAt || '') || 0;
     const article = x => (String(x.title || '').match(/[A-Za-z0-9’']+/g) || []).length >= 3 && !(/^https?:\/\/(www\.)?anthropic\.com\//i.test(x.url || '') && !/anthropic\.com\/(news|research|engineering)\//i.test(x.url || ''))
       && !/stock price,? news,? (&|and )?quote|\(\d{3,5}\.(HK|SS|SZ|T|KS)\)|co-?founders? (&|and) executives/i.test(`${x.title} ${x.source}`);
-    // Claude/Anthropic first, newest first within each group (refresh order otherwise).
-    return (items || []).filter(article).map((x, i) => [x, i]).sort((a, b) => rank(a[0]) - rank(b[0]) || (rank(a[0]) < 2 ? time(b[0]) - time(a[0]) : a[1] - b[1])).map(([x]) => x);
+    return (items || []).filter(article).sort((a, b) => rank(a) - rank(b) || time(b) - time(a));
   }
 
   /* ---------- Tile faces ---------- */

@@ -314,7 +314,7 @@
     if(nav)nav.dataset.profile=profile;
     window.syncBriefInbox(profile);
     const news=[];
-    if(profile==='sofia'&&data.sections?.Sweden?.length)news.push(['Sweden',deduplicateNews(withinWeek(data.sections.Sweden)).slice(0,10)]);
+    if(profile==='sofia'&&data.sections?.Sweden?.length)news.push(['Sweden',deduplicateNews(newestFirst(withinWeek(data.sections.Sweden))).slice(0,10)]);
     const whatsOnRegex=/\b(?:what['’]?s\s+(?:going\s+)?on|what\s+is\s+(?:going\s+)?on|things\s+to\s+do)\b/i;
     const localNews=deduplicateNews(homeAreaFirst(withinWeek(data.sections?.['Local news']).filter(item=>!whatsOnRegex.test(`${item.title||''} ${item.summary||''}`)))).slice(0,12);
     news.push(['Local News',localNews]);
