@@ -1,52 +1,43 @@
 {
-  "updatedLabel": "Saturday, 28 November 2026 · refreshed 6:57pm",
+  "updatedLabel": "Sunday, 29 November 2026 · refreshed 7:28pm",
   "edition": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "slot": "evening",
     "label": "Evening edition",
-    "publishedAt": "2026-11-28T18:57:33.320882+00:00"
+    "publishedAt": "2026-11-29T19:28:27.545647+00:00"
   },
   "worldFact": {
-    "id": "al-ayyala-cultural-dance-uae",
+    "id": "wayang-kulit-shadow-puppetry",
     "editorialPriority": "human-first",
-    "category": "Battle and hospitality tradition",
-    "country": "United Arab Emirates and Oman",
-    "place": "Al-Ayyala dance",
+    "category": "Puppetry and oral epic tradition",
+    "country": "Indonesia",
+    "place": "Wayang puppet theatre",
     "source": "UNESCO Intangible Cultural Heritage",
-    "sourceUrl": "https://ich.unesco.org/en/RL/al-ayyala-a-traditional-performing-art-of-the-sultanate-of-oman-and-the-united-arab-emirates-01012",
-    "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ayyala.jpg?width=2400",
-    "imagePage": "https://commons.wikimedia.org/wiki/File:Ayyala.jpg",
-    "photoCredit": "Rashed AlSumaiti · CC BY-SA 4.0",
-    "fact": "Al-Ayyala performers form two facing rows of men holding slender bamboo wands, moving together in rhythm with booming drums and chanted poetry celebrating bravery.",
-    "locationContext": "Abu Dhabi and Al Ain · United Arab Emirates",
-    "date": "2026-11-28",
-    "sequence": 90,
-    "localImage": "assets/scenery/world-fact.webp?v=d5b979037910",
-    "imageWidth": 2200,
-    "imageHeight": 1466
+    "sourceUrl": "https://ich.unesco.org/en/RL/wayang-puppet-theatre-00063",
+    "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Bercerita%20dengan%20Wayang.jpg?width=2400",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Bercerita%20dengan%20Wayang.jpg",
+    "photoCredit": "Candra Firmansyah · CC BY-SA 4.0",
+    "fact": "A single master puppeteer, the dalang, manipulates intricate water-buffalo leather puppets behind a backlit screen for hours while singing and directing a full gamelan orchestra.",
+    "locationContext": "Yogyakarta and Central Java · Indonesia",
+    "date": "2026-11-29",
+    "sequence": 91,
+    "localImage": "assets/scenery/world-fact.webp?v=cf1f6318f354",
+    "imageWidth": 3000,
+    "imageHeight": 2003
   },
   "weather": {
-    "temp": "10°",
-    "summary": "Light rain",
-    "condition": "Light rain",
-    "currentRainChance": 90,
+    "temp": "9°",
+    "summary": "Clear",
+    "condition": "Clear",
+    "currentRainChance": 4,
     "daily": [
-      {
-        "date": "2026-11-28",
-        "high": 11,
-        "low": 4,
-        "summary": "Light rain",
-        "condition": "Light rain",
-        "rainChance": 95,
-        "source": "Met Office"
-      },
       {
         "date": "2026-11-29",
         "high": 10,
-        "low": 6,
-        "summary": "Mist",
-        "condition": "Mist",
-        "rainChance": 30,
+        "low": 7,
+        "summary": "Sunny",
+        "condition": "Sunny",
+        "rainChance": 4,
         "source": "Met Office"
       },
       {
@@ -55,25 +46,25 @@
         "low": 11,
         "summary": "Cloudy",
         "condition": "Cloudy",
-        "rainChance": 60,
+        "rainChance": 90,
         "source": "Met Office"
       },
       {
         "date": "2026-12-01",
         "high": 13,
-        "low": 12,
+        "low": 13,
         "summary": "Light rain",
         "condition": "Light rain",
-        "rainChance": 70,
+        "rainChance": 80,
         "source": "Met Office"
       },
       {
         "date": "2026-12-02",
-        "high": 13,
+        "high": 12,
         "low": 2,
-        "summary": "Light rain",
-        "condition": "Light rain",
-        "rainChance": 80,
+        "summary": "Heavy rain",
+        "condition": "Heavy rain",
+        "rainChance": 90,
         "source": "Met Office"
       },
       {
@@ -82,68 +73,106 @@
         "low": 1,
         "summary": "Sunny",
         "condition": "Sunny",
-        "rainChance": 10,
+        "rainChance": 4,
         "source": "Met Office"
       },
       {
         "date": "2026-12-04",
-        "high": 6,
+        "high": 7,
         "low": 1,
-        "summary": "Sunny intervals",
-        "condition": "Sunny intervals",
+        "summary": "Fog",
+        "condition": "Fog",
+        "rainChance": 4,
+        "source": "Met Office"
+      },
+      {
+        "date": "2026-12-05",
+        "high": 6,
+        "low": 2,
+        "summary": "Overcast",
+        "condition": "Overcast",
         "rainChance": 4,
         "source": "Met Office"
       }
     ],
     "hourly": [
       {
-        "time": "17:00",
+        "time": "13:00",
         "temp": 10,
-        "rainChance": 95,
-        "condition": "Heavy rain",
+        "rainChance": 4,
+        "condition": "Sunny",
+        "earlier": true
+      },
+      {
+        "time": "14:00",
+        "temp": 10,
+        "rainChance": 4,
+        "condition": "Sunny intervals",
+        "earlier": true
+      },
+      {
+        "time": "15:00",
+        "temp": 10,
+        "rainChance": 4,
+        "condition": "Sunny intervals",
+        "earlier": true
+      },
+      {
+        "time": "16:00",
+        "temp": 10,
+        "rainChance": 4,
+        "condition": "Cloudy",
+        "earlier": true
+      },
+      {
+        "time": "17:00",
+        "temp": 9,
+        "rainChance": 4,
+        "condition": "Cloudy",
         "earlier": true
       },
       {
         "time": "18:00",
-        "temp": 10,
-        "rainChance": 95,
-        "condition": "Light rain"
+        "temp": 9,
+        "rainChance": 10,
+        "condition": "Clear night",
+        "earlier": true
       },
       {
         "time": "19:00",
-        "temp": 10,
-        "rainChance": 90,
-        "condition": "Light rain"
+        "temp": 9,
+        "rainChance": 4,
+        "condition": "Clear night"
       },
       {
         "time": "20:00",
-        "temp": 11,
-        "rainChance": 50,
-        "condition": "Cloudy"
+        "temp": 9,
+        "rainChance": 4,
+        "condition": "Clear night"
       },
       {
         "time": "21:00",
-        "temp": 11,
-        "rainChance": 30,
-        "condition": "Cloudy"
+        "temp": 8,
+        "rainChance": 4,
+        "condition": "Clear night"
       },
       {
         "time": "22:00",
-        "temp": 10,
-        "rainChance": 20,
+        "temp": 8,
+        "rainChance": 4,
         "condition": "Mist"
       },
       {
         "time": "23:00",
-        "temp": 10,
-        "rainChance": 30,
+        "temp": 8,
+        "rainChance": 4,
         "condition": "Mist"
       }
     ],
-    "hourlyDate": "2026-11-28",
+    "hourlyDate": "2026-11-29",
     "bestOutdoor": {
-      "label": "Check hourly Met Office forecast",
-      "detail": "Light rain expected · rain chance around 95%",
+      "label": "Good outdoor day",
+      "detail": "Sunny · rain chance around 4%",
       "source": "Met Office"
     },
     "source": "Met Office",
@@ -189,21 +218,6 @@
     }
   },
   "calendar": [
-    {
-      "title": "Patrik Visiting",
-      "summary": "",
-      "url": "",
-      "start": "2026-11-26T00:00:00+00:00",
-      "end": "2026-11-28T00:00:00+00:00",
-      "date": "2026-11-26",
-      "time": "All day",
-      "allDay": true,
-      "color": null,
-      "colorId": null,
-      "googleEventId": "75j3ac9p6dj3cbb5c9gj4b9k68sjib9o70p3ab9j69hj6e9m60rmac36cc",
-      "calendarColorSource": "calendar-default",
-      "feed": "4886e929"
-    },
     {
       "title": "Adina's B-day party 10-2pm (11-1pm)",
       "summary": "",
@@ -505,21 +519,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "Santa's Grotto - 2pm",
-      "summary": "",
-      "url": "",
-      "start": "2026-12-24T00:00:00+00:00",
-      "end": "2026-12-25T00:00:00+00:00",
-      "date": "2026-12-24",
-      "time": "All day",
-      "allDay": true,
-      "color": null,
-      "colorId": null,
-      "googleEventId": "60qmccpp6th6ab9p6dj62b9k6tgjcbb268qm6bb370rj8cr2ccp3eo9n6c",
-      "calendarColorSource": "calendar-default",
-      "feed": "4886e929"
-    },
-    {
       "title": "FULL DAY",
       "summary": "",
       "url": "",
@@ -531,6 +530,21 @@
       "color": null,
       "colorId": null,
       "googleEventId": "ckojipb1cos68b9l6kpm8b9k65i36bb26som6b9o6ph3idj2cco32cr564",
+      "calendarColorSource": "calendar-default",
+      "feed": "4886e929"
+    },
+    {
+      "title": "Santa's Grotto - 2pm",
+      "summary": "",
+      "url": "",
+      "start": "2026-12-24T00:00:00+00:00",
+      "end": "2026-12-25T00:00:00+00:00",
+      "date": "2026-12-24",
+      "time": "All day",
+      "allDay": true,
+      "color": null,
+      "colorId": null,
+      "googleEventId": "60qmccpp6th6ab9p6dj62b9k6tgjcbb268qm6bb370rj8cr2ccp3eo9n6c",
       "calendarColorSource": "calendar-default",
       "feed": "4886e929"
     },
@@ -597,47 +611,68 @@
   ],
   "arsenal": {
     "lastResult": {
-      "date": "2026-11-07T15:00:00+00:00",
-      "dateLabel": "Sat 7 Nov",
-      "kickoff": "3pm",
-      "opponent": "Hull City",
-      "competition": "Premier League",
-      "homeAway": "home",
-      "completed": true,
-      "arsenalScore": 1,
-      "opponentScore": 0,
-      "result": "1–0",
-      "url": "https://www.skysports.com/football/arsenal-vs-hull-city/8264108816371826232",
-      "source": "Sky Sports",
-      "tvChannel": "TBC",
-      "stadium": "Emirates Stadium",
-      "scorers": [
-        {
-          "name": "M. Ødegaard",
-          "team": "Arsenal",
-          "minute": "72'",
-          "penalty": false,
-          "ownGoal": false
-        }
-      ],
-      "scorersLabel": "M. Ødegaard 72'",
-      "summary": "M. Ødegaard scored as Arsenal beat Hull City 1–0 at Emirates Stadium in the Premier League."
-    },
-    "nextFixture": {
       "date": "2026-11-29T16:30:00+00:00",
       "dateLabel": "Sun 29 Nov",
       "kickoff": "4:30pm",
       "opponent": "Manchester City",
       "competition": "Premier League",
       "homeAway": "home",
+      "completed": true,
+      "arsenalScore": 2,
+      "opponentScore": 2,
+      "result": "2–2",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMGs1Uk5YcDlkY1N4Mlo2bGVIUHFOV1llN2w1Mk1TTVNBVWt6TGU1endaMll3enlseVNjemhxWGZVazY0cFp4cF9Hc05wZEFIeENxUV94VE1ILWQ1d1RNTXE3V0F3TEJUdFFXeHViYUNOVHFCT2gtX2dRcVJHeGtER2VB?oc=5",
+      "source": "Arsenal.com",
+      "tvChannel": "Sky Sports Premier League",
+      "stadium": "Emirates Stadium",
+      "scorers": [
+        {
+          "name": "K. Havertz",
+          "team": "Arsenal",
+          "minute": "40'",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "name": "J. Timber",
+          "team": "Arsenal",
+          "minute": "83'",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "name": "E. Haaland",
+          "team": "Manchester City",
+          "minute": "34'",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "name": "E. Fernández",
+          "team": "Manchester City",
+          "minute": "48'",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ],
+      "scorersLabel": "Arsenal: K. Havertz 40', J. Timber 83' · Manchester City: E. Haaland 34', E. Fernández 48'",
+      "summary": "K. Havertz and J. Timber scored as Arsenal drew 2–2 with Manchester City at Emirates Stadium in the Premier League."
+    },
+    "nextFixture": {
+      "date": "2026-12-02T20:15:00+00:00",
+      "dateLabel": "Wed 2 Dec",
+      "kickoff": "8:15pm",
+      "opponent": "Brentford",
+      "competition": "Premier League",
+      "homeAway": "away",
       "completed": false,
       "arsenalScore": null,
       "opponentScore": null,
       "result": "",
-      "url": "https://www.skysports.com/football/arsenal-vs-manchester-city/5981433312850378232",
+      "url": "https://www.skysports.com/football/brentford-vs-arsenal/7625378939100304232",
       "source": "Sky Sports",
-      "tvChannel": "Sky Sports Premier League",
-      "stadium": "Emirates Stadium",
+      "tvChannel": "TBC",
+      "stadium": "Gtech Community Stadium",
       "previousMeeting": {
         "score": "No previous meeting found",
         "date": "",
@@ -646,52 +681,52 @@
       }
     },
     "leaguePosition": 1,
-    "points": 28,
-    "played": 11,
+    "points": 29,
+    "played": 12,
     "news": [
       {
-        "title": "Preview: Arsenal v Manchester City",
+        "title": "How to watch Arsenal v Manchester City live on TV",
         "summary": "",
-        "meta": "Sat 28 Nov",
-        "publishedAt": "2026-11-28T08:06:13+00:00",
+        "meta": "Sun 29 Nov",
+        "publishedAt": "2026-11-29T16:37:12+00:00",
         "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWWpDUzRjY052c2RqOHNKR1VJREtPRHpwWlBFMlVhalZkcDlkdWdlU0pBT0ZJN0VMNVJ5bUFXbjlDZVJWYWdXRlE1WTctTGI1eVg0UVhKOHM4eEpuYXdnVEdWenJ2Qm1XTFJONVE2UkIzaDMweHF1QzdiWlBaQU0zSQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcnMyS0xRVGZVUGpTNWdJeWZfX216MUl0Ym5vUUZTR1k2Y2N2b3VEclBXdXVsMkZFQ2o3aDQydlc5ZjN3N1c3cUJmQWFOQ3ZJekEzV3lNY0F5aERpYTFhMTRFOVVyZHQ3cFRNNXh6a25EZHRmM3JGa0RyX2djQWgxd3o3VGZ1TEdkTWpYbVNTRGF4WFcwbUE?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Arteta reveals conditions for January transfer as Arsenal track Nusa",
+        "title": "City make three changes for Arsenal trip",
         "summary": "",
-        "meta": "Sat 28 Nov",
-        "publishedAt": "2026-11-28T16:40:07+00:00",
-        "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM2xDXzc2akc2WXNJY0pWcXkxRENPQmVwQ0Jsc2pzd2xRQ1VQc3NVZmp1cG5fZXBnMXpSM3VuUDU3cTQ3YzdBa1BEWjRLWGZyVEthektkRnBPSGdVdzBXYWhxbzFpMm9qcTktNmlmVFJGeGJxOVA2YmpyampaY21ObDMwN3JnOF9ycU0zaFVEZF9VZzJTQ24zbUFydHRSLVRQNkE?oc=5",
+        "meta": "Sun 29 Nov",
+        "publishedAt": "2026-11-29T15:15:00+00:00",
+        "source": "Manchester City FC",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPS2dvbTBERDdMYTVJVlFiS09BWS1qM0pzSjZBWE1idlJLMnl2b1ZUbHRxM3J4TjB5VGdYUG5pMWd0SjBpSnhKOGwyMWJnNzZGR2hyX3p2bHQwRHhYSjRiY2hsaE1td0luR2xsbGhFUE1qVmVfSFJaTE9KZElaZ1ZOMU5fS3l3Q2h2?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Emmanuel Petit: Arsenal's biggest challengers this season are themselves",
+        "title": "Arsenal vs Manchester City | Gunners respond as Kai Havertz heads in",
         "summary": "",
-        "meta": "Sat 28 Nov",
-        "publishedAt": "2026-11-28T11:17:36+00:00",
+        "meta": "Sun 29 Nov",
+        "publishedAt": "2026-11-29T17:19:24+00:00",
         "source": "Sky Sports",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1Q4cWRjeThkSWREQ18wQlg3UlBKNnRLX0NzT2xsRXlndklPdURjVGF5eTdwemFRdzNuaTRBbGFrN2hCc2h5ZC1JOFNDM0g5S0h4OWVxUzJ5eHhNSHN5WFhyVUVmLXhWV281ZVNDLVJOZGlibGVCb3M1V0NCSHNpb1drYWhiZHlxcU41SmxlUzJzaVJ6azhJM090TUp0R0NzcFE1amZGMVFhcl9Jczl0ZXVTZG9rcEJ1MFhiVg?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ2QybHdFTzBhOXdqXzhVUXM0a2d5YS1FSWNBNDc4d1Q2djN1MDRYRWF3SFZ6OTJ3TXBjLVp3bEFIdElmWXpyUzNUb21KdU5acFhjWmZqcWgxUlBpQlR2T3hhTkFKRlROdjByU3JzQl9YTXZNUkdiSzRvQ1F1WWtGNl9WcXAzamNzclkxaWlQajdkdDROSWpKOFFYOA?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Man City XI vs Arsenal: Predicted lineup and confirmed team news",
+        "title": "Team news: Raya back, Rice out for Man City game",
         "summary": "",
-        "meta": "Sat 28 Nov",
-        "publishedAt": "2026-11-28T17:40:07+00:00",
-        "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNGpXbkcxb2ppcVE5UVlOSlo5S092aGg4UmYzV2UyMzFGMDJLdEhBdDlMS3ltZmxvNldWTTlBZE1COVlrbTdGQnF5eDF5WmFyLS1fb2tBbUVwU1kyOTN3TzA5MHA5Yzh2YzhqYTZ5aHNlc1N4bzBPRDhVNU90aVJCd3Z4TV9zWDY1TVViYndMdnd6cm9iNzA4dEpRVEUwR0FXQ3NvakEzZXVSRWFEdzZwdjZLYzFKTkZMSl9qbGdpUTNRUDFCNUl3bzlpNWFmSVE5THN0c3I1RDFTWUZocUVwOWVMUlI3bnM?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Smith delighted with emphatic win over Bournemouth",
-        "summary": "",
-        "meta": "Sat 28 Nov",
-        "publishedAt": "2026-11-28T15:32:17+00:00",
+        "meta": "Sun 29 Nov",
+        "publishedAt": "2026-11-29T15:34:05+00:00",
         "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU3R4cjBscUFVU1RMSEVNM1h6NmNXM2hsZkZTNEtvS3JONDNuM2pPenlBNnkwdFp0RlloZ2pXaUpSTjAxOFJYb05OSEdJVEV2Z3cxWTIxczIyYVFYSElqYVF3RXhoZXJsNW1vZzg2ckdoM3dvNjFoMXZKT0xwdVp0ZDR5SzlxS2VXZDhLcWlvQTkzVng4MGpB?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOU1aNklBU1hDcjM0YktNWlBaaFJPcnBidVBVamtuSlpvUXFNczhqM2dxRFNOUGZ2aXhTcndEZkFVWVhJVzFfd0JiNWdnbTVuNnlDZmpNdVRUQjRrS0NRbGlsM2RnYkNTcDBtV2V1dzN6RkFIdnRNdkFIUF9NY3FjTi1vN1dHYUF0VTlHYkxZQ2xKZw?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Arsenal ratings vs Man City: ‘Appalling cameo’ gives Arteta a headache",
+        "summary": "",
+        "meta": "Sun 29 Nov",
+        "publishedAt": "2026-11-29T18:36:33+00:00",
+        "source": "London Evening Standard",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaVdsSTc0ZWtOTE5EMTlFaEg5cVRWdExBbmlVX2d1c1JLdjB6NWFOT3Z5OHBIMUx0SDlmNkstU3BYQkNILUFQbmt0cFNfR21RRWxjalpRYVNhOUZ4QU9TQjk1SXA2ckJEQ0Q5VmdJUzBJWGtsY0llb2g4UTVVUmNtVWJPN2pIZEQtUnk3UDJuR1p0bFE0cHN2UVliaDczRFZzVnp3ZXdDekJHZw?oc=5",
         "contentType": "article"
       }
     ],
@@ -705,22 +740,12 @@
     "scope": "Arsenal men's first team · all competitions",
     "transfers": [
       {
-        "title": "Transfer news: Your Premier League club's unfinished business ahead of January window",
-        "summary": "",
-        "meta": "Wed 18 Nov",
-        "publishedAt": "2026-11-18T08:00:00+00:00",
-        "source": "Sky Sports",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUzQ0WmRXTHdQWkZQVm5QX3ZOdWU3b1VLRXp4Wl9lR2xrY2hkR21xQkdTX1FqVVExVEpSUWRPVUR0TmZBR2NnN3B0cE13SkVHLWRGWEJlOVFYRy01UmNYa2ZDQlNXaDVHMXYySWQ0b2FqdEZsdG5sTnZXcFVSbG9NcF9BX3Bhb2NNMVhQa2FiYVVjelh2dmhDUV9GT2MwLXpBR05yeUFTaU1jcE1ObUxhWXk1VHFMVHQ4aHI5c1JhYVBzS1E0ZWFjMnZrd2Y?oc=5",
-        "contentType": "transfer-update",
-        "trust": "Trusted report"
-      },
-      {
-        "title": "Declan Rice agrees new Arsenal contract making him club’s joint highest-paid player",
+        "title": "Declan Rice contract: Arsenal midfielder verbally agrees new deal with the Premier League champions",
         "summary": "",
         "meta": "Tue 17 Nov",
         "publishedAt": "2026-11-17T08:00:00+00:00",
-        "source": "The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbkJOZ0tocGNVTlZLY1hxeVNfdEcwV3o3dnI1enk1Y0x5aUxWc1IyalhtYTNzNDFaWFBkLWx4eHFCZE11SHo4c0lQU1R6eDJjNnJTN2phblFzdDBrd005eTBIRXhJcFlzZUVEREREMVJwTk5TVndsUzZLb2dVQU1xQkRhZlpMRHpDRWZiY3ktcEw0VnVXd2Vka2RsbVU?oc=5",
+        "source": "Sky Sports",
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNanlSenFWRHJRRUZLYV9ZeVFBV244UG8wd1ZrVmtvUUIxNU1mX1hibmkwcC04TFl6OGJsNUd0akI4Z2dRQ004WWo0eWZ4NFBVTFVYSlUzd1hYc044aUJpRTAwcEgxOW5xNDdZc0E3ZFo5bHJ6azdWVDZIT3d3SUpLNEVpal9HdVVrc0dkTmVaVVVtRWVaZlh3WEQ0M1RIZW5mTmFkWVptdmRnLURuVWdpUnN0NENVanZORGxRR3I2dkRYNER1SGNneER6YXpEUktoMUluVFk1MjgxZTlLX3dEVW9INHc5LVhWN1RGQXVKckZZMjNpVUVV?oc=5",
         "contentType": "transfer-update",
         "trust": "Trusted report"
       },
@@ -737,12 +762,12 @@
     ],
     "transferRumours": [
       {
-        "title": "Watching Arsenal, their attack usually looks and feels better than last season. When they’re good, they’re really good to watch. So why hasn’t that translated to goals? Let’s take a look 👇 https://t.co/4TalCQkd92",
+        "title": "Arteta: \"We made it too hectic\"",
         "summary": "",
-        "meta": "Sat 28 Nov",
-        "publishedAt": "2026-11-28T14:19:59+00:00",
+        "meta": "Sun 29 Nov",
+        "publishedAt": "2026-11-29T19:07:26+00:00",
         "source": "James Benge",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FLXJaWkxvVkhSXzZEc09rTnVCTmtQa3U3eU0zWnZwcDREZUZPVHQtTTEzZGhHMXRRWG9iNG1LdFo2dnAwcGVBQUJfRE0tTWNfQmRBVlVpd19FdGRrT1VGRQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGZ1QxeVNjMVo0MjR6NWxNcDdEQm5nQkJzeklBMkp3UDU4X25sRVhxVG9PNTRBMll3VG1kUjVybk5TTFJxXzUyTzBPTXZpV1RsX0ptd3h4TDlPOE5FZmRYTQ?oc=5",
         "contentType": "transfer-rumour",
         "trust": "Unconfirmed",
         "speculative": true,
@@ -751,12 +776,12 @@
         "sourceUrl": "https://x.com/jamesbenge"
       },
       {
-        "title": "Mikel Arteta confirmed that David Raya is training ahead of Manchester City's visit on Sunday. As you can imagine, there was not a lot else he was willing to say about the injury to his No.1.",
+        "title": "Madueke was Arsenal's most threatening attacker right the way until his number came up on the subs bench. Fully understand the desire to get Dowman on the field, I just don't get why you'd rob yourself of another player who can beat a man.",
         "summary": "",
-        "meta": "Fri 27 Nov",
-        "publishedAt": "2026-11-27T13:59:03+00:00",
+        "meta": "Sun 29 Nov",
+        "publishedAt": "2026-11-29T18:10:59+00:00",
         "source": "James Benge",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VdXBlLWR6YUFZUktiUEtCZXpLOFVjOHdmMmhaY2JDMS1XMC1fenp5VXhtNWpqNDl0b0REM19qdEMwQ01GUHJzZER6WlVOWFhkbE9fX2s3akFCSm44QXFhUA?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXNXJhT2taTnpCc0FIMERNN2FTcUZ3eVhQWG9TWkRGR05tVk15SW9GX1ZGS1BQdlNFamNIM3d5Vjhibm9FbWphVUNaZVJYNzZmY0UzVEdDVjJNT24td3I3SA?oc=5",
         "contentType": "transfer-rumour",
         "trust": "Unconfirmed",
         "speculative": true,
@@ -765,12 +790,12 @@
         "sourceUrl": "https://x.com/jamesbenge"
       },
       {
-        "title": "One of the quiet themes of Arsenal’s season has been a notable upswing in how often they are shooting from range. When those shots are hit as well as Viktor Gyokeres’ it’s spectacular but are other premature efforts a waste of better build up? https://t.co/w1c0",
+        "title": "Madueke's shot was the first Arsenal took since the equaliser",
         "summary": "",
-        "meta": "Tue 24 Nov",
-        "publishedAt": "2026-11-24T23:40:20+00:00",
+        "meta": "Sun 29 Nov",
+        "publishedAt": "2026-11-29T17:51:03+00:00",
         "source": "James Benge",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rUW1VdDdaY3k3TG15MkQ5ME10QVJsLTlWUk55bzZVb1pNc3NLTk02dzVxVmw3NmFCTDJoXzdkRk5XVm90RU1OQ0Z2ZEp2eDRlcGpWeEg4UWtqOW56VFZHLQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3NmVHTDNaXzRHMXh5M0VuaEdoMW10NGljendrVjkzdWJZOE50cWpsbUhWVy1MX2Utcmk0cktac2JfblJBSDgwdmlIVmR1ZmFoNDJoRTg1QnRWX3hzQWl0ZQ?oc=5",
         "contentType": "transfer-rumour",
         "trust": "Unconfirmed",
         "speculative": true,
@@ -779,62 +804,62 @@
         "sourceUrl": "https://x.com/jamesbenge"
       },
       {
-        "title": "🚨❓ Mikel Arteta: “We do not have any update on David Raya yet”.",
+        "title": "“Arsenal win the league and the cheats are going down.” Gunnersaurus getting involved pre-match.",
         "summary": "",
-        "meta": "Tue 24 Nov",
-        "publishedAt": "2026-11-24T22:43:53+00:00",
+        "meta": "Sun 29 Nov",
+        "publishedAt": "2026-11-29T16:05:25+00:00",
+        "source": "Charles Watts",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oQkNnOU5lMGFZekw5Vl9XSFVYRmZfaG1BLXZRVktxdzJrVnJhb3BURGd4VVVrQlNxMEJvNVpqdUR3emJjRzQyV1Y0YU85TzVYY1NiOFVzb2RHYlkwaVpPRHdaSWY?oc=5",
+        "contentType": "transfer-rumour",
+        "trust": "Unconfirmed",
+        "speculative": true,
+        "sourceType": "X",
+        "confidence": "Arsenal specialist",
+        "sourceUrl": "https://x.com/charles_watts"
+      },
+      {
+        "title": "Rayan Cherki, out of Man City squad against Arsenal — not available. “His absence is only for this game”, says Enzo Maresca.",
+        "summary": "",
+        "meta": "Sun 29 Nov",
+        "publishedAt": "2026-11-29T15:47:22+00:00",
         "source": "Fabrizio Romano",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83VFpGUW9KSnR4cnRsbEFHZncwWEMtUlAyZGpoSGl1MUNkMFlWSWpka2wtMllzY0Znd2NfODhtUF96THZweWRKNVFWVHkzdHZWNHEzWVpUMldCSV9tM3o5TG9scWxvdw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWczI0MzdwM29Cdi10RnlMaW4weE1yaXQtNWx3bzhsbXNpSXg4VFFvX2dHNC1fLW8waGNCWnVqM2RSUVRGdWtFVTlTMnJnLVRXQVEyMFVHZzFPZjM3ZWpFMVU0TFhXZw?oc=5",
         "contentType": "transfer-rumour",
         "trust": "Unconfirmed",
         "speculative": true,
         "sourceType": "X",
         "confidence": "Established reporter",
         "sourceUrl": "https://x.com/FabrizioRomano"
-      },
-      {
-        "title": "Arteta says there is no update on David Raya.",
-        "summary": "",
-        "meta": "Tue 24 Nov",
-        "publishedAt": "2026-11-24T22:25:20+00:00",
-        "source": "James Benge",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBbmdPZnVRSWJPZkhvX3dVeE14MzlMQ05BQnZfVnJvSmxFckpXNHNGOVZKWFJFMDFrY3BwNE1sSndxSnptNDk1ZUluNTZmRy03bmdKdUhFZG5qalE1VG5Zag?oc=5",
-        "contentType": "transfer-rumour",
-        "trust": "Unconfirmed",
-        "speculative": true,
-        "sourceType": "X",
-        "confidence": "Arsenal specialist",
-        "sourceUrl": "https://x.com/jamesbenge"
       }
     ]
   },
   "lead": {
-    "title": "Claude AI Responds to Chamath Palihapitiya’s Claim That AI Could Break Bitcoin",
+    "title": "I stopped sitting at my laptop to use Claude Code, and started controlling it from my phone",
     "summary": "",
-    "meta": "Sat 28 Nov",
-    "publishedAt": "2026-11-28T15:47:00+00:00",
-    "source": "24/7 Wall St.",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRUVVWUVfb3Qzblpod3VTcE1TVFlGRms1TkVTQ0FNblM3a1A3YXNmTHI1MXdaVjdCdmlsNXR6Rmh4SklHcENvOE0yTXF3RV9uajJ6TWJtVEltcGNVaGVSZ0x6SV9uM1BQNU1TZnZ0R2dJYk12dVcwVXd3cTlLNjh2Qmt2M3FzU0ZvbFJac25aV1NRWmVFVjY1TE5NdVREQ2JwN0JmX2w5S3MyRHd1cXFEbHAxaHBQODlqX3p2NEw0RThwdGZ4S1VwUHJvbVRYOXNBRWc?oc=5",
+    "meta": "Sun 29 Nov",
+    "publishedAt": "2026-11-29T15:30:20+00:00",
+    "source": "XDA",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX2xNbnJoemVKZXFlX1FjMFBYalpYY1BmT1dWRjdxUWYwZGUwY0FTMzdiMWpaWHY4V0FfT3pOaGMzNkdvSzNsclNoazVBdHRJVVFyd3pfUkJEQURLMVpNZjJIcDBuamQ2RUZINGlMMkxfTE5lTHdzZzJiRWxhTmZEQkdhWVZ4Ti1mT1YzMEpiUkpvRDV0cldJVElnaDZfN1FPUE9SRkVfUXoyYWkxU0VVMlhIX1NsSk0?oc=5",
     "contentType": "article"
   },
   "interests": [
     {
-      "title": "Claude AI Responds to Chamath Palihapitiya’s Claim That AI Could Break Bitcoin",
+      "title": "I stopped sitting at my laptop to use Claude Code, and started controlling it from my phone",
       "summary": "",
-      "meta": "Sat 28 Nov",
-      "publishedAt": "2026-11-28T15:47:00+00:00",
-      "source": "24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRUVVWUVfb3Qzblpod3VTcE1TVFlGRms1TkVTQ0FNblM3a1A3YXNmTHI1MXdaVjdCdmlsNXR6Rmh4SklHcENvOE0yTXF3RV9uajJ6TWJtVEltcGNVaGVSZ0x6SV9uM1BQNU1TZnZ0R2dJYk12dVcwVXd3cTlLNjh2Qmt2M3FzU0ZvbFJac25aV1NRWmVFVjY1TE5NdVREQ2JwN0JmX2w5S3MyRHd1cXFEbHAxaHBQODlqX3p2NEw0RThwdGZ4S1VwUHJvbVRYOXNBRWc?oc=5",
+      "meta": "Sun 29 Nov",
+      "publishedAt": "2026-11-29T15:30:20+00:00",
+      "source": "XDA",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX2xNbnJoemVKZXFlX1FjMFBYalpYY1BmT1dWRjdxUWYwZGUwY0FTMzdiMWpaWHY4V0FfT3pOaGMzNkdvSzNsclNoazVBdHRJVVFyd3pfUkJEQURLMVpNZjJIcDBuamQ2RUZINGlMMkxfTE5lTHdzZzJiRWxhTmZEQkdhWVZ4Ti1mT1YzMEpiUkpvRDV0cldJVElnaDZfN1FPUE9SRkVfUXoyYWkxU0VVMlhIX1NsSk0?oc=5",
       "contentType": "article",
       "section": "AI"
     },
     {
-      "title": "Preview: Arsenal v Manchester City",
+      "title": "How to watch Arsenal v Manchester City live on TV",
       "summary": "",
-      "meta": "Sat 28 Nov",
-      "publishedAt": "2026-11-28T08:06:13+00:00",
+      "meta": "Sun 29 Nov",
+      "publishedAt": "2026-11-29T16:37:12+00:00",
       "source": "Arsenal.com",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWWpDUzRjY052c2RqOHNKR1VJREtPRHpwWlBFMlVhalZkcDlkdWdlU0pBT0ZJN0VMNVJ5bUFXbjlDZVJWYWdXRlE1WTctTGI1eVg0UVhKOHM4eEpuYXdnVEdWenJ2Qm1XTFJONVE2UkIzaDMweHF1QzdiWlBaQU0zSQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcnMyS0xRVGZVUGpTNWdJeWZfX216MUl0Ym5vUUZTR1k2Y2N2b3VEclBXdXVsMkZFQ2o3aDQydlc5ZjN3N1c3cUJmQWFOQ3ZJekEzV3lNY0F5aERpYTFhMTRFOVVyZHQ3cFRNNXh6a25EZHRmM3JGa0RyX2djQWgxd3o3VGZ1TEdkTWpYbVNTRGF4WFcwbUE?oc=5",
       "contentType": "article",
       "section": "Arsenal"
     },
@@ -856,11 +881,11 @@
     {
       "title": "Global Eye",
       "summary": "Award-winning investigations - revealing secrets, rooting out injustice, and exposing crime, corruption, and abuse. The biggest stories from BBC correspondents all over the world.",
-      "meta": "BBC Two · Mon 30 Nov, 7pm",
+      "meta": "BBC Two · Tomorrow, 7pm",
       "source": "BBC Two",
       "channel": "BBC Two",
       "releaseDate": "2026-11-30",
-      "releaseDateLabel": "Mon 30 Nov, 7pm",
+      "releaseDateLabel": "Tomorrow, 7pm",
       "url": "https://www.bbc.co.uk/programmes/m002j92n",
       "badge": "Documentary",
       "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/587/1467592.jpg",
@@ -873,8 +898,33 @@
       "programmeType": "Documentary",
       "genres": [],
       "interestLane": "dark-documentary",
-      "generatedDate": "2026-11-28",
-      "preferenceScore": 618.5
+      "generatedDate": "2026-11-29",
+      "preferenceScore": 626.5
+    },
+    {
+      "title": "Forensics: Catching the Killer",
+      "summary": "True crime series exploring the huge part forensic science plays in murder investigations and catching killers.",
+      "meta": "Sky Crime · Available since yesterday",
+      "source": "Sky Crime",
+      "channel": "Sky Crime",
+      "releaseDate": "2026-11-28",
+      "releaseDateLabel": "Available since yesterday",
+      "url": "https://www.nowtv.com/watch/forensics-catching-the-killer/iYEQYZaTURDhxqFbdBt679",
+      "badge": "True crime",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/483/1207937.jpg",
+      "artworkAlt": "Forensics: Catching the Killer programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-11-28",
+      "showId": 59349,
+      "episodeId": 3823892,
+      "contentType": "tv-pick",
+      "programmeType": "Documentary",
+      "genres": [
+        "Crime"
+      ],
+      "interestLane": "dark-documentary",
+      "generatedDate": "2026-11-29",
+      "preferenceScore": 553.2
     },
     {
       "title": "The Hunting Wives",
@@ -900,44 +950,19 @@
         "Mystery"
       ],
       "interestLane": "dark-scripted",
-      "generatedDate": "2026-11-28",
-      "preferenceScore": 560.9
-    },
-    {
-      "title": "Forensics: Catching the Killer",
-      "summary": "True crime series exploring the huge part forensic science plays in murder investigations and catching killers.",
-      "meta": "Sky Crime · Today, 10:45pm",
-      "source": "Sky Crime",
-      "channel": "Sky Crime",
-      "releaseDate": "2026-11-28",
-      "releaseDateLabel": "Today, 10:45pm",
-      "url": "https://www.nowtv.com/watch/forensics-catching-the-killer/iYEQYZaTURDhxqFbdBt679",
-      "badge": "True crime",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/483/1207937.jpg",
-      "artworkAlt": "Forensics: Catching the Killer programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-11-28",
-      "showId": 59349,
-      "episodeId": 3823892,
-      "contentType": "tv-pick",
-      "programmeType": "Documentary",
-      "genres": [
-        "Crime"
-      ],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-11-28",
-      "preferenceScore": 565.2
+      "generatedDate": "2026-11-29",
+      "preferenceScore": 552.9
     }
   ],
   "watchAlternatives": [
     {
       "title": "Love Cheats",
       "summary": "A former Jehovah's Witness meets a charismatic lay preacher in a quiet Somerset village, and believes that she's found a partner for life. But instead, she finds that he has defrauded her…",
-      "meta": "Channel 4 · Mon 30 Nov, 10pm",
+      "meta": "Channel 4 · Tomorrow, 10pm",
       "source": "Channel 4",
       "channel": "Channel 4",
       "releaseDate": "2026-11-30",
-      "releaseDateLabel": "Mon 30 Nov, 10pm",
+      "releaseDateLabel": "Tomorrow, 10pm",
       "url": "https://www.channel4.com/programmes/love-cheats",
       "badge": "Documentary",
       "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/539/1349374.jpg",
@@ -953,17 +978,17 @@
         "Romance"
       ],
       "interestLane": "dark-documentary",
-      "generatedDate": "2026-11-28",
-      "preferenceScore": 540.2
+      "generatedDate": "2026-11-29",
+      "preferenceScore": 548.2
     },
     {
       "title": "Death in Paradise",
       "summary": "When the patriarch of one of Britain's most famous families is murdered on their private Saint Marie island, the Pendleford dynasty is thrust firmly into the spotlight – and under…",
-      "meta": "BBC One · Available since yesterday",
+      "meta": "BBC One · Available since Fri 27 Nov",
       "source": "BBC One",
       "channel": "BBC One",
       "releaseDate": "2026-11-27",
-      "releaseDateLabel": "Available since yesterday",
+      "releaseDateLabel": "Available since Fri 27 Nov",
       "url": "http://www.bbc.co.uk/programmes/b01pvmf6",
       "badge": "Crime",
       "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/649/1624516.jpg",
@@ -980,8 +1005,8 @@
         "Mystery"
       ],
       "interestLane": "dark-scripted",
-      "generatedDate": "2026-11-28",
-      "preferenceScore": 497.0
+      "generatedDate": "2026-11-29",
+      "preferenceScore": 489.0
     },
     {
       "title": "The Trials of Karen Read",
@@ -1006,8 +1031,8 @@
         "Crime"
       ],
       "interestLane": "dark-documentary",
-      "generatedDate": "2026-11-28",
-      "preferenceScore": 490.1
+      "generatedDate": "2026-11-29",
+      "preferenceScore": 482.1
     },
     {
       "title": "Dispatches",
@@ -1029,33 +1054,35 @@
       "programmeType": "Documentary",
       "genres": [],
       "interestLane": "dark-documentary",
-      "generatedDate": "2026-11-28",
-      "preferenceScore": 465.3
+      "generatedDate": "2026-11-29",
+      "preferenceScore": 457.3
     },
     {
-      "title": "Killer in My Village",
-      "summary": "Documentary series shedding light on shocking crimes that have taken place in small towns and villages across Britain, from execution murders by complete strangers to crimes of passion.",
-      "meta": "Sky Crime · Available since Wed 25 Nov",
-      "source": "Sky Crime",
-      "channel": "Sky Crime",
-      "releaseDate": "2026-11-25",
-      "releaseDateLabel": "Available since Wed 25 Nov",
-      "url": "https://www.sky.com/watch/title/series/45fde57c-d297-48b6-bc28-e4e13ae80f1c/killer-in-my-village-pick",
-      "badge": "Documentary",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/482/1206185.jpg",
-      "artworkAlt": "Killer in My Village programme artwork",
+      "title": "Strike",
+      "summary": "A retired civil servant seeks the agency's help in extracting his son from the Universal Humanitarian Church, an alleged cult. Despite a disturbing personal connection, Strike takes the…",
+      "meta": "BBC iPlayer · Sun 6 Dec, 9pm",
+      "source": "BBC iPlayer",
+      "channel": "BBC iPlayer",
+      "releaseDate": "2026-12-06",
+      "releaseDateLabel": "Sun 6 Dec, 9pm",
+      "url": "http://www.bbc.co.uk/programmes/b093ypxy",
+      "badge": "Crime",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/147/367727.jpg",
+      "artworkAlt": "Strike programme artwork",
       "artworkSource": "TVMaze",
-      "airdate": "2026-11-25",
-      "showId": 14517,
-      "episodeId": 3825255,
+      "airdate": "2026-12-06",
+      "showId": 22390,
+      "episodeId": 3823981,
       "contentType": "tv-pick",
-      "programmeType": "Documentary",
+      "programmeType": "Scripted",
       "genres": [
-        "Crime"
+        "Drama",
+        "Crime",
+        "Mystery"
       ],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-11-28",
-      "preferenceScore": 429.3
+      "interestLane": "dark-scripted",
+      "generatedDate": "2026-11-29",
+      "preferenceScore": 452.0
     },
     {
       "title": "Trinity",
@@ -1079,74 +1106,84 @@
         "Thriller"
       ],
       "interestLane": "dark-scripted",
-      "generatedDate": "2026-11-28",
-      "preferenceScore": 422.9
+      "generatedDate": "2026-11-29",
+      "preferenceScore": 430.9
     }
   ],
   "sections": {
     "AI": [
       {
-        "title": "Claude AI Responds to Chamath Palihapitiya’s Claim That AI Could Break Bitcoin",
+        "title": "I stopped sitting at my laptop to use Claude Code, and started controlling it from my phone",
         "summary": "",
-        "meta": "Sat 28 Nov",
-        "publishedAt": "2026-11-28T15:47:00+00:00",
-        "source": "24/7 Wall St.",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRUVVWUVfb3Qzblpod3VTcE1TVFlGRms1TkVTQ0FNblM3a1A3YXNmTHI1MXdaVjdCdmlsNXR6Rmh4SklHcENvOE0yTXF3RV9uajJ6TWJtVEltcGNVaGVSZ0x6SV9uM1BQNU1TZnZ0R2dJYk12dVcwVXd3cTlLNjh2Qmt2M3FzU0ZvbFJac25aV1NRWmVFVjY1TE5NdVREQ2JwN0JmX2w5S3MyRHd1cXFEbHAxaHBQODlqX3p2NEw0RThwdGZ4S1VwUHJvbVRYOXNBRWc?oc=5",
+        "meta": "Sun 29 Nov",
+        "publishedAt": "2026-11-29T15:30:20+00:00",
+        "source": "XDA",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX2xNbnJoemVKZXFlX1FjMFBYalpYY1BmT1dWRjdxUWYwZGUwY0FTMzdiMWpaWHY4V0FfT3pOaGMzNkdvSzNsclNoazVBdHRJVVFyd3pfUkJEQURLMVpNZjJIcDBuamQ2RUZINGlMMkxfTE5lTHdzZzJiRWxhTmZEQkdhWVZ4Ti1mT1YzMEpiUkpvRDV0cldJVElnaDZfN1FPUE9SRkVfUXoyYWkxU0VVMlhIX1NsSk0?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states.",
+        "title": "UK MPs give Anthropic until December 4 to unredact METR's AI acceleration report",
         "summary": "",
-        "meta": "Sat 28 Nov",
-        "publishedAt": "2026-11-28T15:34:19+00:00",
-        "source": "The New Stack",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tMm01OUZ5Rmo1TWtoMXVGTS1GalloeHpCcTQ3d3RVQmNzYzhtb2Q2X29vXzhidkMxZFBGWHhjNDQ4anBya3doc0I2aXR6SXFUV1pZZGtRYnd5Z1JN?oc=5",
+        "meta": "Sun 29 Nov",
+        "publishedAt": "2026-11-29T15:05:17+00:00",
+        "source": "Dealroom",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM1Vwc1RId1JpRmduOWtrbWV1RGhlN0duRHhEYUhNOXBkdHFtZUdMT0xLb1hMei1uV1c4cjk3aEMxQTUwMl9UTTdtX0ZiRWRBeTVINnloZDFHamFiTmNhSWMwQ2JCLXdMNURUTW1PV0JPU1FFY3d0NE00OGtoamdRMm9pMWNtTVhreEJ2V2ZXYkZuZUFDbi1vYlJmeXpha1BCcGJXSWowQ3NLdGk5WE1ZSzk2a1M?oc=5",
         "contentType": "article"
       },
       {
-        "title": "I tried using a local AI model to build an offline Raspberry Pi project and it worked—but I won't be cancelling Claude",
+        "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
         "summary": "",
-        "meta": "Sat 28 Nov",
-        "publishedAt": "2026-11-28T15:30:15+00:00",
-        "source": "How-To Geek",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbnNpbkVRTVFySWhnUm9uVldHcFdpa0hpVnZNWkd6MzRYWXRMME5UTTBYY1BwYkZ4WjJGWjFBVG5GV08ybGFOdnk0aXktSjBCZXJUY3BNN09qRXdianhSTWxiMS1peWg2cXkxa2stckZOYUU4dElwZ3hhVmpQR3FEYkZ3bHNfOUJUZUdVSDhMdlM0VE9aeDY2b1RlbWx3VmpjMjF4c3pQTjdQalhUM09VeUtaa0lRdWtCc2djU3pGYnluY0pXS25jSjBzVmFaU1g0aU91QktmOTBrUzg?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Anthropic worker claims to have solved Holy Grail of math problems with help of AI",
-        "summary": "",
-        "meta": "Sat 28 Nov",
-        "publishedAt": "2026-11-28T14:55:00+00:00",
-        "source": "The North State Journal",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PejQ0YUxtbGhZVHR0ZmVQa2s5bWZiTHVBMDdSaFpGSk1TZGU3X0FwR1NQRHR6TEo2UE1HX0lnVzdZX1lDWkxNbGswWnVpVzJQXzQ0djlSa2N1RVNneWlUSWJ3VVFuQWNsUWYzZlk0eVBmZ0dRZndJN3N6QXFyUQ?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
-        "summary": "",
-        "meta": "Sat 28 Nov",
-        "publishedAt": "2026-11-28T13:42:00+00:00",
+        "meta": "Sun 29 Nov",
+        "publishedAt": "2026-11-29T12:37:38+00:00",
         "source": "The Decoder",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX0VVZE5zb1RYVG1SQmxtcjhZMUZ1Q0c1aktCNUdSY1hxU2hzOHZTMnNiR2lQZjdneGxyaHBqUWFKa3FCUHNCb1BoVzY3Zkg4ZGJuazhoLUdVaU9BOGRjcUdJelVOVFZQRVltQ3VWNU01MDNWVUk2OXVfMVlDRS1tMWt2WWlQMEp2S01xNDVVX1RYcVJXNk9QTnl5QkpWcHlITWVCYkNyZ3pKRnpQaGtrZ2xOYklvdlJTNUg1TG1R?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc3lGTjdiT19XNF9fNU9FUVZoclpmTmVnaXBpR0U4eTdUUmxSN2hIdmhWb0h0aTYxcTJqa0JfdFlSeEtjd2YyR3hrLURQVTBLOEtmdWpiRnVVMVIyMVlKVlFzaWNGOUFWdzlCdm5tWlBfSkNMWmhKZl9uanJtMGJyRFhaSXJrXzhacldSeE0zS1BKeHFPbm94cUxzcFhnUEYtaEZ6ZWdRQjhfQQ?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-        "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and bui",
-        "meta": "Sat 28 Nov",
-        "publishedAt": "2026-11-28T18:54:58+00:00",
-        "source": "The Verge",
-        "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+        "title": "Anthropic: The AI Model Moat Is Here",
+        "summary": "",
+        "meta": "Sun 29 Nov",
+        "publishedAt": "2026-11-29T12:36:14+00:00",
+        "source": "UncoverAlpha",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGQ2tqaDZGVXlUdDR4WmU2WjBfdVFLNmNJeTJuMGw2cW5IOHJnZWdBTHY3THd2TWpxSXJmQ1FQaWx2VU5IY1BNVWlVS1VVS1lhQzVtaXloaXpQVzE1dDZWQXpoeERfU2Q3NXZYdTRFQ1k3MlJa?oc=5",
         "contentType": "article"
       },
       {
-        "title": "OpenAI’s Countersuit Reveals the 1 Thing Apple Is Most Afraid Of",
+        "title": "What does Andrej Karpathy do at Anthropic? He leads a team using Claude to speed up AI training",
+        "summary": "",
+        "meta": "Sun 29 Nov",
+        "publishedAt": "2026-11-29T03:59:00+00:00",
+        "source": "Nacionale",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU3dSMGNpcHhyR1ZQUGZoU2IzSVlHVUlPdHh5Zm45MDI0QXNFRzhPRldfejhqOEE3N01fa2o4c3p1SEx4eGVNejktTkRoWnFVUFFmOFZ6bVpaX3p2RjA2OG11MkpRQUY1Qlp4UXdaV2dUcldwaHBCaW1KaWRlX1JYTVJ6Z0w4RVNJQmFVVUVJR0RHNHFMR0JYdFVwbFBUUG9MTXhJdExhRy1IOGg1ZUc2Z08wVEpURXc?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
         "summary": "",
         "meta": "Sat 28 Nov",
-        "publishedAt": "2026-11-28T18:47:45+00:00",
-        "source": "Inc.com",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcFhMTEotdDZxeUl3TjlxaVhBQUJBRWpsRmxlbmN3UFNEZE5IUmh6UGk5dzBqa2J6dmo3MkZMUWF3UjdVVUZ0Q3p1LWRPWkhVbGJtd0tMM0puVDlLSmE4a0NlZXp2VGNQSmVpaG9FLXo2ZDdoVTlHb3hycFBjZ2VtVWsyZkRydUx4MUdVNGJUZFFteWVfdW1HUUlRY3Q5ejQ1WXpqQmF3?oc=5",
+        "publishedAt": "2026-11-28T20:45:00+00:00",
+        "source": "TechCrunch",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcV9zcFNSVVJsY0hadEd4cVJnSWljOGgyZHNQNXV0WUZJWmEwUlptRWlrVzBvNVdFVjM4QmRqNURXMU15SF9FNG9sV0ZkWEktQlZJWHBINUZpZkN2Nk9fa3daSG5KTzdodmNrbDd0eXFkTWdSd3NyNEE2QWlXc1JXaEtuNnlURnYtcXdMazhJbU9tOUlmWkE?oc=5",
         "contentType": "article"
+      },
+      {
+        "title": "Grand Theft Anthropic: how GTA can inspire a fightback against AI | Alexander Hurst",
+        "summary": "",
+        "meta": "Sat 28 Nov",
+        "publishedAt": "2026-11-28T07:00:00+00:00",
+        "source": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRXpqUk5GVF9OdDBLMHdCMjNEeGpCRmItZEtDUzV2c21SeEluQURfUTFtaF9SUm1sNFlGM1NOeTU3ODJIcFBjdUVwXy1RY3YtRFdoOWdvYnVIMmNGdUlFaFc4dkxad3YxRWhOenhFVVdZMzMwemJrU2daQzhXeW5wcWI2UFRxa0tzT2dtMjcyT09LWklmNllvZEpRb2xEZzA0SlE?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "What Is Qwen? A Guide to Alibaba’s AI Model Family",
+        "summary": "",
+        "meta": "Sun 29 Nov",
+        "publishedAt": "2026-11-29T16:01:02+00:00",
+        "source": "Decrypt",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBFajVsVHBGejQyRGl4ejdaYi1fMFVXb2h6MHVYd2VBejE4Q1k5N1pvaC1UajVoWFlEYmo4bnRSVFJhMEVaRnRZZFlFOEdocHdPdkxGUHNPM0NmV2NiQUtHZEpHT3ZMeUhyU2NvNzM2cG95Ujk3UVBtWHhIbw?oc=5",
+        "contentType": "article",
+        "liveChineseLab": true
       },
       {
         "title": "DeepSeek AI Model Shows Resistance to Shutdown, Raising Control Concerns",
@@ -1157,90 +1194,115 @@
         "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd19tUFBEa3RzZHJYQmd6VURiZGNaZlVYaGw2dW8tQUJpQldyTE5XQzlOY1RXMHQ0Nnd5cTJrMTV6QmppakdtbGtmOXZEemJqbmVXN2xWYm5FaFoxZ0pXMUZ6bjFKbGt6MlhCaUdWVkplTnZBRllFenhuQ2NGN1N2UDlPUHlEcU54R3JEVzk4ZE1ZcGRyTFByTHNpRTBnLXkxaXlHMXBzS20?oc=5",
         "contentType": "article",
         "liveChineseLab": true
-      },
-      {
-        "title": "Mercedes launches hybrid CLA in China with Doubao AI and Momenta driving system",
-        "summary": "",
-        "meta": "Fri 27 Nov",
-        "publishedAt": "2026-11-27T13:47:10+00:00",
-        "source": "TechNode",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOU3pqdGluUFRJWm9zMlN5YThiM2E5Y2xmaE1nSEdQNmZYcWh2VFBGUlJVOHFVRkktdkZPaUhJSDdxUVlkM0N2TU5DZjJLeWtoTG91SjUybnJ5SnhSYnlJTGlZczdjZ2c3ckZobmw3RndYMU9xaGNmZW9HSTNNRmVwVUJUNlBZT0F5aW5ab1FZdV9tenZnWXYwbVdtVTFQUE85UENiMXIxSEM4Q2o3dktmV0hR?oc=5",
-        "contentType": "article",
-        "liveChineseLab": true
-      },
-      {
-        "title": "Tencent Hunyuan Releases Hy3D 3.6 for Professional High-Poly 3D Assets",
-        "summary": "",
-        "meta": "Fri 27 Nov",
-        "publishedAt": "2026-11-27T07:20:05+00:00",
-        "source": "Pandaily",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QMkUtM21UOERWYm1LZjVsNVJZaFNfSzFRdHFoZDdEUUR3REw0SDdOMFVVeFh5YVg5MXkzdWRWZkZMX2ZlLUJKSENyYUN1aUpyQVlZSWVGRDRNalpMSVViMlVhSmllbDluT2hITmZCSzZOemswTGVV?oc=5",
-        "contentType": "article",
-        "liveChineseLab": true
       }
     ],
     "Arsenal news": [
       {
+        "title": "How to watch Arsenal v Manchester City live on TV",
+        "summary": "",
+        "meta": "Sun 29 Nov",
+        "publishedAt": "2026-11-29T16:37:12+00:00",
+        "source": "Arsenal.com",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcnMyS0xRVGZVUGpTNWdJeWZfX216MUl0Ym5vUUZTR1k2Y2N2b3VEclBXdXVsMkZFQ2o3aDQydlc5ZjN3N1c3cUJmQWFOQ3ZJekEzV3lNY0F5aERpYTFhMTRFOVVyZHQ3cFRNNXh6a25EZHRmM3JGa0RyX2djQWgxd3o3VGZ1TEdkTWpYbVNTRGF4WFcwbUE?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "City make three changes for Arsenal trip",
+        "summary": "",
+        "meta": "Sun 29 Nov",
+        "publishedAt": "2026-11-29T15:15:00+00:00",
+        "source": "Manchester City FC",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPS2dvbTBERDdMYTVJVlFiS09BWS1qM0pzSjZBWE1idlJLMnl2b1ZUbHRxM3J4TjB5VGdYUG5pMWd0SjBpSnhKOGwyMWJnNzZGR2hyX3p2bHQwRHhYSjRiY2hsaE1td0luR2xsbGhFUE1qVmVfSFJaTE9KZElaZ1ZOMU5fS3l3Q2h2?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Arsenal vs Manchester City | Gunners respond as Kai Havertz heads in",
+        "summary": "",
+        "meta": "Sun 29 Nov",
+        "publishedAt": "2026-11-29T17:19:24+00:00",
+        "source": "Sky Sports",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ2QybHdFTzBhOXdqXzhVUXM0a2d5YS1FSWNBNDc4d1Q2djN1MDRYRWF3SFZ6OTJ3TXBjLVp3bEFIdElmWXpyUzNUb21KdU5acFhjWmZqcWgxUlBpQlR2T3hhTkFKRlROdjByU3JzQl9YTXZNUkdiSzRvQ1F1WWtGNl9WcXAzamNzclkxaWlQajdkdDROSWpKOFFYOA?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Team news: Raya back, Rice out for Man City game",
+        "summary": "",
+        "meta": "Sun 29 Nov",
+        "publishedAt": "2026-11-29T15:34:05+00:00",
+        "source": "Arsenal.com",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOU1aNklBU1hDcjM0YktNWlBaaFJPcnBidVBVamtuSlpvUXFNczhqM2dxRFNOUGZ2aXhTcndEZkFVWVhJVzFfd0JiNWdnbTVuNnlDZmpNdVRUQjRrS0NRbGlsM2RnYkNTcDBtV2V1dzN6RkFIdnRNdkFIUF9NY3FjTi1vN1dHYUF0VTlHYkxZQ2xKZw?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Arsenal ratings vs Man City: ‘Appalling cameo’ gives Arteta a headache",
+        "summary": "",
+        "meta": "Sun 29 Nov",
+        "publishedAt": "2026-11-29T18:36:33+00:00",
+        "source": "London Evening Standard",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaVdsSTc0ZWtOTE5EMTlFaEg5cVRWdExBbmlVX2d1c1JLdjB6NWFOT3Z5OHBIMUx0SDlmNkstU3BYQkNILUFQbmt0cFNfR21RRWxjalpRYVNhOUZ4QU9TQjk1SXA2ckJEQ0Q5VmdJUzBJWGtsY0llb2g4UTVVUmNtVWJPN2pIZEQtUnk3UDJuR1p0bFE0cHN2UVliaDczRFZzVnp3ZXdDekJHZw?oc=5",
+        "contentType": "article"
+      },
+      {
         "title": "Preview: Arsenal v Manchester City",
         "summary": "",
-        "meta": "Sat 28 Nov",
-        "publishedAt": "2026-11-28T08:06:13+00:00",
+        "meta": "Sun 29 Nov",
+        "publishedAt": "2026-11-29T10:35:01+00:00",
         "source": "Arsenal.com",
         "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWWpDUzRjY052c2RqOHNKR1VJREtPRHpwWlBFMlVhalZkcDlkdWdlU0pBT0ZJN0VMNVJ5bUFXbjlDZVJWYWdXRlE1WTctTGI1eVg0UVhKOHM4eEpuYXdnVEdWenJ2Qm1XTFJONVE2UkIzaDMweHF1QzdiWlBaQU0zSQ?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Arteta reveals conditions for January transfer as Arsenal track Nusa",
+        "title": "Report: Arsenal 2-2 Manchester City",
         "summary": "",
-        "meta": "Sat 28 Nov",
-        "publishedAt": "2026-11-28T16:40:07+00:00",
-        "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM2xDXzc2akc2WXNJY0pWcXkxRENPQmVwQ0Jsc2pzd2xRQ1VQc3NVZmp1cG5fZXBnMXpSM3VuUDU3cTQ3YzdBa1BEWjRLWGZyVEthektkRnBPSGdVdzBXYWhxbzFpMm9qcTktNmlmVFJGeGJxOVA2YmpyampaY21ObDMwN3JnOF9ycU0zaFVEZF9VZzJTQ24zbUFydHRSLVRQNkE?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Emmanuel Petit: Arsenal's biggest challengers this season are themselves",
-        "summary": "",
-        "meta": "Sat 28 Nov",
-        "publishedAt": "2026-11-28T11:17:36+00:00",
-        "source": "Sky Sports",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1Q4cWRjeThkSWREQ18wQlg3UlBKNnRLX0NzT2xsRXlndklPdURjVGF5eTdwemFRdzNuaTRBbGFrN2hCc2h5ZC1JOFNDM0g5S0h4OWVxUzJ5eHhNSHN5WFhyVUVmLXhWV281ZVNDLVJOZGlibGVCb3M1V0NCSHNpb1drYWhiZHlxcU41SmxlUzJzaVJ6azhJM090TUp0R0NzcFE1amZGMVFhcl9Jczl0ZXVTZG9rcEJ1MFhiVg?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Man City XI vs Arsenal: Predicted lineup and confirmed team news",
-        "summary": "",
-        "meta": "Sat 28 Nov",
-        "publishedAt": "2026-11-28T17:40:07+00:00",
-        "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNGpXbkcxb2ppcVE5UVlOSlo5S092aGg4UmYzV2UyMzFGMDJLdEhBdDlMS3ltZmxvNldWTTlBZE1COVlrbTdGQnF5eDF5WmFyLS1fb2tBbUVwU1kyOTN3TzA5MHA5Yzh2YzhqYTZ5aHNlc1N4bzBPRDhVNU90aVJCd3Z4TV9zWDY1TVViYndMdnd6cm9iNzA4dEpRVEUwR0FXQ3NvakEzZXVSRWFEdzZwdjZLYzFKTkZMSl9qbGdpUTNRUDFCNUl3bzlpNWFmSVE5THN0c3I1RDFTWUZocUVwOWVMUlI3bnM?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Smith delighted with emphatic win over Bournemouth",
-        "summary": "",
-        "meta": "Sat 28 Nov",
-        "publishedAt": "2026-11-28T15:32:17+00:00",
+        "meta": "Sun 29 Nov",
+        "publishedAt": "2026-11-29T18:52:53+00:00",
         "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU3R4cjBscUFVU1RMSEVNM1h6NmNXM2hsZkZTNEtvS3JONDNuM2pPenlBNnkwdFp0RlloZ2pXaUpSTjAxOFJYb05OSEdJVEV2Z3cxWTIxczIyYVFYSElqYVF3RXhoZXJsNW1vZzg2ckdoM3dvNjFoMXZKT0xwdVp0ZDR5SzlxS2VXZDhLcWlvQTkzVng4MGpB?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMGs1Uk5YcDlkY1N4Mlo2bGVIUHFOV1llN2w1Mk1TTVNBVWt6TGU1endaMll3enlseVNjemhxWGZVazY0cFp4cF9Hc05wZEFIeENxUV94VE1ILWQ1d1RNTXE3V0F3TEJUdFFXeHViYUNOVHFCT2gtX2dRcVJHeGtER2VB?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Tottenham beat Arsenal to exciting transfer coup as signing confirmed",
-        "summary": "",
-        "meta": "Sat 28 Nov",
-        "publishedAt": "2026-11-28T16:21:43+00:00",
-        "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbEVubG5zWF9xZXZzOFhjazhGZXBQWk9XTEhlRF9sMG9Xbkw0RWRPWkVKYzc5dnAyakJLM1gyck1JaV9IdUNWMXk4bW5aVUFvWm90UklocFlRaFpVcVQ4NE44aGh6VGNtMnVHRkpGc3hlLU5WMDVseW1WMkQ4TUctZ1M4MGE2MDV2RE05aWttZ0tVNkxsZV9QUzh4WkMzXy1tTkJEbw?oc=5",
+        "title": "Brilliant Bouaddi and Anderson impress - Arsenal v Man City player ratings",
+        "summary": "How Arsenal and Man City players rated in Sunday's Premier League match.",
+        "meta": "Sun 29 Nov",
+        "publishedAt": "2026-11-29T18:34:56+00:00",
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cqn7060pjkreo?at_medium=RSS&at_campaign=rss",
         "contentType": "article"
       },
       {
-        "title": "Go Inside Training before we take on City",
-        "summary": "",
-        "meta": "Sat 28 Nov",
-        "publishedAt": "2026-11-28T09:51:50+00:00",
-        "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ0RRZU1jRXFRblNxRkZmNThXRGV1eVZ2VFIzd01OVHpaOXYyYks0Rnh4dndWcXZ3VkdqU2NsVmhTLVNTV0N6bUdySkZ5R1lNTkd3LVlsUHd3VklxdXhaZ2ZKMFhiaWpITkJ3MWdNNFlqMTZ1SjhFRm1RN3B2eExYSEFLd2FWUnY0c1Z3?oc=5",
+        "title": "When is a hair pull not a hair pull? Why Timber didn't see red for Arsenal",
+        "summary": "Manchester City were furious when Jurrien Timber escaped a red card for pulling Jeremy Doku's hair. Were they right?",
+        "meta": "Sun 29 Nov",
+        "publishedAt": "2026-11-29T17:52:23+00:00",
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
+        "contentType": "article"
+      },
+      {
+        "title": "Arsenal keeper Raya to face Man City but Rice set to miss out",
+        "summary": "Arsenal hope David Raya will be fit to face Manchester City as medical staff prepare to test his injured shoulder.",
+        "meta": "Sun 29 Nov",
+        "publishedAt": "2026-11-29T11:54:40+00:00",
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cwdd1mvgv188o?at_medium=RSS&at_campaign=rss",
+        "contentType": "article"
+      },
+      {
+        "title": "Why counter-attacks will be crucial for Man City against Arsenal - Pulis",
+        "summary": "BBC Sport columnist Tony Pulis explains what Arsenal and Manchester City do without the ball could decide Sunday's clash of the Premier League giants.",
+        "meta": "Sun 29 Nov",
+        "publishedAt": "2026-11-29T06:51:26+00:00",
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c60md827w38mo?at_medium=RSS&at_campaign=rss",
+        "contentType": "article"
+      },
+      {
+        "title": "Arsenal v Man City: The title showdown that probably doesn't matter",
+        "summary": "Arsenal and Manchester City face each other in a title showdown which may end up being meaningless.",
+        "meta": "Sun 29 Nov",
+        "publishedAt": "2026-11-29T06:25:57+00:00",
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do?at_medium=RSS&at_campaign=rss",
         "contentType": "article"
       },
       {
@@ -1288,6 +1350,30 @@
         "homeArea": true
       },
       {
+        "title": "Teddington escapes 12 weeks of heavy demolition work near Bushy Park",
+        "summary": "",
+        "meta": "Sun 29 Nov",
+        "publishedAt": "2026-11-29T17:04:28+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZEFGWjVJV09YbDlWb1MzdndtZHY4WXB2a2VYdEVRR1JYWmRCb1ZkM1B5RWpCYkp1VzVmRFZlZjh5T0o3R29mcGUxRzZxOVUxSUJfSldDTHRqbU5xbEk0VFNjc0hsUGZuRm5rWUVVbmhZR3REMXlHX3NEMEpuSnVmeVRlR0I2OHN2V0dETk16WmV1dzlRb0NadWdsVDNHMndGX19ZNlBoWWRCUTV1WEQ1Qkp5eGZJemhmanRZ?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Kingston co-living site runs on heat pumps and solar - could a 1930s Surbiton semi do the same?",
+        "summary": "",
+        "meta": "Sun 29 Nov",
+        "publishedAt": "2026-11-29T17:03:03+00:00",
+        "source": "Kingston Nub News",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMlhBRlc2M0I1YjZvNV9vdFJ6ejNrMzFTUWkxQ05lWTFMeHRfRnJxUVg5UElhaDdOQWVtZFRPNWlQM2lNSGtsOUozUWpUWEh0dVM5aE9ZeTJobnJncHVkUnNMX2h0NHdVVVJZMV9CSzJMVTU2dzdqaWt5cGRtZHRLbHFhQWk1U0hpbV82OF9JQkREVFJhRENjMGdPdG1vZHF0eEVuTl9VM0xxUTdsd3ZiLU1Hc3VyT1pMSFlKRzcta09uRVJWV1RUSVgtbGhveHFGUnlMbHZXMVgxdWdsbmc?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
         "title": "Shop Local in Kingston | Jewellers",
         "summary": "",
         "meta": "Sat 28 Nov",
@@ -1312,18 +1398,6 @@
         "homeArea": false
       },
       {
-        "title": "Should you make a Will and Lasting Power of Attorney at the same time? A Teddington guide",
-        "summary": "",
-        "meta": "Fri 27 Nov",
-        "publishedAt": "2026-11-27T17:43:33+00:00",
-        "source": "Teddington Nub News",
-        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPd1hnSXZmZXV5ekRGTkR5R0dMdnlQeE5BYTZEVHJlNmVIdkZwcERGcjc5LWdEbXc2VVFueGJ3aXluLUV4TU1ZSTREMEEzZDFPNzRQU3dYaDlmZENWUW1qakRqTlFDLUY5LWx4TGZwMUowd2lkeGkxd21RblFyNU11Q3Z6MFJMSlRDVGF2Qi11WnNoVkdJaXdnOVBHbUVVME14Y2dFX3FTRHhfSGZvd0Z6b3d3SWhLQ0E4dTFvdmxxZmIwRmhxZHh6RnoxaUQ5R08zTzBCbmZZMFBRd1ZMLUI0NFhEOG0xNHJBbFlfV2gxZGw?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
         "title": "IN PICTURES: Thousands attend Teddington’s annual Christmas Lights Up event",
         "summary": "",
         "meta": "Fri 27 Nov",
@@ -1333,18 +1407,6 @@
         "contentType": "article",
         "localPublication": true,
         "familyActivity": true,
-        "homeArea": false
-      },
-      {
-        "title": "How two rabbits inspired a Surbiton family’s photo jewellery business",
-        "summary": "",
-        "meta": "Fri 27 Nov",
-        "publishedAt": "2026-11-27T15:10:49+00:00",
-        "source": "Kingston Nub News",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRmIyQTl4NktGcy1qNDFPanY0WExOTEZzWEZWSXE0eWN0Vk94eGpDNjJFenFFaTVyUFdzX2tEY3Z5Y05ibVVDVmF4M0ZOMHJjTUY1WmtWc0pwendLbThWMjhjSEsxTDFvUWk1d0l2NFktQlZZMXFDbTg4OGg1UTBUeHplRUp6SmQ2TTFCSjJSdzBsV3VVSW9hNFJzN0M3QmNfOXBWVXYwa3BrTE9HVGJIbmowbWF1ZkNZQVJaOERn?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
         "homeArea": false
       },
       {
@@ -1396,14 +1458,14 @@
         "homeArea": false
       },
       {
-        "title": "Esher RFC",
+        "title": "Esher Air Quality Index (AQI) and United Kingdom Air Pollution",
         "summary": "",
-        "meta": "Wed 25 Nov",
-        "publishedAt": "2026-11-25T10:07:14+00:00",
-        "source": "Surrey Live",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45dVlUeVV5Yjh5VmVkTjc2UnktdlRJOGR0dTR6UGhVeUNYcUZ4bWR2aDJIdXk3Yno1RGxkVENMMjNHZlk3RExfSWRkR1pzeHN4VnZUNzdhZ3ZGaHVxajQzdzZmX0xBdlhSRW9RLUxn?oc=5",
+        "meta": "Tue 24 Nov",
+        "publishedAt": "2026-11-24T08:38:08+00:00",
+        "source": "IQAir",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nODdGM1p1Q1l6NFlFeUpTNFFuZU9iR1VndkRpdnJfOHFqSFNJUThKLXE1dXdlT0ZjUXhVVkhMMFRYcWctd1VYcUJ1RjlnTGs1ZS1iamlIS2JmMHNBSUQzcTJJaUM?oc=5",
         "contentType": "article",
-        "localPublication": true,
+        "localPublication": false,
         "familyActivity": false,
         "homeArea": false
       }
@@ -1411,14 +1473,12 @@
     "Fun": []
   },
   "refreshStatus": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "degraded": true,
     "carriedForward": {
-      "arsenal.lastResult": "latest result incomplete (summary, stadium)"
+      "weather": "Met Office data incomplete (England town/county could not be verified for Bridgefoot)"
     },
     "toppedUpSections": {},
-    "failedSteps": {
-      "finalize_arsenal.py": "finalize_arsenal.py exited 1:     main()\n  File \"/home/runner/work/daily-briefs/daily-briefs/scripts/finalize_arsenal.py\", line 1003, in main\n    apply_last_result_fallback(payload)\n  File \"/home/runner/work/daily-briefs/daily-briefs/scripts/finalize_arsenal.py\", line 870, in apply_last_result_fallback\n    raise RuntimeError(\nRuntimeError: Arsenal lastResult is incomplete; refusing to publish without summary, stadium; parsed result={\"date\": \"2026-11-24T20:00:00+00:00\", \"dateLabel\": \"Tue 24 Nov\", \"opponent\": \"Borussia Dortmund\", \"arsenalScore\": 1, \"opponentScore\": 1, \"result\": \"1–1\", \"source\": \"Sky Sports\", \"url\": \"https://www.skysports.com/football/arsenal-vs-borussia-dortmund/6670705101591423232\"}"
-    }
+    "failedSteps": {}
   }
 }
