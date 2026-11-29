@@ -59,7 +59,7 @@ Tiles have a 24 px radius, `backdrop-filter: blur(22px) saturate(140%)`, a 1 px 
 - Shell: the existing `.app-shell` widths (compact ≤1180 px on Chromebook, fluid to 1,920 px on widescreen). No side rail and no bottom bar since v7.1.
 - **Bento grid** `#skyBento`: 4 columns (gap 16 px) above 820 px; 2 columns at ≤820 px; 1 column (gap 12 px) at ≤560 px. `grid-auto-flow: row dense`.
 - Spans (4-column): Weather 2×2 · Today 2×1 · Arsenal 1×1 · Coming up 1×1 (2×1 when Arsenal is hidden, `.tile-pair`) · Local news full · TV Picks full · Dida full row (4 pictures across; 2×2 at ≤820 px) · AI 2 (full when Sweden is hidden, `.tile-wide`) · Sweden 2 · Birthday full. At 2 columns every 2-wide tile becomes full width; at 1 column everything is full width.
-- **Home order**: header → Your day → bento (Weather, Today, Arsenal, Coming up, Local news, TV Picks, Dida, Around the world, AI, Sweden, Birthday) → footer (Fact of the day, refresh time).
+- **Home order**: header → Your day → bento (Weather, Today, Coming up, Arsenal, Local news, AI, Sweden, TV Picks, Dida, Birthday; v7.9, 29 Nov 2026: Coming up before Arsenal, AI above TV Picks) → footer (Fact of the day, refresh time).
 
 ## 4. Components
 

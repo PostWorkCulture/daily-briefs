@@ -1,10 +1,14 @@
 # MASTER BRIEF - CURRENT
 
-Version 7.8, 28 November 2026. Owner: Pete.
+Version 7.9, 29 November 2026. Owner: Pete.
 Repo: PostWorkCulture/daily-briefs
 Live: https://postworkculture.github.io/daily-briefs/
 
 This is the single source of truth. Preserve every requirement unless Pete explicitly supersedes it. Never change or remove an unrelated section, route, control, field, data source, link, colour treatment, or responsive behaviour. Flag conflicts before editing. Update this file and CHANGELOG.md after approved specification changes. Run QA-CHECKLIST.md after material work.
+
+## Home order: Coming up before Arsenal, AI above TV Picks (v7.9, 29 November 2026)
+
+- Pete: "Move AI section above tv picks. Coming up before arsenal." Home bento order is now: Weather, Today, Coming up, Arsenal (Pete only), Local news, AI and Sweden (Sweden Sofia-only; Pete's AI spans the row), TV Picks, Dida, Birthday. Calendar (Today) stays above Arsenal and Coming up. Supersedes the order in the v7 Home order list below.
 
 ## AI freshness within Claude-first (v7.8, 28 November 2026)
 

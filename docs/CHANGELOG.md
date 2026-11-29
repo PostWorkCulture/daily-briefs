@@ -1,3 +1,9 @@
+## 29 November 2026: Home order, Coming up before Arsenal, AI above TV Picks (master brief v7.9)
+
+- **Pete**: "Move AI section above tv picks. Coming up before arsenal."
+- `index.html`: tiles reordered to Weather, Today, Coming up, Arsenal, Local news, AI, Sweden, TV Picks, Dida, Birthday. No CSS or JS change (Coming up and Arsenal still pair side by side; Pete's AI still spans the row).
+- **Validation**: `responsive_ui_check.py` passes on mobile, desktop and widescreen.
+
 ## 28 November 2026: Claude-first AI is now newest first (master brief v7.8)
 
 - **Pete**: "There is no way there is no AI news for 3 days." The evening edition held fresh stories (Karpathy/Claude Code, a Claude response story, the OpenAI–Apple countersuit, DeepSeek), but `anthropic_first()` and the browser's `claudeFirst()` pinned Anthropic's own posts (23–25 Nov) above them, so the AI tile opened with 3–5-day-old items. Both now order the Claude/Anthropic group newest first (stock chatter last). Test updated; 220 tests pass.

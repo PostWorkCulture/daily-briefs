@@ -58,7 +58,7 @@ Never record invented data, sources or test results. Mark anything unverified as
 
 ## 5. Current state (update every session)
 
-- **Specification**: master brief v7.8 (28 Nov 2026): Claude/Anthropic AI newest first; three daily editions (05:00/12:30/17:30), interactive Your day, smaller greeting and menu; Around the world tile removed (fact only in the footer); Dida full row; playful Dida mosaic; Molesey/Hampton Court first in Local News. Claude/Anthropic-first AI; framed high-res Fact of the day. Living sky Home, hidden white menu, footer Fact of the day, publisher RSS feeds merged into news, canvas weather motion.
+- **Specification**: master brief v7.9 (29 Nov 2026): Home order Coming up before Arsenal, AI above TV Picks; v7.8: Claude/Anthropic AI newest first; three daily editions (05:00/12:30/17:30), interactive Your day, smaller greeting and menu; Around the world tile removed (fact only in the footer); Dida full row; playful Dida mosaic; Molesey/Hampton Court first in Local News. Claude/Anthropic-first AI; framed high-res Fact of the day. Living sky Home, hidden white menu, footer Fact of the day, publisher RSS feeds merged into news, canvas weather motion.
 - **Branch**: all work is merged to `main` (code `6d36c9f`+, 28 Nov 2026); work branch `claude/amazing-hawking-r2kpol` mirrors it.
 - **GitHub Actions**: running again since 28 Nov (Pete changed the Actions permission; keep "Allow actions created by GitHub"). Scheduled runs fire with delays of up to ~50 minutes (the 12:30 slot ran at 12:48 and 13:20 UTC).
 - **Editions (v7.7)**: Afternoon edition verified on 28 Nov (run 410): `edition` recorded, fact of the day unchanged, TV Picks identical to the morning and to `tv-picks-history.json`, Local News led by a Hampton Court story. Evening edition verified on 28 Nov (17:53, push-triggered run after `1b3f76d`): slot `evening`, same fact and TV Picks. The scheduled 17:30 cron had not fired by then (GitHub delay). Bug found and fixed: `refresh.py` overwrote `weather` before the Met Office merge, so earlier hours were lost; `carry_todays_hourly()` now keeps them; first observable on 29 Nov (today's hourly already started at 17:00 in both editions): unverified.
@@ -71,6 +71,7 @@ Never record invented data, sources or test results. Mark anything unverified as
 
 ## 6. Decision log (Pete's decisions, newest first)
 
+- **29 Nov 2026 (v7.9)**: Move AI above TV Picks; Coming up before Arsenal.
 - **28 Nov 2026 (v7.8)**: "There is no way there is no AI news for 3 days": the AI tile opened with 3–5-day-old Anthropic posts although today's Claude stories were in the data; Claude/Anthropic now lead newest first.
 - **28 Nov 2026 (v7.7)**: Go with morning, afternoon and evening editions, but keep the fact of the day and TV Picks the same each day. The menu text and the Good morning greeting were far too big. The Your day weather diagram should show a precise time on hover (tap on phone).
 - **28 Nov 2026 (v7.6)**: Remove Around the world next to Dida; just have the fact of the day at the bottom, as it was duplicated.
