@@ -406,28 +406,24 @@
     const today = startOfDay();
     const days = d => Math.round((startOfDay(d) - today) / 86400000);
     const when = n => (n === 0 ? 'Today' : n === 1 ? 'Tomorrow' : `In ${n} days`);
-    const bin = rem.nextBinCollection(today), clocks = rem.nextClockChange(today), fest = rem.nextFestiveDate(today);
+    const bin = rem.nextBinCollection(today), fest = rem.nextFestiveDate(today);
+    // 30 Nov 2026 (Pete): the next birthday replaces the clock change (and the Birthday tile).
+    const people = (rem.sortedOccasions(today) || []).filter(o => o.type === 'birthday');
+    const nextBday = people.filter(o => people[0] && +o.nextDate === +people[0].nextDate);
+    const bdayRow = nextBday.length ? { d: nextBday[0].nextDate, k: 'birthday', t: nextBday.map(o => {
+      const m = rem.milestoneText(o);
+      return `${o.name}’s birthday${m ? ` (${m})` : ''}`;
+    }).join(' & ') } : null;
     const rows = [
       { d: bin.date, t: bin.type, k: 'bin' },
-      { d: clocks, t: 'Clocks go back', k: 'clocks' },
+      bdayRow,
       { d: fest.date, t: fest.name, k: 'festive' }
-    ].sort((a, b) => a.d - b.d);
+    ].filter(Boolean).sort((a, b) => a.d - b.d);
     const comingDetail = $('#homeRemindersSection .tile-detail');
     if (comingDetail && !comingDetail.querySelector('.sheet-actions') && !openTile) {
       comingDetail.insertAdjacentHTML('beforeend', '<div class="sheet-actions"><button type="button" data-goto-view="fun">Days out nearby</button><button type="button" data-goto-view="birthdays">All birthdays</button></div>');
     }
     face.innerHTML = `<ul class="sky-coming">${rows.map(r => `<li class="coming-${r.k}"><b>${esc(r.t)}</b><span>${when(days(r.d))} · ${r.d.toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' })}</span></li>`).join('')}</ul>`;
-  }
-  function birthdayTile() {
-    const tile = $('#birthdayTile'), rem = window.briefReminders;
-    if (!tile || !rem) return;
-    const now = new Date();
-    const list = (rem.sortedOccasions(startOfDay(now)) || []).filter(o => o.nextDate.getMonth() === now.getMonth() && o.nextDate.getFullYear() === now.getFullYear());
-    tile.hidden = !list.length;
-    if (!list.length) return;
-    const row = o => { const n = Math.round((o.nextDate - startOfDay(now)) / 86400000); const m = rem.milestoneText(o); return `<li><b>${esc(o.name)}</b><span>${o.nextDate.toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' })}${m ? ` · ${esc(m)}` : ''}</span><em>${n === 0 ? 'Today' : n === 1 ? 'Tomorrow' : `${n} days`}</em></li>`; };
-    $('#birthdayFace').innerHTML = `<ul class="sky-birthdays">${list.map(row).join('')}</ul>`;
-    $('#birthdayDetail').innerHTML = `<ul class="sky-birthdays">${list.map(row).join('')}</ul><div class="sheet-actions"><button type="button" data-goto-view="birthdays">All birthdays</button></div>`;
   }
   /* Dida (v7.5): all four of today's activities as a playful picture mosaic.
      The pictures are the original clay/storybook illustrations (not photos of
@@ -645,7 +641,6 @@
     newsTile('sweden', newest(withinWeek(data.sections?.Sweden)).slice(0, 10), 4, 'No Sweden stories from the last seven days.', 'news', 'Open News');
     didaTile();
     worldDetail(data.worldFact);
-    birthdayTile();
     footer(data);
     loadFactPicture();
     layout();
@@ -661,7 +656,7 @@
     if (typeof base === 'function') base(data, profile);
     render(data);
   };
-  document.addEventListener('brief-reminders-updated', () => { if (appState()?.data) { comingFace(); birthdayTile(); layout(); renderDay(appState().data, true); } });
+  document.addEventListener('brief-reminders-updated', () => { if (appState()?.data) { comingFace(); layout(); renderDay(appState().data, true); } });
   if (appState()?.data) render(appState().data);
   setInterval(() => { if (appState()?.data && !document.hidden) { applySky(appState().data.weather); renderDay(appState().data, true); refreshGreeting(appState().data); } }, 5 * 60000);
   // Morning, afternoon and evening editions: a page left open picks up a newer

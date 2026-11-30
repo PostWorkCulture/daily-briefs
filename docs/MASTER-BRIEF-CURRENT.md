@@ -1,10 +1,14 @@
 # MASTER BRIEF - CURRENT
 
-Version 7.13, 30 November 2026. Owner: Pete.
+Version 7.14, 30 November 2026. Owner: Pete.
 Repo: PostWorkCulture/daily-briefs
 Live: https://postworkculture.github.io/daily-briefs/
 
 This is the single source of truth. Preserve every requirement unless Pete explicitly supersedes it. Never change or remove an unrelated section, route, control, field, data source, link, colour treatment, or responsive behaviour. Flag conflicts before editing. Update this file and CHANGELOG.md after approved specification changes. Run QA-CHECKLIST.md after material work.
+
+## Coming up: next birthday instead of the clock change; Birthday tile removed (v7.14, 30 November 2026)
+
+- Pete: "Instead of when clocks go back have a countdown to whoever's birthday is next, then remove the then duplicate birthday section at the bottom." The Coming up tile's three rows are now the next bin collection, the next birthday (`{Name}’s birthday (turning N)`, `Today`/`Tomorrow`/`In N days` and the date; people sharing that date are joined with `&`) and the next festive date, in date order. The clock-change row is gone from the tile (the Coming up sheet's cards are unchanged). The Home **Birthday** tile is removed; the Birthday page (menu and `All birthdays`) stays.
 
 ## Arsenal tile: next game instead of league position (v7.13, 30 November 2026)
 

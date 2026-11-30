@@ -1,3 +1,9 @@
+## 30 November 2026: Next birthday in Coming up; Birthday tile removed (master brief v7.14)
+
+- **Pete**: "Instead of when clocks go back have a countdown to whoevers birthday is next, then remove the then duplicate birthday section at the bottom."
+- `js/living-sky.js` `comingFace()`: the `Clocks go back` row is replaced by the next birthday from `window.briefReminders.sortedOccasions()` (with `turning N`); `birthdayTile()` and the `#birthdayTile` markup are removed. Version tag bumped.
+- **Validation**: Playwright on both profiles (30 Nov): Coming up reads `Recycling · Today`, `Adina’s birthday (turning 5) · Today`, `Christmas Day · In 25 days`; no Birthday tile; no page errors. `responsive_ui_check.py` passes on mobile, desktop and widescreen.
+
 ## 30 November 2026: Tiles no longer glitch while scrolling
 
 - **Pete**: "When you scroll down some of the sections appear temporarily cut in half/half glitched."

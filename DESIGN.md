@@ -59,7 +59,7 @@ Tiles have a 24 px radius, the translucent `--glass` fill with no backdrop blur 
 - Shell: the existing `.app-shell` widths (compact ≤1180 px on Chromebook, fluid to 1,920 px on widescreen). No side rail and no bottom bar since v7.1.
 - **Bento grid** `#skyBento`: 4 columns (gap 16 px) above 820 px; 2 columns at ≤820 px; 1 column (gap 12 px) at ≤560 px. `grid-auto-flow: row dense`.
 - Spans (4-column): Weather 2×2 · Today 2×1 · Arsenal 1×1 · Coming up 1×1 (2×1 when Arsenal is hidden, `.tile-pair`) · Local news full · TV Picks full · Dida full row (4 pictures across; 2×2 at ≤820 px) · AI 2 (full when Sweden is hidden, `.tile-wide`) · Sweden 2 · Birthday full. At 2 columns every 2-wide tile becomes full width; at 1 column everything is full width.
-- **Home order**: header → Your day → bento (Weather, Today, Coming up, Arsenal, Local news, AI, Sweden, TV Picks, Dida, Geography, Birthday; v7.9, 29 Nov 2026: Coming up before Arsenal, AI above TV Picks) → footer (Fact of the day, refresh time).
+- **Home order**: header → Your day → bento (Weather, Today, Coming up, Arsenal, Local news, AI, Sweden, TV Picks, Dida, Geography; v7.14: Birthday tile removed; v7.9, 29 Nov 2026: Coming up before Arsenal, AI above TV Picks) → footer (Fact of the day, refresh time).
 
 ## 4. Components
 
@@ -84,13 +84,12 @@ A header row (`.tile-head` with a title `<button class="tile-open">` and a kicke
 | Weather | Big rolled temperature, icon (written condition), condition, High/Low, rain chance, next 3 days; motion layer | 7-day forecast `#forecastStrip`, Yesterday in England extremes, Met Office link |
 | Today | Today (up to 4) and Tomorrow (up to 3) with colour dots; past events dimmed | Month view button, two summary filters, event list |
 | Arsenal (Pete) | Last result if the match was within 2 days, followed by the next fixture (`.ars-next`, 16 px gap); else the next fixture alone. No league position on the tile (v7.13) | Last result (score, scorers, summary, source), next fixture (stadium, TV, last meeting, source), position, `Open match centre` |
-| Coming up | Bin type, clocks, next festive date with countdowns | Supplied-artwork reminder cards, `Days out nearby` (Fun), `All birthdays` |
+| Coming up | Bin type, next birthday (`Name’s birthday (turning N)`), next festive date, each with a countdown, in date order | Supplied-artwork reminder cards, `Days out nearby` (Fun), `All birthdays` |
 | Local news | 6 headlines (2 columns) | Up to 12, `Open News` |
 | TV Picks | Exact-artwork cards (3), Hide | Picks with blurbs and links, hidden-picks restore panel |
 | Dida | 2×2 mosaic of today's four activities (16:9 illustrations framed in each activity colour, colourful titles, `Today's adventure` badge on the first); cards bob (5.5 s, staggered), pictures drift (14 s), hover lifts and tilts with a springy ease; confetti bubbles in the activity colours rise behind | All four activity cards with steps, `Open Dida` |
 | AI / Sweden | 4 headlines, newest first; AI always Claude/Anthropic first (stock items last in that group), then Google/DeepMind, other labs, Chinese labs, each newest first; non-article pages hidden | Up to 10, `Open AI` / `Open News` |
 | Geography (both profiles, full row) | 3 multiple-choice questions side by side (stacked at ≤820 px): numbered question, 2×2 answer buttons (44 px min). A tap locks the question: the right answer turns green, a wrong pick red, then a one-line explanation and `Wikipedia ↗` fade in. Kicker reads `3 questions a day`, then `2/3 today · 4-day streak` | Yesterday's answers with explanations and sources |
-| Birthday (birthday month) | This month's people, date, milestone, countdown | Same list, `All birthdays` |
 
 ### Detail sheet (`#skySheet`, `<dialog>`)
 Modal; `min(760px, 100% − 32px)` wide, ≤86 vh, centred; a bottom sheet at ≤560 px. Header with a 28 px light title and a 40 px round close button. Closes on Esc, the close button, a backdrop click, a destination button or the browser back button. Focus returns to the opener.
@@ -145,6 +144,8 @@ Counts scale with tile area. The effect pauses off-screen (IntersectionObserver)
 - Legacy stylesheets (`signal-grid.css`, `editorial-system.css`, …) still style destination pages and components inside sheets; `living-sky.css` loads last and overrides Home, the canvas and the navigation.
 
 ## 8. Design history
+
+- **v7.14, 30 Nov 2026**: Coming up rows are bin, next birthday and festive date (clock change dropped); the Home Birthday tile is removed.
 
 - **30 Nov 2026**: tiles and the Fact of the day card lose their backdrop blur (it caused half-painted tiles while scrolling; the glass colour is unchanged).
 
