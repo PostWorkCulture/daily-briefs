@@ -1,3 +1,7 @@
+## 30 November 2026: Standing permission to publish
+
+- **Pete**: "Yes, merge/publish/push automatically moving forward." Recorded in `CLAUDE.md` (working notes and decision log). v7.13 merged to `main`.
+
 ## 30 November 2026: Arsenal tile shows the next game, not the league position (master brief v7.13)
 
 - **Pete**: "Show the next Arsenal game (whichever competition) instead of the place in premier league table."
