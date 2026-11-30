@@ -1,10 +1,14 @@
 # MASTER BRIEF - CURRENT
 
-Version 7.12, 29 November 2026. Owner: Pete.
+Version 7.13, 30 November 2026. Owner: Pete.
 Repo: PostWorkCulture/daily-briefs
 Live: https://postworkculture.github.io/daily-briefs/
 
 This is the single source of truth. Preserve every requirement unless Pete explicitly supersedes it. Never change or remove an unrelated section, route, control, field, data source, link, colour treatment, or responsive behaviour. Flag conflicts before editing. Update this file and CHANGELOG.md after approved specification changes. Run QA-CHECKLIST.md after material work.
+
+## Arsenal tile: next game instead of league position (v7.13, 30 November 2026)
+
+- Pete: "Show the next Arsenal game (whichever competition) instead of the place in Premier League table." The Home Arsenal tile no longer shows the league position. Within two days of a match it shows the last result and, below it, the next fixture (any competition: opponent, home/away, date and kick-off); otherwise it shows the next fixture alone. The tile's sheet and the Arsenal match centre are unchanged (the sheet and match centre still show the league position).
 
 ## Edition label without time (v7.12, 29 November 2026)
 

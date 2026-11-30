@@ -389,11 +389,12 @@
     const next = upcomingFixture(a), last = a.lastResult;
     const showResult = recentResult(a) || (!next && last?.result ? last : null);
     const pos = Number.isInteger(a.leaguePosition) ? a.leaguePosition : null;
-    const posHtml = pos ? `<p class="ars-pos"><b${rollAttr(pos)}>${pos}</b><span>${ordinal(pos).replace(/^\d+/, '')} in the Premier League</span></p>` : '';
+    // 30 Nov 2026 (Pete): the next game (any competition) replaces the league position on the tile.
+    const nextFace = next ? `<p class="ars-kicker">Next · ${esc(next.competition)}</p><p class="ars-line">${esc(next.opponent)} <span>(${next.homeAway === 'home' ? 'H' : 'A'})</span></p><p class="ars-meta">${esc([next.dateLabel, next.kickoff].filter(Boolean).join(' · '))}</p>` : '';
     let main = '<p class="sky-empty">No fixture available.</p>';
     if (showResult) main = `<p class="ars-kicker">Last result · ${esc(showResult.competition)}</p><p class="ars-line">Arsenal ${esc(showResult.result)} ${esc(showResult.opponent)}</p><p class="ars-meta">${esc([showResult.dateLabel, showResult.homeAway === 'home' ? 'Home' : 'Away'].filter(Boolean).join(' · '))}</p>`;
-    else if (next) main = `<p class="ars-kicker">Next · ${esc(next.competition)}</p><p class="ars-line">${esc(next.opponent)} <span>(${next.homeAway === 'home' ? 'H' : 'A'})</span></p><p class="ars-meta">${esc([next.dateLabel, next.kickoff].filter(Boolean).join(' · '))}</p>`;
-    $('#arsenalFace').innerHTML = main + posHtml;
+    else if (next) main = nextFace;
+    $('#arsenalFace').innerHTML = main + (showResult && next ? `<div class="ars-next">${nextFace}</div>` : '');
     const detail = $('#arsenalDetail');
     const lastHtml = last?.result ? `<section class="sheet-block"><h3>Last result · ${esc(last.competition)}</h3><p class="sheet-big">Arsenal ${esc(last.result)} ${esc(last.opponent)}</p><p>${esc([last.dateLabel, last.kickoff, last.stadium].filter(Boolean).join(' · '))}</p>${last.scorersLabel ? `<p><b>Scorers</b> ${esc(last.scorersLabel)}</p>` : ''}${last.summary ? `<p>${esc(last.summary)}</p>` : ''}${last.url ? `<p class="sheet-source"><a href="${esc(last.url)}" target="_blank" rel="noopener noreferrer">${esc(last.source || 'Match report')} ↗</a></p>` : ''}</section>` : '';
     const nextHtml = next ? `<section class="sheet-block"><h3>Next fixture · ${esc(next.competition)}</h3><p class="sheet-big">${esc(next.opponent)} (${next.homeAway === 'home' ? 'Home' : 'Away'})</p><p>${esc([next.dateLabel, next.kickoff, next.stadium].filter(Boolean).join(' · '))}</p>${next.tvChannel ? `<p><b>TV</b> ${esc(next.tvChannel)}</p>` : ''}${next.previousMeeting?.score ? `<p><b>Last meeting</b> ${esc([next.previousMeeting.score, next.previousMeeting.date].filter(Boolean).join(' · '))}</p>` : ''}${next.url ? `<p class="sheet-source"><a href="${esc(next.url)}" target="_blank" rel="noopener noreferrer">${esc(next.source || 'Fixture')} ↗</a></p>` : ''}</section>` : '';

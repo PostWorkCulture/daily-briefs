@@ -83,7 +83,7 @@ A header row (`.tile-head` with a title `<button class="tile-open">` and a kicke
 | --- | --- | --- |
 | Weather | Big rolled temperature, icon (written condition), condition, High/Low, rain chance, next 3 days; motion layer | 7-day forecast `#forecastStrip`, Yesterday in England extremes, Met Office link |
 | Today | Today (up to 4) and Tomorrow (up to 3) with colour dots; past events dimmed | Month view button, two summary filters, event list |
-| Arsenal (Pete) | Last result if the match was within 2 days, else the next fixture; ordinal league position | Last result (score, scorers, summary, source), next fixture (stadium, TV, last meeting, source), position, `Open match centre` |
+| Arsenal (Pete) | Last result if the match was within 2 days, followed by the next fixture (`.ars-next`, 16 px gap); else the next fixture alone. No league position on the tile (v7.13) | Last result (score, scorers, summary, source), next fixture (stadium, TV, last meeting, source), position, `Open match centre` |
 | Coming up | Bin type, clocks, next festive date with countdowns | Supplied-artwork reminder cards, `Days out nearby` (Fun), `All birthdays` |
 | Local news | 6 headlines (2 columns) | Up to 12, `Open News` |
 | TV Picks | Exact-artwork cards (3), Hide | Picks with blurbs and links, hidden-picks restore panel |
@@ -145,6 +145,8 @@ Counts scale with tile area. The effect pauses off-screen (IntersectionObserver)
 - Legacy stylesheets (`signal-grid.css`, `editorial-system.css`, …) still style destination pages and components inside sheets; `living-sky.css` loads last and overrides Home, the canvas and the navigation.
 
 ## 8. Design history
+
+- **v7.13, 30 Nov 2026**: Arsenal tile drops the big league-position number; the next fixture (any competition) takes its place.
 
 - **v7.12, 29 Nov 2026**: the dateline shows the edition name without its publish time.
 

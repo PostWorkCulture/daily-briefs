@@ -1,3 +1,10 @@
+## 30 November 2026: Arsenal tile shows the next game, not the league position (master brief v7.13)
+
+- **Pete**: "Show the next Arsenal game (whichever competition) instead of the place in premier league table."
+- `js/living-sky.js` `arsenalTile()`: the `ars-pos` block is gone from the tile; after a recent result the next fixture follows it (`.ars-next`, `css/living-sky.css`). Version tags bumped.
+- `scripts/responsive_ui_check.py`: `edition_clock()` now views an edition just after its `edition.publishedAt` when that is later than 09:00; the evening edition held Local stories from 17:00, which the browser correctly treated as future-dated at 09:00, so the Local News order check failed on the check itself, not the page.
+- **Validation**: Playwright on the 29 Nov evening data: `Last result · Arsenal 2–2 Manchester City`, then `Next · Premier League · Brentford (A) · Wed 2 Dec · 8:15pm`; no page errors. `responsive_ui_check.py` passes on mobile, desktop and widescreen.
+
 ## 29 November 2026: Edition label without time (master brief v7.12)
 
 - **Pete**: "Remove times from e.g. evening edition." `editionLabel()` in `js/living-sky.js` now returns the edition name only (was `Evening edition · 17:53`). Footer refresh time unchanged.

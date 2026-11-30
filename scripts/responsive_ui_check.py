@@ -1570,13 +1570,19 @@ def check_viewport(browser, name: str) -> None:
 
 
 def edition_clock() -> str:
-    """09:00 London on the published edition's date. v7 news is seven-day only in
-    the browser, so the check views each edition as of its own morning."""
-    from datetime import datetime
+    """09:00 London on the published edition's date, or just after the edition was
+    published if later (afternoon/evening editions hold stories from after 09:00,
+    which the browser would treat as future-dated). v7 news is seven-day only in
+    the browser, so the check views each edition as of its own publication day."""
+    from datetime import datetime, timedelta
     from zoneinfo import ZoneInfo
     data = json.loads((ROOT / "data" / "pete.json").read_text(encoding="utf-8"))
     day = (data.get("refreshStatus") or {}).get("date") or datetime.now(ZoneInfo("Europe/London")).date().isoformat()
-    return datetime.fromisoformat(f"{day}T09:00:00").replace(tzinfo=ZoneInfo("Europe/London")).isoformat()
+    when = datetime.fromisoformat(f"{day}T09:00:00").replace(tzinfo=ZoneInfo("Europe/London"))
+    published = (data.get("edition") or {}).get("publishedAt")
+    if published:
+        when = max(when, datetime.fromisoformat(published).astimezone(ZoneInfo("Europe/London")) + timedelta(minutes=1))
+    return when.isoformat()
 
 
 def pin_edition_clock(browser) -> None:
