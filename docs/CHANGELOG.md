@@ -1,3 +1,9 @@
+## 30 November 2026: Tiles no longer glitch while scrolling
+
+- **Pete**: "When you scroll down some of the sections appear temporarily cut in half/half glitched."
+- Cause (most likely): every tile and the Fact of the day card used `backdrop-filter: blur(22px) saturate(140%)` over the fixed full-page sky layer, so the browser re-blurred about a dozen large tiles on every scroll frame and painted some in halves. The sky behind is a smooth gradient, so the blur added nothing visible. Removed from `.tile` and `.sky-fact` in `css/living-sky.css` (menu button, back link and sheet keep theirs); version tag bumped.
+- **Validation**: full-page screenshots before/after on desktop and mobile look the same (mean pixel difference about 1%). `responsive_ui_check.py` passes. The glitch itself could not be reproduced in the headless browser, so the fix is unverified until seen on Pete's devices.
+
 ## 30 November 2026: Standing permission to publish
 
 - **Pete**: "Yes, merge/publish/push automatically moving forward." Recorded in `CLAUDE.md` (working notes and decision log). v7.13 merged to `main`.

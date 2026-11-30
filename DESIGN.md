@@ -52,7 +52,7 @@ Protected component colours are unchanged inside sheets and destinations: Arsena
 
 ### Shape and depth
 
-Tiles have a 24 px radius, `backdrop-filter: blur(22px) saturate(140%)`, a 1 px inset edge and a soft drop shadow. Sheets have a 28 px radius (a bottom sheet with top corners only at ≤560 px). Inner chips (forecast days, fact cards) have 16–18 px radii. The menu button is a 46 px circle.
+Tiles have a 24 px radius, the translucent `--glass` fill with no backdrop blur (removed 30 Nov 2026: it made tiles paint in halves while scrolling), a 1 px inset edge and a soft drop shadow. Sheets have a 28 px radius (a bottom sheet with top corners only at ≤560 px). Inner chips (forecast days, fact cards) have 16–18 px radii. The menu button is a 46 px circle.
 
 ## 3. Layout
 
@@ -145,6 +145,8 @@ Counts scale with tile area. The effect pauses off-screen (IntersectionObserver)
 - Legacy stylesheets (`signal-grid.css`, `editorial-system.css`, …) still style destination pages and components inside sheets; `living-sky.css` loads last and overrides Home, the canvas and the navigation.
 
 ## 8. Design history
+
+- **30 Nov 2026**: tiles and the Fact of the day card lose their backdrop blur (it caused half-painted tiles while scrolling; the glass colour is unchanged).
 
 - **v7.13, 30 Nov 2026**: Arsenal tile drops the big league-position number; the next fixture (any competition) takes its place.
 
