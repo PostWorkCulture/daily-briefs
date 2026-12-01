@@ -1,10 +1,14 @@
 # MASTER BRIEF - CURRENT
 
-Version 7.16, 1 December 2026. Owner: Pete.
+Version 7.17, 1 December 2026. Owner: Pete.
 Repo: PostWorkCulture/daily-briefs
 Live: https://postworkculture.github.io/daily-briefs/
 
 This is the single source of truth. Preserve every requirement unless Pete explicitly supersedes it. Never change or remove an unrelated section, route, control, field, data source, link, colour treatment, or responsive behaviour. Flag conflicts before editing. Update this file and CHANGELOG.md after approved specification changes. Run QA-CHECKLIST.md after material work.
+
+## Compact translucent menu (v7.17, 1 December 2026)
+
+- Pete: "The burger menu should open as a smaller, more transparent menu that is aligned to the right and should also have some ultra modern, cool hover over effects that are very fluid." The menu is no longer full-screen: it opens as a small frosted, see-through panel right-aligned under the corner button, with a fluid sliding highlight, a pointer-following glow in each destination's colour and springy colour dots. Same destinations; a click outside, Esc or a choice closes it. Supersedes the v7.1 full-screen white menu layout (its destinations, colours and hidden behaviour stay).
 
 ## Geography above AI; another round or minimise (v7.16, 1 December 2026)
 

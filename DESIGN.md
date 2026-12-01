@@ -107,8 +107,8 @@ Counts scale with tile area. The effect pauses off-screen (IntersectionObserver)
 
 ### Hidden white menu (`#skyMenuButton` + `#primaryNav`)
 - Trigger: a 46 px frosted circle (two white lines), fixed top right (safe-area aware). While scrolling down it tucks to 78% size at 40% opacity; scrolling up, hover or focus restores it. Open, it turns into a navy circle with a white ×.
-- Menu: a full-screen white surface with a faint wash of the current sky colour. Destinations are large light words in one left-aligned column, sliding up in sequence (45 ms stagger). The hover/focus/active state shows a 12 px dot in the destination colour; focus also underlines. Icons are hidden. Sofia's menu omits Arsenal; Inbox stays hidden.
-- Behaviour: choosing a destination closes the menu; Esc closes it; the page behind is `inert` while open.
+- Menu (v7.17): a compact translucent panel, `min(264px, 100vw − 28px)` wide, right-aligned 56 px below the button, 24 px radius, white at 50–74% opacity with `blur(26px) saturate(170%)`, a 1 px white inner edge and a deep soft shadow. It springs open from the button (scale .9 → 1, `cubic-bezier(.2,1.25,.3,1)`); items (17 px/400, 46 px rows) slide in from the right with a 32 ms stagger. Hover/focus: a frosted **glide** pill (`.nav-glide`) springs between rows (.55 s overshoot) and carries a soft glow in the destination colour that follows the pointer; the row eases 5 px right with slightly opened letter-spacing; the 9 px destination dot pops in with an overshoot and a coloured halo. The active row keeps its dot and weight 500. Icons hidden; Sofia's menu omits Arsenal; Inbox stays hidden.
+- Behaviour: choosing a destination, Esc or a click/tap outside the panel closes it; the page behind is `inert` while open. Reduced motion: no springs, slides or glide movement.
 
 ### Back link (`.sky-back`)
 `← Today's brief` frosted pill at the top of every destination page (not Home or Inbox). Destination changes push browser history (`#calendar`, `#news`, …), so the back button returns to the single page.
@@ -144,6 +144,8 @@ Counts scale with tile area. The effect pauses off-screen (IntersectionObserver)
 - Legacy stylesheets (`signal-grid.css`, `editorial-system.css`, …) still style destination pages and components inside sheets; `living-sky.css` loads last and overrides Home, the canvas and the navigation.
 
 ## 8. Design history
+
+- **v7.17, 1 Dec 2026**: menu becomes a small translucent right-aligned panel with a fluid glide highlight, pointer-following colour glow and springy dots (was a full-screen white menu).
 
 - **v7.16, 1 Dec 2026**: Geography moves above AI; after a round an `Another round?` line with a white Yes pill and a glass No pill; No collapses the tile to a one-line bar with `Play another round`.
 

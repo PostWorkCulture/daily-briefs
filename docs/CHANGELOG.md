@@ -1,3 +1,9 @@
+## 1 December 2026: Compact translucent menu with fluid hover (master brief v7.17)
+
+- **Pete**: "The burger menu should open as a smaller, more transparent menu that is aligned to the right and should also have some ultra modern, cool hover over effects that are very fluid."
+- `css/living-sky.css`: `#primaryNav` is a 264 px right-aligned frosted panel (was full-screen white) that springs open from the button; rows slide in; `.nav-glide` highlight, haloed dots, row nudge. `js/living-sky.js`: the glide element follows hover/keyboard focus and the pointer (`--gy`, `--gh`, `--gc`, `--mx`, `--my`); a click outside closes the menu. Version tags bumped.
+- **Validation**: Playwright screenshots on desktop and mobile (panel 264 × 398 px at top right, glide on News), outside click closes, no page errors. `responsive_ui_check.py` (menu colours, dots, single column, navigation) passes on mobile, desktop and widescreen.
+
 ## 1 December 2026: Geography above AI; another round or minimise (master brief v7.16)
 
 - **Pete**: "Geography should appear above AI section then when the quiz is done it should ask if you want another round, if no is chosen then the section minimises."

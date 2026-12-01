@@ -275,7 +275,7 @@ html body #sceneryPanel .scenery-card{height:auto!important;min-height:200px!imp
 
 /* ---------- v7.1: hidden white menu (27/28 Nov 2026) ----------
    Main navigation is the page itself (tiles, sheets, back links). The primary
-   navigation becomes a white full-screen menu behind a small corner button. */
+   navigation opens from a small corner button (v7.17: a compact translucent panel). */
 html body{padding-left:0!important}
 html body .app-shell{padding-bottom:32px!important}
 .sky-menu-button{position:fixed;top:max(14px,env(safe-area-inset-top));right:max(14px,env(safe-area-inset-right));z-index:2100;width:46px;height:46px;border:0;border-radius:50%;cursor:pointer;
@@ -292,25 +292,42 @@ html.menu-open .sky-menu-button span:first-child{transform:translateY(3.5px) rot
 html.menu-open .sky-menu-button span:last-child{transform:translateY(-3.5px) rotate(-45deg)}
 html.menu-open .sky-menu-button:focus-visible{outline-color:#0b1020}
 
-html body nav#primaryNav.bottom-nav{position:fixed!important;inset:0!important;left:0!important;top:0!important;right:0!important;bottom:0!important;width:auto!important;height:auto!important;max-width:none!important;
-  z-index:2050!important;display:flex!important;flex-direction:column!important;justify-content:center!important;align-items:flex-start!important;gap:2px!important;
-  padding:max(72px,10vh) clamp(28px,9vw,140px)!important;margin:0!important;border:0!important;border-radius:0!important;transform:none!important;overflow-y:auto!important;
-  background:radial-gradient(circle at 85% 15%,color-mix(in srgb,var(--sky-bottom) 22%,#fff) 0%,#fff 46%)!important;box-shadow:none!important;
-  visibility:hidden!important;opacity:0!important;pointer-events:none!important;transition:opacity .35s ease,visibility 0s linear .35s!important;grid-template-columns:none!important}
+/* v7.17 (1 Dec 2026): a small, translucent panel aligned under the corner button, with
+   a fluid "glide" highlight that springs between items and follows the pointer. */
+html body nav#primaryNav.bottom-nav{position:fixed!important;inset:auto!important;top:calc(max(14px,env(safe-area-inset-top)) + 56px)!important;right:max(14px,env(safe-area-inset-right))!important;left:auto!important;bottom:auto!important;
+  width:min(264px,calc(100vw - 28px))!important;height:auto!important;max-width:none!important;max-height:calc(100dvh - 96px)!important;
+  z-index:2050!important;display:flex!important;flex-direction:column!important;justify-content:flex-start!important;align-items:stretch!important;gap:2px!important;
+  padding:8px!important;margin:0!important;border:0!important;border-radius:24px!important;overflow-y:auto!important;overscroll-behavior:contain;
+  background:radial-gradient(circle at 100% 0%,rgba(255,255,255,.74) 0%,rgba(255,255,255,.5) 72%)!important;
+  -webkit-backdrop-filter:blur(26px) saturate(170%)!important;backdrop-filter:blur(26px) saturate(170%)!important;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.65),0 24px 60px rgba(4,6,16,.32),0 2px 8px rgba(4,6,16,.12)!important;
+  transform-origin:calc(100% - 23px) -30px;transform:translateY(-8px) scale(.9)!important;
+  visibility:hidden!important;opacity:0!important;pointer-events:none!important;grid-template-columns:none!important;
+  transition:opacity .28s ease,transform .5s cubic-bezier(.2,1.25,.3,1),visibility 0s linear .5s!important}
 html body nav#primaryNav.bottom-nav:before,html body nav#primaryNav.bottom-nav:after{display:none!important}
-html.menu-open body nav#primaryNav.bottom-nav{visibility:visible!important;opacity:1!important;pointer-events:auto!important;transition:opacity .35s ease,visibility 0s!important}
-html body nav#primaryNav button{position:relative!important;display:flex!important;align-items:center!important;justify-content:flex-start!important;width:auto!important;min-height:0!important;flex:none!important;
-  margin:0!important;padding:6px 24px 6px 0!important;min-width:96px!important;min-height:48px!important;border:0!important;border-radius:0!important;background:none!important;box-shadow:none!important;
-  font-family:var(--sky-font)!important;font-size:clamp(22px,3vw,34px)!important;font-weight:300!important;letter-spacing:-.02em!important;line-height:1.2!important;color:#0b1020!important;text-shadow:none!important;
-  opacity:0;transform:translateY(22px);transition:opacity .45s ease,transform .55s cubic-bezier(.2,.8,.2,1),color .2s!important;transition-delay:calc(var(--n,0) * 45ms)!important}
-html.menu-open body nav#primaryNav button{opacity:1;transform:none!important}
+html.menu-open body nav#primaryNav.bottom-nav{visibility:visible!important;opacity:1!important;pointer-events:auto!important;transform:none!important;
+  transition:opacity .22s ease,transform .55s cubic-bezier(.2,1.25,.3,1),visibility 0s!important}
+html body nav#primaryNav .nav-glide{position:absolute;left:8px;right:8px;top:0;height:var(--gh,44px);border-radius:16px;pointer-events:none;z-index:0;opacity:0;
+  transform:translateY(var(--gy,0px));
+  background:radial-gradient(140px circle at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--gc,#fff) 55%,transparent),transparent 72%),rgba(255,255,255,.62);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.9),0 8px 22px rgba(11,16,32,.14);
+  transition:transform .55s cubic-bezier(.2,1.3,.3,1),height .55s cubic-bezier(.2,1.3,.3,1),opacity .25s ease}
+html body nav#primaryNav.glide-on .nav-glide{opacity:1}
+html body nav#primaryNav button{position:relative!important;z-index:1;display:flex!important;align-items:center!important;justify-content:flex-start!important;width:100%!important;flex:none!important;
+  margin:0!important;padding:11px 16px 11px 40px!important;min-width:96px!important;min-height:46px!important;border:0!important;border-radius:16px!important;background:none!important;box-shadow:none!important;
+  font-family:var(--sky-font)!important;font-size:17px!important;font-weight:400!important;letter-spacing:-.01em!important;line-height:1.2!important;color:#0b1020!important;text-shadow:none!important;cursor:pointer;
+  opacity:0;transform:translateX(14px);transition:opacity .35s ease,transform .6s cubic-bezier(.2,1.25,.3,1),color .2s,letter-spacing .4s ease!important;transition-delay:calc(var(--n,0) * 32ms + 40ms)!important}
+html.menu-open body nav#primaryNav button{opacity:1;transform:none}
+html.menu-open body nav#primaryNav button:hover,html.menu-open body nav#primaryNav button:focus-visible{transform:translateX(5px);letter-spacing:.005em!important;transition-delay:0s!important}
 html body nav#primaryNav button[hidden],html body nav#primaryNav[data-profile="sofia"] button[data-view-target="arsenal"]{display:none!important}
 html body nav#primaryNav button>b{display:none!important}
-html body nav#primaryNav button:before{content:""!important;position:absolute;left:-26px;top:50%;width:12px;height:12px;margin-top:-6px;border-radius:50%;background:var(--dest,#0b1020)!important;transform:scale(0);transition:transform .25s cubic-bezier(.2,.8,.2,1)!important;display:block!important;opacity:1!important;inset:auto auto auto -26px}
+html body nav#primaryNav button:before{content:""!important;position:absolute;left:17px;top:50%;width:9px;height:9px;margin-top:-4.5px;border-radius:50%;background:var(--dest,#0b1020)!important;transform:scale(0);
+  transition:transform .45s cubic-bezier(.2,1.6,.3,1),box-shadow .35s ease!important;display:block!important;opacity:1!important;inset:auto auto auto 17px}
 html body nav#primaryNav button:hover:before,html body nav#primaryNav button:focus-visible:before,html body nav#primaryNav button.active:before{transform:scale(1)}
+html body nav#primaryNav button:hover:before,html body nav#primaryNav button:focus-visible:before{box-shadow:0 0 0 4px color-mix(in srgb,var(--dest) 28%,transparent),0 0 16px var(--dest)}
 html body nav#primaryNav button:hover,html body nav#primaryNav button:focus-visible{color:#000!important;outline:none!important}
-html body nav#primaryNav button:focus-visible{text-decoration:underline;text-underline-offset:8px;text-decoration-thickness:2px}
-html body nav#primaryNav button.active{font-weight:400!important}
+html body nav#primaryNav button:focus-visible{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+html body nav#primaryNav button.active{font-weight:500!important}
 nav#primaryNav [data-view-target="home"]{--dest:rgb(108,232,255)}
 nav#primaryNav [data-view-target="calendar"]{--dest:rgb(124,244,106)}
 nav#primaryNav [data-view-target="fun"]{--dest:rgb(212,216,213)}
@@ -328,7 +345,8 @@ nav#primaryNav [data-view-target="birthdays"]{--dest:rgb(255,150,205)}
 .tile-full .sheet-actions button+button,.sheet-actions button+button{background:rgba(255,255,255,.16);color:var(--sky-ink)}
 
 @media(prefers-reduced-motion:reduce){
-  .sky-menu-button,.sky-menu-button span,html body nav#primaryNav.bottom-nav,html body nav#primaryNav button,html body nav#primaryNav button:before{transition:none!important}
+  .sky-menu-button,.sky-menu-button span,html body nav#primaryNav.bottom-nav,html body nav#primaryNav button,html body nav#primaryNav button:before,html body nav#primaryNav .nav-glide{transition:none!important}
+  html body nav#primaryNav.bottom-nav,html.menu-open body nav#primaryNav button:hover{transform:none!important}
   html.menu-tucked:not(.menu-open) .sky-menu-button{transform:none;opacity:1}
 }
 @media(max-width:899px){.sky-hero{padding-right:58px}}

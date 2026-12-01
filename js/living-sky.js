@@ -594,6 +594,30 @@
     menuButton.addEventListener('click', () => setMenu(!document.documentElement.classList.contains('menu-open')));
     nav.addEventListener('click', e => { if (e.target.closest('[data-view-target]')) setTimeout(() => setMenu(false), 0); });
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && document.documentElement.classList.contains('menu-open')) setMenu(false); });
+    // v7.17: close on a click outside the panel; fluid glide highlight between items.
+    document.addEventListener('pointerdown', e => {
+      if (document.documentElement.classList.contains('menu-open') && !nav.contains(e.target) && !menuButton.contains(e.target)) setMenu(false);
+    }, true);
+    const glide = document.createElement('span');
+    glide.className = 'nav-glide';
+    glide.setAttribute('aria-hidden', 'true');
+    nav.prepend(glide);
+    const glideTo = b => {
+      if (!b || b.hidden || !b.offsetHeight) return;
+      nav.style.setProperty('--gy', `${b.offsetTop}px`);
+      nav.style.setProperty('--gh', `${b.offsetHeight}px`);
+      nav.style.setProperty('--gc', getComputedStyle(b).getPropertyValue('--dest').trim() || '#fff');
+      nav.classList.add('glide-on');
+    };
+    nav.addEventListener('pointerover', e => glideTo(e.target.closest('button')));
+    nav.addEventListener('focusin', e => { if (e.target.matches(':focus-visible')) glideTo(e.target.closest('button')); });
+    nav.addEventListener('pointermove', e => {
+      const r = glide.getBoundingClientRect();
+      nav.style.setProperty('--mx', `${e.clientX - r.left}px`);
+      nav.style.setProperty('--my', `${e.clientY - r.top}px`);
+    });
+    nav.addEventListener('pointerleave', () => nav.classList.remove('glide-on'));
+    nav.addEventListener('focusout', e => { if (!nav.contains(e.relatedTarget)) nav.classList.remove('glide-on'); });
     let lastY = scrollY;
     addEventListener('scroll', () => {
       const y = scrollY;
