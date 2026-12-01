@@ -1,3 +1,9 @@
+## 1 December 2026: Geography quiz prefers Europe (master brief v7.15)
+
+- **Pete**: "Give a preference in the quiz questions for more Europe based but still include other countries."
+- `data/geo-quiz.json`: `region` on every question; 93 new European questions (capitals, rivers, mountains, islands and seas, several UK, Scandinavian and local ones such as Bushy Park); reordered after the first three days so days are mostly 2 Europe + 1 world, with no repeated answer within a day. 267 questions = 89 days.
+- `tests/test_geo_quiz.py`: region field, at least 60% Europe, every later day has a European question, at least 85% of later days have two, no repeated answers in a day. 223 tests pass; `responsive_ui_check.py` passes. New Wikipedia links not openable from the sandbox: unverified.
+
 ## 30 November 2026: Next birthday in Coming up; Birthday tile removed (master brief v7.14)
 
 - **Pete**: "Instead of when clocks go back have a countdown to whoevers birthday is next, then remove the then duplicate birthday section at the bottom."

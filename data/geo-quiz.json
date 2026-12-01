@@ -13,7 +13,8 @@
    ],
    "explanation": "The Liffey divides Dublin into its Northside and Southside.",
    "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/River_Liffey"
+   "sourceUrl": "https://en.wikipedia.org/wiki/River_Liffey",
+   "region": "europe"
   },
   {
    "id": "which-european-country-has-about-a-quarter-of-its-land-below",
@@ -26,7 +27,8 @@
    ],
    "explanation": "Dykes, pumps and polders keep the low-lying land dry.",
    "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Netherlands"
+   "sourceUrl": "https://en.wikipedia.org/wiki/Netherlands",
+   "region": "europe"
   },
   {
    "id": "what-is-the-capital-of-hungary",
@@ -39,7 +41,8 @@
    ],
    "explanation": "Budapest was formed in 1873 by joining Buda, Óbuda and Pest.",
    "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Budapest"
+   "sourceUrl": "https://en.wikipedia.org/wiki/Budapest",
+   "region": "europe"
   },
   {
    "id": "ulaanbaatar-is-the-capital-of-which-country",
@@ -52,7 +55,8 @@
    ],
    "explanation": "Ulaanbaatar is the coldest national capital in the world.",
    "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Ulaanbaatar"
+   "sourceUrl": "https://en.wikipedia.org/wiki/Ulaanbaatar",
+   "region": "world"
   },
   {
    "id": "what-is-spain-s-second-largest-city",
@@ -65,7 +69,8 @@
    ],
    "explanation": "Barcelona is the capital of Catalonia.",
    "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Barcelona"
+   "sourceUrl": "https://en.wikipedia.org/wiki/Barcelona",
+   "region": "europe"
   },
   {
    "id": "which-strait-separates-tasmania-from-mainland-australia",
@@ -78,7 +83,8 @@
    ],
    "explanation": "Bass Strait is about 240 km wide.",
    "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Bass_Strait"
+   "sourceUrl": "https://en.wikipedia.org/wiki/Bass_Strait",
+   "region": "world"
   },
   {
    "id": "lima-is-the-capital-of-which-country",
@@ -91,7 +97,8 @@
    ],
    "explanation": "Lima was founded by the Spanish in 1535.",
    "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Lima"
+   "sourceUrl": "https://en.wikipedia.org/wiki/Lima",
+   "region": "world"
   },
   {
    "id": "what-is-the-largest-island-in-the-caribbean",
@@ -104,7 +111,8 @@
    ],
    "explanation": "Cuba is about 1,250 km long.",
    "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Cuba"
+   "sourceUrl": "https://en.wikipedia.org/wiki/Cuba",
+   "region": "world"
   },
   {
    "id": "what-is-africa-s-largest-lake",
@@ -117,2061 +125,36 @@
    ],
    "explanation": "Lake Victoria is shared by Uganda, Kenya and Tanzania.",
    "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Victoria"
+   "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Victoria",
+   "region": "world"
   },
   {
-   "id": "what-is-the-capital-of-austria",
-   "question": "What is the capital of Austria?",
-   "answer": "Vienna",
+   "id": "what-is-germany-s-highest-mountain",
+   "question": "What is Germany's highest mountain?",
+   "answer": "Zugspitze",
    "wrong": [
-    "Salzburg",
-    "Graz",
-    "Innsbruck"
+    "Watzmann",
+    "Feldberg",
+    "Brocken"
    ],
-   "explanation": "Vienna lies on the Danube.",
+   "explanation": "The Zugspitze, 2,962 m, sits on the border with Austria.",
    "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Vienna"
+   "sourceUrl": "https://en.wikipedia.org/wiki/Zugspitze",
+   "region": "europe"
   },
   {
-   "id": "what-is-the-longest-river-in-ireland",
-   "question": "What is the longest river in Ireland?",
-   "answer": "River Shannon",
-   "wrong": [
-    "River Liffey",
-    "River Boyne",
-    "River Barrow"
-   ],
-   "explanation": "The Shannon is the longest river in Ireland and in the British Isles.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/River_Shannon"
-  },
-  {
-   "id": "which-caribbean-island-is-shared-by-haiti-and-the-dominican-",
-   "question": "Which Caribbean island is shared by Haiti and the Dominican Republic?",
-   "answer": "Hispaniola",
-   "wrong": [
-    "Cuba",
-    "Jamaica",
-    "Puerto Rico"
-   ],
-   "explanation": "Hispaniola is the second-largest island in the Caribbean.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Hispaniola"
-  },
-  {
-   "id": "what-is-the-capital-of-romania",
-   "question": "What is the capital of Romania?",
-   "answer": "Bucharest",
-   "wrong": [
-    "Cluj-Napoca",
-    "Timișoara",
-    "Iași"
-   ],
-   "explanation": "Bucharest's Palace of the Parliament is one of the heaviest buildings in the world.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Bucharest"
-  },
-  {
-   "id": "montevideo-is-the-capital-of-which-country",
-   "question": "Montevideo is the capital of which country?",
-   "answer": "Uruguay",
-   "wrong": [
-    "Paraguay",
-    "Argentina",
-    "Chile"
-   ],
-   "explanation": "Montevideo is the southernmost capital in the Americas.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Montevideo"
-  },
-  {
-   "id": "dakar-is-the-capital-of-which-country",
-   "question": "Dakar is the capital of which country?",
-   "answer": "Senegal",
-   "wrong": [
-    "Mali",
-    "The Gambia",
-    "Guinea"
-   ],
-   "explanation": "Dakar is the westernmost city on mainland Africa.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Dakar"
-  },
-  {
-   "id": "the-mekong-river-reaches-the-sea-in-which-country",
-   "question": "The Mekong River reaches the sea in which country?",
-   "answer": "Vietnam",
-   "wrong": [
-    "Cambodia",
-    "Thailand",
-    "Myanmar"
-   ],
-   "explanation": "The Mekong Delta is one of the world's great rice-growing regions.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Mekong"
-  },
-  {
-   "id": "lake-geneva-is-shared-by-switzerland-and-which-country",
-   "question": "Lake Geneva is shared by Switzerland and which country?",
+   "id": "which-country-is-nicknamed-the-hexagon-because-of-its-shape",
+   "question": "Which country is nicknamed 'the Hexagon' because of its shape?",
    "answer": "France",
    "wrong": [
-    "Italy",
+    "Spain",
     "Germany",
-    "Austria"
+    "Poland"
    ],
-   "explanation": "The Rhône flows in at one end and out at Geneva.",
+   "explanation": "The French often call mainland France l'Hexagone.",
    "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Geneva"
-  },
-  {
-   "id": "doha-is-the-capital-of-which-country",
-   "question": "Doha is the capital of which country?",
-   "answer": "Qatar",
-   "wrong": [
-    "Bahrain",
-    "Kuwait",
-    "United Arab Emirates"
-   ],
-   "explanation": "Qatar is a peninsula jutting into the Persian Gulf.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Doha"
-  },
-  {
-   "id": "helsinki-is-the-capital-of-which-country",
-   "question": "Helsinki is the capital of which country?",
-   "answer": "Finland",
-   "wrong": [
-    "Estonia",
-    "Latvia",
-    "Sweden"
-   ],
-   "explanation": "Helsinki and Tallinn face each other across the Gulf of Finland.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Helsinki"
-  },
-  {
-   "id": "what-is-england-s-largest-national-park",
-   "question": "What is England's largest national park?",
-   "answer": "Lake District",
-   "wrong": [
-    "Peak District",
-    "Yorkshire Dales",
-    "Dartmoor"
-   ],
-   "explanation": "The Lake District contains England's highest mountain, Scafell Pike.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Lake_District"
-  },
-  {
-   "id": "which-river-flows-through-cambridge",
-   "question": "Which river flows through Cambridge?",
-   "answer": "River Cam",
-   "wrong": [
-    "Great Ouse",
-    "River Thames",
-    "River Nene"
-   ],
-   "explanation": "The river took its name from the town of Cambridge, not the other way round.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/River_Cam"
-  },
-  {
-   "id": "which-island-country-lies-just-off-the-south-east-tip-of-ind",
-   "question": "Which island country lies just off the south-east tip of India?",
-   "answer": "Sri Lanka",
-   "wrong": [
-    "Maldives",
-    "Mauritius",
-    "Madagascar"
-   ],
-   "explanation": "The narrow Palk Strait separates Sri Lanka from India.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Sri_Lanka"
-  },
-  {
-   "id": "which-desert-covers-much-of-southern-mongolia",
-   "question": "Which desert covers much of southern Mongolia?",
-   "answer": "Gobi",
-   "wrong": [
-    "Taklamakan",
-    "Thar",
-    "Karakum"
-   ],
-   "explanation": "The Gobi is a cold desert where some of the first dinosaur eggs were found.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Gobi_Desert"
-  },
-  {
-   "id": "what-is-the-capital-of-poland",
-   "question": "What is the capital of Poland?",
-   "answer": "Warsaw",
-   "wrong": [
-    "Kraków",
-    "Gdańsk",
-    "Wrocław"
-   ],
-   "explanation": "Kraków was the royal capital until the court moved to Warsaw at the end of the 16th century.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Warsaw"
-  },
-  {
-   "id": "which-of-these-south-american-countries-is-landlocked",
-   "question": "Which of these South American countries is landlocked?",
-   "answer": "Paraguay",
-   "wrong": [
-    "Uruguay",
-    "Ecuador",
-    "Venezuela"
-   ],
-   "explanation": "Bolivia and Paraguay are South America's two landlocked countries.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Paraguay"
-  },
-  {
-   "id": "antwerp-is-in-which-country",
-   "question": "Antwerp is in which country?",
-   "answer": "Belgium",
-   "wrong": [
-    "Netherlands",
-    "Luxembourg",
-    "France"
-   ],
-   "explanation": "Antwerp has one of Europe's busiest ports.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Antwerp"
-  },
-  {
-   "id": "what-is-the-largest-island-in-the-mediterranean",
-   "question": "What is the largest island in the Mediterranean?",
-   "answer": "Sicily",
-   "wrong": [
-    "Sardinia",
-    "Cyprus",
-    "Corsica"
-   ],
-   "explanation": "Sicily is home to Mount Etna, one of the world's most active volcanoes.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Sicily"
-  },
-  {
-   "id": "victoria-falls-lies-on-which-river",
-   "question": "Victoria Falls lies on which river?",
-   "answer": "Zambezi",
-   "wrong": [
-    "Congo",
-    "Limpopo",
-    "Nile"
-   ],
-   "explanation": "The falls are on the border between Zambia and Zimbabwe.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Victoria_Falls"
-  },
-  {
-   "id": "what-is-the-largest-city-in-scotland",
-   "question": "What is the largest city in Scotland?",
-   "answer": "Glasgow",
-   "wrong": [
-    "Edinburgh",
-    "Aberdeen",
-    "Dundee"
-   ],
-   "explanation": "Edinburgh is the capital, but Glasgow has the larger population.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Glasgow"
-  },
-  {
-   "id": "which-of-these-countries-is-completely-surrounded-by-italy",
-   "question": "Which of these countries is completely surrounded by Italy?",
-   "answer": "San Marino",
-   "wrong": [
-    "Monaco",
-    "Andorra",
-    "Liechtenstein"
-   ],
-   "explanation": "Vatican City is the other country entirely surrounded by Italy.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/San_Marino"
-  },
-  {
-   "id": "what-is-the-largest-us-state-by-area",
-   "question": "What is the largest US state by area?",
-   "answer": "Alaska",
-   "wrong": [
-    "Texas",
-    "California",
-    "Montana"
-   ],
-   "explanation": "Alaska is more than twice the size of Texas.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Alaska"
-  },
-  {
-   "id": "what-is-sweden-s-largest-island",
-   "question": "What is Sweden's largest island?",
-   "answer": "Gotland",
-   "wrong": [
-    "Öland",
-    "Orust",
-    "Hisingen"
-   ],
-   "explanation": "Gotland lies in the Baltic Sea; its main town, Visby, is ringed by medieval walls.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Gotland"
-  },
-  {
-   "id": "what-is-the-deepest-lake-in-the-world",
-   "question": "What is the deepest lake in the world?",
-   "answer": "Lake Baikal",
-   "wrong": [
-    "Lake Tanganyika",
-    "Lake Superior",
-    "Caspian Sea"
-   ],
-   "explanation": "Siberia's Lake Baikal is more than 1,600 m deep and holds about a fifth of the world's unfrozen fresh surface water.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Baikal"
-  },
-  {
-   "id": "the-matterhorn-stands-on-the-border-between-switzerland-and-",
-   "question": "The Matterhorn stands on the border between Switzerland and which country?",
-   "answer": "Italy",
-   "wrong": [
-    "France",
-    "Austria",
-    "Germany"
-   ],
-   "explanation": "Its pyramid shape rises to 4,478 m above Zermatt.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Matterhorn"
-  },
-  {
-   "id": "mexico-city-was-built-on-the-site-of-which-ancient-city",
-   "question": "Mexico City was built on the site of which ancient city?",
-   "answer": "Tenochtitlan",
-   "wrong": [
-    "Teotihuacan",
-    "Chichén Itzá",
-    "Cuzco"
-   ],
-   "explanation": "The Aztec capital stood on an island in Lake Texcoco.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Mexico_City"
-  },
-  {
-   "id": "the-atacama-one-of-the-driest-places-on-earth-is-mainly-in-w",
-   "question": "The Atacama, one of the driest places on Earth, is mainly in which country?",
-   "answer": "Chile",
-   "wrong": [
-    "Peru",
-    "Argentina",
-    "Mexico"
-   ],
-   "explanation": "Parts of the Atacama have gone years without measurable rain.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Atacama_Desert"
-  },
-  {
-   "id": "what-is-the-world-s-largest-landlocked-country",
-   "question": "What is the world's largest landlocked country?",
-   "answer": "Kazakhstan",
-   "wrong": [
-    "Mongolia",
-    "Chad",
-    "Bolivia"
-   ],
-   "explanation": "Kazakhstan is the ninth-largest country in the world.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Kazakhstan"
-  },
-  {
-   "id": "suva-is-the-capital-of-which-country",
-   "question": "Suva is the capital of which country?",
-   "answer": "Fiji",
-   "wrong": [
-    "Samoa",
-    "Tonga",
-    "Vanuatu"
-   ],
-   "explanation": "Fiji is made up of more than 300 islands.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Suva"
-  },
-  {
-   "id": "what-is-the-capital-of-brazil",
-   "question": "What is the capital of Brazil?",
-   "answer": "Brasília",
-   "wrong": [
-    "Rio de Janeiro",
-    "São Paulo",
-    "Salvador"
-   ],
-   "explanation": "Brasília was built from scratch and inaugurated as the capital in 1960.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Brasília"
-  },
-  {
-   "id": "which-scottish-loch-holds-the-most-water",
-   "question": "Which Scottish loch holds the most water?",
-   "answer": "Loch Ness",
-   "wrong": [
-    "Loch Lomond",
-    "Loch Awe",
-    "Loch Morar"
-   ],
-   "explanation": "Loch Lomond is larger by area, but deep Loch Ness holds more water than all the lakes of England and Wales combined.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Loch_Ness"
-  },
-  {
-   "id": "bali-is-part-of-which-country",
-   "question": "Bali is part of which country?",
-   "answer": "Indonesia",
-   "wrong": [
-    "Malaysia",
-    "Thailand",
-    "Philippines"
-   ],
-   "explanation": "Indonesia is made up of more than 17,000 islands.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Bali"
-  },
-  {
-   "id": "what-is-the-capital-of-new-zealand",
-   "question": "What is the capital of New Zealand?",
-   "answer": "Wellington",
-   "wrong": [
-    "Auckland",
-    "Christchurch",
-    "Hamilton"
-   ],
-   "explanation": "Wellington is the southernmost capital of any sovereign state.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Wellington"
-  },
-  {
-   "id": "which-sea-is-the-only-one-with-no-coastline",
-   "question": "Which sea is the only one with no coastline?",
-   "answer": "Sargasso Sea",
-   "wrong": [
-    "Coral Sea",
-    "Caribbean Sea",
-    "Arabian Sea"
-   ],
-   "explanation": "The Sargasso Sea in the North Atlantic is bounded by ocean currents, not land.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Sargasso_Sea"
-  },
-  {
-   "id": "the-spice-island-of-zanzibar-is-part-of-which-country",
-   "question": "The spice island of Zanzibar is part of which country?",
-   "answer": "Tanzania",
-   "wrong": [
-    "Kenya",
-    "Mozambique",
-    "Madagascar"
-   ],
-   "explanation": "Zanzibar's Stone Town is a UNESCO World Heritage Site.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Zanzibar"
-  },
-  {
-   "id": "bratislava-is-the-capital-of-which-country",
-   "question": "Bratislava is the capital of which country?",
-   "answer": "Slovakia",
-   "wrong": [
-    "Slovenia",
-    "Czech Republic",
-    "Hungary"
-   ],
-   "explanation": "Bratislava is the only national capital that borders two other countries: Austria and Hungary.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Bratislava"
-  },
-  {
-   "id": "which-river-flows-through-prague",
-   "question": "Which river flows through Prague?",
-   "answer": "Vltava",
-   "wrong": [
-    "Danube",
-    "Elbe",
-    "Oder"
-   ],
-   "explanation": "The Vltava flows on to join the Elbe north of Prague.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Vltava"
-  },
-  {
-   "id": "what-is-the-highest-mountain-in-the-alps",
-   "question": "What is the highest mountain in the Alps?",
-   "answer": "Mont Blanc",
-   "wrong": [
-    "Matterhorn",
-    "Monte Rosa",
-    "Eiger"
-   ],
-   "explanation": "Mont Blanc, about 4,800 m, is on the border of France and Italy.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Mont_Blanc"
-  },
-  {
-   "id": "which-sea-lies-between-italy-and-croatia",
-   "question": "Which sea lies between Italy and Croatia?",
-   "answer": "Adriatic Sea",
-   "wrong": [
-    "Aegean Sea",
-    "Tyrrhenian Sea",
-    "Ligurian Sea"
-   ],
-   "explanation": "Venice sits at the northern end of the Adriatic.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Adriatic_Sea"
-  },
-  {
-   "id": "valletta-is-the-capital-of-which-country",
-   "question": "Valletta is the capital of which country?",
-   "answer": "Malta",
-   "wrong": [
-    "Cyprus",
-    "Greece",
-    "Croatia"
-   ],
-   "explanation": "Valletta is the smallest capital in the European Union.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Valletta"
-  },
-  {
-   "id": "which-river-carved-the-grand-canyon",
-   "question": "Which river carved the Grand Canyon?",
-   "answer": "Colorado River",
-   "wrong": [
-    "Rio Grande",
-    "Snake River",
-    "Missouri River"
-   ],
-   "explanation": "The canyon is up to 1,800 m deep.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Canyon"
-  },
-  {
-   "id": "which-country-is-completely-surrounded-by-south-africa",
-   "question": "Which country is completely surrounded by South Africa?",
-   "answer": "Lesotho",
-   "wrong": [
-    "Eswatini",
-    "Botswana",
-    "Namibia"
-   ],
-   "explanation": "Lesotho's lowest point is around 1,400 m, so the whole country sits high in the mountains.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Lesotho"
-  },
-  {
-   "id": "which-river-flows-through-oxford-where-it-is-known-as-the-is",
-   "question": "Which river flows through Oxford, where it is known as the Isis?",
-   "answer": "Thames",
-   "wrong": [
-    "Avon",
-    "Cam",
-    "Severn"
-   ],
-   "explanation": "The Thames rises in the Cotswolds and runs about 350 km to the North Sea.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/River_Thames"
-  },
-  {
-   "id": "liechtenstein-lies-between-switzerland-and-which-country",
-   "question": "Liechtenstein lies between Switzerland and which country?",
-   "answer": "Austria",
-   "wrong": [
-    "Germany",
-    "France",
-    "Italy"
-   ],
-   "explanation": "Liechtenstein is one of only two doubly landlocked countries; Uzbekistan is the other.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Liechtenstein"
-  },
-  {
-   "id": "mount-everest-sits-on-the-border-between-nepal-and-which-cou",
-   "question": "Mount Everest sits on the border between Nepal and which country?",
-   "answer": "China",
-   "wrong": [
-    "India",
-    "Bhutan",
-    "Pakistan"
-   ],
-   "explanation": "The border between Nepal and China (Tibet) runs across Everest's summit.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Everest"
-  },
-  {
-   "id": "the-gal-pagos-islands-belong-to-which-country",
-   "question": "The Galápagos Islands belong to which country?",
-   "answer": "Ecuador",
-   "wrong": [
-    "Peru",
-    "Chile",
-    "Colombia"
-   ],
-   "explanation": "The islands' wildlife helped inspire Darwin's theory of evolution.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Galápagos_Islands"
-  },
-  {
-   "id": "which-city-lies-on-the-shore-of-lake-michigan",
-   "question": "Which city lies on the shore of Lake Michigan?",
-   "answer": "Chicago",
-   "wrong": [
-    "Detroit",
-    "Cleveland",
-    "Toronto"
-   ],
-   "explanation": "Lake Michigan is the only one of the Great Lakes entirely inside the United States.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Chicago"
-  },
-  {
-   "id": "which-is-the-most-populous-country-in-the-world",
-   "question": "Which is the most populous country in the world?",
-   "answer": "India",
-   "wrong": [
-    "China",
-    "United States",
-    "Indonesia"
-   ],
-   "explanation": "UN estimates show India overtaking China in 2023.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/India"
-  },
-  {
-   "id": "machu-picchu-is-in-which-country",
-   "question": "Machu Picchu is in which country?",
-   "answer": "Peru",
-   "wrong": [
-    "Bolivia",
-    "Ecuador",
-    "Mexico"
-   ],
-   "explanation": "The 15th-century Inca citadel sits high in the Andes above the Urubamba valley.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Machu_Picchu"
-  },
-  {
-   "id": "which-river-flows-through-vienna-budapest-and-belgrade",
-   "question": "Which river flows through Vienna, Budapest and Belgrade?",
-   "answer": "Danube",
-   "wrong": [
-    "Rhine",
-    "Elbe",
-    "Vistula"
-   ],
-   "explanation": "The Danube flows through more countries than any other river.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Danube"
-  },
-  {
-   "id": "timbuktu-is-in-which-country",
-   "question": "Timbuktu is in which country?",
-   "answer": "Mali",
-   "wrong": [
-    "Niger",
-    "Chad",
-    "Mauritania"
-   ],
-   "explanation": "Timbuktu was a great centre of trade and learning on the edge of the Sahara.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Timbuktu"
-  },
-  {
-   "id": "which-country-has-the-longest-coastline",
-   "question": "Which country has the longest coastline?",
-   "answer": "Canada",
-   "wrong": [
-    "Russia",
-    "Norway",
-    "Indonesia"
-   ],
-   "explanation": "Counting its Arctic islands, Canada's coastline is more than 200,000 km long.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Canada"
-  },
-  {
-   "id": "what-is-the-capital-of-malaysia",
-   "question": "What is the capital of Malaysia?",
-   "answer": "Kuala Lumpur",
-   "wrong": [
-    "George Town",
-    "Johor Bahru",
-    "Kota Kinabalu"
-   ],
-   "explanation": "Kuala Lumpur is home to the Petronas Twin Towers.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Kuala_Lumpur"
-  },
-  {
-   "id": "which-desert-covers-much-of-botswana",
-   "question": "Which desert covers much of Botswana?",
-   "answer": "Kalahari",
-   "wrong": [
-    "Namib",
-    "Sahara",
-    "Karoo"
-   ],
-   "explanation": "The Kalahari is a semi-desert with enough grass to support wildlife.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Kalahari_Desert"
-  },
-  {
-   "id": "corsica-birthplace-of-napoleon-belongs-to-which-country",
-   "question": "Corsica, birthplace of Napoleon, belongs to which country?",
-   "answer": "France",
-   "wrong": [
-    "Italy",
-    "Spain",
-    "Malta"
-   ],
-   "explanation": "Corsica lies just north of the Italian island of Sardinia.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Corsica"
-  },
-  {
-   "id": "what-is-the-capital-of-estonia",
-   "question": "What is the capital of Estonia?",
-   "answer": "Tallinn",
-   "wrong": [
-    "Tartu",
-    "Riga",
-    "Vilnius"
-   ],
-   "explanation": "Tallinn's old town is one of the best-preserved medieval centres in Europe.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Tallinn"
-  },
-  {
-   "id": "which-continent-has-the-most-countries",
-   "question": "Which continent has the most countries?",
-   "answer": "Africa",
-   "wrong": [
-    "Asia",
-    "Europe",
-    "South America"
-   ],
-   "explanation": "Africa has 54 countries.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Africa"
-  },
-  {
-   "id": "which-country-holds-the-largest-share-of-the-amazon-rainfore",
-   "question": "Which country holds the largest share of the Amazon rainforest?",
-   "answer": "Brazil",
-   "wrong": [
-    "Peru",
-    "Colombia",
-    "Bolivia"
-   ],
-   "explanation": "About 60% of the Amazon rainforest is in Brazil.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Amazon_rainforest"
-  },
-  {
-   "id": "what-is-the-largest-country-in-south-america",
-   "question": "What is the largest country in South America?",
-   "answer": "Brazil",
-   "wrong": [
-    "Argentina",
-    "Peru",
-    "Colombia"
-   ],
-   "explanation": "Brazil covers almost half of the continent.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Brazil"
-  },
-  {
-   "id": "gibraltar-a-british-overseas-territory-borders-which-country",
-   "question": "Gibraltar, a British Overseas Territory, borders which country?",
-   "answer": "Spain",
-   "wrong": [
-    "Portugal",
-    "Morocco",
-    "France"
-   ],
-   "explanation": "Gibraltar sits on the southern tip of the Iberian Peninsula.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Gibraltar"
-  },
-  {
-   "id": "counting-overseas-territories-which-country-spans-the-most-t",
-   "question": "Counting overseas territories, which country spans the most time zones?",
-   "answer": "France",
-   "wrong": [
-    "Russia",
-    "United States",
-    "United Kingdom"
-   ],
-   "explanation": "Its overseas territories in the Pacific, Indian Ocean and Caribbean give France 12 time zones.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Time_in_France"
-  },
-  {
-   "id": "in-which-city-do-the-blue-nile-and-the-white-nile-meet",
-   "question": "In which city do the Blue Nile and the White Nile meet?",
-   "answer": "Khartoum",
-   "wrong": [
-    "Cairo",
-    "Juba",
-    "Addis Ababa"
-   ],
-   "explanation": "From Khartoum the combined Nile flows north through Egypt.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Khartoum"
-  },
-  {
-   "id": "what-is-the-capital-of-iran",
-   "question": "What is the capital of Iran?",
-   "answer": "Tehran",
-   "wrong": [
-    "Isfahan",
-    "Shiraz",
-    "Tabriz"
-   ],
-   "explanation": "Tehran sits at the foot of the Alborz mountains.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Tehran"
-  },
-  {
-   "id": "the-azores-belong-to-which-country",
-   "question": "The Azores belong to which country?",
-   "answer": "Portugal",
-   "wrong": [
-    "Spain",
-    "United Kingdom",
-    "France"
-   ],
-   "explanation": "The volcanic islands sit in the middle of the North Atlantic.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Azores"
-  },
-  {
-   "id": "what-is-england-s-largest-island",
-   "question": "What is England's largest island?",
-   "answer": "Isle of Wight",
-   "wrong": [
-    "Isle of Sheppey",
-    "Lundy",
-    "Hayling Island"
-   ],
-   "explanation": "The Isle of Wight lies off Hampshire across the Solent.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Isle_of_Wight"
-  },
-  {
-   "id": "monaco-shares-a-land-border-with-which-single-country",
-   "question": "Monaco shares a land border with which single country?",
-   "answer": "France",
-   "wrong": [
-    "Italy",
-    "Spain",
-    "Switzerland"
-   ],
-   "explanation": "Monaco is the world's second-smallest country.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Monaco"
-  },
-  {
-   "id": "what-is-the-capital-of-portugal",
-   "question": "What is the capital of Portugal?",
-   "answer": "Lisbon",
-   "wrong": [
-    "Porto",
-    "Coimbra",
-    "Faro"
-   ],
-   "explanation": "Lisbon is the westernmost capital in mainland Europe.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Lisbon"
-  },
-  {
-   "id": "santorini-lies-in-which-sea",
-   "question": "Santorini lies in which sea?",
-   "answer": "Aegean Sea",
-   "wrong": [
-    "Ionian Sea",
-    "Adriatic Sea",
-    "Tyrrhenian Sea"
-   ],
-   "explanation": "Santorini's crescent shape is the rim of a huge volcanic caldera.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Santorini"
-  },
-  {
-   "id": "which-canal-links-the-mediterranean-and-the-red-sea",
-   "question": "Which canal links the Mediterranean and the Red Sea?",
-   "answer": "Suez Canal",
-   "wrong": [
-    "Panama Canal",
-    "Corinth Canal",
-    "Kiel Canal"
-   ],
-   "explanation": "The Suez Canal opened in 1869 and cut out the voyage around Africa.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Suez_Canal"
-  },
-  {
-   "id": "kathmandu-is-the-capital-of-which-country",
-   "question": "Kathmandu is the capital of which country?",
-   "answer": "Nepal",
-   "wrong": [
-    "Bhutan",
-    "Bangladesh",
-    "Myanmar"
-   ],
-   "explanation": "Kathmandu sits in a Himalayan valley at about 1,400 m.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Kathmandu"
-  },
-  {
-   "id": "land-s-end-is-in-which-county",
-   "question": "Land's End is in which county?",
-   "answer": "Cornwall",
-   "wrong": [
-    "Devon",
-    "Dorset",
-    "Somerset"
-   ],
-   "explanation": "Land's End is the most westerly point of mainland England.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Land%27s_End"
-  },
-  {
-   "id": "what-is-the-capital-of-the-philippines",
-   "question": "What is the capital of the Philippines?",
-   "answer": "Manila",
-   "wrong": [
-    "Cebu City",
-    "Davao City",
-    "Iloilo City"
-   ],
-   "explanation": "Manila is one of the most densely populated cities in the world.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Manila"
-  },
-  {
-   "id": "what-is-the-capital-of-california",
-   "question": "What is the capital of California?",
-   "answer": "Sacramento",
-   "wrong": [
-    "Los Angeles",
-    "San Francisco",
-    "San Diego"
-   ],
-   "explanation": "Sacramento grew rapidly during the 1849 Gold Rush.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Sacramento,_California"
-  },
-  {
-   "id": "which-sea-lies-between-great-britain-and-scandinavia",
-   "question": "Which sea lies between Great Britain and Scandinavia?",
-   "answer": "North Sea",
-   "wrong": [
-    "Baltic Sea",
-    "Irish Sea",
-    "Norwegian Sea"
-   ],
-   "explanation": "The Dogger Bank in the North Sea was dry land after the last ice age.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/North_Sea"
-  },
-  {
-   "id": "ljubljana-is-the-capital-of-which-country",
-   "question": "Ljubljana is the capital of which country?",
-   "answer": "Slovenia",
-   "wrong": [
-    "Slovakia",
-    "Croatia",
-    "Serbia"
-   ],
-   "explanation": "Ljubljana's symbol is a dragon.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Ljubljana"
-  },
-  {
-   "id": "the-cook-strait-separates-the-two-main-islands-of-which-coun",
-   "question": "The Cook Strait separates the two main islands of which country?",
-   "answer": "New Zealand",
-   "wrong": [
-    "Japan",
-    "Philippines",
-    "Indonesia"
-   ],
-   "explanation": "It lies between New Zealand's North and South Islands.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Cook_Strait"
-  },
-  {
-   "id": "which-strait-separates-asia-from-north-america",
-   "question": "Which strait separates Asia from North America?",
-   "answer": "Bering Strait",
-   "wrong": [
-    "Davis Strait",
-    "Hudson Strait",
-    "Korea Strait"
-   ],
-   "explanation": "Russia and Alaska are only about 82 km apart across it.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Bering_Strait"
-  },
-  {
-   "id": "what-is-the-largest-island-in-the-world-not-counting-austral",
-   "question": "What is the largest island in the world (not counting Australia)?",
-   "answer": "Greenland",
-   "wrong": [
-    "New Guinea",
-    "Borneo",
-    "Madagascar"
-   ],
-   "explanation": "Greenland is about 2.2 million square kilometres, mostly under an ice sheet.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Greenland"
-  },
-  {
-   "id": "what-is-the-capital-of-argentina",
-   "question": "What is the capital of Argentina?",
-   "answer": "Buenos Aires",
-   "wrong": [
-    "Córdoba",
-    "Rosario",
-    "Mendoza"
-   ],
-   "explanation": "Buenos Aires lies on the Río de la Plata estuary.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Buenos_Aires"
-  },
-  {
-   "id": "greenland-is-an-autonomous-territory-of-which-kingdom",
-   "question": "Greenland is an autonomous territory of which kingdom?",
-   "answer": "Denmark",
-   "wrong": [
-    "Norway",
-    "Sweden",
-    "Netherlands"
-   ],
-   "explanation": "Greenland has its own government but is part of the Kingdom of Denmark.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Greenland"
-  },
-  {
-   "id": "in-which-country-does-the-blue-nile-begin",
-   "question": "In which country does the Blue Nile begin?",
-   "answer": "Ethiopia",
-   "wrong": [
-    "Uganda",
-    "Sudan",
-    "Kenya"
-   ],
-   "explanation": "The Blue Nile flows out of Lake Tana in the Ethiopian Highlands.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Blue_Nile"
-  },
-  {
-   "id": "which-bridge-links-sweden-and-denmark",
-   "question": "Which bridge links Sweden and Denmark?",
-   "answer": "Øresund Bridge",
-   "wrong": [
-    "Great Belt Bridge",
-    "Svinesund Bridge",
-    "Fehmarnsund Bridge"
-   ],
-   "explanation": "The Øresund link joins Malmö and Copenhagen: a bridge, an artificial island, then a tunnel.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Øresund_Bridge"
-  },
-  {
-   "id": "what-is-the-highest-mountain-in-the-united-kingdom",
-   "question": "What is the highest mountain in the United Kingdom?",
-   "answer": "Ben Nevis",
-   "wrong": [
-    "Yr Wyddfa (Snowdon)",
-    "Scafell Pike",
-    "Slieve Donard"
-   ],
-   "explanation": "Ben Nevis, near Fort William in Scotland, is 1,345 m high.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Ben_Nevis"
-  },
-  {
-   "id": "which-city-spans-two-continents-across-the-bosphorus",
-   "question": "Which city spans two continents across the Bosphorus?",
-   "answer": "Istanbul",
-   "wrong": [
-    "Athens",
-    "Cairo",
-    "Baku"
-   ],
-   "explanation": "Istanbul lies partly in Europe and partly in Asia.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Istanbul"
-  },
-  {
-   "id": "which-river-forms-much-of-the-border-between-the-united-stat",
-   "question": "Which river forms much of the border between the United States and Mexico?",
-   "answer": "Rio Grande",
-   "wrong": [
-    "Colorado River",
-    "Mississippi River",
-    "Pecos River"
-   ],
-   "explanation": "In Mexico it is called the Río Bravo.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Rio_Grande"
-  },
-  {
-   "id": "what-is-the-longest-river-in-great-britain",
-   "question": "What is the longest river in Great Britain?",
-   "answer": "River Severn",
-   "wrong": [
-    "River Thames",
-    "River Trent",
-    "Great Ouse"
-   ],
-   "explanation": "The Severn runs about 350 km from the Welsh mountains to the Bristol Channel.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/River_Severn"
-  },
-  {
-   "id": "the-great-barrier-reef-lies-off-which-australian-state",
-   "question": "The Great Barrier Reef lies off which Australian state?",
-   "answer": "Queensland",
-   "wrong": [
-    "New South Wales",
-    "Western Australia",
-    "Northern Territory"
-   ],
-   "explanation": "It is the world's largest coral reef system, stretching more than 2,300 km.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Great_Barrier_Reef"
-  },
-  {
-   "id": "what-is-the-capital-of-morocco",
-   "question": "What is the capital of Morocco?",
-   "answer": "Rabat",
-   "wrong": [
-    "Casablanca",
-    "Marrakesh",
-    "Fez"
-   ],
-   "explanation": "Casablanca is the biggest city, but Rabat is the capital.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Rabat"
-  },
-  {
-   "id": "mount-fuji-is-on-which-japanese-island",
-   "question": "Mount Fuji is on which Japanese island?",
-   "answer": "Honshu",
-   "wrong": [
-    "Hokkaido",
-    "Kyushu",
-    "Shikoku"
-   ],
-   "explanation": "Fuji, an active volcano, last erupted in 1707.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Fuji"
-  },
-  {
-   "id": "which-river-flows-past-the-holy-city-of-varanasi",
-   "question": "Which river flows past the holy city of Varanasi?",
-   "answer": "Ganges",
-   "wrong": [
-    "Indus",
-    "Brahmaputra",
-    "Yamuna"
-   ],
-   "explanation": "The Ganges is sacred in Hinduism.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Ganges"
-  },
-  {
-   "id": "easter-island-belongs-to-which-country",
-   "question": "Easter Island belongs to which country?",
-   "answer": "Chile",
-   "wrong": [
-    "Peru",
-    "New Zealand",
-    "France"
-   ],
-   "explanation": "It is famous for its giant moai statues.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Easter_Island"
-  },
-  {
-   "id": "which-sea-lies-between-great-britain-and-ireland",
-   "question": "Which sea lies between Great Britain and Ireland?",
-   "answer": "Irish Sea",
-   "wrong": [
-    "North Sea",
-    "Celtic Sea",
-    "English Channel"
-   ],
-   "explanation": "The Isle of Man sits in the middle of the Irish Sea.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Irish_Sea"
-  },
-  {
-   "id": "uluru-is-in-which-part-of-australia",
-   "question": "Uluru is in which part of Australia?",
-   "answer": "Northern Territory",
-   "wrong": [
-    "Western Australia",
-    "South Australia",
-    "Queensland"
-   ],
-   "explanation": "The sandstone monolith is sacred to the Aṉangu people.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Uluru"
-  },
-  {
-   "id": "what-is-the-capital-of-wales",
-   "question": "What is the capital of Wales?",
-   "answer": "Cardiff",
-   "wrong": [
-    "Swansea",
-    "Newport",
-    "Wrexham"
-   ],
-   "explanation": "Cardiff was declared the capital of Wales in 1955.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Cardiff"
-  },
-  {
-   "id": "what-is-the-longest-river-in-europe",
-   "question": "What is the longest river in Europe?",
-   "answer": "Volga",
-   "wrong": [
-    "Danube",
-    "Rhine",
-    "Dnieper"
-   ],
-   "explanation": "The Volga runs about 3,500 km through Russia to the Caspian Sea.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Volga"
-  },
-  {
-   "id": "reykjav-k-is-the-capital-of-which-country",
-   "question": "Reykjavík is the capital of which country?",
-   "answer": "Iceland",
-   "wrong": [
-    "Norway",
-    "Finland",
-    "Greenland"
-   ],
-   "explanation": "Reykjavík is the northernmost capital of a sovereign state.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Reykjavík"
-  },
-  {
-   "id": "the-equator-passes-through-which-of-these-countries",
-   "question": "The Equator passes through which of these countries?",
-   "answer": "Kenya",
-   "wrong": [
-    "Egypt",
-    "Mexico",
-    "India"
-   ],
-   "explanation": "The Equator crosses central Kenya, north of Nairobi.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Equator"
-  },
-  {
-   "id": "which-mountains-are-traditionally-used-to-divide-europe-from",
-   "question": "Which mountains are traditionally used to divide Europe from Asia in Russia?",
-   "answer": "Ural Mountains",
-   "wrong": [
-    "Caucasus",
-    "Altai Mountains",
-    "Carpathians"
-   ],
-   "explanation": "The Urals run about 2,500 km from north to south.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Ural_Mountains"
-  },
-  {
-   "id": "which-sea-separates-the-arabian-peninsula-from-north-east-af",
-   "question": "Which sea separates the Arabian Peninsula from north-east Africa?",
-   "answer": "Red Sea",
-   "wrong": [
-    "Persian Gulf",
-    "Caspian Sea",
-    "Black Sea"
-   ],
-   "explanation": "The Red Sea is one of the saltiest seas connected to the ocean.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Red_Sea"
-  },
-  {
-   "id": "which-river-flows-through-cologne",
-   "question": "Which river flows through Cologne?",
-   "answer": "Rhine",
-   "wrong": [
-    "Main",
-    "Elbe",
-    "Danube"
-   ],
-   "explanation": "The Rhine flows from the Swiss Alps to the North Sea.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Rhine"
-  },
-  {
-   "id": "which-mountain-range-separates-spain-and-france",
-   "question": "Which mountain range separates Spain and France?",
-   "answer": "Pyrenees",
-   "wrong": [
-    "Alps",
-    "Apennines",
-    "Cantabrian Mountains"
-   ],
-   "explanation": "The tiny country of Andorra sits high in the Pyrenees.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Pyrenees"
-  },
-  {
-   "id": "dubrovnik-is-in-which-country",
-   "question": "Dubrovnik is in which country?",
-   "answer": "Croatia",
-   "wrong": [
-    "Montenegro",
-    "Albania",
-    "Slovenia"
-   ],
-   "explanation": "Its medieval city walls run for nearly 2 km around the old town.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Dubrovnik"
-  },
-  {
-   "id": "which-line-of-longitude-passes-through-greenwich",
-   "question": "Which line of longitude passes through Greenwich?",
-   "answer": "Prime Meridian",
-   "wrong": [
-    "Equator",
-    "Tropic of Cancer",
-    "International Date Line"
-   ],
-   "explanation": "The Prime Meridian is 0° longitude.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Prime_meridian"
-  },
-  {
-   "id": "what-is-the-highest-mountain-in-north-america",
-   "question": "What is the highest mountain in North America?",
-   "answer": "Denali",
-   "wrong": [
-    "Mount Logan",
-    "Mount Whitney",
-    "Mount Rainier"
-   ],
-   "explanation": "Denali in Alaska rises to about 6,190 m.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Denali"
-  },
-  {
-   "id": "the-bay-of-fundy-with-the-world-s-highest-tides-is-in-which-",
-   "question": "The Bay of Fundy, with the world's highest tides, is in which country?",
-   "answer": "Canada",
-   "wrong": [
-    "United States",
-    "United Kingdom",
-    "France"
-   ],
-   "explanation": "The tide there can rise and fall by more than 15 m.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Bay_of_Fundy"
-  },
-  {
-   "id": "what-is-the-capital-of-the-canadian-province-of-british-colu",
-   "question": "What is the capital of the Canadian province of British Columbia?",
-   "answer": "Victoria",
-   "wrong": [
-    "Vancouver",
-    "Kelowna",
-    "Surrey"
-   ],
-   "explanation": "Victoria is on Vancouver Island, not in the city of Vancouver.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Victoria,_British_Columbia"
-  },
-  {
-   "id": "which-canadian-province-is-mainly-french-speaking",
-   "question": "Which Canadian province is mainly French-speaking?",
-   "answer": "Quebec",
-   "wrong": [
-    "Ontario",
-    "Manitoba",
-    "Nova Scotia"
-   ],
-   "explanation": "Montreal is one of the largest French-speaking cities in the world.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Quebec"
-  },
-  {
-   "id": "what-is-sweden-s-second-largest-city",
-   "question": "What is Sweden's second-largest city?",
-   "answer": "Gothenburg",
-   "wrong": [
-    "Malmö",
-    "Uppsala",
-    "Västerås"
-   ],
-   "explanation": "Gothenburg, on the west coast, has Scandinavia's largest port.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Gothenburg"
-  },
-  {
-   "id": "which-city-was-the-capital-of-west-germany",
-   "question": "Which city was the capital of West Germany?",
-   "answer": "Bonn",
-   "wrong": [
-    "Frankfurt",
-    "Munich",
-    "Hamburg"
-   ],
-   "explanation": "After reunification in 1990, Berlin became the capital again.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Bonn"
-  },
-  {
-   "id": "angel-falls-the-world-s-highest-uninterrupted-waterfall-is-i",
-   "question": "Angel Falls, the world's highest uninterrupted waterfall, is in which country?",
-   "answer": "Venezuela",
-   "wrong": [
-    "Brazil",
-    "Colombia",
-    "Guyana"
-   ],
-   "explanation": "Angel Falls drops 979 m from a flat-topped mountain.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Angel_Falls"
-  },
-  {
-   "id": "which-is-the-largest-country-entirely-within-europe",
-   "question": "Which is the largest country entirely within Europe?",
-   "answer": "Ukraine",
-   "wrong": [
-    "France",
-    "Spain",
-    "Germany"
-   ],
-   "explanation": "Russia is larger, but most of its land is in Asia.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Ukraine"
-  },
-  {
-   "id": "the-algarve-is-a-region-of-which-country",
-   "question": "The Algarve is a region of which country?",
-   "answer": "Portugal",
-   "wrong": [
-    "Spain",
-    "Italy",
-    "Greece"
-   ],
-   "explanation": "The Algarve is Portugal's southernmost region.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Algarve"
-  },
-  {
-   "id": "which-volcano-overlooks-the-bay-of-naples",
-   "question": "Which volcano overlooks the Bay of Naples?",
-   "answer": "Vesuvius",
-   "wrong": [
-    "Etna",
-    "Stromboli",
-    "Vulcano"
-   ],
-   "explanation": "Vesuvius buried Pompeii and Herculaneum in AD 79.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Vesuvius"
-  },
-  {
-   "id": "what-is-the-capital-of-thailand",
-   "question": "What is the capital of Thailand?",
-   "answer": "Bangkok",
-   "wrong": [
-    "Chiang Mai",
-    "Phuket",
-    "Pattaya"
-   ],
-   "explanation": "Bangkok's full ceremonial Thai name is one of the longest place names in the world.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Bangkok"
-  },
-  {
-   "id": "which-river-joins-the-thames-at-east-molesey-opposite-hampto",
-   "question": "Which river joins the Thames at East Molesey, opposite Hampton Court?",
-   "answer": "River Mole",
-   "wrong": [
-    "River Wey",
-    "River Wandle",
-    "River Colne"
-   ],
-   "explanation": "The Mole rises in West Sussex near Gatwick Airport.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/River_Mole"
-  },
-  {
-   "id": "what-is-the-capital-of-kenya",
-   "question": "What is the capital of Kenya?",
-   "answer": "Nairobi",
-   "wrong": [
-    "Mombasa",
-    "Kisumu",
-    "Nakuru"
-   ],
-   "explanation": "Nairobi has a national park, with lions and giraffes, inside its city limits.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Nairobi"
-  },
-  {
-   "id": "which-tunnel-links-england-and-france",
-   "question": "Which tunnel links England and France?",
-   "answer": "Channel Tunnel",
-   "wrong": [
-    "Seikan Tunnel",
-    "Gotthard Base Tunnel",
-    "Øresund Tunnel"
-   ],
-   "explanation": "Its undersea section is the longest of any tunnel in the world.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Channel_Tunnel"
-  },
-  {
-   "id": "which-city-was-japan-s-capital-for-over-1-000-years-before-t",
-   "question": "Which city was Japan's capital for over 1,000 years before Tokyo?",
-   "answer": "Kyoto",
-   "wrong": [
-    "Osaka",
-    "Nara",
-    "Kobe"
-   ],
-   "explanation": "Kyoto was the imperial capital from 794 until 1868.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Kyoto"
-  },
-  {
-   "id": "the-okavango-delta-is-in-which-country",
-   "question": "The Okavango Delta is in which country?",
-   "answer": "Botswana",
-   "wrong": [
-    "Namibia",
-    "Zambia",
-    "Angola"
-   ],
-   "explanation": "It is a huge inland delta: the river spreads out and evaporates instead of reaching the sea.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Okavango_Delta"
-  },
-  {
-   "id": "which-is-the-lowest-lying-country-in-the-world",
-   "question": "Which is the lowest-lying country in the world?",
-   "answer": "Maldives",
-   "wrong": [
-    "Netherlands",
-    "Bangladesh",
-    "Tuvalu"
-   ],
-   "explanation": "The Maldives' land averages only about 1.5 m above sea level.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Maldives"
-  },
-  {
-   "id": "what-is-the-largest-hot-desert-in-the-world",
-   "question": "What is the largest hot desert in the world?",
-   "answer": "Sahara",
-   "wrong": [
-    "Arabian Desert",
-    "Kalahari",
-    "Gobi"
-   ],
-   "explanation": "The Sahara covers most of North Africa, roughly the size of the United States.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Sahara"
-  },
-  {
-   "id": "k2-the-world-s-second-highest-mountain-is-in-which-range",
-   "question": "K2, the world's second-highest mountain, is in which range?",
-   "answer": "Karakoram",
-   "wrong": [
-    "Himalayas",
-    "Hindu Kush",
-    "Pamir"
-   ],
-   "explanation": "K2 rises to 8,611 m on the Pakistan–China border.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/K2"
-  },
-  {
-   "id": "which-narrow-strait-links-the-black-sea-to-the-sea-of-marmar",
-   "question": "Which narrow strait links the Black Sea to the Sea of Marmara?",
-   "answer": "Bosphorus",
-   "wrong": [
-    "Strait of Gibraltar",
-    "Strait of Messina",
-    "Strait of Hormuz"
-   ],
-   "explanation": "The Bosphorus runs through the middle of Istanbul.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Bosporus"
-  },
-  {
-   "id": "which-mountain-range-runs-down-the-west-of-south-america",
-   "question": "Which mountain range runs down the west of South America?",
-   "answer": "Andes",
-   "wrong": [
-    "Rockies",
-    "Sierra Madre",
-    "Atlas Mountains"
-   ],
-   "explanation": "The Andes are the world's longest continental mountain range, about 7,000 km.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Andes"
-  },
-  {
-   "id": "which-sea-is-actually-the-world-s-largest-lake",
-   "question": "Which 'sea' is actually the world's largest lake?",
-   "answer": "Caspian Sea",
-   "wrong": [
-    "Black Sea",
-    "Aral Sea",
-    "Dead Sea"
-   ],
-   "explanation": "The Caspian is bordered by five countries.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Caspian_Sea"
-  },
-  {
-   "id": "which-strait-separates-europe-from-africa",
-   "question": "Which strait separates Europe from Africa?",
-   "answer": "Strait of Gibraltar",
-   "wrong": [
-    "Bosphorus",
-    "Strait of Messina",
-    "Dardanelles"
-   ],
-   "explanation": "At its narrowest the Strait of Gibraltar is only about 14 km wide.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Strait_of_Gibraltar"
-  },
-  {
-   "id": "hanoi-is-the-capital-of-which-country",
-   "question": "Hanoi is the capital of which country?",
-   "answer": "Vietnam",
-   "wrong": [
-    "Laos",
-    "Cambodia",
-    "Thailand"
-   ],
-   "explanation": "Hanoi sits on the Red River in northern Vietnam.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Hanoi"
-  },
-  {
-   "id": "what-is-the-largest-country-in-africa-by-area",
-   "question": "What is the largest country in Africa by area?",
-   "answer": "Algeria",
-   "wrong": [
-    "DR Congo",
-    "Sudan",
-    "Libya"
-   ],
-   "explanation": "Algeria took the title when South Sudan split from Sudan in 2011.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Algeria"
-  },
-  {
-   "id": "what-is-the-capital-of-northern-ireland",
-   "question": "What is the capital of Northern Ireland?",
-   "answer": "Belfast",
-   "wrong": [
-    "Derry",
-    "Armagh",
-    "Newry"
-   ],
-   "explanation": "The Titanic was built in Belfast's shipyards.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Belfast"
-  },
-  {
-   "id": "what-is-the-capital-of-the-netherlands",
-   "question": "What is the capital of the Netherlands?",
-   "answer": "Amsterdam",
-   "wrong": [
-    "Rotterdam",
-    "Utrecht",
-    "Eindhoven"
-   ],
-   "explanation": "Amsterdam is the capital, but the government sits in The Hague.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Amsterdam"
-  },
-  {
-   "id": "what-is-the-capital-of-australia",
-   "question": "What is the capital of Australia?",
-   "answer": "Canberra",
-   "wrong": [
-    "Sydney",
-    "Melbourne",
-    "Perth"
-   ],
-   "explanation": "Canberra was purpose-built as a compromise between rivals Sydney and Melbourne.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Canberra"
-  },
-  {
-   "id": "the-taj-mahal-is-in-which-indian-city",
-   "question": "The Taj Mahal is in which Indian city?",
-   "answer": "Agra",
-   "wrong": [
-    "Delhi",
-    "Jaipur",
-    "Mumbai"
-   ],
-   "explanation": "Shah Jahan built it on the Yamuna river as a tomb for his wife Mumtaz Mahal.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Taj_Mahal"
-  },
-  {
-   "id": "what-is-the-capital-of-colombia",
-   "question": "What is the capital of Colombia?",
-   "answer": "Bogotá",
-   "wrong": [
-    "Medellín",
-    "Cali",
-    "Cartagena"
-   ],
-   "explanation": "Bogotá sits high in the Andes at about 2,600 m.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Bogotá"
-  },
-  {
-   "id": "baku-on-the-caspian-sea-is-the-capital-of-which-country",
-   "question": "Baku, on the Caspian Sea, is the capital of which country?",
-   "answer": "Azerbaijan",
-   "wrong": [
-    "Armenia",
-    "Georgia",
-    "Turkmenistan"
-   ],
-   "explanation": "Baku lies below sea level.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Baku"
-  },
-  {
-   "id": "which-is-the-largest-ocean",
-   "question": "Which is the largest ocean?",
-   "answer": "Pacific Ocean",
-   "wrong": [
-    "Atlantic Ocean",
-    "Indian Ocean",
-    "Southern Ocean"
-   ],
-   "explanation": "The Pacific covers about a third of Earth's surface.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Pacific_Ocean"
-  },
-  {
-   "id": "accra-is-the-capital-of-which-country",
-   "question": "Accra is the capital of which country?",
-   "answer": "Ghana",
-   "wrong": [
-    "Nigeria",
-    "Togo",
-    "Senegal"
-   ],
-   "explanation": "Accra lies on the Gulf of Guinea.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Accra"
-  },
-  {
-   "id": "the-ancient-city-of-persepolis-is-in-which-country",
-   "question": "The ancient city of Persepolis is in which country?",
-   "answer": "Iran",
-   "wrong": [
-    "Iraq",
-    "Turkey",
-    "Egypt"
-   ],
-   "explanation": "Persepolis was the ceremonial capital of the Persian Achaemenid Empire.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Persepolis"
-  },
-  {
-   "id": "lake-titicaca-lies-on-the-border-between-peru-and-which-coun",
-   "question": "Lake Titicaca lies on the border between Peru and which country?",
-   "answer": "Bolivia",
-   "wrong": [
-    "Chile",
-    "Ecuador",
-    "Brazil"
-   ],
-   "explanation": "At about 3,800 m, it is one of the highest navigable lakes in the world.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Titicaca"
-  },
-  {
-   "id": "what-is-the-largest-natural-lake-in-england",
-   "question": "What is the largest natural lake in England?",
-   "answer": "Windermere",
-   "wrong": [
-    "Ullswater",
-    "Coniston Water",
-    "Derwentwater"
-   ],
-   "explanation": "Windermere is about 18 km long.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Windermere"
-  },
-  {
-   "id": "patagonia-is-shared-by-argentina-and-which-country",
-   "question": "Patagonia is shared by Argentina and which country?",
-   "answer": "Chile",
-   "wrong": [
-    "Uruguay",
-    "Bolivia",
-    "Paraguay"
-   ],
-   "explanation": "Patagonia covers the southern end of South America.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Patagonia"
-  },
-  {
-   "id": "what-is-china-s-longest-river",
-   "question": "What is China's longest river?",
-   "answer": "Yangtze",
-   "wrong": [
-    "Yellow River",
-    "Pearl River",
-    "Mekong"
-   ],
-   "explanation": "The Yangtze is the longest river in Asia.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Yangtze"
-  },
-  {
-   "id": "thimphu-is-the-capital-of-which-country",
-   "question": "Thimphu is the capital of which country?",
-   "answer": "Bhutan",
-   "wrong": [
-    "Nepal",
-    "Laos",
-    "Mongolia"
-   ],
-   "explanation": "Thimphu sits in a Himalayan valley at more than 2,300 m.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Thimphu"
-  },
-  {
-   "id": "luxembourg-borders-france-germany-and-which-other-country",
-   "question": "Luxembourg borders France, Germany and which other country?",
-   "answer": "Belgium",
-   "wrong": [
-    "Netherlands",
-    "Switzerland",
-    "Austria"
-   ],
-   "explanation": "Luxembourg is the world's only grand duchy.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Luxembourg"
-  },
-  {
-   "id": "what-is-the-capital-of-canada",
-   "question": "What is the capital of Canada?",
-   "answer": "Ottawa",
-   "wrong": [
-    "Toronto",
-    "Montreal",
-    "Vancouver"
-   ],
-   "explanation": "Queen Victoria chose Ottawa as the capital in 1857.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Ottawa"
-  },
-  {
-   "id": "tbilisi-is-the-capital-of-which-country",
-   "question": "Tbilisi is the capital of which country?",
-   "answer": "Georgia",
-   "wrong": [
-    "Armenia",
-    "Azerbaijan",
-    "Kazakhstan"
-   ],
-   "explanation": "Tbilisi is famous for its natural sulphur baths.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Tbilisi"
-  },
-  {
-   "id": "which-country-has-the-largest-population-in-africa",
-   "question": "Which country has the largest population in Africa?",
-   "answer": "Nigeria",
-   "wrong": [
-    "Ethiopia",
-    "Egypt",
-    "DR Congo"
-   ],
-   "explanation": "Nigeria is Africa's most populous country, with more than 200 million people.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Nigeria"
-  },
-  {
-   "id": "which-small-country-sits-in-the-pyrenees-between-france-and-",
-   "question": "Which small country sits in the Pyrenees between France and Spain?",
-   "answer": "Andorra",
-   "wrong": [
-    "Monaco",
-    "San Marino",
-    "Luxembourg"
-   ],
-   "explanation": "Andorra la Vella is the highest capital city in Europe.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Andorra"
-  },
-  {
-   "id": "what-is-the-largest-greek-island",
-   "question": "What is the largest Greek island?",
-   "answer": "Crete",
-   "wrong": [
-    "Rhodes",
-    "Corfu",
-    "Euboea"
-   ],
-   "explanation": "Crete was the heart of the Bronze Age Minoan civilisation.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Crete"
-  },
-  {
-   "id": "geirangerfjord-is-in-which-country",
-   "question": "Geirangerfjord is in which country?",
-   "answer": "Norway",
-   "wrong": [
-    "Iceland",
-    "Sweden",
-    "Denmark"
-   ],
-   "explanation": "It is a UNESCO World Heritage fjord lined with waterfalls.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Geirangerfjord"
-  },
-  {
-   "id": "what-is-the-capital-of-south-korea",
-   "question": "What is the capital of South Korea?",
-   "answer": "Seoul",
-   "wrong": [
-    "Busan",
-    "Incheon",
-    "Daegu"
-   ],
-   "explanation": "About half of South Korea's population lives in the Seoul metropolitan area.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Seoul"
-  },
-  {
-   "id": "what-is-the-smallest-country-in-the-world-by-area",
-   "question": "What is the smallest country in the world by area?",
-   "answer": "Vatican City",
-   "wrong": [
-    "Monaco",
-    "San Marino",
-    "Liechtenstein"
-   ],
-   "explanation": "Vatican City covers less than half a square kilometre inside Rome.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Vatican_City"
-  },
-  {
-   "id": "what-is-the-largest-lake-in-sweden",
-   "question": "What is the largest lake in Sweden?",
-   "answer": "Vänern",
-   "wrong": [
-    "Vättern",
-    "Mälaren",
-    "Hjälmaren"
-   ],
-   "explanation": "Vänern is the largest lake in the European Union.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Vänern"
-  },
-  {
-   "id": "dubai-is-in-which-country",
-   "question": "Dubai is in which country?",
-   "answer": "United Arab Emirates",
-   "wrong": [
-    "Qatar",
-    "Oman",
-    "Saudi Arabia"
-   ],
-   "explanation": "Dubai's Burj Khalifa is the tallest building in the world.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Dubai"
-  },
-  {
-   "id": "what-is-the-capital-of-switzerland",
-   "question": "What is the capital of Switzerland?",
-   "answer": "Bern",
-   "wrong": [
-    "Zurich",
-    "Geneva",
-    "Basel"
-   ],
-   "explanation": "The Swiss officially call Bern their 'federal city' rather than capital.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Bern"
-  },
-  {
-   "id": "what-is-the-highest-mountain-in-africa",
-   "question": "What is the highest mountain in Africa?",
-   "answer": "Kilimanjaro",
-   "wrong": [
-    "Mount Kenya",
-    "Mount Stanley",
-    "Ras Dashen"
-   ],
-   "explanation": "Kilimanjaro in Tanzania rises to 5,895 m.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro"
-  },
-  {
-   "id": "which-ocean-lies-between-africa-and-australia",
-   "question": "Which ocean lies between Africa and Australia?",
-   "answer": "Indian Ocean",
-   "wrong": [
-    "Atlantic Ocean",
-    "Pacific Ocean",
-    "Southern Ocean"
-   ],
-   "explanation": "The Indian Ocean is the warmest of the world's oceans.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Indian_Ocean"
-  },
-  {
-   "id": "the-ancient-rock-cut-city-of-petra-is-in-which-country",
-   "question": "The ancient rock-cut city of Petra is in which country?",
-   "answer": "Jordan",
-   "wrong": [
-    "Egypt",
-    "Syria",
-    "Lebanon"
-   ],
-   "explanation": "Petra was carved into rose-red sandstone cliffs by the Nabataeans.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Petra"
-  },
-  {
-   "id": "which-city-was-russia-s-capital-for-about-two-centuries-befo",
-   "question": "Which city was Russia's capital for about two centuries before Moscow?",
-   "answer": "Saint Petersburg",
-   "wrong": [
-    "Kyiv",
-    "Novgorod",
-    "Kazan"
-   ],
-   "explanation": "Peter the Great founded it in 1703; it was the capital until 1918.",
-   "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Petersburg"
+   "sourceUrl": "https://en.wikipedia.org/wiki/France",
+   "region": "europe"
   },
   {
    "id": "angkor-wat-is-in-which-country",
@@ -2184,33 +167,176 @@
    ],
    "explanation": "Angkor Wat is the largest religious monument in the world.",
    "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Angkor_Wat"
+   "sourceUrl": "https://en.wikipedia.org/wiki/Angkor_Wat",
+   "region": "world"
   },
   {
-   "id": "madagascar-lies-in-which-ocean",
-   "question": "Madagascar lies in which ocean?",
-   "answer": "Indian Ocean",
+   "id": "what-is-the-world-s-largest-landlocked-country",
+   "question": "What is the world's largest landlocked country?",
+   "answer": "Kazakhstan",
    "wrong": [
-    "Atlantic Ocean",
-    "Pacific Ocean",
-    "Southern Ocean"
+    "Mongolia",
+    "Chad",
+    "Bolivia"
    ],
-   "explanation": "Most of Madagascar's wildlife, including lemurs, is found nowhere else on Earth.",
+   "explanation": "Kazakhstan is the ninth-largest country in the world.",
    "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Madagascar"
+   "sourceUrl": "https://en.wikipedia.org/wiki/Kazakhstan",
+   "region": "world"
   },
   {
-   "id": "what-is-the-capital-of-turkey",
-   "question": "What is the capital of Turkey?",
-   "answer": "Ankara",
+   "id": "which-of-these-is-not-an-official-language-of-switzerland",
+   "question": "Which of these is NOT an official language of Switzerland?",
+   "answer": "English",
    "wrong": [
-    "Istanbul",
-    "Izmir",
-    "Bursa"
+    "German",
+    "French",
+    "Italian"
    ],
-   "explanation": "Ankara replaced Istanbul as the capital in 1923.",
+   "explanation": "Switzerland's four national languages are German, French, Italian and Romansh.",
    "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Ankara"
+   "sourceUrl": "https://en.wikipedia.org/wiki/Languages_of_Switzerland",
+   "region": "europe"
+  },
+  {
+   "id": "which-narrow-strait-links-the-black-sea-to-the-sea-of-marmar",
+   "question": "Which narrow strait links the Black Sea to the Sea of Marmara?",
+   "answer": "Bosphorus",
+   "wrong": [
+    "Strait of Gibraltar",
+    "Strait of Messina",
+    "Strait of Hormuz"
+   ],
+   "explanation": "The Bosphorus runs through the middle of Istanbul.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Bosporus",
+   "region": "europe"
+  },
+  {
+   "id": "reykjav-k-is-the-capital-of-which-country",
+   "question": "Reykjavík is the capital of which country?",
+   "answer": "Iceland",
+   "wrong": [
+    "Norway",
+    "Finland",
+    "Greenland"
+   ],
+   "explanation": "Reykjavík is the northernmost capital of a sovereign state.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Reykjavík",
+   "region": "europe"
+  },
+  {
+   "id": "which-river-flows-through-kyiv",
+   "question": "Which river flows through Kyiv?",
+   "answer": "Dnipro",
+   "wrong": [
+    "Dniester",
+    "Don",
+    "Vistula"
+   ],
+   "explanation": "The Dnipro is the fourth-longest river in Europe.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Dnieper",
+   "region": "europe"
+  },
+  {
+   "id": "which-continent-has-the-most-countries",
+   "question": "Which continent has the most countries?",
+   "answer": "Africa",
+   "wrong": [
+    "Asia",
+    "Europe",
+    "South America"
+   ],
+   "explanation": "Africa has 54 countries.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Africa",
+   "region": "world"
+  },
+  {
+   "id": "which-river-flows-past-the-holy-city-of-varanasi",
+   "question": "Which river flows past the holy city of Varanasi?",
+   "answer": "Ganges",
+   "wrong": [
+    "Indus",
+    "Brahmaputra",
+    "Yamuna"
+   ],
+   "explanation": "The Ganges is sacred in Hinduism.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Ganges",
+   "region": "world"
+  },
+  {
+   "id": "which-eu-country-has-the-largest-population",
+   "question": "Which EU country has the largest population?",
+   "answer": "Germany",
+   "wrong": [
+    "France",
+    "Italy",
+    "Spain"
+   ],
+   "explanation": "Germany has more than 80 million people.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Germany",
+   "region": "europe"
+  },
+  {
+   "id": "which-volcano-overlooks-the-bay-of-naples",
+   "question": "Which volcano overlooks the Bay of Naples?",
+   "answer": "Vesuvius",
+   "wrong": [
+    "Etna",
+    "Stromboli",
+    "Vulcano"
+   ],
+   "explanation": "Vesuvius buried Pompeii and Herculaneum in AD 79.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Vesuvius",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-capital-of-the-canadian-province-of-british-colu",
+   "question": "What is the capital of the Canadian province of British Columbia?",
+   "answer": "Victoria",
+   "wrong": [
+    "Vancouver",
+    "Kelowna",
+    "Surrey"
+   ],
+   "explanation": "Victoria is on Vancouver Island, not in the city of Vancouver.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Victoria,_British_Columbia",
+   "region": "world"
+  },
+  {
+   "id": "which-city-spans-two-continents-across-the-bosphorus",
+   "question": "Which city spans two continents across the Bosphorus?",
+   "answer": "Istanbul",
+   "wrong": [
+    "Athens",
+    "Cairo",
+    "Baku"
+   ],
+   "explanation": "Istanbul lies partly in Europe and partly in Asia.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Istanbul",
+   "region": "europe"
+  },
+  {
+   "id": "porto-home-of-port-wine-stands-on-which-river",
+   "question": "Porto, home of port wine, stands on which river?",
+   "answer": "Douro",
+   "wrong": [
+    "Tagus",
+    "Minho",
+    "Mondego"
+   ],
+   "explanation": "Port wine is aged in cellars along the Douro in Vila Nova de Gaia.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Douro",
+   "region": "europe"
   },
   {
    "id": "which-river-flows-through-paris",
@@ -2223,20 +349,1072 @@
    ],
    "explanation": "The Seine flows into the English Channel at Le Havre.",
    "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Seine"
+   "sourceUrl": "https://en.wikipedia.org/wiki/Seine",
+   "region": "europe"
   },
   {
-   "id": "the-arctic-archipelago-of-svalbard-belongs-to-which-country",
-   "question": "The Arctic archipelago of Svalbard belongs to which country?",
-   "answer": "Norway",
+   "id": "what-is-the-longest-river-on-the-iberian-peninsula",
+   "question": "What is the longest river on the Iberian Peninsula?",
+   "answer": "Tagus",
    "wrong": [
-    "Denmark",
-    "Iceland",
-    "Russia"
+    "Ebro",
+    "Douro",
+    "Guadalquivir"
    ],
-   "explanation": "Svalbard holds the Global Seed Vault, a backup store of the world's crop seeds.",
+   "explanation": "The Tagus rises in Spain and reaches the Atlantic at Lisbon.",
    "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Svalbard"
+   "sourceUrl": "https://en.wikipedia.org/wiki/Tagus",
+   "region": "europe"
+  },
+  {
+   "id": "in-which-country-does-the-blue-nile-begin",
+   "question": "In which country does the Blue Nile begin?",
+   "answer": "Ethiopia",
+   "wrong": [
+    "Uganda",
+    "Sudan",
+    "Kenya"
+   ],
+   "explanation": "The Blue Nile flows out of Lake Tana in the Ethiopian Highlands.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Blue_Nile",
+   "region": "world"
+  },
+  {
+   "id": "what-is-the-largest-country-in-south-america",
+   "question": "What is the largest country in South America?",
+   "answer": "Brazil",
+   "wrong": [
+    "Argentina",
+    "Peru",
+    "Colombia"
+   ],
+   "explanation": "Brazil covers almost half of the continent.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Brazil",
+   "region": "world"
+  },
+  {
+   "id": "innsbruck-host-of-two-winter-olympics-is-the-capital-of-whic",
+   "question": "Innsbruck, host of two Winter Olympics, is the capital of which Austrian state?",
+   "answer": "Tyrol",
+   "wrong": [
+    "Salzburg",
+    "Styria",
+    "Carinthia"
+   ],
+   "explanation": "Innsbruck hosted the Winter Olympics in 1964 and 1976.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Innsbruck",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-england-s-largest-island",
+   "question": "What is England's largest island?",
+   "answer": "Isle of Wight",
+   "wrong": [
+    "Isle of Sheppey",
+    "Lundy",
+    "Hayling Island"
+   ],
+   "explanation": "The Isle of Wight lies off Hampshire across the Solent.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Isle_of_Wight",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-capital-of-bosnia-and-herzegovina",
+   "question": "What is the capital of Bosnia and Herzegovina?",
+   "answer": "Sarajevo",
+   "wrong": [
+    "Mostar",
+    "Banja Luka",
+    "Tuzla"
+   ],
+   "explanation": "Sarajevo hosted the 1984 Winter Olympics.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Sarajevo",
+   "region": "europe"
+  },
+  {
+   "id": "easter-island-belongs-to-which-country",
+   "question": "Easter Island belongs to which country?",
+   "answer": "Chile",
+   "wrong": [
+    "Peru",
+    "New Zealand",
+    "France"
+   ],
+   "explanation": "It is famous for its giant moai statues.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Easter_Island",
+   "region": "world"
+  },
+  {
+   "id": "the-white-cliffs-of-dover-look-out-over-which-stretch-of-wat",
+   "question": "The White Cliffs of Dover look out over which stretch of water?",
+   "answer": "Strait of Dover",
+   "wrong": [
+    "Irish Sea",
+    "Bristol Channel",
+    "The Solent"
+   ],
+   "explanation": "The cliffs are chalk, and France is only about 33 km away.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/White_Cliffs_of_Dover",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-largest-city-in-scotland",
+   "question": "What is the largest city in Scotland?",
+   "answer": "Glasgow",
+   "wrong": [
+    "Edinburgh",
+    "Aberdeen",
+    "Dundee"
+   ],
+   "explanation": "Edinburgh is the capital, but Glasgow has the larger population.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Glasgow",
+   "region": "europe"
+  },
+  {
+   "id": "luxembourg-borders-france-germany-and-which-other-country",
+   "question": "Luxembourg borders France, Germany and which other country?",
+   "answer": "Belgium",
+   "wrong": [
+    "Netherlands",
+    "Switzerland",
+    "Austria"
+   ],
+   "explanation": "Luxembourg is the world's only grand duchy.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Luxembourg",
+   "region": "europe"
+  },
+  {
+   "id": "which-river-forms-much-of-the-border-between-the-united-stat",
+   "question": "Which river forms much of the border between the United States and Mexico?",
+   "answer": "Rio Grande",
+   "wrong": [
+    "Colorado River",
+    "Mississippi River",
+    "Pecos River"
+   ],
+   "explanation": "In Mexico it is called the Río Bravo.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Rio_Grande",
+   "region": "world"
+  },
+  {
+   "id": "the-cliffs-of-moher-are-in-which-irish-county",
+   "question": "The Cliffs of Moher are in which Irish county?",
+   "answer": "Clare",
+   "wrong": [
+    "Kerry",
+    "Galway",
+    "Donegal"
+   ],
+   "explanation": "The cliffs rise more than 200 m above the Atlantic.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Cliffs_of_Moher",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-largest-island-in-the-mediterranean",
+   "question": "What is the largest island in the Mediterranean?",
+   "answer": "Sicily",
+   "wrong": [
+    "Sardinia",
+    "Cyprus",
+    "Corsica"
+   ],
+   "explanation": "Sicily is home to Mount Etna, one of the world's most active volcanoes.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Sicily",
+   "region": "europe"
+  },
+  {
+   "id": "mount-fuji-is-on-which-japanese-island",
+   "question": "Mount Fuji is on which Japanese island?",
+   "answer": "Honshu",
+   "wrong": [
+    "Hokkaido",
+    "Kyushu",
+    "Shikoku"
+   ],
+   "explanation": "Fuji, an active volcano, last erupted in 1707.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Fuji",
+   "region": "world"
+  },
+  {
+   "id": "which-river-flows-through-liverpool",
+   "question": "Which river flows through Liverpool?",
+   "answer": "River Mersey",
+   "wrong": [
+    "River Dee",
+    "River Ribble",
+    "River Tyne"
+   ],
+   "explanation": "The Mersey flows into Liverpool Bay and the Irish Sea.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/River_Mersey",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-highest-mountain-in-africa",
+   "question": "What is the highest mountain in Africa?",
+   "answer": "Kilimanjaro",
+   "wrong": [
+    "Mount Kenya",
+    "Mount Stanley",
+    "Ras Dashen"
+   ],
+   "explanation": "Kilimanjaro in Tanzania rises to 5,895 m.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro",
+   "region": "world"
+  },
+  {
+   "id": "mallorca-menorca-and-ibiza-are-part-of-which-island-group",
+   "question": "Mallorca, Menorca and Ibiza are part of which island group?",
+   "answer": "Balearic Islands",
+   "wrong": [
+    "Canary Islands",
+    "Azores",
+    "Aeolian Islands"
+   ],
+   "explanation": "The Balearics are in the Mediterranean, off Spain's east coast.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Balearic_Islands",
+   "region": "europe"
+  },
+  {
+   "id": "land-s-end-is-in-which-county",
+   "question": "Land's End is in which county?",
+   "answer": "Cornwall",
+   "wrong": [
+    "Devon",
+    "Dorset",
+    "Somerset"
+   ],
+   "explanation": "Land's End is the most westerly point of mainland England.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Land%27s_End",
+   "region": "europe"
+  },
+  {
+   "id": "which-city-was-the-capital-of-west-germany",
+   "question": "Which city was the capital of West Germany?",
+   "answer": "Bonn",
+   "wrong": [
+    "Frankfurt",
+    "Munich",
+    "Hamburg"
+   ],
+   "explanation": "After reunification in 1990, Berlin became the capital again.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Bonn",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-capital-of-colombia",
+   "question": "What is the capital of Colombia?",
+   "answer": "Bogotá",
+   "wrong": [
+    "Medellín",
+    "Cali",
+    "Cartagena"
+   ],
+   "explanation": "Bogotá sits high in the Andes at about 2,600 m.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Bogotá",
+   "region": "world"
+  },
+  {
+   "id": "which-bridge-links-sweden-and-denmark",
+   "question": "Which bridge links Sweden and Denmark?",
+   "answer": "Øresund Bridge",
+   "wrong": [
+    "Great Belt Bridge",
+    "Svinesund Bridge",
+    "Fehmarnsund Bridge"
+   ],
+   "explanation": "The Øresund link joins Malmö and Copenhagen: a bridge, an artificial island, then a tunnel.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Øresund_Bridge",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-capital-of-portugal",
+   "question": "What is the capital of Portugal?",
+   "answer": "Lisbon",
+   "wrong": [
+    "Porto",
+    "Coimbra",
+    "Faro"
+   ],
+   "explanation": "Lisbon is the westernmost capital in mainland Europe.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Lisbon",
+   "region": "europe"
+  },
+  {
+   "id": "which-sea-separates-the-arabian-peninsula-from-north-east-af",
+   "question": "Which sea separates the Arabian Peninsula from north-east Africa?",
+   "answer": "Red Sea",
+   "wrong": [
+    "Persian Gulf",
+    "Caspian Sea",
+    "Black Sea"
+   ],
+   "explanation": "The Red Sea is one of the saltiest seas connected to the ocean.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Red_Sea",
+   "region": "world"
+  },
+  {
+   "id": "baku-on-the-caspian-sea-is-the-capital-of-which-country",
+   "question": "Baku, on the Caspian Sea, is the capital of which country?",
+   "answer": "Azerbaijan",
+   "wrong": [
+    "Armenia",
+    "Georgia",
+    "Turkmenistan"
+   ],
+   "explanation": "Baku lies below sea level.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Baku",
+   "region": "world"
+  },
+  {
+   "id": "ljubljana-is-the-capital-of-which-country",
+   "question": "Ljubljana is the capital of which country?",
+   "answer": "Slovenia",
+   "wrong": [
+    "Slovakia",
+    "Croatia",
+    "Serbia"
+   ],
+   "explanation": "Ljubljana's symbol is a dragon.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Ljubljana",
+   "region": "europe"
+  },
+  {
+   "id": "which-german-forest-region-is-famous-for-cuckoo-clocks",
+   "question": "Which German forest region is famous for cuckoo clocks?",
+   "answer": "Black Forest",
+   "wrong": [
+    "Bavarian Forest",
+    "Harz",
+    "Teutoburg Forest"
+   ],
+   "explanation": "The Black Forest is in the south-west corner of Germany.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Black_Forest",
+   "region": "europe"
+  },
+  {
+   "id": "which-line-of-longitude-passes-through-greenwich",
+   "question": "Which line of longitude passes through Greenwich?",
+   "answer": "Prime Meridian",
+   "wrong": [
+    "Equator",
+    "Tropic of Cancer",
+    "International Date Line"
+   ],
+   "explanation": "The Prime Meridian is 0° longitude.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Prime_meridian",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-china-s-longest-river",
+   "question": "What is China's longest river?",
+   "answer": "Yangtze",
+   "wrong": [
+    "Yellow River",
+    "Pearl River",
+    "Mekong"
+   ],
+   "explanation": "The Yangtze is the longest river in Asia.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Yangtze",
+   "region": "world"
+  },
+  {
+   "id": "what-is-norway-s-highest-mountain",
+   "question": "What is Norway's highest mountain?",
+   "answer": "Galdhøpiggen",
+   "wrong": [
+    "Glittertind",
+    "Snøhetta",
+    "Store Skagastølstind"
+   ],
+   "explanation": "At 2,469 m it is the highest mountain in Scandinavia.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Galdhøpiggen",
+   "region": "europe"
+  },
+  {
+   "id": "stonehenge-is-in-which-english-county",
+   "question": "Stonehenge is in which English county?",
+   "answer": "Wiltshire",
+   "wrong": [
+    "Somerset",
+    "Dorset",
+    "Hampshire"
+   ],
+   "explanation": "The stone circle was built in stages from about 3000 BC.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Stonehenge",
+   "region": "europe"
+  },
+  {
+   "id": "corsica-birthplace-of-napoleon-belongs-to-which-country",
+   "question": "Corsica, birthplace of Napoleon, belongs to which country?",
+   "answer": "France",
+   "wrong": [
+    "Italy",
+    "Spain",
+    "Malta"
+   ],
+   "explanation": "Corsica lies just north of the Italian island of Sardinia.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Corsica",
+   "region": "europe"
+  },
+  {
+   "id": "which-country-holds-the-largest-share-of-the-amazon-rainfore",
+   "question": "Which country holds the largest share of the Amazon rainforest?",
+   "answer": "Brazil",
+   "wrong": [
+    "Peru",
+    "Colombia",
+    "Bolivia"
+   ],
+   "explanation": "About 60% of the Amazon rainforest is in Brazil.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Amazon_rainforest",
+   "region": "world"
+  },
+  {
+   "id": "madeira-belongs-to-which-country",
+   "question": "Madeira belongs to which country?",
+   "answer": "Portugal",
+   "wrong": [
+    "Spain",
+    "Morocco",
+    "United Kingdom"
+   ],
+   "explanation": "Madeira lies in the Atlantic, about 500 km west of Morocco.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Madeira",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-highest-mountain-in-ireland",
+   "question": "What is the highest mountain in Ireland?",
+   "answer": "Carrauntoohil",
+   "wrong": [
+    "Slieve Donard",
+    "Croagh Patrick",
+    "Lugnaquilla"
+   ],
+   "explanation": "Carrauntoohil, in County Kerry, is 1,038 m high.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Carrauntoohil",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-capital-of-south-korea",
+   "question": "What is the capital of South Korea?",
+   "answer": "Seoul",
+   "wrong": [
+    "Busan",
+    "Incheon",
+    "Daegu"
+   ],
+   "explanation": "About half of South Korea's population lives in the Seoul metropolitan area.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Seoul",
+   "region": "world"
+  },
+  {
+   "id": "greenland-is-an-autonomous-territory-of-which-kingdom",
+   "question": "Greenland is an autonomous territory of which kingdom?",
+   "answer": "Denmark",
+   "wrong": [
+    "Norway",
+    "Sweden",
+    "Netherlands"
+   ],
+   "explanation": "Greenland has its own government but is part of the Kingdom of Denmark.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Greenland",
+   "region": "world"
+  },
+  {
+   "id": "liechtenstein-lies-between-switzerland-and-which-country",
+   "question": "Liechtenstein lies between Switzerland and which country?",
+   "answer": "Austria",
+   "wrong": [
+    "Germany",
+    "France",
+    "Italy"
+   ],
+   "explanation": "Liechtenstein is one of only two doubly landlocked countries; Uzbekistan is the other.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Liechtenstein",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-capital-of-montenegro",
+   "question": "What is the capital of Montenegro?",
+   "answer": "Podgorica",
+   "wrong": [
+    "Kotor",
+    "Budva",
+    "Bar"
+   ],
+   "explanation": "Montenegro means 'black mountain'.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Podgorica",
+   "region": "europe"
+  },
+  {
+   "id": "the-faroe-islands-are-a-self-governing-part-of-which-kingdom",
+   "question": "The Faroe Islands are a self-governing part of which kingdom?",
+   "answer": "Denmark",
+   "wrong": [
+    "Norway",
+    "Iceland",
+    "United Kingdom"
+   ],
+   "explanation": "The 18 islands lie between Scotland, Norway and Iceland.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Faroe_Islands",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-capital-of-brazil",
+   "question": "What is the capital of Brazil?",
+   "answer": "Brasília",
+   "wrong": [
+    "Rio de Janeiro",
+    "São Paulo",
+    "Salvador"
+   ],
+   "explanation": "Brasília was built from scratch and inaugurated as the capital in 1960.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Brasília",
+   "region": "world"
+  },
+  {
+   "id": "what-is-london-s-largest-royal-park",
+   "question": "What is London's largest Royal Park?",
+   "answer": "Richmond Park",
+   "wrong": [
+    "Hyde Park",
+    "Regent's Park",
+    "Bushy Park"
+   ],
+   "explanation": "Hundreds of red and fallow deer roam freely there.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Richmond_Park",
+   "region": "europe"
+  },
+  {
+   "id": "gibraltar-a-british-overseas-territory-borders-which-country",
+   "question": "Gibraltar, a British Overseas Territory, borders which country?",
+   "answer": "Spain",
+   "wrong": [
+    "Portugal",
+    "Morocco",
+    "France"
+   ],
+   "explanation": "Gibraltar sits on the southern tip of the Iberian Peninsula.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Gibraltar",
+   "region": "europe"
+  },
+  {
+   "id": "which-royal-park-lies-right-next-to-hampton-court-palace",
+   "question": "Which royal park lies right next to Hampton Court Palace?",
+   "answer": "Bushy Park",
+   "wrong": [
+    "Richmond Park",
+    "Greenwich Park",
+    "Hyde Park"
+   ],
+   "explanation": "Bushy Park is London's second-largest Royal Park.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Bushy_Park",
+   "region": "europe"
+  },
+  {
+   "id": "the-okavango-delta-is-in-which-country",
+   "question": "The Okavango Delta is in which country?",
+   "answer": "Botswana",
+   "wrong": [
+    "Namibia",
+    "Zambia",
+    "Angola"
+   ],
+   "explanation": "It is a huge inland delta: the river spreads out and evaporates instead of reaching the sea.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Okavango_Delta",
+   "region": "world"
+  },
+  {
+   "id": "the-ancient-rock-cut-city-of-petra-is-in-which-country",
+   "question": "The ancient rock-cut city of Petra is in which country?",
+   "answer": "Jordan",
+   "wrong": [
+    "Egypt",
+    "Syria",
+    "Lebanon"
+   ],
+   "explanation": "Petra was carved into rose-red sandstone cliffs by the Nabataeans.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Petra",
+   "region": "world"
+  },
+  {
+   "id": "the-jagged-dolomite-mountains-are-in-which-country",
+   "question": "The jagged Dolomite mountains are in which country?",
+   "answer": "Italy",
+   "wrong": [
+    "Austria",
+    "Switzerland",
+    "Slovenia"
+   ],
+   "explanation": "The Dolomites are a UNESCO World Heritage Site.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Dolomites",
+   "region": "europe"
+  },
+  {
+   "id": "which-sea-lies-between-italy-and-croatia",
+   "question": "Which sea lies between Italy and Croatia?",
+   "answer": "Adriatic Sea",
+   "wrong": [
+    "Aegean Sea",
+    "Tyrrhenian Sea",
+    "Ligurian Sea"
+   ],
+   "explanation": "Venice sits at the northern end of the Adriatic.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Adriatic_Sea",
+   "region": "europe"
+  },
+  {
+   "id": "which-became-britain-s-first-national-park-in-1951",
+   "question": "Which became Britain's first national park, in 1951?",
+   "answer": "Peak District",
+   "wrong": [
+    "Lake District",
+    "Snowdonia",
+    "Dartmoor"
+   ],
+   "explanation": "The Peak District lies between Manchester and Sheffield.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Peak_District",
+   "region": "europe"
+  },
+  {
+   "id": "which-river-flows-through-oxford-where-it-is-known-as-the-is",
+   "question": "Which river flows through Oxford, where it is known as the Isis?",
+   "answer": "Thames",
+   "wrong": [
+    "Avon",
+    "Cam",
+    "Severn"
+   ],
+   "explanation": "The Thames rises in the Cotswolds and runs about 350 km to the North Sea.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/River_Thames",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-capital-of-kenya",
+   "question": "What is the capital of Kenya?",
+   "answer": "Nairobi",
+   "wrong": [
+    "Mombasa",
+    "Kisumu",
+    "Nakuru"
+   ],
+   "explanation": "Nairobi has a national park, with lions and giraffes, inside its city limits.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Nairobi",
+   "region": "world"
+  },
+  {
+   "id": "bratislava-is-the-capital-of-which-country",
+   "question": "Bratislava is the capital of which country?",
+   "answer": "Slovakia",
+   "wrong": [
+    "Slovenia",
+    "Czech Republic",
+    "Hungary"
+   ],
+   "explanation": "Bratislava is the only national capital that borders two other countries: Austria and Hungary.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Bratislava",
+   "region": "europe"
+  },
+  {
+   "id": "the-swedish-speaking-land-islands-are-an-autonomous-region-o",
+   "question": "The Swedish-speaking Åland Islands are an autonomous region of which country?",
+   "answer": "Finland",
+   "wrong": [
+    "Sweden",
+    "Estonia",
+    "Denmark"
+   ],
+   "explanation": "Åland sits in the Baltic between Sweden and Finland.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Åland",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-capital-of-australia",
+   "question": "What is the capital of Australia?",
+   "answer": "Canberra",
+   "wrong": [
+    "Sydney",
+    "Melbourne",
+    "Perth"
+   ],
+   "explanation": "Canberra was purpose-built as a compromise between rivals Sydney and Melbourne.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Canberra",
+   "region": "world"
+  },
+  {
+   "id": "what-is-spain-s-highest-mountain",
+   "question": "What is Spain's highest mountain?",
+   "answer": "Teide",
+   "wrong": [
+    "Mulhacén",
+    "Aneto",
+    "Veleta"
+   ],
+   "explanation": "Teide, a volcano on Tenerife, is 3,715 m; Mulhacén is the highest on the mainland.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Teide",
+   "region": "europe"
+  },
+  {
+   "id": "not-counting-the-caspian-sea-what-is-europe-s-largest-lake",
+   "question": "Not counting the Caspian Sea, what is Europe's largest lake?",
+   "answer": "Lake Ladoga",
+   "wrong": [
+    "Lake Onega",
+    "Vänern",
+    "Lake Balaton"
+   ],
+   "explanation": "Lake Ladoga lies in Russia, near Saint Petersburg.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Ladoga",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-capital-of-iran",
+   "question": "What is the capital of Iran?",
+   "answer": "Tehran",
+   "wrong": [
+    "Isfahan",
+    "Shiraz",
+    "Tabriz"
+   ],
+   "explanation": "Tehran sits at the foot of the Alborz mountains.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Tehran",
+   "region": "world"
+  },
+  {
+   "id": "arthur-s-seat-the-hill-overlooking-edinburgh-is-the-remains-",
+   "question": "Arthur's Seat, the hill overlooking Edinburgh, is the remains of what?",
+   "answer": "An ancient volcano",
+   "wrong": [
+    "A meteorite crater",
+    "A glacier",
+    "A coral reef"
+   ],
+   "explanation": "It is part of a volcano that was active about 350 million years ago.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Arthur%27s_Seat",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-second-longest-river-in-europe",
+   "question": "What is the second-longest river in Europe?",
+   "answer": "Danube",
+   "wrong": [
+    "Dnieper",
+    "Rhine",
+    "Don"
+   ],
+   "explanation": "Only the Volga is longer.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Danube",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-capital-of-new-zealand",
+   "question": "What is the capital of New Zealand?",
+   "answer": "Wellington",
+   "wrong": [
+    "Auckland",
+    "Christchurch",
+    "Hamilton"
+   ],
+   "explanation": "Wellington is the southernmost capital of any sovereign state.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Wellington",
+   "region": "world"
+  },
+  {
+   "id": "the-dutch-ijsselmeer-was-created-by-damming-which-sea-inlet",
+   "question": "The Dutch IJsselmeer was created by damming which sea inlet?",
+   "answer": "Zuiderzee",
+   "wrong": [
+    "Wadden Sea",
+    "Markermeer",
+    "Dollard"
+   ],
+   "explanation": "The Afsluitdijk dam closed off the Zuiderzee in 1932.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Zuiderzee",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-capital-of-morocco",
+   "question": "What is the capital of Morocco?",
+   "answer": "Rabat",
+   "wrong": [
+    "Casablanca",
+    "Marrakesh",
+    "Fez"
+   ],
+   "explanation": "Casablanca is the biggest city, but Rabat is the capital.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Rabat",
+   "region": "world"
+  },
+  {
+   "id": "the-word-geyser-comes-from-a-hot-spring-in-which-country",
+   "question": "The word 'geyser' comes from a hot spring in which country?",
+   "answer": "Iceland",
+   "wrong": [
+    "Norway",
+    "Italy",
+    "Finland"
+   ],
+   "explanation": "It is named after Geysir, in south-west Iceland.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Geysir",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-capital-of-wales",
+   "question": "What is the capital of Wales?",
+   "answer": "Cardiff",
+   "wrong": [
+    "Swansea",
+    "Newport",
+    "Wrexham"
+   ],
+   "explanation": "Cardiff was declared the capital of Wales in 1955.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Cardiff",
+   "region": "europe"
+  },
+  {
+   "id": "the-giant-s-causeway-made-of-around-40-000-basalt-columns-is",
+   "question": "The Giant's Causeway, made of around 40,000 basalt columns, is in which part of the UK?",
+   "answer": "Northern Ireland",
+   "wrong": [
+    "Scotland",
+    "Wales",
+    "England"
+   ],
+   "explanation": "The columns formed as lava cooled about 60 million years ago.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Giant%27s_Causeway",
+   "region": "europe"
+  },
+  {
+   "id": "which-desert-covers-much-of-botswana",
+   "question": "Which desert covers much of Botswana?",
+   "answer": "Kalahari",
+   "wrong": [
+    "Namib",
+    "Sahara",
+    "Karoo"
+   ],
+   "explanation": "The Kalahari is a semi-desert with enough grass to support wildlife.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Kalahari_Desert",
+   "region": "world"
+  },
+  {
+   "id": "timbuktu-is-in-which-country",
+   "question": "Timbuktu is in which country?",
+   "answer": "Mali",
+   "wrong": [
+    "Niger",
+    "Chad",
+    "Mauritania"
+   ],
+   "explanation": "Timbuktu was a great centre of trade and learning on the edge of the Sahara.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Timbuktu",
+   "region": "world"
+  },
+  {
+   "id": "what-is-the-capital-of-poland",
+   "question": "What is the capital of Poland?",
+   "answer": "Warsaw",
+   "wrong": [
+    "Kraków",
+    "Gdańsk",
+    "Wrocław"
+   ],
+   "explanation": "Kraków was the royal capital until the court moved to Warsaw at the end of the 16th century.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Warsaw",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-capital-of-northern-ireland",
+   "question": "What is the capital of Northern Ireland?",
+   "answer": "Belfast",
+   "wrong": [
+    "Derry",
+    "Armagh",
+    "Newry"
+   ],
+   "explanation": "The Titanic was built in Belfast's shipyards.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Belfast",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-capital-of-california",
+   "question": "What is the capital of California?",
+   "answer": "Sacramento",
+   "wrong": [
+    "Los Angeles",
+    "San Francisco",
+    "San Diego"
+   ],
+   "explanation": "Sacramento grew rapidly during the 1849 Gold Rush.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Sacramento,_California",
+   "region": "world"
+  },
+  {
+   "id": "which-ocean-current-helps-keep-western-europe-s-winters-mild",
+   "question": "Which ocean current helps keep western Europe's winters mild?",
+   "answer": "Gulf Stream",
+   "wrong": [
+    "Humboldt Current",
+    "Labrador Current",
+    "Canary Current"
+   ],
+   "explanation": "The Gulf Stream carries warm water from the Gulf of Mexico across the Atlantic.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Gulf_Stream",
+   "region": "europe"
+  },
+  {
+   "id": "which-mountain-range-lies-between-the-black-sea-and-the-casp",
+   "question": "Which mountain range lies between the Black Sea and the Caspian Sea?",
+   "answer": "Caucasus",
+   "wrong": [
+    "Urals",
+    "Carpathians",
+    "Balkan Mountains"
+   ],
+   "explanation": "Its highest peak, Mount Elbrus, is a dormant volcano.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Caucasus_Mountains",
+   "region": "europe"
+  },
+  {
+   "id": "which-river-flows-through-hamburg",
+   "question": "Which river flows through Hamburg?",
+   "answer": "Elbe",
+   "wrong": [
+    "Rhine",
+    "Weser",
+    "Oder"
+   ],
+   "explanation": "Hamburg's port on the Elbe is one of the busiest in Europe.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Elbe",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-capital-of-thailand",
+   "question": "What is the capital of Thailand?",
+   "answer": "Bangkok",
+   "wrong": [
+    "Chiang Mai",
+    "Phuket",
+    "Pattaya"
+   ],
+   "explanation": "Bangkok's full ceremonial Thai name is one of the longest place names in the world.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Bangkok",
+   "region": "world"
+  },
+  {
+   "id": "what-is-the-largest-greek-island",
+   "question": "What is the largest Greek island?",
+   "answer": "Crete",
+   "wrong": [
+    "Rhodes",
+    "Corfu",
+    "Euboea"
+   ],
+   "explanation": "Crete was the heart of the Bronze Age Minoan civilisation.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Crete",
+   "region": "europe"
+  },
+  {
+   "id": "the-strait-of-bonifacio-separates-corsica-from-which-island",
+   "question": "The Strait of Bonifacio separates Corsica from which island?",
+   "answer": "Sardinia",
+   "wrong": [
+    "Sicily",
+    "Elba",
+    "Malta"
+   ],
+   "explanation": "It is about 11 km wide.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Strait_of_Bonifacio",
+   "region": "europe"
+  },
+  {
+   "id": "thimphu-is-the-capital-of-which-country",
+   "question": "Thimphu is the capital of which country?",
+   "answer": "Bhutan",
+   "wrong": [
+    "Nepal",
+    "Laos",
+    "Mongolia"
+   ],
+   "explanation": "Thimphu sits in a Himalayan valley at more than 2,300 m.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Thimphu",
+   "region": "world"
   },
   {
    "id": "the-canary-islands-belong-to-which-country",
@@ -2249,7 +1427,2010 @@
    ],
    "explanation": "The islands lie off the coast of north-west Africa.",
    "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Canary_Islands"
+   "sourceUrl": "https://en.wikipedia.org/wiki/Canary_Islands",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-capital-of-argentina",
+   "question": "What is the capital of Argentina?",
+   "answer": "Buenos Aires",
+   "wrong": [
+    "Córdoba",
+    "Rosario",
+    "Mendoza"
+   ],
+   "explanation": "Buenos Aires lies on the Río de la Plata estuary.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Buenos_Aires",
+   "region": "world"
+  },
+  {
+   "id": "which-river-joins-the-thames-at-east-molesey-opposite-hampto",
+   "question": "Which river joins the Thames at East Molesey, opposite Hampton Court?",
+   "answer": "River Mole",
+   "wrong": [
+    "River Wey",
+    "River Wandle",
+    "River Colne"
+   ],
+   "explanation": "The Mole rises in West Sussex near Gatwick Airport.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/River_Mole",
+   "region": "europe"
+  },
+  {
+   "id": "the-matterhorn-stands-on-the-border-between-switzerland-and-",
+   "question": "The Matterhorn stands on the border between Switzerland and which country?",
+   "answer": "Italy",
+   "wrong": [
+    "France",
+    "Austria",
+    "Germany"
+   ],
+   "explanation": "Its pyramid shape rises to 4,478 m above Zermatt.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Matterhorn",
+   "region": "europe"
+  },
+  {
+   "id": "mont-saint-michel-the-tidal-island-abbey-is-in-which-french-",
+   "question": "Mont-Saint-Michel, the tidal island abbey, is in which French region?",
+   "answer": "Normandy",
+   "wrong": [
+    "Provence",
+    "Alsace",
+    "Occitania"
+   ],
+   "explanation": "At high tide the sea surrounds the island.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mont-Saint-Michel",
+   "region": "europe"
+  },
+  {
+   "id": "which-canadian-province-is-mainly-french-speaking",
+   "question": "Which Canadian province is mainly French-speaking?",
+   "answer": "Quebec",
+   "wrong": [
+    "Ontario",
+    "Manitoba",
+    "Nova Scotia"
+   ],
+   "explanation": "Montreal is one of the largest French-speaking cities in the world.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Quebec",
+   "region": "world"
+  },
+  {
+   "id": "helsinki-is-the-capital-of-which-country",
+   "question": "Helsinki is the capital of which country?",
+   "answer": "Finland",
+   "wrong": [
+    "Estonia",
+    "Latvia",
+    "Sweden"
+   ],
+   "explanation": "Helsinki and Tallinn face each other across the Gulf of Finland.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Helsinki",
+   "region": "europe"
+  },
+  {
+   "id": "which-ocean-lies-between-africa-and-australia",
+   "question": "Which ocean lies between Africa and Australia?",
+   "answer": "Indian Ocean",
+   "wrong": [
+    "Atlantic Ocean",
+    "Pacific Ocean",
+    "Southern Ocean"
+   ],
+   "explanation": "The Indian Ocean is the warmest of the world's oceans.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Indian_Ocean",
+   "region": "world"
+  },
+  {
+   "id": "antwerp-is-in-which-country",
+   "question": "Antwerp is in which country?",
+   "answer": "Belgium",
+   "wrong": [
+    "Netherlands",
+    "Luxembourg",
+    "France"
+   ],
+   "explanation": "Antwerp has one of Europe's busiest ports.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Antwerp",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-capital-of-lithuania",
+   "question": "What is the capital of Lithuania?",
+   "answer": "Vilnius",
+   "wrong": [
+    "Kaunas",
+    "Riga",
+    "Klaipėda"
+   ],
+   "explanation": "Vilnius Old Town is a UNESCO World Heritage Site.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Vilnius",
+   "region": "europe"
+  },
+  {
+   "id": "lake-geneva-is-shared-by-switzerland-and-which-country",
+   "question": "Lake Geneva is shared by Switzerland and which country?",
+   "answer": "France",
+   "wrong": [
+    "Italy",
+    "Germany",
+    "Austria"
+   ],
+   "explanation": "The Rhône flows in at one end and out at Geneva.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Geneva",
+   "region": "europe"
+  },
+  {
+   "id": "uluru-is-in-which-part-of-australia",
+   "question": "Uluru is in which part of Australia?",
+   "answer": "Northern Territory",
+   "wrong": [
+    "Western Australia",
+    "South Australia",
+    "Queensland"
+   ],
+   "explanation": "The sandstone monolith is sacred to the Aṉangu people.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Uluru",
+   "region": "world"
+  },
+  {
+   "id": "what-is-the-capital-of-turkey",
+   "question": "What is the capital of Turkey?",
+   "answer": "Ankara",
+   "wrong": [
+    "Istanbul",
+    "Izmir",
+    "Bursa"
+   ],
+   "explanation": "Ankara replaced Istanbul as the capital in 1923.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Ankara",
+   "region": "europe"
+  },
+  {
+   "id": "which-is-the-largest-country-entirely-within-europe",
+   "question": "Which is the largest country entirely within Europe?",
+   "answer": "Ukraine",
+   "wrong": [
+    "France",
+    "Spain",
+    "Germany"
+   ],
+   "explanation": "Russia is larger, but most of its land is in Asia.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Ukraine",
+   "region": "europe"
+  },
+  {
+   "id": "the-equator-passes-through-which-of-these-countries",
+   "question": "The Equator passes through which of these countries?",
+   "answer": "Kenya",
+   "wrong": [
+    "Egypt",
+    "Mexico",
+    "India"
+   ],
+   "explanation": "The Equator crosses central Kenya, north of Nairobi.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Equator",
+   "region": "world"
+  },
+  {
+   "id": "which-is-the-most-northerly-island-group-in-the-uk",
+   "question": "Which is the most northerly island group in the UK?",
+   "answer": "Shetland",
+   "wrong": [
+    "Orkney",
+    "Outer Hebrides",
+    "Inner Hebrides"
+   ],
+   "explanation": "Shetland is closer to Norway's coast than to London.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Shetland",
+   "region": "europe"
+  },
+  {
+   "id": "which-sea-lies-between-great-britain-and-ireland",
+   "question": "Which sea lies between Great Britain and Ireland?",
+   "answer": "Irish Sea",
+   "wrong": [
+    "North Sea",
+    "Celtic Sea",
+    "English Channel"
+   ],
+   "explanation": "The Isle of Man sits in the middle of the Irish Sea.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Irish_Sea",
+   "region": "europe"
+  },
+  {
+   "id": "dubrovnik-is-in-which-country",
+   "question": "Dubrovnik is in which country?",
+   "answer": "Croatia",
+   "wrong": [
+    "Montenegro",
+    "Albania",
+    "Slovenia"
+   ],
+   "explanation": "Its medieval city walls run for nearly 2 km around the old town.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Dubrovnik",
+   "region": "europe"
+  },
+  {
+   "id": "which-island-country-lies-just-off-the-south-east-tip-of-ind",
+   "question": "Which island country lies just off the south-east tip of India?",
+   "answer": "Sri Lanka",
+   "wrong": [
+    "Maldives",
+    "Mauritius",
+    "Madagascar"
+   ],
+   "explanation": "The narrow Palk Strait separates Sri Lanka from India.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Sri_Lanka",
+   "region": "world"
+  },
+  {
+   "id": "which-mountain-range-runs-down-the-west-of-south-america",
+   "question": "Which mountain range runs down the west of South America?",
+   "answer": "Andes",
+   "wrong": [
+    "Rockies",
+    "Sierra Madre",
+    "Atlas Mountains"
+   ],
+   "explanation": "The Andes are the world's longest continental mountain range, about 7,000 km.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Andes",
+   "region": "world"
+  },
+  {
+   "id": "what-is-the-capital-of-serbia",
+   "question": "What is the capital of Serbia?",
+   "answer": "Belgrade",
+   "wrong": [
+    "Novi Sad",
+    "Niš",
+    "Zagreb"
+   ],
+   "explanation": "Belgrade stands where the Sava river meets the Danube.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Belgrade",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-highest-mountain-in-wales",
+   "question": "What is the highest mountain in Wales?",
+   "answer": "Yr Wyddfa (Snowdon)",
+   "wrong": [
+    "Cadair Idris",
+    "Pen y Fan",
+    "Tryfan"
+   ],
+   "explanation": "Yr Wyddfa is 1,085 m high.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Snowdon",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-capital-of-romania",
+   "question": "What is the capital of Romania?",
+   "answer": "Bucharest",
+   "wrong": [
+    "Cluj-Napoca",
+    "Timișoara",
+    "Iași"
+   ],
+   "explanation": "Bucharest's Palace of the Parliament is one of the heaviest buildings in the world.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Bucharest",
+   "region": "europe"
+  },
+  {
+   "id": "which-river-carved-the-grand-canyon",
+   "question": "Which river carved the Grand Canyon?",
+   "answer": "Colorado River",
+   "wrong": [
+    "Rio Grande",
+    "Snake River",
+    "Missouri River"
+   ],
+   "explanation": "The canyon is up to 1,800 m deep.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Canyon",
+   "region": "world"
+  },
+  {
+   "id": "what-is-the-smallest-country-in-the-world-by-area",
+   "question": "What is the smallest country in the world by area?",
+   "answer": "Vatican City",
+   "wrong": [
+    "Monaco",
+    "San Marino",
+    "Liechtenstein"
+   ],
+   "explanation": "Vatican City covers less than half a square kilometre inside Rome.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Vatican_City",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-capital-of-austria",
+   "question": "What is the capital of Austria?",
+   "answer": "Vienna",
+   "wrong": [
+    "Salzburg",
+    "Graz",
+    "Innsbruck"
+   ],
+   "explanation": "Vienna lies on the Danube.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Vienna",
+   "region": "europe"
+  },
+  {
+   "id": "mexico-city-was-built-on-the-site-of-which-ancient-city",
+   "question": "Mexico City was built on the site of which ancient city?",
+   "answer": "Tenochtitlan",
+   "wrong": [
+    "Teotihuacan",
+    "Chichén Itzá",
+    "Cuzco"
+   ],
+   "explanation": "The Aztec capital stood on an island in Lake Texcoco.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mexico_City",
+   "region": "world"
+  },
+  {
+   "id": "which-river-flows-through-florence",
+   "question": "Which river flows through Florence?",
+   "answer": "Arno",
+   "wrong": [
+    "Tiber",
+    "Po",
+    "Adige"
+   ],
+   "explanation": "The Ponte Vecchio crosses the Arno in Florence.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Arno",
+   "region": "europe"
+  },
+  {
+   "id": "accra-is-the-capital-of-which-country",
+   "question": "Accra is the capital of which country?",
+   "answer": "Ghana",
+   "wrong": [
+    "Nigeria",
+    "Togo",
+    "Senegal"
+   ],
+   "explanation": "Accra lies on the Gulf of Guinea.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Accra",
+   "region": "world"
+  },
+  {
+   "id": "lake-constance-is-shared-by-germany-switzerland-and-which-ot",
+   "question": "Lake Constance is shared by Germany, Switzerland and which other country?",
+   "answer": "Austria",
+   "wrong": [
+    "France",
+    "Italy",
+    "Liechtenstein"
+   ],
+   "explanation": "The Rhine flows into the lake and out again.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Constance",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-longest-river-in-france",
+   "question": "What is the longest river in France?",
+   "answer": "Loire",
+   "wrong": [
+    "Seine",
+    "Rhône",
+    "Garonne"
+   ],
+   "explanation": "The Loire runs about 1,000 km and its valley is famous for its châteaux.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Loire",
+   "region": "europe"
+  },
+  {
+   "id": "hanoi-is-the-capital-of-which-country",
+   "question": "Hanoi is the capital of which country?",
+   "answer": "Vietnam",
+   "wrong": [
+    "Laos",
+    "Cambodia",
+    "Thailand"
+   ],
+   "explanation": "Hanoi sits on the Red River in northern Vietnam.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Hanoi",
+   "region": "world"
+  },
+  {
+   "id": "the-algarve-is-a-region-of-which-country",
+   "question": "The Algarve is a region of which country?",
+   "answer": "Portugal",
+   "wrong": [
+    "Spain",
+    "Italy",
+    "Greece"
+   ],
+   "explanation": "The Algarve is Portugal's southernmost region.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Algarve",
+   "region": "europe"
+  },
+  {
+   "id": "which-english-city-is-famous-for-roman-baths-fed-by-natural-",
+   "question": "Which English city is famous for Roman baths fed by natural hot springs?",
+   "answer": "Bath",
+   "wrong": [
+    "Exeter",
+    "York",
+    "Chester"
+   ],
+   "explanation": "The springs at Bath are the hottest in Britain.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Bath,_Somerset",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-sweden-s-second-largest-city",
+   "question": "What is Sweden's second-largest city?",
+   "answer": "Gothenburg",
+   "wrong": [
+    "Malmö",
+    "Uppsala",
+    "Västerås"
+   ],
+   "explanation": "Gothenburg, on the west coast, has Scandinavia's largest port.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Gothenburg",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-italy-s-largest-lake",
+   "question": "What is Italy's largest lake?",
+   "answer": "Lake Garda",
+   "wrong": [
+    "Lake Como",
+    "Lake Maggiore",
+    "Lake Trasimeno"
+   ],
+   "explanation": "Lake Garda lies between Milan and Venice.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Garda",
+   "region": "europe"
+  },
+  {
+   "id": "counting-overseas-territories-which-country-spans-the-most-t",
+   "question": "Counting overseas territories, which country spans the most time zones?",
+   "answer": "France",
+   "wrong": [
+    "Russia",
+    "United States",
+    "United Kingdom"
+   ],
+   "explanation": "Its overseas territories in the Pacific, Indian Ocean and Caribbean give France 12 time zones.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Time_in_France",
+   "region": "world"
+  },
+  {
+   "id": "machu-picchu-is-in-which-country",
+   "question": "Machu Picchu is in which country?",
+   "answer": "Peru",
+   "wrong": [
+    "Bolivia",
+    "Ecuador",
+    "Mexico"
+   ],
+   "explanation": "The 15th-century Inca citadel sits high in the Andes above the Urubamba valley.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Machu_Picchu",
+   "region": "world"
+  },
+  {
+   "id": "russia-s-kaliningrad-exclave-lies-on-the-baltic-between-pola",
+   "question": "Russia's Kaliningrad exclave lies on the Baltic between Poland and which country?",
+   "answer": "Lithuania",
+   "wrong": [
+    "Latvia",
+    "Belarus",
+    "Estonia"
+   ],
+   "explanation": "It was the German city of Königsberg until 1945.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Kaliningrad_Oblast",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-sweden-s-largest-island",
+   "question": "What is Sweden's largest island?",
+   "answer": "Gotland",
+   "wrong": [
+    "Öland",
+    "Orust",
+    "Hisingen"
+   ],
+   "explanation": "Gotland lies in the Baltic Sea; its main town, Visby, is ringed by medieval walls.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Gotland",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-highest-mountain-in-england",
+   "question": "What is the highest mountain in England?",
+   "answer": "Scafell Pike",
+   "wrong": [
+    "Helvellyn",
+    "Skiddaw",
+    "Cross Fell"
+   ],
+   "explanation": "Scafell Pike, in the Lake District, is 978 m high.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Scafell_Pike",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-longest-river-in-italy",
+   "question": "What is the longest river in Italy?",
+   "answer": "Po",
+   "wrong": [
+    "Tiber",
+    "Arno",
+    "Adige"
+   ],
+   "explanation": "The Po flows across northern Italy into the Adriatic.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Po_(river)",
+   "region": "europe"
+  },
+  {
+   "id": "lake-titicaca-lies-on-the-border-between-peru-and-which-coun",
+   "question": "Lake Titicaca lies on the border between Peru and which country?",
+   "answer": "Bolivia",
+   "wrong": [
+    "Chile",
+    "Ecuador",
+    "Brazil"
+   ],
+   "explanation": "At about 3,800 m, it is one of the highest navigable lakes in the world.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Titicaca",
+   "region": "world"
+  },
+  {
+   "id": "which-gulf-lies-between-sweden-and-finland",
+   "question": "Which gulf lies between Sweden and Finland?",
+   "answer": "Gulf of Bothnia",
+   "wrong": [
+    "Gulf of Riga",
+    "Skagerrak",
+    "Kattegat"
+   ],
+   "explanation": "It is the northernmost arm of the Baltic Sea and often freezes in winter.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Gulf_of_Bothnia",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-largest-of-the-channel-islands",
+   "question": "What is the largest of the Channel Islands?",
+   "answer": "Jersey",
+   "wrong": [
+    "Guernsey",
+    "Alderney",
+    "Sark"
+   ],
+   "explanation": "Jersey lies about 20 km off the coast of Normandy.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Jersey",
+   "region": "europe"
+  },
+  {
+   "id": "the-gal-pagos-islands-belong-to-which-country",
+   "question": "The Galápagos Islands belong to which country?",
+   "answer": "Ecuador",
+   "wrong": [
+    "Peru",
+    "Chile",
+    "Colombia"
+   ],
+   "explanation": "The islands' wildlife helped inspire Darwin's theory of evolution.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Galápagos_Islands",
+   "region": "world"
+  },
+  {
+   "id": "which-norwegian-city-is-famous-for-the-colourful-hanseatic-w",
+   "question": "Which Norwegian city is famous for the colourful Hanseatic wharf of Bryggen?",
+   "answer": "Bergen",
+   "wrong": [
+    "Oslo",
+    "Trondheim",
+    "Stavanger"
+   ],
+   "explanation": "Bryggen is a UNESCO World Heritage Site.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Bergen",
+   "region": "europe"
+  },
+  {
+   "id": "which-river-flows-through-prague",
+   "question": "Which river flows through Prague?",
+   "answer": "Vltava",
+   "wrong": [
+    "Danube",
+    "Elbe",
+    "Oder"
+   ],
+   "explanation": "The Vltava flows on to join the Elbe north of Prague.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Vltava",
+   "region": "europe"
+  },
+  {
+   "id": "which-strait-separates-asia-from-north-america",
+   "question": "Which strait separates Asia from North America?",
+   "answer": "Bering Strait",
+   "wrong": [
+    "Davis Strait",
+    "Hudson Strait",
+    "Korea Strait"
+   ],
+   "explanation": "Russia and Alaska are only about 82 km apart across it.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Bering_Strait",
+   "region": "world"
+  },
+  {
+   "id": "monaco-shares-a-land-border-with-which-single-country",
+   "question": "Monaco shares a land border with which single country?",
+   "answer": "France",
+   "wrong": [
+    "Italy",
+    "Spain",
+    "Switzerland"
+   ],
+   "explanation": "Monaco is the world's second-smallest country.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Monaco",
+   "region": "europe"
+  },
+  {
+   "id": "the-atacama-one-of-the-driest-places-on-earth-is-mainly-in-w",
+   "question": "The Atacama, one of the driest places on Earth, is mainly in which country?",
+   "answer": "Chile",
+   "wrong": [
+    "Peru",
+    "Argentina",
+    "Mexico"
+   ],
+   "explanation": "Parts of the Atacama have gone years without measurable rain.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Atacama_Desert",
+   "region": "world"
+  },
+  {
+   "id": "what-is-the-largest-lake-in-central-europe",
+   "question": "What is the largest lake in Central Europe?",
+   "answer": "Lake Balaton",
+   "wrong": [
+    "Lake Neusiedl",
+    "Lake Bled",
+    "Lake Ohrid"
+   ],
+   "explanation": "Balaton, in Hungary, is about 77 km long.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Balaton",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-england-s-largest-national-park",
+   "question": "What is England's largest national park?",
+   "answer": "Lake District",
+   "wrong": [
+    "Peak District",
+    "Yorkshire Dales",
+    "Dartmoor"
+   ],
+   "explanation": "The Lake District contains England's highest mountain, Scafell Pike.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Lake_District",
+   "region": "europe"
+  },
+  {
+   "id": "which-language-is-mainly-spoken-in-flanders-northern-belgium",
+   "question": "Which language is mainly spoken in Flanders, northern Belgium?",
+   "answer": "Dutch",
+   "wrong": [
+    "French",
+    "German",
+    "Walloon"
+   ],
+   "explanation": "Wallonia, in the south, is mainly French-speaking.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Flanders",
+   "region": "europe"
+  },
+  {
+   "id": "suva-is-the-capital-of-which-country",
+   "question": "Suva is the capital of which country?",
+   "answer": "Fiji",
+   "wrong": [
+    "Samoa",
+    "Tonga",
+    "Vanuatu"
+   ],
+   "explanation": "Fiji is made up of more than 300 islands.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Suva",
+   "region": "world"
+  },
+  {
+   "id": "k2-the-world-s-second-highest-mountain-is-in-which-range",
+   "question": "K2, the world's second-highest mountain, is in which range?",
+   "answer": "Karakoram",
+   "wrong": [
+    "Himalayas",
+    "Hindu Kush",
+    "Pamir"
+   ],
+   "explanation": "K2 rises to 8,611 m on the Pakistan–China border.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/K2",
+   "region": "world"
+  },
+  {
+   "id": "which-city-has-europe-s-largest-port",
+   "question": "Which city has Europe's largest port?",
+   "answer": "Rotterdam",
+   "wrong": [
+    "Antwerp",
+    "Hamburg",
+    "Marseille"
+   ],
+   "explanation": "Rotterdam's port stretches about 40 km along the Rhine–Meuse delta.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Port_of_Rotterdam",
+   "region": "europe"
+  },
+  {
+   "id": "which-river-flows-through-vienna-budapest-and-belgrade",
+   "question": "Which river flows through Vienna, Budapest and Belgrade?",
+   "answer": "Danube",
+   "wrong": [
+    "Rhine",
+    "Elbe",
+    "Vistula"
+   ],
+   "explanation": "The Danube flows through more countries than any other river.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Danube",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-largest-island-in-the-world-not-counting-austral",
+   "question": "What is the largest island in the world (not counting Australia)?",
+   "answer": "Greenland",
+   "wrong": [
+    "New Guinea",
+    "Borneo",
+    "Madagascar"
+   ],
+   "explanation": "Greenland is about 2.2 million square kilometres, mostly under an ice sheet.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Greenland",
+   "region": "world"
+  },
+  {
+   "id": "lapland-s-pmi-stretches-across-norway-sweden-finland-and-whi",
+   "question": "Lapland (Sápmi) stretches across Norway, Sweden, Finland and which other country?",
+   "answer": "Russia",
+   "wrong": [
+    "Estonia",
+    "Denmark",
+    "Iceland"
+   ],
+   "explanation": "It is home to the Sámi people.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Sápmi",
+   "region": "europe"
+  },
+  {
+   "id": "which-scottish-loch-holds-the-most-water",
+   "question": "Which Scottish loch holds the most water?",
+   "answer": "Loch Ness",
+   "wrong": [
+    "Loch Lomond",
+    "Loch Awe",
+    "Loch Morar"
+   ],
+   "explanation": "Loch Lomond is larger by area, but deep Loch Ness holds more water than all the lakes of England and Wales combined.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Loch_Ness",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-longest-river-in-ireland",
+   "question": "What is the longest river in Ireland?",
+   "answer": "River Shannon",
+   "wrong": [
+    "River Liffey",
+    "River Boyne",
+    "River Barrow"
+   ],
+   "explanation": "The Shannon is the longest river in Ireland and in the British Isles.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/River_Shannon",
+   "region": "europe"
+  },
+  {
+   "id": "which-mountain-range-runs-down-the-length-of-italy",
+   "question": "Which mountain range runs down the length of Italy?",
+   "answer": "Apennines",
+   "wrong": [
+    "Alps",
+    "Dolomites",
+    "Pyrenees"
+   ],
+   "explanation": "The Apennines run about 1,200 km from north to south.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Apennine_Mountains",
+   "region": "europe"
+  },
+  {
+   "id": "dubai-is-in-which-country",
+   "question": "Dubai is in which country?",
+   "answer": "United Arab Emirates",
+   "wrong": [
+    "Qatar",
+    "Oman",
+    "Saudi Arabia"
+   ],
+   "explanation": "Dubai's Burj Khalifa is the tallest building in the world.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Dubai",
+   "region": "world"
+  },
+  {
+   "id": "which-narrow-strait-separates-sicily-from-mainland-italy",
+   "question": "Which narrow strait separates Sicily from mainland Italy?",
+   "answer": "Strait of Messina",
+   "wrong": [
+    "Strait of Bonifacio",
+    "Strait of Otranto",
+    "Strait of Gibraltar"
+   ],
+   "explanation": "At its narrowest it is only about 3 km wide.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Strait_of_Messina",
+   "region": "europe"
+  },
+  {
+   "id": "the-great-barrier-reef-lies-off-which-australian-state",
+   "question": "The Great Barrier Reef lies off which Australian state?",
+   "answer": "Queensland",
+   "wrong": [
+    "New South Wales",
+    "Western Australia",
+    "Northern Territory"
+   ],
+   "explanation": "It is the world's largest coral reef system, stretching more than 2,300 km.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Great_Barrier_Reef",
+   "region": "world"
+  },
+  {
+   "id": "north-of-which-line-does-the-sun-stay-up-at-midnight-in-mids",
+   "question": "North of which line does the sun stay up at midnight in midsummer?",
+   "answer": "Arctic Circle",
+   "wrong": [
+    "Tropic of Cancer",
+    "Equator",
+    "Prime Meridian"
+   ],
+   "explanation": "The Arctic Circle crosses northern Norway, Sweden and Finland.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Arctic_Circle",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-capital-of-malaysia",
+   "question": "What is the capital of Malaysia?",
+   "answer": "Kuala Lumpur",
+   "wrong": [
+    "George Town",
+    "Johor Bahru",
+    "Kota Kinabalu"
+   ],
+   "explanation": "Kuala Lumpur is home to the Petronas Twin Towers.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Kuala_Lumpur",
+   "region": "world"
+  },
+  {
+   "id": "what-is-the-largest-lake-in-sweden",
+   "question": "What is the largest lake in Sweden?",
+   "answer": "Vänern",
+   "wrong": [
+    "Vättern",
+    "Mälaren",
+    "Hjälmaren"
+   ],
+   "explanation": "Vänern is the largest lake in the European Union.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Vänern",
+   "region": "europe"
+  },
+  {
+   "id": "which-strait-separates-europe-from-africa",
+   "question": "Which strait separates Europe from Africa?",
+   "answer": "Strait of Gibraltar",
+   "wrong": [
+    "Bosphorus",
+    "Strait of Messina",
+    "Dardanelles"
+   ],
+   "explanation": "At its narrowest the Strait of Gibraltar is only about 14 km wide.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Strait_of_Gibraltar",
+   "region": "europe"
+  },
+  {
+   "id": "which-sea-lies-on-the-eastern-coasts-of-romania-and-bulgaria",
+   "question": "Which sea lies on the eastern coasts of Romania and Bulgaria?",
+   "answer": "Black Sea",
+   "wrong": [
+    "Caspian Sea",
+    "Aegean Sea",
+    "Adriatic Sea"
+   ],
+   "explanation": "The Black Sea connects to the Mediterranean through the Bosphorus.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Black_Sea",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-longest-river-in-europe",
+   "question": "What is the longest river in Europe?",
+   "answer": "Volga",
+   "wrong": [
+    "Danube",
+    "Rhine",
+    "Dnieper"
+   ],
+   "explanation": "The Volga runs about 3,500 km through Russia to the Caspian Sea.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Volga",
+   "region": "europe"
+  },
+  {
+   "id": "the-spice-island-of-zanzibar-is-part-of-which-country",
+   "question": "The spice island of Zanzibar is part of which country?",
+   "answer": "Tanzania",
+   "wrong": [
+    "Kenya",
+    "Mozambique",
+    "Madagascar"
+   ],
+   "explanation": "Zanzibar's Stone Town is a UNESCO World Heritage Site.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Zanzibar",
+   "region": "world"
+  },
+  {
+   "id": "which-city-was-japan-s-capital-for-over-1-000-years-before-t",
+   "question": "Which city was Japan's capital for over 1,000 years before Tokyo?",
+   "answer": "Kyoto",
+   "wrong": [
+    "Osaka",
+    "Nara",
+    "Kobe"
+   ],
+   "explanation": "Kyoto was the imperial capital from 794 until 1868.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Kyoto",
+   "region": "world"
+  },
+  {
+   "id": "which-mountain-range-separates-spain-and-france",
+   "question": "Which mountain range separates Spain and France?",
+   "answer": "Pyrenees",
+   "wrong": [
+    "Alps",
+    "Apennines",
+    "Cantabrian Mountains"
+   ],
+   "explanation": "The tiny country of Andorra sits high in the Pyrenees.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Pyrenees",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-capital-of-croatia",
+   "question": "What is the capital of Croatia?",
+   "answer": "Zagreb",
+   "wrong": [
+    "Split",
+    "Rijeka",
+    "Dubrovnik"
+   ],
+   "explanation": "Zagreb lies on the Sava river, inland from the Adriatic coast.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Zagreb",
+   "region": "europe"
+  },
+  {
+   "id": "vatnaj-kull-one-of-europe-s-largest-ice-caps-is-in-which-cou",
+   "question": "Vatnajökull, one of Europe's largest ice caps, is in which country?",
+   "answer": "Iceland",
+   "wrong": [
+    "Norway",
+    "Switzerland",
+    "Sweden"
+   ],
+   "explanation": "It covers about 8% of Iceland and hides active volcanoes beneath it.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Vatnajökull",
+   "region": "europe"
+  },
+  {
+   "id": "which-country-has-the-largest-population-in-africa",
+   "question": "Which country has the largest population in Africa?",
+   "answer": "Nigeria",
+   "wrong": [
+    "Ethiopia",
+    "Egypt",
+    "DR Congo"
+   ],
+   "explanation": "Nigeria is Africa's most populous country, with more than 200 million people.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Nigeria",
+   "region": "world"
+  },
+  {
+   "id": "lake-como-is-in-which-italian-region",
+   "question": "Lake Como is in which Italian region?",
+   "answer": "Lombardy",
+   "wrong": [
+    "Piedmont",
+    "Veneto",
+    "Tuscany"
+   ],
+   "explanation": "Lake Como is shaped like an upside-down Y.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Como",
+   "region": "europe"
+  },
+  {
+   "id": "kathmandu-is-the-capital-of-which-country",
+   "question": "Kathmandu is the capital of which country?",
+   "answer": "Nepal",
+   "wrong": [
+    "Bhutan",
+    "Bangladesh",
+    "Myanmar"
+   ],
+   "explanation": "Kathmandu sits in a Himalayan valley at about 1,400 m.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Kathmandu",
+   "region": "world"
+  },
+  {
+   "id": "which-river-flows-through-newcastle",
+   "question": "Which river flows through Newcastle?",
+   "answer": "River Tyne",
+   "wrong": [
+    "River Wear",
+    "River Tees",
+    "River Mersey"
+   ],
+   "explanation": "Seven bridges cross the Tyne between Newcastle and Gateshead.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/River_Tyne",
+   "region": "europe"
+  },
+  {
+   "id": "transylvania-is-a-region-of-which-country",
+   "question": "Transylvania is a region of which country?",
+   "answer": "Romania",
+   "wrong": [
+    "Hungary",
+    "Bulgaria",
+    "Moldova"
+   ],
+   "explanation": "It is ringed by the Carpathian Mountains.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Transylvania",
+   "region": "europe"
+  },
+  {
+   "id": "which-caribbean-island-is-shared-by-haiti-and-the-dominican-",
+   "question": "Which Caribbean island is shared by Haiti and the Dominican Republic?",
+   "answer": "Hispaniola",
+   "wrong": [
+    "Cuba",
+    "Jamaica",
+    "Puerto Rico"
+   ],
+   "explanation": "Hispaniola is the second-largest island in the Caribbean.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Hispaniola",
+   "region": "world"
+  },
+  {
+   "id": "which-of-these-countries-is-completely-surrounded-by-italy",
+   "question": "Which of these countries is completely surrounded by Italy?",
+   "answer": "San Marino",
+   "wrong": [
+    "Monaco",
+    "Andorra",
+    "Liechtenstein"
+   ],
+   "explanation": "Vatican City is the other country entirely surrounded by Italy.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/San_Marino",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-highest-mountain-in-the-alps",
+   "question": "What is the highest mountain in the Alps?",
+   "answer": "Mont Blanc",
+   "wrong": [
+    "Matterhorn",
+    "Monte Rosa",
+    "Eiger"
+   ],
+   "explanation": "Mont Blanc, about 4,800 m, is on the border of France and Italy.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mont_Blanc",
+   "region": "europe"
+  },
+  {
+   "id": "which-river-flows-through-cambridge",
+   "question": "Which river flows through Cambridge?",
+   "answer": "River Cam",
+   "wrong": [
+    "Great Ouse",
+    "River Thames",
+    "River Nene"
+   ],
+   "explanation": "The river took its name from the town of Cambridge, not the other way round.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/River_Cam",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-capital-of-the-french-region-of-brittany",
+   "question": "What is the capital of the French region of Brittany?",
+   "answer": "Rennes",
+   "wrong": [
+    "Brest",
+    "Quimper",
+    "Saint-Malo"
+   ],
+   "explanation": "Brittany's own language, Breton, is related to Welsh and Cornish.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Rennes",
+   "region": "europe"
+  },
+  {
+   "id": "madagascar-lies-in-which-ocean",
+   "question": "Madagascar lies in which ocean?",
+   "answer": "Indian Ocean",
+   "wrong": [
+    "Atlantic Ocean",
+    "Pacific Ocean",
+    "Southern Ocean"
+   ],
+   "explanation": "Most of Madagascar's wildlife, including lemurs, is found nowhere else on Earth.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Madagascar",
+   "region": "world"
+  },
+  {
+   "id": "the-bay-of-fundy-with-the-world-s-highest-tides-is-in-which-",
+   "question": "The Bay of Fundy, with the world's highest tides, is in which country?",
+   "answer": "Canada",
+   "wrong": [
+    "United States",
+    "United Kingdom",
+    "France"
+   ],
+   "explanation": "The tide there can rise and fall by more than 15 m.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Bay_of_Fundy",
+   "region": "world"
+  },
+  {
+   "id": "most-of-the-danube-delta-lies-in-which-country",
+   "question": "Most of the Danube Delta lies in which country?",
+   "answer": "Romania",
+   "wrong": [
+    "Bulgaria",
+    "Serbia",
+    "Hungary"
+   ],
+   "explanation": "The delta, where the Danube meets the Black Sea, is one of Europe's great wetlands.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Danube_Delta",
+   "region": "europe"
+  },
+  {
+   "id": "the-arctic-archipelago-of-svalbard-belongs-to-which-country",
+   "question": "The Arctic archipelago of Svalbard belongs to which country?",
+   "answer": "Norway",
+   "wrong": [
+    "Denmark",
+    "Iceland",
+    "Russia"
+   ],
+   "explanation": "Svalbard holds the Global Seed Vault, a backup store of the world's crop seeds.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Svalbard",
+   "region": "europe"
+  },
+  {
+   "id": "which-river-flows-through-york",
+   "question": "Which river flows through York?",
+   "answer": "River Ouse",
+   "wrong": [
+    "River Thames",
+    "River Trent",
+    "River Tyne"
+   ],
+   "explanation": "The Ouse is joined by the River Foss in the city centre.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/River_Ouse,_Yorkshire",
+   "region": "europe"
+  },
+  {
+   "id": "venice-is-built-on-more-than-100-small-islands-in-what",
+   "question": "Venice is built on more than 100 small islands in what?",
+   "answer": "A lagoon",
+   "wrong": [
+    "A fjord",
+    "A river delta",
+    "A crater lake"
+   ],
+   "explanation": "The Venetian Lagoon is separated from the Adriatic by long sandbars.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Venice",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-capital-of-canada",
+   "question": "What is the capital of Canada?",
+   "answer": "Ottawa",
+   "wrong": [
+    "Toronto",
+    "Montreal",
+    "Vancouver"
+   ],
+   "explanation": "Queen Victoria chose Ottawa as the capital in 1857.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Ottawa",
+   "region": "world"
+  },
+  {
+   "id": "doha-is-the-capital-of-which-country",
+   "question": "Doha is the capital of which country?",
+   "answer": "Qatar",
+   "wrong": [
+    "Bahrain",
+    "Kuwait",
+    "United Arab Emirates"
+   ],
+   "explanation": "Qatar is a peninsula jutting into the Persian Gulf.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Doha",
+   "region": "world"
+  },
+  {
+   "id": "which-of-these-nordic-countries-is-not-in-the-european-union",
+   "question": "Which of these Nordic countries is NOT in the European Union?",
+   "answer": "Norway",
+   "wrong": [
+    "Sweden",
+    "Finland",
+    "Denmark"
+   ],
+   "explanation": "Norwegians voted against joining in 1972 and 1994.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Norway",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-capital-of-belarus",
+   "question": "What is the capital of Belarus?",
+   "answer": "Minsk",
+   "wrong": [
+    "Brest",
+    "Grodno",
+    "Gomel"
+   ],
+   "explanation": "Belarus is landlocked, between Poland and Russia.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Minsk",
+   "region": "europe"
+  },
+  {
+   "id": "the-azores-belong-to-which-country",
+   "question": "The Azores belong to which country?",
+   "answer": "Portugal",
+   "wrong": [
+    "Spain",
+    "United Kingdom",
+    "France"
+   ],
+   "explanation": "The volcanic islands sit in the middle of the North Atlantic.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Azores",
+   "region": "europe"
+  },
+  {
+   "id": "which-sea-lies-between-great-britain-and-scandinavia",
+   "question": "Which sea lies between Great Britain and Scandinavia?",
+   "answer": "North Sea",
+   "wrong": [
+    "Baltic Sea",
+    "Irish Sea",
+    "Norwegian Sea"
+   ],
+   "explanation": "The Dogger Bank in the North Sea was dry land after the last ice age.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/North_Sea",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-largest-country-in-africa-by-area",
+   "question": "What is the largest country in Africa by area?",
+   "answer": "Algeria",
+   "wrong": [
+    "DR Congo",
+    "Sudan",
+    "Libya"
+   ],
+   "explanation": "Algeria took the title when South Sudan split from Sudan in 2011.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Algeria",
+   "region": "world"
+  },
+  {
+   "id": "sardinia-belongs-to-which-country",
+   "question": "Sardinia belongs to which country?",
+   "answer": "Italy",
+   "wrong": [
+    "France",
+    "Spain",
+    "Malta"
+   ],
+   "explanation": "Sardinia is the second-largest island in the Mediterranean.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Sardinia",
+   "region": "europe"
+  },
+  {
+   "id": "bali-is-part-of-which-country",
+   "question": "Bali is part of which country?",
+   "answer": "Indonesia",
+   "wrong": [
+    "Malaysia",
+    "Thailand",
+    "Philippines"
+   ],
+   "explanation": "Indonesia is made up of more than 17,000 islands.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Bali",
+   "region": "world"
+  },
+  {
+   "id": "which-peninsula-forms-mainland-denmark",
+   "question": "Which peninsula forms mainland Denmark?",
+   "answer": "Jutland",
+   "wrong": [
+    "Scania",
+    "Crimea",
+    "Iberian Peninsula"
+   ],
+   "explanation": "Jutland is the only part of Denmark joined to mainland Europe; it borders Germany.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Jutland",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-greece-s-second-largest-city",
+   "question": "What is Greece's second-largest city?",
+   "answer": "Thessaloniki",
+   "wrong": [
+    "Patras",
+    "Heraklion",
+    "Larissa"
+   ],
+   "explanation": "It was named after Alexander the Great's half-sister, Thessalonike.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Thessaloniki",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-capital-of-the-netherlands",
+   "question": "What is the capital of the Netherlands?",
+   "answer": "Amsterdam",
+   "wrong": [
+    "Rotterdam",
+    "Utrecht",
+    "Eindhoven"
+   ],
+   "explanation": "Amsterdam is the capital, but the government sits in The Hague.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Amsterdam",
+   "region": "europe"
+  },
+  {
+   "id": "mount-everest-sits-on-the-border-between-nepal-and-which-cou",
+   "question": "Mount Everest sits on the border between Nepal and which country?",
+   "answer": "China",
+   "wrong": [
+    "India",
+    "Bhutan",
+    "Pakistan"
+   ],
+   "explanation": "The border between Nepal and China (Tibet) runs across Everest's summit.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Everest",
+   "region": "world"
+  },
+  {
+   "id": "what-is-the-capital-of-estonia",
+   "question": "What is the capital of Estonia?",
+   "answer": "Tallinn",
+   "wrong": [
+    "Tartu",
+    "Riga",
+    "Vilnius"
+   ],
+   "explanation": "Tallinn's old town is one of the best-preserved medieval centres in Europe.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Tallinn",
+   "region": "europe"
+  },
+  {
+   "id": "which-city-was-russia-s-capital-for-about-two-centuries-befo",
+   "question": "Which city was Russia's capital for about two centuries before Moscow?",
+   "answer": "Saint Petersburg",
+   "wrong": [
+    "Kyiv",
+    "Novgorod",
+    "Kazan"
+   ],
+   "explanation": "Peter the Great founded it in 1703; it was the capital until 1918.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Petersburg",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-capital-of-the-philippines",
+   "question": "What is the capital of the Philippines?",
+   "answer": "Manila",
+   "wrong": [
+    "Cebu City",
+    "Davao City",
+    "Iloilo City"
+   ],
+   "explanation": "Manila is one of the most densely populated cities in the world.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Manila",
+   "region": "world"
+  },
+  {
+   "id": "sk-ne-scania-sweden-s-southernmost-province-belonged-to-whic",
+   "question": "Skåne (Scania), Sweden's southernmost province, belonged to which country until 1658?",
+   "answer": "Denmark",
+   "wrong": [
+    "Norway",
+    "Germany",
+    "Poland"
+   ],
+   "explanation": "Sweden gained Skåne from Denmark in the Treaty of Roskilde.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Scania",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-largest-us-state-by-area",
+   "question": "What is the largest US state by area?",
+   "answer": "Alaska",
+   "wrong": [
+    "Texas",
+    "California",
+    "Montana"
+   ],
+   "explanation": "Alaska is more than twice the size of Texas.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Alaska",
+   "region": "world"
+  },
+  {
+   "id": "santorini-lies-in-which-sea",
+   "question": "Santorini lies in which sea?",
+   "answer": "Aegean Sea",
+   "wrong": [
+    "Ionian Sea",
+    "Adriatic Sea",
+    "Tyrrhenian Sea"
+   ],
+   "explanation": "Santorini's crescent shape is the rim of a huge volcanic caldera.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Santorini",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-greece-s-highest-mountain",
+   "question": "What is Greece's highest mountain?",
+   "answer": "Mount Olympus",
+   "wrong": [
+    "Mount Parnassus",
+    "Mount Athos",
+    "Mount Taygetus"
+   ],
+   "explanation": "In myth, Olympus was home of the Greek gods.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Olympus",
+   "region": "europe"
+  },
+  {
+   "id": "which-sea-is-the-only-one-with-no-coastline",
+   "question": "Which sea is the only one with no coastline?",
+   "answer": "Sargasso Sea",
+   "wrong": [
+    "Coral Sea",
+    "Caribbean Sea",
+    "Arabian Sea"
+   ],
+   "explanation": "The Sargasso Sea in the North Atlantic is bounded by ocean currents, not land.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Sargasso_Sea",
+   "region": "world"
+  },
+  {
+   "id": "what-is-the-capital-of-north-macedonia",
+   "question": "What is the capital of North Macedonia?",
+   "answer": "Skopje",
+   "wrong": [
+    "Ohrid",
+    "Bitola",
+    "Tetovo"
+   ],
+   "explanation": "Mother Teresa was born in Skopje in 1910.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Skopje",
+   "region": "europe"
+  },
+  {
+   "id": "which-is-the-lowest-lying-country-in-the-world",
+   "question": "Which is the lowest-lying country in the world?",
+   "answer": "Maldives",
+   "wrong": [
+    "Netherlands",
+    "Bangladesh",
+    "Tuvalu"
+   ],
+   "explanation": "The Maldives' land averages only about 1.5 m above sea level.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Maldives",
+   "region": "world"
+  },
+  {
+   "id": "which-river-flows-through-cologne",
+   "question": "Which river flows through Cologne?",
+   "answer": "Rhine",
+   "wrong": [
+    "Main",
+    "Elbe",
+    "Danube"
+   ],
+   "explanation": "The Rhine flows from the Swiss Alps to the North Sea.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Rhine",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-longest-river-in-great-britain",
+   "question": "What is the longest river in Great Britain?",
+   "answer": "River Severn",
+   "wrong": [
+    "River Thames",
+    "River Trent",
+    "Great Ouse"
+   ],
+   "explanation": "The Severn runs about 350 km from the Welsh mountains to the Bristol Channel.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/River_Severn",
+   "region": "europe"
+  },
+  {
+   "id": "which-country-is-known-as-the-land-of-a-thousand-lakes-with-",
+   "question": "Which country is known as the land of a thousand lakes, with about 188,000 of them?",
+   "answer": "Finland",
+   "wrong": [
+    "Sweden",
+    "Norway",
+    "Estonia"
+   ],
+   "explanation": "About a tenth of Finland's area is water.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Finland",
+   "region": "europe"
+  },
+  {
+   "id": "tbilisi-is-the-capital-of-which-country",
+   "question": "Tbilisi is the capital of which country?",
+   "answer": "Georgia",
+   "wrong": [
+    "Armenia",
+    "Azerbaijan",
+    "Kazakhstan"
+   ],
+   "explanation": "Tbilisi is famous for its natural sulphur baths.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Tbilisi",
+   "region": "world"
+  },
+  {
+   "id": "what-is-the-capital-of-moldova",
+   "question": "What is the capital of Moldova?",
+   "answer": "Chișinău",
+   "wrong": [
+    "Bălți",
+    "Cahul",
+    "Orhei"
+   ],
+   "explanation": "Moldova is landlocked between Romania and Ukraine.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Chișinău",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-deepest-lake-in-the-world",
+   "question": "What is the deepest lake in the world?",
+   "answer": "Lake Baikal",
+   "wrong": [
+    "Lake Tanganyika",
+    "Lake Superior",
+    "Caspian Sea"
+   ],
+   "explanation": "Siberia's Lake Baikal is more than 1,600 m deep and holds about a fifth of the world's unfrozen fresh surface water.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Baikal",
+   "region": "world"
+  },
+  {
+   "id": "which-river-flows-through-rome",
+   "question": "Which river flows through Rome?",
+   "answer": "Tiber",
+   "wrong": [
+    "Arno",
+    "Po",
+    "Adige"
+   ],
+   "explanation": "Legend says Romulus and Remus were set adrift on the Tiber.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Tiber",
+   "region": "europe"
+  },
+  {
+   "id": "which-canal-links-the-mediterranean-and-the-red-sea",
+   "question": "Which canal links the Mediterranean and the Red Sea?",
+   "answer": "Suez Canal",
+   "wrong": [
+    "Panama Canal",
+    "Corinth Canal",
+    "Kiel Canal"
+   ],
+   "explanation": "The Suez Canal opened in 1869 and cut out the voyage around Africa.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Suez_Canal",
+   "region": "world"
+  },
+  {
+   "id": "which-swiss-city-stands-on-the-rhine-where-switzerland-meets",
+   "question": "Which Swiss city stands on the Rhine where Switzerland meets France and Germany?",
+   "answer": "Basel",
+   "wrong": [
+    "Zurich",
+    "Bern",
+    "Geneva"
+   ],
+   "explanation": "Basel's port is Switzerland's link to the North Sea along the Rhine.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Basel",
+   "region": "europe"
+  },
+  {
+   "id": "angel-falls-the-world-s-highest-uninterrupted-waterfall-is-i",
+   "question": "Angel Falls, the world's highest uninterrupted waterfall, is in which country?",
+   "answer": "Venezuela",
+   "wrong": [
+    "Brazil",
+    "Colombia",
+    "Guyana"
+   ],
+   "explanation": "Angel Falls drops 979 m from a flat-topped mountain.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Angel_Falls",
+   "region": "world"
+  },
+  {
+   "id": "what-is-the-capital-of-bulgaria",
+   "question": "What is the capital of Bulgaria?",
+   "answer": "Sofia",
+   "wrong": [
+    "Plovdiv",
+    "Varna",
+    "Burgas"
+   ],
+   "explanation": "Sofia sits at the foot of Mount Vitosha.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Sofia",
+   "region": "europe"
+  },
+  {
+   "id": "which-is-the-largest-ocean",
+   "question": "Which is the largest ocean?",
+   "answer": "Pacific Ocean",
+   "wrong": [
+    "Atlantic Ocean",
+    "Indian Ocean",
+    "Southern Ocean"
+   ],
+   "explanation": "The Pacific covers about a third of Earth's surface.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Pacific_Ocean",
+   "region": "world"
+  },
+  {
+   "id": "the-cook-strait-separates-the-two-main-islands-of-which-coun",
+   "question": "The Cook Strait separates the two main islands of which country?",
+   "answer": "New Zealand",
+   "wrong": [
+    "Japan",
+    "Philippines",
+    "Indonesia"
+   ],
+   "explanation": "It lies between New Zealand's North and South Islands.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Cook_Strait",
+   "region": "world"
+  },
+  {
+   "id": "lake-bled-with-a-church-on-its-little-island-is-in-which-cou",
+   "question": "Lake Bled, with a church on its little island, is in which country?",
+   "answer": "Slovenia",
+   "wrong": [
+    "Croatia",
+    "Austria",
+    "Slovakia"
+   ],
+   "explanation": "It lies in the Julian Alps.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Bled",
+   "region": "europe"
+  },
+  {
+   "id": "which-mountains-are-traditionally-used-to-divide-europe-from",
+   "question": "Which mountains are traditionally used to divide Europe from Asia in Russia?",
+   "answer": "Ural Mountains",
+   "wrong": [
+    "Caucasus",
+    "Altai Mountains",
+    "Carpathians"
+   ],
+   "explanation": "The Urals run about 2,500 km from north to south.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Ural_Mountains",
+   "region": "europe"
+  },
+  {
+   "id": "which-city-lies-on-the-shore-of-lake-michigan",
+   "question": "Which city lies on the shore of Lake Michigan?",
+   "answer": "Chicago",
+   "wrong": [
+    "Detroit",
+    "Cleveland",
+    "Toronto"
+   ],
+   "explanation": "Lake Michigan is the only one of the Great Lakes entirely inside the United States.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Chicago",
+   "region": "world"
+  },
+  {
+   "id": "which-river-meets-the-sa-ne-in-lyon",
+   "question": "Which river meets the Saône in Lyon?",
+   "answer": "Rhône",
+   "wrong": [
+    "Loire",
+    "Garonne",
+    "Seine"
+   ],
+   "explanation": "The Rhône flows on south to the Mediterranean.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Rhône",
+   "region": "europe"
+  },
+  {
+   "id": "valletta-is-the-capital-of-which-country",
+   "question": "Valletta is the capital of which country?",
+   "answer": "Malta",
+   "wrong": [
+    "Cyprus",
+    "Greece",
+    "Croatia"
+   ],
+   "explanation": "Valletta is the smallest capital in the European Union.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Valletta",
+   "region": "europe"
+  },
+  {
+   "id": "which-is-the-most-populous-country-in-the-world",
+   "question": "Which is the most populous country in the world?",
+   "answer": "India",
+   "wrong": [
+    "China",
+    "United States",
+    "Indonesia"
+   ],
+   "explanation": "UN estimates show India overtaking China in 2023.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/India",
+   "region": "world"
+  },
+  {
+   "id": "in-which-city-do-the-blue-nile-and-the-white-nile-meet",
+   "question": "In which city do the Blue Nile and the White Nile meet?",
+   "answer": "Khartoum",
+   "wrong": [
+    "Cairo",
+    "Juba",
+    "Addis Ababa"
+   ],
+   "explanation": "From Khartoum the combined Nile flows north through Egypt.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Khartoum",
+   "region": "world"
+  },
+  {
+   "id": "which-country-is-completely-surrounded-by-south-africa",
+   "question": "Which country is completely surrounded by South Africa?",
+   "answer": "Lesotho",
+   "wrong": [
+    "Eswatini",
+    "Botswana",
+    "Namibia"
+   ],
+   "explanation": "Lesotho's lowest point is around 1,400 m, so the whole country sits high in the mountains.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Lesotho",
+   "region": "world"
+  },
+  {
+   "id": "what-is-the-highest-mountain-in-the-united-kingdom",
+   "question": "What is the highest mountain in the United Kingdom?",
+   "answer": "Ben Nevis",
+   "wrong": [
+    "Yr Wyddfa (Snowdon)",
+    "Scafell Pike",
+    "Slieve Donard"
+   ],
+   "explanation": "Ben Nevis, near Fort William in Scotland, is 1,345 m high.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Ben_Nevis",
+   "region": "europe"
+  },
+  {
+   "id": "corfu-belongs-to-which-greek-island-group",
+   "question": "Corfu belongs to which Greek island group?",
+   "answer": "Ionian Islands",
+   "wrong": [
+    "Cyclades",
+    "Dodecanese",
+    "Sporades"
+   ],
+   "explanation": "The Ionian Islands lie off Greece's west coast.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Ionian_Islands",
+   "region": "europe"
+  },
+  {
+   "id": "the-ancient-city-of-persepolis-is-in-which-country",
+   "question": "The ancient city of Persepolis is in which country?",
+   "answer": "Iran",
+   "wrong": [
+    "Iraq",
+    "Turkey",
+    "Egypt"
+   ],
+   "explanation": "Persepolis was the ceremonial capital of the Persian Achaemenid Empire.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Persepolis",
+   "region": "world"
+  },
+  {
+   "id": "the-mekong-river-reaches-the-sea-in-which-country",
+   "question": "The Mekong River reaches the sea in which country?",
+   "answer": "Vietnam",
+   "wrong": [
+    "Cambodia",
+    "Thailand",
+    "Myanmar"
+   ],
+   "explanation": "The Mekong Delta is one of the world's great rice-growing regions.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Mekong",
+   "region": "world"
+  },
+  {
+   "id": "which-small-country-sits-in-the-pyrenees-between-france-and-",
+   "question": "Which small country sits in the Pyrenees between France and Spain?",
+   "answer": "Andorra",
+   "wrong": [
+    "Monaco",
+    "San Marino",
+    "Luxembourg"
+   ],
+   "explanation": "Andorra la Vella is the highest capital city in Europe.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Andorra",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-largest-natural-lake-in-england",
+   "question": "What is the largest natural lake in England?",
+   "answer": "Windermere",
+   "wrong": [
+    "Ullswater",
+    "Coniston Water",
+    "Derwentwater"
+   ],
+   "explanation": "Windermere is about 18 km long.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Windermere",
+   "region": "europe"
+  },
+  {
+   "id": "which-river-flows-through-both-krak-w-and-warsaw",
+   "question": "Which river flows through both Kraków and Warsaw?",
+   "answer": "Vistula",
+   "wrong": [
+    "Oder",
+    "Warta",
+    "Bug"
+   ],
+   "explanation": "The Vistula is Poland's longest river.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Vistula",
+   "region": "europe"
   },
   {
    "id": "which-river-flows-through-baghdad",
@@ -2262,7 +3443,302 @@
    ],
    "explanation": "The Tigris and Euphrates enclose ancient Mesopotamia; Baghdad sits on the Tigris.",
    "source": "Wikipedia",
-   "sourceUrl": "https://en.wikipedia.org/wiki/Tigris"
+   "sourceUrl": "https://en.wikipedia.org/wiki/Tigris",
+   "region": "world"
+  },
+  {
+   "id": "patagonia-is-shared-by-argentina-and-which-country",
+   "question": "Patagonia is shared by Argentina and which country?",
+   "answer": "Chile",
+   "wrong": [
+    "Uruguay",
+    "Bolivia",
+    "Paraguay"
+   ],
+   "explanation": "Patagonia covers the southern end of South America.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Patagonia",
+   "region": "world"
+  },
+  {
+   "id": "which-desert-covers-much-of-southern-mongolia",
+   "question": "Which desert covers much of southern Mongolia?",
+   "answer": "Gobi",
+   "wrong": [
+    "Taklamakan",
+    "Thar",
+    "Karakum"
+   ],
+   "explanation": "The Gobi is a cold desert where some of the first dinosaur eggs were found.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Gobi_Desert",
+   "region": "world"
+  },
+  {
+   "id": "which-tunnel-links-england-and-france",
+   "question": "Which tunnel links England and France?",
+   "answer": "Channel Tunnel",
+   "wrong": [
+    "Seikan Tunnel",
+    "Gotthard Base Tunnel",
+    "Øresund Tunnel"
+   ],
+   "explanation": "Its undersea section is the longest of any tunnel in the world.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Channel_Tunnel",
+   "region": "europe"
+  },
+  {
+   "id": "which-dutch-city-is-the-seat-of-the-netherlands-government",
+   "question": "Which Dutch city is the seat of the Netherlands' government?",
+   "answer": "The Hague",
+   "wrong": [
+    "Rotterdam",
+    "Utrecht",
+    "Amsterdam"
+   ],
+   "explanation": "The Hague is also home to the International Court of Justice.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/The_Hague",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-capital-of-latvia",
+   "question": "What is the capital of Latvia?",
+   "answer": "Riga",
+   "wrong": [
+    "Vilnius",
+    "Tallinn",
+    "Kaunas"
+   ],
+   "explanation": "Riga has one of the world's largest collections of Art Nouveau buildings.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Riga",
+   "region": "europe"
+  },
+  {
+   "id": "which-sea-is-actually-the-world-s-largest-lake",
+   "question": "Which 'sea' is actually the world's largest lake?",
+   "answer": "Caspian Sea",
+   "wrong": [
+    "Black Sea",
+    "Aral Sea",
+    "Dead Sea"
+   ],
+   "explanation": "The Caspian is bordered by five countries.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Caspian_Sea",
+   "region": "world"
+  },
+  {
+   "id": "what-is-the-highest-mountain-in-north-america",
+   "question": "What is the highest mountain in North America?",
+   "answer": "Denali",
+   "wrong": [
+    "Mount Logan",
+    "Mount Whitney",
+    "Mount Rainier"
+   ],
+   "explanation": "Denali in Alaska rises to about 6,190 m.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Denali",
+   "region": "world"
+  },
+  {
+   "id": "what-is-the-largest-hot-desert-in-the-world",
+   "question": "What is the largest hot desert in the world?",
+   "answer": "Sahara",
+   "wrong": [
+    "Arabian Desert",
+    "Kalahari",
+    "Gobi"
+   ],
+   "explanation": "The Sahara covers most of North Africa, roughly the size of the United States.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Sahara",
+   "region": "world"
+  },
+  {
+   "id": "what-is-sweden-s-highest-mountain",
+   "question": "What is Sweden's highest mountain?",
+   "answer": "Kebnekaise",
+   "wrong": [
+    "Sarektjåkkå",
+    "Åreskutan",
+    "Sylarna"
+   ],
+   "explanation": "Its glacier-topped southern peak has melted so much that the rocky northern peak is now the highest point.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Kebnekaise",
+   "region": "europe"
+  },
+  {
+   "id": "the-jurassic-coast-world-heritage-site-runs-along-dorset-and",
+   "question": "The Jurassic Coast World Heritage Site runs along Dorset and which other county?",
+   "answer": "Devon",
+   "wrong": [
+    "Cornwall",
+    "Hampshire",
+    "Somerset"
+   ],
+   "explanation": "Its rocks record about 185 million years of Earth's history.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Jurassic_Coast",
+   "region": "europe"
+  },
+  {
+   "id": "stockholm-sits-where-the-baltic-sea-meets-which-lake",
+   "question": "Stockholm sits where the Baltic Sea meets which lake?",
+   "answer": "Mälaren",
+   "wrong": [
+    "Vänern",
+    "Vättern",
+    "Siljan"
+   ],
+   "explanation": "The city is spread across 14 islands where Lake Mälaren drains into the Baltic.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Stockholm",
+   "region": "europe"
+  },
+  {
+   "id": "which-of-these-south-american-countries-is-landlocked",
+   "question": "Which of these South American countries is landlocked?",
+   "answer": "Paraguay",
+   "wrong": [
+    "Uruguay",
+    "Ecuador",
+    "Venezuela"
+   ],
+   "explanation": "Bolivia and Paraguay are South America's two landlocked countries.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Paraguay",
+   "region": "world"
+  },
+  {
+   "id": "which-river-flows-through-seville",
+   "question": "Which river flows through Seville?",
+   "answer": "Guadalquivir",
+   "wrong": [
+    "Tagus",
+    "Ebro",
+    "Douro"
+   ],
+   "explanation": "It is Spain's only major navigable river.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Guadalquivir",
+   "region": "europe"
+  },
+  {
+   "id": "dakar-is-the-capital-of-which-country",
+   "question": "Dakar is the capital of which country?",
+   "answer": "Senegal",
+   "wrong": [
+    "Mali",
+    "The Gambia",
+    "Guinea"
+   ],
+   "explanation": "Dakar is the westernmost city on mainland Africa.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Dakar",
+   "region": "world"
+  },
+  {
+   "id": "the-taj-mahal-is-in-which-indian-city",
+   "question": "The Taj Mahal is in which Indian city?",
+   "answer": "Agra",
+   "wrong": [
+    "Delhi",
+    "Jaipur",
+    "Mumbai"
+   ],
+   "explanation": "Shah Jahan built it on the Yamuna river as a tomb for his wife Mumtaz Mahal.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Taj_Mahal",
+   "region": "world"
+  },
+  {
+   "id": "montevideo-is-the-capital-of-which-country",
+   "question": "Montevideo is the capital of which country?",
+   "answer": "Uruguay",
+   "wrong": [
+    "Paraguay",
+    "Argentina",
+    "Chile"
+   ],
+   "explanation": "Montevideo is the southernmost capital in the Americas.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Montevideo",
+   "region": "world"
+  },
+  {
+   "id": "geirangerfjord-is-in-which-country",
+   "question": "Geirangerfjord is in which country?",
+   "answer": "Norway",
+   "wrong": [
+    "Iceland",
+    "Sweden",
+    "Denmark"
+   ],
+   "explanation": "It is a UNESCO World Heritage fjord lined with waterfalls.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Geirangerfjord",
+   "region": "europe"
+  },
+  {
+   "id": "what-is-the-capital-of-switzerland",
+   "question": "What is the capital of Switzerland?",
+   "answer": "Bern",
+   "wrong": [
+    "Zurich",
+    "Geneva",
+    "Basel"
+   ],
+   "explanation": "The Swiss officially call Bern their 'federal city' rather than capital.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Bern",
+   "region": "europe"
+  },
+  {
+   "id": "which-country-has-the-longest-coastline",
+   "question": "Which country has the longest coastline?",
+   "answer": "Canada",
+   "wrong": [
+    "Russia",
+    "Norway",
+    "Indonesia"
+   ],
+   "explanation": "Counting its Arctic islands, Canada's coastline is more than 200,000 km long.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Canada",
+   "region": "world"
+  },
+  {
+   "id": "victoria-falls-lies-on-which-river",
+   "question": "Victoria Falls lies on which river?",
+   "answer": "Zambezi",
+   "wrong": [
+    "Congo",
+    "Limpopo",
+    "Nile"
+   ],
+   "explanation": "The falls are on the border between Zambia and Zimbabwe.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Victoria_Falls",
+   "region": "world"
+  },
+  {
+   "id": "what-is-the-capital-of-albania",
+   "question": "What is the capital of Albania?",
+   "answer": "Tirana",
+   "wrong": [
+    "Durrës",
+    "Shkodër",
+    "Vlorë"
+   ],
+   "explanation": "Tirana became Albania's capital in 1920.",
+   "source": "Wikipedia",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Tirana",
+   "region": "europe"
   }
  ]
 }

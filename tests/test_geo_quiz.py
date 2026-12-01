@@ -29,6 +29,19 @@ class GeoQuizCatalogueTests(unittest.TestCase):
                 self.assertEqual(len({q["answer"], *q["wrong"]}), 4)
                 self.assertTrue(q["explanation"].strip())
                 self.assertTrue(q["sourceUrl"].startswith("https://en.wikipedia.org/wiki/"))
+                self.assertIn(q["region"], {"europe", "world"})
+
+    def test_europe_preferred_but_world_included(self):
+        # Pete, 1 Dec 2026: prefer Europe, still include other countries.
+        days = [self.questions[i:i + 3] for i in range(0, len(self.questions), 3)]
+        europe = sum(q["region"] == "europe" for q in self.questions)
+        self.assertGreaterEqual(europe / len(self.questions), 0.6)
+        self.assertGreater(len(self.questions) - europe, 0)
+        later = days[3:]  # 29 Nov-1 Dec were published before the change
+        self.assertTrue(all(any(q["region"] == "europe" for q in d) for d in later))
+        self.assertGreaterEqual(sum(sum(q["region"] == "europe" for q in d) >= 2 for d in later) / len(later), 0.85)
+        for d in days:
+            self.assertEqual(len({q["answer"] for q in d}), 3)
 
 
 if __name__ == "__main__":

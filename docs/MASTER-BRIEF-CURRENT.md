@@ -1,10 +1,14 @@
 # MASTER BRIEF - CURRENT
 
-Version 7.14, 30 November 2026. Owner: Pete.
+Version 7.15, 1 December 2026. Owner: Pete.
 Repo: PostWorkCulture/daily-briefs
 Live: https://postworkculture.github.io/daily-briefs/
 
 This is the single source of truth. Preserve every requirement unless Pete explicitly supersedes it. Never change or remove an unrelated section, route, control, field, data source, link, colour treatment, or responsive behaviour. Flag conflicts before editing. Update this file and CHANGELOG.md after approved specification changes. Run QA-CHECKLIST.md after material work.
+
+## Geography quiz: Europe first (v7.15, 1 December 2026)
+
+- Pete: "Give a preference in the quiz questions for more Europe-based but still include other countries." Each question now has a `region` (`europe` or `world`). The bank grew from 174 to 267 questions (93 new European ones, same rules: stable facts, explanation, Wikipedia link), 168 European and 99 elsewhere. From 2 December nearly every day has 2 European questions and 1 from the rest of the world (78 of 86 days; every day has at least one European question). The sets already shown (29 Nov–1 Dec) are unchanged. The bank lasts 89 days (to 25 Feb 2027), then repeats.
 
 ## Coming up: next birthday instead of the clock change; Birthday tile removed (v7.14, 30 November 2026)
 
