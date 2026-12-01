@@ -1,10 +1,16 @@
 # MASTER BRIEF - CURRENT
 
-Version 7.15, 1 December 2026. Owner: Pete.
+Version 7.16, 1 December 2026. Owner: Pete.
 Repo: PostWorkCulture/daily-briefs
 Live: https://postworkculture.github.io/daily-briefs/
 
 This is the single source of truth. Preserve every requirement unless Pete explicitly supersedes it. Never change or remove an unrelated section, route, control, field, data source, link, colour treatment, or responsive behaviour. Flag conflicts before editing. Update this file and CHANGELOG.md after approved specification changes. Run QA-CHECKLIST.md after material work.
+
+## Geography above AI; another round or minimise (v7.16, 1 December 2026)
+
+- Pete: "Geography should appear above AI section then when the quiz is done it should ask if you want another round, if no is chosen then the section minimises." Home order: … Local news, Geography, AI (and Sweden), TV Picks, Dida.
+- When a round's three questions are answered, the tile asks `Another round?` with Yes/No. Yes shows `Round N` with three more questions; No shrinks the tile to one line (`Done for today · score`, with `Play another round`). The choice holds for the rest of the day on that device; the next day the tile opens with the new daily questions.
+- Extra round k uses the daily set due 43 + k days ahead, so the next six weeks of daily questions are never spoiled and replayed sets return about six weeks later. Up to 40 extra rounds a day. The daily score and streak count only the daily round.
 
 ## Geography quiz: Europe first (v7.15, 1 December 2026)
 

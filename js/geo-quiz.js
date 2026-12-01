@@ -36,7 +36,7 @@
   }
 
   function streak(store, today) {
-    const done = k => { const a = store[k]; return a && Object.keys(a).length >= (bank.perDay || 3); };
+    const done = k => { const a = store[k] || {}; return questionsFor(k).every(q => a[q.id]); };
     let k = done(today) ? today : shiftKey(today, -1), n = 0;
     while (done(k)) { n++; k = shiftKey(k, -1); }
     return n;
@@ -48,12 +48,21 @@
     return `<p class="geo-result ${ok ? 'is-right' : 'is-wrong'}"><b>${ok ? 'Correct.' : `It's ${esc(q.answer)}.`}</b> ${esc(q.explanation)} ${sourceLink(q)}</p>`;
   }
 
-  function render() {
-    const face = $('#geoFace'), detail = $('#geoDetail'), kicker = $('#geoKicker');
-    if (!face || !bank) return;
-    const today = londonKey(), qs = questionsFor(today), store = read(), mine = store[today] || {};
-    if (!qs.length) { face.innerHTML = '<p class="sky-empty">Today’s questions are unavailable.</p>'; return; }
-    face.innerHTML = `<ol class="geo-qs">${qs.map((q, i) => {
+  // Extra rounds (v7.16): round k (2, 3, ...) replays the day 43 + k days ahead, so
+  // the next six weeks of daily questions are never spoiled and a replayed set
+  // comes back about six weeks later (spaced repetition). Up to 40 extra rounds.
+  const MAX_EXTRA = 40;
+  const uiKey = () => `${storeKey()}:ui`;
+  function readUi(today) {
+    try { const u = JSON.parse(localStorage.getItem(uiKey()) || 'null'); if (u && u.date === today) return u; } catch (_) { /* fresh */ }
+    return { date: today, extra: 0, min: false };
+  }
+  function saveUi(u) { try { localStorage.setItem(uiKey(), JSON.stringify(u)); } catch (_) { /* per-device only */ } }
+  const roundSet = (today, k) => (k === 0 ? questionsFor(today) : questionsFor(shiftKey(today, 43 + k)));
+  const score = (qs, mine) => qs.filter(q => mine[q.id] === q.answer).length;
+
+  function questionList(qs, mine) {
+    return `<ol class="geo-qs">${qs.map((q, i) => {
       const picked = mine[q.id];
       const opts = q.options.map(o => {
         const cls = picked ? (o === q.answer ? ' is-answer' : o === picked ? ' is-picked' : '') : '';
@@ -61,15 +70,49 @@
       }).join('');
       return `<li class="geo-q${picked ? ' is-done' : ''}" style="--q:${i}"><p class="geo-text"><span class="geo-n">${i + 1}</span>${esc(q.question)}</p><div class="geo-opts" role="group" aria-label="Answers">${opts}</div><div aria-live="polite">${picked ? resultHtml(q, picked) : ''}</div></li>`;
     }).join('')}</ol>`;
-    const answered = qs.filter(q => mine[q.id]).length;
-    const right = qs.filter(q => mine[q.id] === q.answer).length;
+  }
+
+  function render() {
+    const face = $('#geoFace'), detail = $('#geoDetail'), kicker = $('#geoKicker'), tile = $('#geoTile');
+    if (!face || !bank) return;
+    const today = londonKey(), daily = questionsFor(today), store = read(), mine = store[today] || {}, ui = readUi(today);
+    if (!daily.length) { face.innerHTML = '<p class="sky-empty">Today’s questions are unavailable.</p>'; return; }
+    const current = roundSet(today, ui.extra);
+    const roundDone = current.every(q => mine[q.id]);
+    const dailyDone = daily.every(q => mine[q.id]);
     const run = streak(store, today);
-    if (kicker) kicker.textContent = answered === qs.length ? `${right}/${qs.length} today${run > 1 ? ` · ${run}-day streak` : ''}` : '3 questions a day';
+    const dailyScore = `${score(daily, mine)}/${daily.length} today${run > 1 ? ` · ${run}-day streak` : ''}`;
+    const rounds = ui.extra + 1;
+    const total = Array.from({ length: rounds }, (_, k) => roundSet(today, k)).reduce((t, qs) => [t[0] + score(qs, mine), t[1] + qs.length], [0, 0]);
+    const totalText = rounds > 1 ? `${total[0]}/${total[1]} across ${rounds} rounds` : dailyScore;
+    tile?.classList.toggle('geo-min', ui.min && roundDone);
+    if (kicker) kicker.textContent = dailyDone ? dailyScore : '3 questions a day';
+    if (ui.min && roundDone) {
+      face.innerHTML = `<div class="geo-mini"><p>Done for today · ${esc(totalText)}</p>${ui.extra < MAX_EXTRA ? '<button type="button" class="geo-pill" data-geo-round="yes">Play another round</button>' : ''}</div>`;
+    } else {
+      const label = ui.extra ? `<p class="geo-round">Round ${rounds}</p>` : '';
+      const ask = roundDone ? `<div class="geo-ask" role="group" aria-label="Another round?"><p><b>${score(current, mine)}/${current.length}</b>${ui.extra ? ` this round · ${esc(totalText)}` : ' today'} · Another round?</p>${ui.extra < MAX_EXTRA ? '<button type="button" class="geo-pill is-yes" data-geo-round="yes">Yes</button>' : ''}<button type="button" class="geo-pill" data-geo-round="no">No</button></div>` : '';
+      face.innerHTML = label + questionList(current, mine) + ask;
+    }
     const yesterday = questionsFor(shiftKey(today, -1)), ymine = store[shiftKey(today, -1)] || {};
     detail.innerHTML = `<section class="sheet-block"><h3>Yesterday’s answers</h3><ol class="geo-review">${yesterday.map(q => `<li><p class="geo-text">${esc(q.question)}</p><p><b>${esc(q.answer)}</b>${ymine[q.id] ? (ymine[q.id] === q.answer ? ' · you got it' : ` · you said ${esc(ymine[q.id])}`) : ''}</p><p>${esc(q.explanation)} ${sourceLink(q)}</p></li>`).join('')}</ol></section>`;
   }
 
   document.addEventListener('click', e => {
+    const round = e.target.closest('#geoFace [data-geo-round]');
+    if (round) {
+      const today = londonKey(), ui = readUi(today);
+      if (round.dataset.geoRound === 'yes') { if (ui.min) ui.min = false; else if (ui.extra < MAX_EXTRA) ui.extra += 1; }
+      else ui.min = true;
+      // From the minimised bar, "Play another round" starts the next round straight away.
+      if (round.closest('.geo-mini') && ui.extra < MAX_EXTRA) ui.extra += 1;
+      saveUi(ui);
+      render();
+      const tile = $('#geoTile');
+      if (ui.min) tile?.querySelector('.tile-open')?.focus({ preventScroll: true });
+      else $('#geoFace .geo-opt:not(:disabled)')?.focus({ preventScroll: true });
+      return;
+    }
     const btn = e.target.closest('#geoFace [data-geo-opt]');
     if (!btn || btn.disabled) return;
     const store = read(), today = londonKey();
