@@ -9,6 +9,7 @@ This is the single source of truth. Preserve every requirement unless Pete expli
 ## Geography above AI; another round or minimise (v7.16, 1 December 2026)
 
 - Pete: "Geography should appear above AI section then when the quiz is done it should ask if you want another round, if no is chosen then the section minimises." Home order: … Local news, Geography, AI (and Sweden), TV Picks, Dida.
+- Pete (same day): "and name it Todays Around the World Quizz." The tile and its sheet are titled **Today’s Around the World Quiz** (spelled "Quiz"); "Geography" remains the internal name (`#geoTile`, `geo-quiz.js`).
 - When a round's three questions are answered, the tile asks `Another round?` with Yes/No. Yes shows `Round N` with three more questions; No shrinks the tile to one line (`Done for today · score`, with `Play another round`). The choice holds for the rest of the day on that device; the next day the tile opens with the new daily questions.
 - Extra round k uses the daily set due 43 + k days ahead, so the next six weeks of daily questions are never spoiled and replayed sets return about six weeks later. Up to 40 extra rounds a day. The daily score and streak count only the daily round.
 

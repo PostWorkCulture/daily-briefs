@@ -2,6 +2,7 @@
 
 - **Pete**: "Geography should appear above AI section then when the quiz is done it should ask if you want another round, if no is chosen then the section minimises."
 - `index.html`: `#geoTile` moved between Local news and AI. `js/geo-quiz.js`: `Another round?` Yes/No after each completed round, extra rounds (`roundSet()`, day + 43 + k), minimised bar (`.geo-min`, `.geo-mini`) stored per day in `localStorage` (`geoQuiz:{profile}:ui`); streak now counts the daily round only. `css/geo-quiz.css`: prompt, pills, minimised bar. Version tags bumped.
+- Renamed on screen to **Today’s Around the World Quiz** (Pete: "and name it Todays Around the World Quizz"); the heading wraps to two lines on a 360 px phone, with no overflow.
 - **Validation**: Playwright on desktop and mobile: answer 3, Yes, round 2 has three new questions, answer, No, tile shrinks (97 px desktop) and stays minimised after reload, `Play another round` starts round 3; no page errors, no horizontal overflow. 223 tests and `responsive_ui_check.py` pass.
 
 ## 1 December 2026: Geography quiz prefers Europe (master brief v7.15)

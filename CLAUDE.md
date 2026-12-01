@@ -32,7 +32,7 @@ Never record invented data, sources or test results. Mark anything unverified as
 - **Live**: Pete https://postworkculture.github.io/daily-briefs/pete/ · Sofia https://postworkculture.github.io/daily-briefs/sofia/ (published from `main`).
 - **Front end** (`js/`, `css/`, loaded in order by `index.html`):
   - `js/app.js`: global `state` (declared with `const`, so it is **not** `window.state`), profile loading, paywall gate, greeting, weather/calendar/Arsenal/TV renderers.
-  - Renderer patches: `weather-met.js` (icons and 7-day forecast), `weather-extremes.js`, `calendar-view.js` (month view), `home-reminders.js` (bins, clocks, festive, birthdays; exposes `window.briefReminders` and fires `brief-reminders-updated`), `tabs-dida.js` (News, AI, Fun, Dida views, `showBriefView`, 7-day `briefWithinWeek`), `tv-feedback.js`, `tonight-cleanup.js`, `tv-picks-artwork.js`, `scenery-facts.js`, `dida-activities.js`, `dida-library.js`, `hq-birthday-balloons.js`, `story-images-enhance.js`, `arsenal-result-image.js`, `geo-quiz.js` (Geography tile; `window.briefGeoQuiz.questionsFor(dateKey)`).
+  - Renderer patches: `weather-met.js` (icons and 7-day forecast), `weather-extremes.js`, `calendar-view.js` (month view), `home-reminders.js` (bins, clocks, festive, birthdays; exposes `window.briefReminders` and fires `brief-reminders-updated`), `tabs-dida.js` (News, AI, Fun, Dida views, `showBriefView`, 7-day `briefWithinWeek`), `tv-feedback.js`, `tonight-cleanup.js`, `tv-picks-artwork.js`, `scenery-facts.js`, `dida-activities.js`, `dida-library.js`, `hq-birthday-balloons.js`, `story-images-enhance.js`, `arsenal-result-image.js`, `geo-quiz.js` (Geography tile, titled "Today’s Around the World Quiz"; `window.briefGeoQuiz.questionsFor(dateKey)`).
   - `js/sky-weather-fx.js`: canvas weather motion for the Weather tile (`window.skyWeatherFx.set(host, condition)`).
   - `js/living-sky.js` + `css/living-sky.css` (loaded last): the v7 Living sky Home, sky gradient, Your day line, bento tiles, detail sheets, footer Fact of the day, hidden white menu, back links and browser history.
 - **Data** (`data/`): `pete.json`, `sofia.json` (keys: `updatedLabel`, `worldFact`, `weather` incl. `daily`, `hourly`, `yesterdayExtremes`, `calendar`, `arsenal` (Pete only), `lead`, `interests`, `watch`, `watchAlternatives`, `sections` {AI, Arsenal news (Pete), Local news, Sweden (Sofia), Fun}, `refreshStatus`), `fact-catalog.json`, `fact-history.json`, `geo-quiz.json` (quiz bank: `startDate`, `perDay`, `questions[]` with `answer`, `wrong`, `explanation`, `sourceUrl`, `region` (europe/world); played in file order), `tv-picks-history.json`, `story-images.json`, `fun-catalog.json`, `occasions.json`, `calendar-colors.json`, `refresh-status.json`.
@@ -72,7 +72,7 @@ Never record invented data, sources or test results. Mark anything unverified as
 
 ## 6. Decision log (Pete's decisions, newest first)
 
-- **1 Dec 2026 (v7.16)**: Geography above AI; offer another round when done; No minimises the section.
+- **1 Dec 2026 (v7.16)**: Geography above AI; offer another round when done; No minimises the section. Title it "Today’s Around the World Quiz".
 - **1 Dec 2026 (v7.15)**: Quiz questions should prefer Europe but still include other countries.
 - **30 Nov 2026 (v7.14)**: Coming up counts down to the next birthday instead of the clock change; remove the duplicate Birthday tile at the bottom.
 - **30 Nov 2026**: Merge, publish and push automatically from now on (no need to ask before merging to `main`).
