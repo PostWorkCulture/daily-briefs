@@ -107,14 +107,22 @@ class LocalNewsOrderTests(unittest.TestCase):
         kept = refresh.within_news_window(items, now=now)
         self.assertEqual([item["title"] for item in kept], ["fresh", "edge"])
 
-    def test_hampton_court_counts_as_home_area_and_leads(self) -> None:
+    def test_hampton_court_counts_as_home_area_and_is_kept(self) -> None:
         items = [
             {"title": "Teddington market reopens", "summary": "", "source": "Teddington Nub News", "url": "https://teddington.nub.news/m", "publishedAt": "2026-11-27T10:00:00+00:00"},
             {"title": "Hampton Court Palace ice rink opens for the season", "summary": "", "source": "Surrey Comet", "url": "https://www.surreycomet.co.uk/hc", "publishedAt": "2026-11-25T10:00:00+00:00"},
         ]
         result = refresh.select_local_news(items, 12)
-        self.assertEqual(result[0]["title"], "Hampton Court Palace ice rink opens for the season")
-        self.assertTrue(result[0]["homeArea"])
+        # 1 Dec 2026 (Pete): shown newest first; the home-area story is kept and flagged.
+        self.assertEqual([item["title"] for item in result], ["Teddington market reopens", "Hampton Court Palace ice rink opens for the season"])
+        self.assertTrue(result[1]["homeArea"])
+
+    def test_home_area_wins_a_place_but_display_is_newest_first(self) -> None:
+        others = [{"title": f"Teddington story {i}", "summary": "", "url": f"https://example.com/t{i}",
+                   "publishedAt": f"2026-11-{20 + i:02d}T10:00:00+00:00"} for i in range(3)]
+        home = {"title": "East Molesey fair returns", "summary": "", "url": "https://example.com/m", "publishedAt": "2026-11-18T10:00:00+00:00"}
+        result = refresh.local_display(others + [home], 2)
+        self.assertEqual([item["title"] for item in result], ["Teddington story 2", "East Molesey fair returns"])
 
     def test_local_news_is_seven_days_only_and_never_widened(self) -> None:
         now = refresh.datetime(2026, 8, 25, 12, tzinfo=refresh.TZ)
@@ -236,10 +244,9 @@ class LocalNewsOrderTests(unittest.TestCase):
         # Home area items are flagged
         self.assertTrue(next(item for item in result if item["title"] == molesey_home["title"])["homeArea"])
         self.assertTrue(next(item for item in result if item["title"] == hurst_pool["title"])["homeArea"])
-        # 28 Nov 2026 (Pete): Molesey/Hampton Court lead, then everything else; each group newest first
-        self.assertEqual([item["title"] for item in result[:2]], [molesey_home["title"], hurst_pool["title"]])
-        rest = [item["publishedAt"] for item in result[2:]]
-        self.assertEqual(rest, sorted(rest, reverse=True))
+        # 1 Dec 2026 (Pete): home-area stories win a place, the whole list is newest first
+        stamps = [item["publishedAt"] for item in result]
+        self.assertEqual(stamps, sorted(stamps, reverse=True))
         # Home area story is visible in the top 10 displayed stories
         top_10_titles = titles[:10]
         self.assertIn(molesey_home["title"], top_10_titles)

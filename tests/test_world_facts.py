@@ -134,6 +134,20 @@ class WorldFactTests(unittest.TestCase):
         wild["editorialBoost"] = "wild"
         self.assertEqual(self._select([gentle, wild])["id"], "wild-ritual")
 
+    def test_culture_and_record_facts_beat_geography_facts(self):
+        # 1 Dec 2026 (Pete): cultures, traditions, world records, mind-blowing human facts.
+        place = fact("salt-flat-mirror", "human-first")
+        place["category"] = "Impossible landscape"
+        place["editorialBoost"] = "wild"
+        border = fact("enclave-maze", "human-first")
+        border["category"] = "Crazy borders"
+        border["editorialBoost"] = "wild"
+        ritual = fact("village-festival", "human-first")
+        ritual["category"] = "Living festive tradition"
+        self.assertEqual(self._select([place, border, ritual])["id"], "village-festival")
+        self.assertTrue(refresh.fact_on_theme({"category": "World record"}))
+        self.assertFalse(refresh.fact_on_theme({"category": "Extreme population record"}))
+
     def test_consecutive_days_avoid_the_same_category_when_possible(self):
         yesterday = fact("yesterday-record", "human-first")
         yesterday["category"] = "World record"

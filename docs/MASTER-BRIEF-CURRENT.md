@@ -1,10 +1,15 @@
 # MASTER BRIEF - CURRENT
 
-Version 7.17, 1 December 2026. Owner: Pete.
+Version 7.18, 1 December 2026. Owner: Pete.
 Repo: PostWorkCulture/daily-briefs
 Live: https://postworkculture.github.io/daily-briefs/
 
 This is the single source of truth. Preserve every requirement unless Pete explicitly supersedes it. Never change or remove an unrelated section, route, control, field, data source, link, colour treatment, or responsive behaviour. Flag conflicts before editing. Update this file and CHANGELOG.md after approved specification changes. Run QA-CHECKLIST.md after material work.
+
+## Local news strictly newest first; fact of the day on culture and records (v7.18, 1 December 2026)
+
+- Pete: "Local news is still not in most recent order." Local News (Home tile, News page and published data) is now shown strictly newest first. West/East Molesey and Hampton Court stories still get first claim on the 12 places, but no longer jump the order. Supersedes the v7.4 "displayed first" rule and the v7.11 grouping for Local News.
+- Pete: "Now that we have the geography quiz, make the fact of the day around cultures, traditions, Guinness world records or crazy mind-blowing facts." The daily fact is chosen from on-theme catalogue entries (traditions, rituals, festivals, music, dance, crafts, food, languages, people and tribes, world and human records, sacred and extraordinary human-made wonders) before anything else; place, landscape, border, remoteness and population-geography facts are only used if no on-theme fact has a usable high-resolution picture. All other fact rules (verified source, high-resolution picture, no repeats, same fact all day) are unchanged.
 
 ## Compact translucent menu (v7.17, 1 December 2026)
 

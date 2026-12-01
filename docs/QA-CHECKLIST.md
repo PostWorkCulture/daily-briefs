@@ -26,7 +26,8 @@ After every material change, report: Missing; Unexpectedly changed; Newly added;
 - [ ] v7.16: after a Geography round, `Another round?` appears; Yes gives three new questions (not the next six weeks of daily ones); No minimises the tile for the rest of the day; `Play another round` reopens it.
 - [ ] v7.14: Coming up shows bin, next birthday (with countdown) and festive date, no clock change; Home has no Birthday tile; the Birthday page still opens from the menu.
 - [ ] v7.13: the Home Arsenal tile shows no league position; after a recent result it also shows the next fixture (any competition).
-- [ ] v7.11: every news list (Home tiles, News, AI, Sweden, Arsenal Club news) is newest first within its groups (Molesey/Hampton Court first in Local; Claude/Anthropic first in AI).
+- [ ] v7.18: Local News is strictly newest first everywhere (Molesey/Hampton Court only win a place); the fact of the day is a culture, tradition, record or mind-blowing human fact unless none has a usable picture.
+- [ ] v7.11: every news list (Home tiles, News, AI, Sweden, Arsenal Club news) is newest first within its groups (Claude/Anthropic first in AI).
 - [ ] AI lists Anthropic/Claude stories first, newest first and contains no anthropic.com company/product pages or stock-quote pages.
 - [ ] The Weather tile motion matches the written condition (rain angle matches the icon, no rain for probability alone), pauses off-screen and is absent under reduced motion.
 - [ ] Refresh warnings name any Google News or publisher feed that returned nothing; no Bing source appears anywhere.

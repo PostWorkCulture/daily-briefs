@@ -660,7 +660,7 @@
     todayFace(data.calendar);
     arsenalTile(data.arsenal);
     comingFace();
-    newsTile('local', (window.briefHomeAreaFirst || newest)(withinWeek(data.sections?.['Local news'])).slice(0, 12), 6, 'No local stories from the last seven days.', 'news', 'Open News');
+    newsTile('local', (window.briefLocalOrder || ((x, n) => newest(x).slice(0, n)))(withinWeek(data.sections?.['Local news']), 12), 6, 'No local stories from the last seven days.', 'news', 'Open News');
     newsTile('ai', claudeFirst(withinWeek(data.sections?.AI)).slice(0, 10), 4, 'No AI stories from the last seven days.', 'ai', 'Open AI');
     newsTile('sweden', newest(withinWeek(data.sections?.Sweden)).slice(0, 10), 4, 'No Sweden stories from the last seven days.', 'news', 'Open News');
     didaTile();

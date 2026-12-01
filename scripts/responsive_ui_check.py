@@ -447,6 +447,7 @@ def check_viewport(browser, name: str) -> None:
                   return home(a) - home(b) || (Date.parse(b.publishedAt || '') || 0) - (Date.parse(a.publishedAt || '') || 0);
                 })
                 .slice(0, 12)
+                .sort((a,b) => (Date.parse(b.publishedAt || '') || 0) - (Date.parse(a.publishedAt || '') || 0))
                 .map(item => item.title);
               const group = [...document.querySelectorAll('#newsTabGroups .tab-group')]
                 .find(section => section.querySelector('h3')?.textContent.trim() === 'Local News');
@@ -456,7 +457,7 @@ def check_viewport(browser, name: str) -> None:
             """
         )
         if local_news_order["actual"] != local_news_order["expected"]:
-            raise AssertionError(f"{name}: Local News is not Molesey/Hampton Court first, then newest first: {local_news_order}")
+            raise AssertionError(f"{name}: Local News is not newest first (after Molesey/Hampton Court selection): {local_news_order}")
         # v7: up to 12 stories from the last seven days; fewer is correct, never padded.
         if len(local_news_order["actual"]) > 12:
             raise AssertionError(f"{name}: Local News must show at most 12 stories: {len(local_news_order['actual'])}")

@@ -243,6 +243,9 @@
   const HOME_AREA=/\b(?:west\s+molesey|east\s+molesey|molesey|hurst\s+(?:park|pool)|molesey\s+(?:heath|lock|boat\s+club)|apps\s+court\s+farm|imber\s+court|hampton\s+court)\b/i;
   function homeAreaFirst(items){const home=x=>HOME_AREA.test(`${x.title||''} ${x.summary||''}`)?0:1;return [...(items||[])].sort((a,b)=>home(a)-home(b)||(Date.parse(b.publishedAt||'')||0)-(Date.parse(a.publishedAt||'')||0))}
   window.briefHomeAreaFirst=homeAreaFirst;
+  // 1 Dec 2026 (Pete): Molesey/Hampton Court stories win a place, but Local news is shown newest first.
+  function localOrder(items,limit){return newestFirst(homeAreaFirst(items).slice(0,limit))}
+  window.briefLocalOrder=localOrder;
   function newestFirst(items){return [...(items||[])].sort((a,b)=>(Date.parse(b.publishedAt||'')||0)-(Date.parse(a.publishedAt||'')||0))}
 
   function didaIcon(name){
@@ -316,7 +319,7 @@
     const news=[];
     if(profile==='sofia'&&data.sections?.Sweden?.length)news.push(['Sweden',deduplicateNews(newestFirst(withinWeek(data.sections.Sweden))).slice(0,10)]);
     const whatsOnRegex=/\b(?:what['’]?s\s+(?:going\s+)?on|what\s+is\s+(?:going\s+)?on|things\s+to\s+do)\b/i;
-    const localNews=deduplicateNews(homeAreaFirst(withinWeek(data.sections?.['Local news']).filter(item=>!whatsOnRegex.test(`${item.title||''} ${item.summary||''}`)))).slice(0,12);
+    const localNews=newestFirst(deduplicateNews(homeAreaFirst(withinWeek(data.sections?.['Local news']).filter(item=>!whatsOnRegex.test(`${item.title||''} ${item.summary||''}`)))).slice(0,12));
     news.push(['Local News',localNews]);
     document.getElementById('newsTabGroups').innerHTML=news.map(x=>group(x[0],x[1])).join('');
     document.getElementById('aiTabGroups').innerHTML=group('',aiOrder(withinWeek(data.sections?.AI)).slice(0,10),'ai');

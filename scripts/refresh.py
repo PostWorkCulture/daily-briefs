@@ -292,6 +292,25 @@ def check_fact_image(item: dict) -> bool:
     return True
 
 
+# 1 Dec 2026 (Pete): with the daily geography quiz, the fact of the day is about
+# cultures, traditions, Guinness-style world records and mind-blowing human facts,
+# not places, landscapes, borders or population geography.
+FACT_THEME = re.compile(
+    r"tradition|ritual|festiv|dance|music|craft|cultur|culinary|theatre|drama|puppet|masquerade|song|sing|"
+    r"choral|vocal|poetr|epic|storytell|hospitality|record|people|human|tribe|indigenous|ancestor|sport|games|"
+    r"martial|carnival|procession|celebration|language|pilgrimage|monastic|funerary|mummif|initiation|weaving|"
+    r"textile|wine|heritage|custodians|instrument|polyphony|chant|sacred|spiritual|architectur|engineering|"
+    r"animals|labor|sanctuary|wonder", re.I)
+FACT_GEOGRAPHY = re.compile(
+    r"planet|landscape|border|faraway|space|geopolitic|settlement|population|remote|isolation|extreme life|"
+    r"survival|travel|labyrinth|people and nature|origins", re.I)
+
+
+def fact_on_theme(item: dict) -> bool:
+    category = str(item.get("category") or "")
+    return bool(FACT_THEME.search(category)) and not FACT_GEOGRAPHY.search(category)
+
+
 def world_fact_for_today(image_check=None) -> dict:
     try:
         catalog = json.loads(FACT_CATALOG.read_text(encoding="utf-8"))
@@ -351,13 +370,17 @@ def world_fact_for_today(image_check=None) -> dict:
         human_first = [item for item in unused if item.get("editorialPriority") == "human-first"]
         # Wild, jaw-dropping facts (tribes, rituals, records, extreme places) lead the queue.
         wild = [item for item in human_first if item.get("editorialBoost") == "wild"]
-        pool = wild or human_first
+        themed = [item for item in human_first if fact_on_theme(item)]
+        themed_wild = [item for item in themed if item in wild]
+        pool = themed_wild or themed or wild or human_first
         previous_id = used[-1].get("id") if used else None
         previous = next((item for item in catalog if item["id"] == previous_id), None)
         previous_category = str((previous or {}).get("category") or "").casefold()
         # Avoid two consecutive days of the same kind of fact when another is available.
         ordered = [item for item in pool if str(item.get("category") or "").casefold() != previous_category]
         ordered += [item for item in pool if item not in ordered]
+        # On-theme facts first; off-theme ones only if no on-theme fact has a usable picture.
+        ordered += [item for item in themed if item not in ordered]
         ordered += [item for item in human_first if item not in ordered]
         if image_check is None:
             selected = ordered[0] if ordered else None
@@ -1072,9 +1095,18 @@ def local_family_activity_item(item: dict) -> bool:
 
 
 def home_area_first(items: list[dict]) -> list[dict]:
-    """28 Nov 2026 (Pete): West/East Molesey and Hampton Court news and events lead
-    Local News; each group is newest first."""
+    """Selection priority: West/East Molesey and Hampton Court news and events first,
+    each group newest first (28 Nov 2026). Used to choose which stories make the list."""
     return sorted(items, key=lambda item: (0 if local_home_area_item(item) else 1, _neg_time(item)))
+
+
+def local_display(items: list[dict], limit: int | None = None) -> list[dict]:
+    """1 Dec 2026 (Pete): "Local news is still not in most recent order." Molesey and
+    Hampton Court stories still win a place first, but the list is shown newest first."""
+    chosen = home_area_first(items)
+    if limit is not None:
+        chosen = chosen[:limit]
+    return newest_first(chosen)
 
 
 def _neg_time(item: dict) -> float:
@@ -1199,7 +1231,7 @@ def select_local_news(items: list[dict], limit: int = 12) -> list[dict]:
         item["localPublication"] = local_publication_item(item)
         item["familyActivity"] = local_family_activity_item(item)
         item["homeArea"] = local_home_area_item(item)
-    return home_area_first(newest_news(selected, limit))
+    return local_display(newest_news(selected, limit))
 
 
 def local_news() -> list[dict]:
@@ -1878,7 +1910,7 @@ def resilient_section(section: str, build, minimum: int | None = None) -> list[d
         return fresh
     merged = fresh + carried
     if section == "Local news":
-        merged = home_area_first(merged)[:LOCAL_NEWS_LIMIT]
+        merged = local_display(merged, LOCAL_NEWS_LIMIT)
     elif section != "Fun":
         merged = newest_first(merged)
     CARRIED_SECTIONS[section] = (
@@ -1988,7 +2020,7 @@ def build_profiles() -> dict[str, dict]:
     ai, arsenal_news, local, sweden = (without_paywalled(x) for x in (ai, arsenal_news, local, sweden))
     # Final seven-day gate for Local, AI and Sweden (fresh and carried items alike).
     ai, local, sweden = (within_news_window(x) for x in (ai, local, sweden))
-    local = home_area_first(local)[:LOCAL_NEWS_LIMIT]
+    local = local_display(local, LOCAL_NEWS_LIMIT)
     for key in ("news", "transfers", "transferRumours"):
         if isinstance(arsenal.get(key), list):
             arsenal[key] = without_paywalled(arsenal[key])

@@ -1,3 +1,10 @@
+## 1 December 2026: Local news newest first; culture-and-records fact of the day (master brief v7.18)
+
+- **Pete**: "Local news is still not in most recent order. Now that we have geog quizz, make the fact of the day around cultures, traditions, guiness world records or crazy mind blowing facts."
+- Local news: `scripts/refresh.py` `local_display()` (home-area stories win a place, then newest first) replaces `home_area_first()` at all three call sites; `validate_brief.py` now asserts newest first; `js/tabs-dida.js` `briefLocalOrder()` and the Home tile use the same rule, so the live page is in date order straight away.
+- Fact of the day: `FACT_THEME`/`FACT_GEOGRAPHY` and `fact_on_theme()` in `refresh.py`; `world_fact_for_today()` picks on-theme facts first (88 of the 94 unused catalogue facts qualify; 6 nature/geography ones are held back). Next candidates include Vanuatu sand drawing, mariachi, flamenco, tango and gagaku. Today's fact is unchanged.
+- **Validation**: 225 tests pass (new: home-area keeps its place but display is newest first; culture/record facts beat geography facts). Local order on the current data is strictly newest first. `responsive_ui_check.py` passes. `validate_brief.py` fails locally only on "stale TV Picks" because the sandbox date is ahead of the data, not on these changes.
+
 ## 1 December 2026: Compact translucent menu with fluid hover (master brief v7.17)
 
 - **Pete**: "The burger menu should open as a smaller, more transparent menu that is aligned to the right and should also have some ultra modern, cool hover over effects that are very fluid."
