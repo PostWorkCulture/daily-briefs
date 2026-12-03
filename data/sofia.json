@@ -1,39 +1,48 @@
 {
-  "updatedLabel": "Wednesday, 2 December 2026 · refreshed 9:17am",
+  "updatedLabel": "Thursday, 3 December 2026 · refreshed 1:40pm",
   "edition": {
-    "date": "2026-12-02",
-    "slot": "morning",
-    "label": "Morning edition",
-    "publishedAt": "2026-12-02T09:17:04.694768+00:00"
+    "date": "2026-12-03",
+    "slot": "afternoon",
+    "label": "Afternoon edition",
+    "publishedAt": "2026-12-03T13:40:45.498250+00:00"
+  },
+  "refreshStatus": {
+    "date": "2026-12-03",
+    "degraded": false,
+    "carriedForward": {},
+    "toppedUpSections": {
+      "Local news": "11 fresh item(s), 3 carried from the previous edition"
+    },
+    "failedSteps": {}
   },
   "worldFact": {
-    "id": "italy-canto-a-tenore-pastoral-songs",
+    "id": "italy-opera-dei-pupi-sicily",
     "editorialPriority": "human-first",
-    "category": "Vocal music tradition",
+    "category": "Dramatic theatre tradition",
     "country": "Italy",
-    "place": "Canto a tenore pastoral songs",
+    "place": "Opera dei Pupi",
     "source": "UNESCO Intangible Cultural Heritage",
-    "sourceUrl": "https://ich.unesco.org/en/RL/canto-a-tenore-sardinian-pastoral-songs-00165",
-    "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Tenores_di_bitti_mialinu_pira_2.jpg?width=2400",
-    "imagePage": "https://commons.wikimedia.org/wiki/File:Tenores_di_bitti_mialinu_pira_2.jpg",
-    "photoCredit": "Gianni Careddu · CC BY-SA 3.0",
-    "fact": "Canto a tenore is an archaic Sardinian polyphonic singing style where deep guttural bass and baritone voices intentionally imitate the sounds of winds and bleating livestock.",
-    "locationContext": "Barbagia, Sardinia · Mediterranean Italy",
-    "date": "2026-12-02",
-    "sequence": 94,
-    "localImage": "assets/scenery/world-fact.webp?v=519377ae6113",
-    "imageWidth": 3840,
-    "imageHeight": 2560
+    "sourceUrl": "https://ich.unesco.org/en/RL/opera-dei-pupi-sicilian-puppet-theatre-00011",
+    "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Pupi%2C_Catania.JPG?width=2400",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Pupi%2C_Catania.JPG",
+    "photoCredit": "MisterGulp · CC BY-SA 3.0",
+    "fact": "Sicilian puppet theatre features heavy hand-carved wooden marionettes dressed in hand-beaten nickel-silver armour, manipulated on iron rods to stage epic medieval chivalric battles.",
+    "locationContext": "Palermo and Catania, Sicily · southern Italy",
+    "date": "2026-12-03",
+    "sequence": 95,
+    "localImage": "assets/scenery/world-fact.webp?v=27fe3321b4d5",
+    "imageWidth": 2663,
+    "imageHeight": 2084
   },
   "weather": {
-    "temp": "9°",
-    "summary": "Light rain",
-    "condition": "Light rain",
-    "currentRainChance": 60,
+    "temp": "10°",
+    "summary": "Mist",
+    "condition": "Mist",
+    "currentRainChance": 40,
     "daily": [
       {
         "date": "2026-12-03",
-        "high": 10,
+        "high": 11,
         "low": 9,
         "summary": "Light rain",
         "condition": "Light rain",
@@ -52,10 +61,10 @@
       {
         "date": "2026-12-05",
         "high": 10,
-        "low": 8,
+        "low": 7,
         "summary": "Fog",
         "condition": "Fog",
-        "rainChance": 10,
+        "rainChance": 4,
         "source": "Met Office"
       },
       {
@@ -71,14 +80,14 @@
         "date": "2026-12-07",
         "high": 8,
         "low": 3,
-        "summary": "Fog",
-        "condition": "Fog",
-        "rainChance": 4,
+        "summary": "Mist",
+        "condition": "Mist",
+        "rainChance": 10,
         "source": "Met Office"
       },
       {
         "date": "2026-12-08",
-        "high": 9,
+        "high": 8,
         "low": 5,
         "summary": "Cloudy",
         "condition": "Cloudy",
@@ -88,7 +97,7 @@
       {
         "date": "2026-12-09",
         "high": 10,
-        "low": 6,
+        "low": 7,
         "summary": "Cloudy",
         "condition": "Cloudy",
         "rainChance": 20,
@@ -100,48 +109,53 @@
         "time": "08:00",
         "temp": 9,
         "rainChance": 70,
-        "condition": "Light rain"
+        "condition": "Light rain",
+        "earlier": true
       },
       {
         "time": "09:00",
         "temp": 9,
         "rainChance": 60,
-        "condition": "Light rain"
+        "condition": "Light rain",
+        "earlier": true
       },
       {
         "time": "10:00",
         "temp": 10,
         "rainChance": 60,
-        "condition": "Light rain"
+        "condition": "Light rain",
+        "earlier": true
       },
       {
         "time": "11:00",
         "temp": 10,
         "rainChance": 50,
-        "condition": "Light rain"
+        "condition": "Light rain",
+        "earlier": true
       },
       {
         "time": "12:00",
         "temp": 10,
         "rainChance": 50,
-        "condition": "Mist"
+        "condition": "Mist",
+        "earlier": true
       },
       {
         "time": "13:00",
         "temp": 10,
-        "rainChance": 70,
-        "condition": "Light rain"
+        "rainChance": 20,
+        "condition": "Mist"
       },
       {
         "time": "14:00",
         "temp": 10,
-        "rainChance": 70,
-        "condition": "Light rain"
+        "rainChance": 40,
+        "condition": "Mist"
       },
       {
         "time": "15:00",
-        "temp": 10,
-        "rainChance": 70,
+        "temp": 11,
+        "rainChance": 60,
         "condition": "Light rain"
       },
       {
@@ -171,13 +185,13 @@
       {
         "time": "20:00",
         "temp": 10,
-        "rainChance": 50,
+        "rainChance": 40,
         "condition": "Fog"
       },
       {
         "time": "21:00",
         "temp": 10,
-        "rainChance": 30,
+        "rainChance": 40,
         "condition": "Fog"
       },
       {
@@ -189,7 +203,7 @@
       {
         "time": "23:00",
         "temp": 10,
-        "rainChance": 20,
+        "rainChance": 30,
         "condition": "Fog"
       }
     ],
@@ -204,37 +218,37 @@
     "location": "West Molesey, KT8 2LE",
     "forecastPoint": "Hampton W Wks",
     "yesterdayExtremes": {
-      "dateLabel": "Tuesday 1 December 2026",
+      "dateLabel": "Wednesday 2 December 2026",
       "source": "Met Office",
       "sourceUrl": "https://weather.metoffice.gov.uk/observations/weather-extremes",
       "hot": {
-        "location": "Bramham",
-        "town": "Leeds",
-        "county": "West Yorkshire",
+        "location": "Exeter Airport No 2",
+        "town": "Exeter",
+        "county": "Devon",
         "country": "England",
-        "displayLocation": "Leeds, West Yorkshire",
-        "value": "15.9°C",
+        "displayLocation": "Exeter, Devon",
+        "value": "14.1°C",
         "photo": {
-          "src": "assets/weather-extremes/hot.webp?v=827293d1c3cf",
-          "page": "https://commons.wikimedia.org/wiki/File:Bridgeworks_on_the_A1_Upgrading_Wetherby_-_geograph.org.uk_-_706946.jpg",
-          "credit": "Richard Kay · CC BY-SA 2.0",
-          "alt": "Bridgeworks on the A1 Upgrading Wetherby The A1 trunk road is currently being upgraded to motorway standard between Bramham Cross Roads and Kirk Deighton. Here the Wetherby Bypass Bypass (yes, this is the second bypass of the market town to be built since the 1950s) is being widened at the crossing of the River Wharfe.",
+          "src": "assets/weather-extremes/hot.webp?v=f7b0cc58b102",
+          "page": "https://commons.wikimedia.org/wiki/File:ExeterAirportUK.jpg",
+          "credit": "Roger Cornfoot · CC BY-SA 2.0",
+          "alt": "Exeter, Devon",
           "width": 1600,
           "height": 900
         }
       },
       "cold": {
-        "location": "Malham Tarn",
-        "town": "Malham",
-        "county": "North Yorkshire",
+        "location": "Kielder Castle",
+        "town": "Kielder",
+        "county": "Northumberland",
         "country": "England",
-        "displayLocation": "Malham, North Yorkshire",
-        "value": "8.9°C",
+        "displayLocation": "Kielder, Northumberland",
+        "value": "2.2°C",
         "photo": {
-          "src": "assets/weather-extremes/cold.webp?v=3e6628b05ea4",
-          "page": "https://commons.wikimedia.org/wiki/File:A_view_from_the_path_to_Janet%27s_Foss_past_Mires_Barn,_Malham_-_geograph.org.uk_-_7272829.jpg",
-          "credit": "habiloid · CC BY-SA 2.0",
-          "alt": "A view from the path to Janet's Foss past Mires Barn, Malham",
+          "src": "assets/weather-extremes/cold.webp?v=1d24ed8ba8e7",
+          "page": "https://commons.wikimedia.org/wiki/File:Kielder_water_uk_-_panoramio.jpg",
+          "credit": "Jim Walton · CC BY 3.0",
+          "alt": "Kielder Water in Kielder, Northumberland",
           "width": 1600,
           "height": 900
         }
@@ -242,21 +256,6 @@
     }
   },
   "calendar": [
-    {
-      "title": "Playball - PU 3.45PM (main playground)",
-      "summary": "",
-      "url": "",
-      "start": "2026-12-01T00:00:00+00:00",
-      "end": "2026-12-02T00:00:00+00:00",
-      "date": "2026-12-01",
-      "time": "All day",
-      "allDay": true,
-      "color": "#ff887c",
-      "colorId": "4",
-      "googleEventId": "07p6b7rk3kikg3q6492ks4bkua_R20261201",
-      "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
     {
       "title": "Flu Jab - 3:30 (Hampton Pharmacy TW12 3YH)",
       "summary": "",
@@ -270,21 +269,6 @@
       "colorId": null,
       "googleEventId": "65i3edhnccqm2b9h6sqjib9k60p62bb1ckrj2b9hcgsjcp1g6oqj6ob4cg",
       "calendarColorSource": "calendar-default",
-      "feed": "4886e929"
-    },
-    {
-      "title": "See Nonna",
-      "summary": "",
-      "url": "",
-      "start": "2026-12-02T00:00:00+00:00",
-      "end": "2026-12-03T00:00:00+00:00",
-      "date": "2026-12-02",
-      "time": "All day",
-      "allDay": true,
-      "color": "#ff887c",
-      "colorId": "4",
-      "googleEventId": "c8pjge9j6spj8b9m70r6cb9kcpgj4bb1cpgjeb9n6krjccb66oojec1mco",
-      "calendarColorSource": "google",
       "feed": "4886e929"
     },
     {
@@ -333,21 +317,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "Football 10-11am",
-      "summary": "",
-      "url": "",
-      "start": "2026-12-06T00:00:00+00:00",
-      "end": "2026-12-07T00:00:00+00:00",
-      "date": "2026-12-06",
-      "time": "All day",
-      "allDay": true,
-      "color": "#51b749",
-      "colorId": "10",
-      "googleEventId": "6os6cc9lcdij6b9gc4qj0b9k6lh34b9p6sojeb9j6go3cp1i6or66d1k6c",
-      "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
-    {
       "title": "See Kate and Family",
       "summary": "",
       "url": "",
@@ -359,6 +328,21 @@
       "color": "#ff887c",
       "colorId": "4",
       "googleEventId": "chgj4dr468sjabb56go38b9k60o38b9o6lijib9jc9j3gc326cpj8dr6ck",
+      "calendarColorSource": "google",
+      "feed": "4886e929"
+    },
+    {
+      "title": "Football 10-11am",
+      "summary": "",
+      "url": "",
+      "start": "2026-12-06T00:00:00+00:00",
+      "end": "2026-12-07T00:00:00+00:00",
+      "date": "2026-12-06",
+      "time": "All day",
+      "allDay": true,
+      "color": "#51b749",
+      "colorId": "10",
+      "googleEventId": "6os6cc9lcdij6b9gc4qj0b9k6lh34b9p6sojeb9j6go3cp1i6or66d1k6c",
       "calendarColorSource": "google",
       "feed": "4886e929"
     },
@@ -498,6 +482,21 @@
       "feed": "4886e929"
     },
     {
+      "title": "Pete Office",
+      "summary": "",
+      "url": "",
+      "start": "2026-12-21T00:00:00+00:00",
+      "end": "2026-12-22T00:00:00+00:00",
+      "date": "2026-12-21",
+      "time": "All day",
+      "allDay": true,
+      "color": "#7ae7bf",
+      "colorId": "2",
+      "googleEventId": "2qhtko3pett9rat8mhqjbjl1vi",
+      "calendarColorSource": "google",
+      "feed": "4886e929"
+    },
+    {
       "title": "XMAS BREAK",
       "summary": "",
       "url": "",
@@ -524,21 +523,6 @@
       "color": "#7ae7bf",
       "colorId": "2",
       "googleEventId": "3v3g7b8i8ak713e7kb0udbupru",
-      "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
-    {
-      "title": "Pete Office",
-      "summary": "",
-      "url": "",
-      "start": "2026-12-21T00:00:00+00:00",
-      "end": "2026-12-22T00:00:00+00:00",
-      "date": "2026-12-21",
-      "time": "All day",
-      "allDay": true,
-      "color": "#7ae7bf",
-      "colorId": "2",
-      "googleEventId": "2qhtko3pett9rat8mhqjbjl1vi",
       "calendarColorSource": "google",
       "feed": "4886e929"
     },
@@ -648,21 +632,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "Football 10-11am",
-      "summary": "",
-      "url": "",
-      "start": "2027-01-03T00:00:00+00:00",
-      "end": "2027-01-04T00:00:00+00:00",
-      "date": "2027-01-03",
-      "time": "All day",
-      "allDay": true,
-      "color": "#51b749",
-      "colorId": "10",
-      "googleEventId": "cks68cpgcdh36b9h6sqmab9k6ssjebb168om6b9h61gjaohmc4o3ee1pcg",
-      "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
-    {
       "title": "Clara's b-day party",
       "summary": "",
       "url": "",
@@ -674,6 +643,21 @@
       "color": "#dbadff",
       "colorId": "3",
       "googleEventId": "ccrm6dr560oj0b9k70s30b9kccojibb164om8bb16krm6or3cpgjee35cg",
+      "calendarColorSource": "google",
+      "feed": "4886e929"
+    },
+    {
+      "title": "Football 10-11am",
+      "summary": "",
+      "url": "",
+      "start": "2027-01-03T00:00:00+00:00",
+      "end": "2027-01-04T00:00:00+00:00",
+      "date": "2027-01-03",
+      "time": "All day",
+      "allDay": true,
+      "color": "#51b749",
+      "colorId": "10",
+      "googleEventId": "cks68cpgcdh36b9h6sqmab9k6ssjebb168om6b9h61gjaohmc4o3ee1pcg",
       "calendarColorSource": "google",
       "feed": "4886e929"
     },
@@ -1024,32 +1008,32 @@
     }
   ],
   "lead": {
-    "title": "Valiant display ends in defeat for Scotland against Sweden",
+    "title": "Sweden: New ViDA VAT rules take effect in January 2027",
     "summary": "",
-    "meta": "Wed 2 Dec",
-    "publishedAt": "2026-12-02T01:17:11+00:00",
-    "source": "Scottish Football Association",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUEdLX21QSWh6MHBBN3hVTTdYcHhiajk0aGM0dGdaY3g4UGlMNXFpRU8wRTZuUVRtS1JqRmNhNGdqT0RVdXRjT1lXVndfVTRQSkNHZVlRUVo3YjdTNlV2eG5XSDZTc0Q1UUgxMWtXdTZDdGItWG9XamVPZGI0V3lzd2dEQS1DbmI5U3F4T3AyTUJlUmJ4WVZ2Nk11TQ?oc=5",
+    "meta": "Thu 3 Dec",
+    "publishedAt": "2026-12-03T12:00:00+00:00",
+    "source": "Global VAT Compliance",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUGliMnZvN2lNNF9sT015ZGVnSHlDOV9fQThiWjBrV0xURjl2R2g2allFaUw0WUR4dEdiVVBSM0Z4bHJsUzlwcWVMeWpHMTNBUVRYMkpGVG5ZNnk2RE1WalZZQ1RrT2pkSS1JNUpkeHpaRlJrVS04ZVJTVk5XUHcyeUowUQ?oc=5",
     "contentType": "article"
   },
   "interests": [
     {
-      "title": "Valiant display ends in defeat for Scotland against Sweden",
+      "title": "Sweden: New ViDA VAT rules take effect in January 2027",
       "summary": "",
-      "meta": "Wed 2 Dec",
-      "publishedAt": "2026-12-02T01:17:11+00:00",
-      "source": "Scottish Football Association",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUEdLX21QSWh6MHBBN3hVTTdYcHhiajk0aGM0dGdaY3g4UGlMNXFpRU8wRTZuUVRtS1JqRmNhNGdqT0RVdXRjT1lXVndfVTRQSkNHZVlRUVo3YjdTNlV2eG5XSDZTc0Q1UUgxMWtXdTZDdGItWG9XamVPZGI0V3lzd2dEQS1DbmI5U3F4T3AyTUJlUmJ4WVZ2Nk11TQ?oc=5",
+      "meta": "Thu 3 Dec",
+      "publishedAt": "2026-12-03T12:00:00+00:00",
+      "source": "Global VAT Compliance",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUGliMnZvN2lNNF9sT015ZGVnSHlDOV9fQThiWjBrV0xURjl2R2g2allFaUw0WUR4dEdiVVBSM0Z4bHJsUzlwcWVMeWpHMTNBUVRYMkpGVG5ZNnk2RE1WalZZQ1RrT2pkSS1JNUpkeHpaRlJrVS04ZVJTVk5XUHcyeUowUQ?oc=5",
       "contentType": "article",
       "section": "Sweden"
     },
     {
-      "title": "Kingston drivers gain new ways to pay for parking across the borough",
+      "title": "'Already too many HGVs': Esher residents push back at plans to increase lorry traffic at council depot",
       "summary": "",
-      "meta": "Wed 2 Dec",
-      "publishedAt": "2026-12-02T08:47:38+00:00",
-      "source": "Kingston Nub News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXVOZm84TlB1a21MV210dGczQjc0VkZxWE8yQ0RrRXZZMUtWU2U2NmU1bVBjVVRVSmx3RDJ1SlVuazhXLVc4TTNackdqR24zMXNkcHNhMzgtUWlwU1RHN1JJeUphQ002V0tscVZmWWdiVUgxOEJ6ZXc1S2ZsZVdxSUkwUnZhc2psdV94aTE5SkNLQ1MxOU1DbFppNnJEb3RnSUMxWGpJNkh5WWRPWVY4b19BanZxNGx5?oc=5",
+      "meta": "Thu 3 Dec",
+      "publishedAt": "2026-12-03T12:01:00+00:00",
+      "source": "Surrey Live",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVUoxZkF4YnYtM2hCZ1ZqQngyTUJZUTZXaWVOMUdOMTBKdjVEanRLcVdBUDFUQUdva2RJb1ZuVU05RWFUenp0QmZPbjBhUVVtaVNCTkdvY3ZRaEs3UFVjR25FeWFPeFZvbjBoU1pxbDR2emxrNDhlZXRPUnJ4X1hvQ2wtdmh3RFFaeGpGS0w1blViSHZ3NFHSAZYBQVVfeXFMTlVKMWZBeGJ2LTNoQmdWakJ4Mk1CWVE2V2llTjFHTjEwSnY1RGp0S3FXQVAxVEFHb2tkSW9WblVNOUVhVHp6dEJmT24wYVFVbWlTQk5Hb2N2UWhLN1BVY0duRXlhT3hWb24waFNacWw0dnpsazQ4ZWV0T1JyeF9Yb0NsLXZod0RRWnhqRktMNW5VYkh2dzRR?oc=5",
       "contentType": "article",
       "localPublication": true,
       "familyActivity": false,
@@ -1057,12 +1041,12 @@
       "section": "Local"
     },
     {
-      "title": "‘Silo’ Season 4 release date, cast, trailer, and more",
+      "title": "'Silo' Season 3, episode 8: We may finally know how the world ends",
       "summary": "",
-      "meta": "Tue 1 Dec",
-      "publishedAt": "2026-12-01T15:00:00+00:00",
-      "source": "Decider",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOX3FGRmFIYkV2ZnYwVTU2a3lYaV9UaGZENE1Zc2hZZFh6R19uVnYwWnpVVlI2ek82dlpycEdiWGF3Y19WTk1ReWdaWS1QSDlCRDFCMmJLY1AxcEdSSjdReUN3UHVnWHJmTDJiaFNuM2M0Y05zalJfUEQzZzl1R2RPSDdaSkt1NWNwWUtOdkc3b285M3FlZGtwRllMLVZqbkxnOWlFUG5FRnZ4NDA?oc=5",
+      "meta": "Thu 3 Dec",
+      "publishedAt": "2026-12-03T04:04:48+00:00",
+      "source": "Mashable",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRldDSXl2WThSZmJUbVpIc3ZwWmdpbHMtUXplMWs4WnVydGFzTFFZcGFSY25kV3J4aFphWDNMV3VXTGszMU1LMHdPdjdjT3VUYWRpaEFuZVA1NHQ4YzQwbE1Yejl6VXVwdU1VR1ZTeURoYnFva3hwdU50cFI1ajZIdmdldw?oc=5",
       "contentType": "article",
       "preferenceScore": 100,
       "section": "Watch"
@@ -1089,34 +1073,33 @@
       "programmeType": "Documentary",
       "genres": [],
       "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-02",
-      "preferenceScore": 611.8
+      "generatedDate": "2026-12-03",
+      "preferenceScore": 605.7
     },
     {
-      "title": "World War II: Behind Enemy Lines",
-      "summary": "Witness one US Army unit's battles, bravery and covert missions from D-Day to V-E Day in never-before-seen restored footage and rare firsthand accounts.",
-      "meta": "Netflix · New today",
-      "source": "Netflix",
-      "channel": "Netflix",
-      "releaseDate": "2026-12-02",
-      "releaseDateLabel": "New today",
-      "url": "https://www.netflix.com/title/81958050",
-      "badge": "Documentary",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635481.jpg",
-      "artworkAlt": "World War II: Behind Enemy Lines programme artwork",
+      "title": "Forensics: Catching the Killer",
+      "summary": "True crime series exploring the huge part forensic science plays in murder investigations and catching killers.",
+      "meta": "Sky Crime · Available since Sat 28 Nov",
+      "source": "Sky Crime",
+      "channel": "Sky Crime",
+      "releaseDate": "2026-11-28",
+      "releaseDateLabel": "Available since Sat 28 Nov",
+      "url": "https://www.nowtv.com/watch/forensics-catching-the-killer/iYEQYZaTURDhxqFbdBt679",
+      "badge": "True crime",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/483/1207937.jpg",
+      "artworkAlt": "Forensics: Catching the Killer programme artwork",
       "artworkSource": "TVMaze",
-      "airdate": "2026-12-02",
-      "showId": 96176,
-      "episodeId": 3841248,
+      "airdate": "2026-11-28",
+      "showId": 59349,
+      "episodeId": 3823892,
       "contentType": "tv-pick",
       "programmeType": "Documentary",
       "genres": [
-        "War",
-        "History"
+        "Crime"
       ],
       "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-02",
-      "preferenceScore": 503.7
+      "generatedDate": "2026-12-03",
+      "preferenceScore": 521.2
     },
     {
       "title": "The Hunting Wives",
@@ -1142,77 +1125,92 @@
         "Mystery"
       ],
       "interestLane": "dark-scripted",
-      "generatedDate": "2026-12-02",
-      "preferenceScore": 528.9
+      "generatedDate": "2026-12-03",
+      "preferenceScore": 520.9
     }
   ],
   "sections": {
     "Sweden": [
       {
-        "title": "Valiant display ends in defeat for Scotland against Sweden",
+        "title": "Sweden: New ViDA VAT rules take effect in January 2027",
         "summary": "",
-        "meta": "Wed 2 Dec",
-        "publishedAt": "2026-12-02T01:17:11+00:00",
-        "source": "Scottish Football Association",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUEdLX21QSWh6MHBBN3hVTTdYcHhiajk0aGM0dGdaY3g4UGlMNXFpRU8wRTZuUVRtS1JqRmNhNGdqT0RVdXRjT1lXVndfVTRQSkNHZVlRUVo3YjdTNlV2eG5XSDZTc0Q1UUgxMWtXdTZDdGItWG9XamVPZGI0V3lzd2dEQS1DbmI5U3F4T3AyTUJlUmJ4WVZ2Nk11TQ?oc=5",
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T12:00:00+00:00",
+        "source": "Global VAT Compliance",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUGliMnZvN2lNNF9sT015ZGVnSHlDOV9fQThiWjBrV0xURjl2R2g2allFaUw0WUR4dEdiVVBSM0Z4bHJsUzlwcWVMeWpHMTNBUVRYMkpGVG5ZNnk2RE1WalZZQ1RrT2pkSS1JNUpkeHpaRlJrVS04ZVJTVk5XUHcyeUowUQ?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Scotland face struggle to qualify for Women’s World Cup after Vinberg lifts Sweden",
+        "title": "Swedish head of PWM has returned to SEB: Generational shift is \"a huge opportunity\"",
         "summary": "",
-        "meta": "Wed 2 Dec",
-        "publishedAt": "2026-12-02T02:30:00+00:00",
-        "source": "The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUFc0MnRwR2h6a1ZKQWpTeHQ5cUx6X3RUSmRZWHNLR0lnUEVBdGg5WlU3MGlPU1ptV290Rkw1T3p6cDloQ3dZYlJWbmdTVlRGS1VvLWM5d0FJZjltVFlheVFUeWxaNkg1TDdHQjEyNEFIWURKcG1YaEx0N09RbTNUR2E4WXNKT3VvcGNsQ2YtZXp0bzZyMmtzSkl3TTljckFuQktLZTFnZGY1Z1lHWmZMQVd3?oc=5",
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T09:44:11+00:00",
+        "source": "AMWatch",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zT0IxS0VEX0NqMll4YThiNWR1bnZnemRZcTNtdXVNQ1JYSFlGQTV0RGR1bzV0ekc5MThlOWw4eTZ6aHdTMWg4V2NNVUx3d2RI?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Highlights: Scotland 0-2 Sweden",
+        "title": "CBRE names managing director of advisory services for Sweden",
         "summary": "",
-        "meta": "Tue 1 Dec",
-        "publishedAt": "2026-12-01T22:21:46+00:00",
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T12:36:20+00:00",
+        "source": "Green Street News",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZGRVSEI0ZTF4OVhXYzdmSmJNMTFvYmZ0aXJDdW1pTV9mdFRSZWxxeTBHTzAxYko0SzJFSTc5bGUzOGYzQk9KTkxUOTBFN3RiZkxUSFhpU1pIc0tmTW1QR1NBMFd1MlBYTDBFQXpQWXlfdGtvMUJNTkR0WndTMWZSQ2pVOVFFRWRaUlR1b3BmaGUwZ1NCQUhiMUZhMUtwZw?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Green-leaning party could tilt Sweden's new government more towards wind power",
+        "summary": "",
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T07:08:18+00:00",
+        "source": "Recharge News",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQX01xM1dkSXMtWndpZm1KdjhMLW5INFJfUXlaeDQ5WTFPOFVVQlBEQ2FnckNfR3VUcVhJSTFtLWM1OE9kYmdQQlhZMlQwRHNuSGVsbjBRMTI0bmp6Wkx5OFlLUkxDblhyZ2xjbmxFbERxMnF1NW5OelhjbDdlNm1TYnY3U2FVcXFNTDFYUlc0eWIyeU5STlF1TE9ERUJqOWlUeW93VDFxZXllcmNYTy11bzJITW1jVDc3TjJFN2dCSFcyLUR3QlE?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Scotland confirm Nicola Docherty leg break in Sweden defeat",
+        "summary": "",
+        "meta": "Wed 2 Dec",
+        "publishedAt": "2026-12-02T16:39:55+00:00",
         "source": "BBC",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MNUxIV2ZoTE04clpCb1RpcEVacnZKZGF1YjdEZXAxeFZseWZWTlIwWlRRdkRPUnpPMlhpMkE3bHljVFR0bTlZcnBlRkcwb05qUVJ5TV92b0xzYzNo?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tQXVtTDZnR3ZpLXFiVVIzcEd5djZtWF9razhWN2oxRzhYdGlnd1JkQkNUNEM1RlpMS1NKM0VLeHVoYTJ6bUJLbVpoZDhiLW5UdnV2SWJ6V0wtU3hGT1BjWkVLUWJrekEz?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Sweden’s Grafir receives €2 million to expand bio-graphite production",
-        "summary": "",
-        "meta": "Wed 2 Dec",
-        "publishedAt": "2026-12-02T08:24:34+00:00",
-        "source": "GMK Center",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbFRWUnV4X2FodUUyTmkxa2MyRHpYM2NObERCNWFHRGJUb0pwcGJjVTk0Y0RaMTk0dnVza2pYZnh2WGc1RkdjY1Y4UXBFa2pGZkhpODM4djZtaHhFYkFVR05KMW15aTZOVHFOM0poQjFpRlpVSmx3XzRyQ2p5SnFucnpuWDBfZUlfRWprY3A1Vk5RT1M3cHh2SzBnbzNiZ9IBowFBVV95cUxQNlNXZlZZUk9JRE43TmE0NkF1MV9fVDRQMWxZTkFkWFFHUWZOY3ZMdG5wQVlFcDA5VHBUdFdLQWFpVWpwLVJ3MkZHbmpPNEQ1V0sydFMyc3JFUEhaR1BFSU1BUmhJSXdzckZ2eWkzSjlpbzBDMjJJRDhqby11ckN4dnJ3bFJRb3hfVFoyZDY5Qi1YLWJOdmU5c1JGZUpzNjRQSnlj?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Falling demand for sustainable transport impacting Sweden’s climate goals",
-        "summary": "",
-        "meta": "Wed 2 Dec",
-        "publishedAt": "2026-12-02T07:00:00+00:00",
-        "source": "Sustainability Online",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQkRWWDg3TGZYV2dxSnZtLXh4dExUVENJbHluWVF4OURib20zLUFocHZIZ3Q2cDczN01KNnVmWjZ5cEcwTldrcTViYkN6OHJ1M1czdUhKWHdMdWZKRTlFaEFOc2U0aEFkX3o3UGNQZG11blBJaDJSYTdaSEl5aWoyUmg3QV9HS0ZtU0ZSbm5lTy0xZ2gzdmZWcFFwR1NWcFhXMl9UeE94MzhMTllTcGlnaQ?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "GlobalConnect brings new subsea cable ashore to strengthen Sweden–Finland connectivity",
-        "summary": "",
-        "meta": "Wed 2 Dec",
-        "publishedAt": "2026-12-02T07:00:00+00:00",
-        "source": "Mynewsdesk",
-        "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQaS1na2YwMXkxUDZOZ1ZlaUNYbWt4a0NXZmk2b0Q4dkNnbVBhcF9vemJlaF95Y1FOTmFOQmJZYjNLdlRjRklFYmdPcDY5ajRLMWFadnRCNnV0bEpjcWFmR2tsRFRUR09sZlpkRjlYUTNHek90S2dNUzVNbTVKRkhrNHZaTkQxbEc3S2t0QVdDRktTTWlXVVZPZm1EdGRRREg5ME9QdmxmX3VxQURQdGRHZVFMcWR6eXZUTGlzcEU3Tm1HbVpKckptaW5wUURKVk9lb1VKXzIxUDJOMjJ4SXZyd2lzX0RiZzhrUHJFU0lrOER3NDNkSHdWRzdnd0pGOEZ3bERXckN3akJ0M0dLSkVaU3hqa2t0Zi1MRDEtdGxESmNlQVZnMDlRQ1hwNmNRRWhfQUlmNmw3bTJubS01UGNiU05YOTIzQQ?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Greta Thunberg warns fascism rising ‘everywhere’ as Swedish far right rally",
+        "title": "Ulf Kristersson re-elected as Swedish prime minister despite losing election",
         "summary": "",
         "meta": "Tue 1 Dec",
-        "publishedAt": "2026-12-01T12:27:42+00:00",
-        "source": "Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQk44QzRraGJ1emlKbDU0QVlDcGhMRkxUdFV3b0pXajM5ZGdCMXJkLWhUQVlRWl9nb3VzNkRqNkh5V1RLWmhHSFpUbE1sSEVuNTh1OEVoaGdKTGdvaHdnSUl6RDNRVW85eFQzNlRXYjQ4MHppanhpSkRIUHIza1Q1cXlR0gGHAUFVX3lxTE1LQXRvQ0pxTDZQbXVzYnIyVnNxNlMxQVA4RDQ5NEV6MTF4aDl6aVBZWWVDaURBTndkanV5VkxjQ1BUOVV4emZldzZDTTVsUFF0WGJqYTN3Q0hlZG9kQjJURXFVRlZpc2JuaTYxSmRKVzhPengwenUyV09fS001NUp3d1NwZjU2VQ?oc=5",
+        "publishedAt": "2026-12-01T02:30:00+00:00",
+        "source": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYmRmZWtXVG5mNnJmTG5nZlRaMGFqd04ydGdFSlh5QTR1QWpLMzBybTBnWmh3ZHZSZFRXWS1vTUlvN08wai1JcE5BQ1JqU0RsQVl2N1prVlhRTl9sQXVLZXFrdjZwZVhsekxzSEdTOGhRU0J0UENkRHdmNW5HVUs1VHZ3SFpwckZ1WlhMNHNSelVkSUhrN2xVM2h6UHkzOG93emRfR2RGZWVJdUJBUVBzaw?oc=5",
         "contentType": "article"
       }
     ],
     "Local news": [
+      {
+        "title": "'Already too many HGVs': Esher residents push back at plans to increase lorry traffic at council depot",
+        "summary": "",
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T12:01:00+00:00",
+        "source": "Surrey Live",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVUoxZkF4YnYtM2hCZ1ZqQngyTUJZUTZXaWVOMUdOMTBKdjVEanRLcVdBUDFUQUdva2RJb1ZuVU05RWFUenp0QmZPbjBhUVVtaVNCTkdvY3ZRaEs3UFVjR25FeWFPeFZvbjBoU1pxbDR2emxrNDhlZXRPUnJ4X1hvQ2wtdmh3RFFaeGpGS0w1blViSHZ3NFHSAZYBQVVfeXFMTlVKMWZBeGJ2LTNoQmdWakJ4Mk1CWVE2V2llTjFHTjEwSnY1RGp0S3FXQVAxVEFHb2tkSW9WblVNOUVhVHp6dEJmT24wYVFVbWlTQk5Hb2N2UWhLN1BVY0duRXlhT3hWb24waFNacWw0dnpsazQ4ZWV0T1JyeF9Yb0NsLXZod0RRWnhqRktMNW5VYkh2dzRR?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Festive party nights and live music bring Christmas cheer to Teddington riverside venue",
+        "summary": "",
+        "meta": "Wed 2 Dec",
+        "publishedAt": "2026-12-02T16:34:57+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUXNsZTdhc3E4VmtiSHpUbk5URUlqMEFxc1RxN2tILWk4OVhSdHlhMFltdHlqMDdmLWdscnhvSlpVeGRHSlBqRTBlVkRiYkNlYjRSOTdVOWZrd2xJclpOdnRfWlhwQXF2bVV1U2xvN2ViOTl6N3d5SnI2YlU0czFJZ3VVVmQ2Y0c5OXROM1NoOXJGdmNOQkhaZ3FXMjkyYWc3ZVowMXp0dXRVdG9wVzBmU1N5UXJabHlxWHBZbFpRcDJmbWhjbDRMR180TnNydENSNzVRNmV1eGFFbkxxMWc?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": true,
+        "homeArea": false
+      },
       {
         "title": "Kingston drivers gain new ways to pay for parking across the borough",
         "summary": "",
@@ -1322,18 +1320,6 @@
         "homeArea": true
       },
       {
-        "title": "Shop Local in Teddington | After School",
-        "summary": "",
-        "meta": "Thu 26 Nov",
-        "publishedAt": "2026-11-26T16:04:02+00:00",
-        "source": "Teddington Nub News",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZSFNPSzExb3BSZ2RqS0pJeUtXT2pmNk84V2tpdVVQNmQtQlh6bEUwV0pBS3JFXzhDN0Z4M2NkRC1wbmhJWUtNZTF1dzl0NWR5cnEtaVI3RXNaeUlPbVhyN2d3?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
         "title": "Lord Lebedev put his eight-bedroom mansion on the former royal hunting estate at Hampton Court up for £25",
         "summary": "",
         "meta": "Thu 26 Nov",
@@ -1344,111 +1330,99 @@
         "localPublication": false,
         "familyActivity": false,
         "homeArea": true
-      },
-      {
-        "title": "“𝗜’𝘃𝗲 𝗯𝗲𝗲𝗻 𝘄𝗼𝗿𝗸𝗶𝗻𝗴 𝗼𝗻 𝗶𝘁 𝗹𝗮𝘀𝘁 𝗰𝗼𝘂𝗽𝗹𝗲 𝗼𝗳 𝗺𝗼𝗻𝘁𝗵𝘀” | Luke Skinner post -Walton & Hersham (H)",
-        "summary": "",
-        "meta": "Wed 25 Nov",
-        "publishedAt": "2026-11-25T20:34:03+00:00",
-        "source": "Weston-super-Mare AFC",
-        "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOM2JXcmE2R2hnRzdLTWdCVWtTTkQ0MkRrTVUwcHJjbEpza3pPUUx1d19hS3dWTzgyN1JoaUpyNV8xdnBma0dLVngtMUp3SzRxSUpGM29kOXBqdTQyYXBCZ0RSQXZIbE16TXFaQzVya00wQVFLNmFhWW0yRXdsYmpYRkw5Qk5RY0c1LW96bGlEQ21UX2Nfd3Blb2t6cjBqTFpXXy1pQUtfdFdpbTR4eXZoWEJVb0Nsc3RNOTNVNnYyZ2NndFNLR3MzeUhmVXg5eEw3R3JwaGxkMlZQbzlYelc1Q3F0TzZobHdrTC1neFlLZmVWNHJaM2pKTlp5WGdzNU1kMkFGYVZETjFFRVRMZ0J5MmRlZFdoNk1UUEdibTlhMUZwTDJaUUgzRnVfZXBJSDVXSlRoNU1JS1cyTFRyNWc?oc=5",
-        "contentType": "article",
-        "localPublication": false,
-        "familyActivity": false,
-        "homeArea": false
       }
     ],
     "AI": [
       {
-        "title": "Amazon Founder Jeff Bezos Just Delivered Great News for Anthropic",
+        "title": "Anthropic flags ‘Post-Quantum Encryption Weaknesses’ as AI safety concerns mount",
         "summary": "",
-        "meta": "Wed 2 Dec",
-        "publishedAt": "2026-12-02T03:30:00+00:00",
-        "source": "The Motley Fool",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON01LQ0dSclB6S0pnTHV0WlNnbGVPMzBDb3plQ2JKYWRPYUFCdDRHNzQwZWt6MTVHakZXakNxZ25Yc2lfU1BMWUNaUkpKOE1LY2lJOEdLdWhfUGU4WGM5M1oyUlZYcXhsbVl0dk9SSm1tZlB6dUNPNlpxMzNCMzkwY3RMNVdpbTdRclBsdmtpSWcwbXhsSEpoNVFSRFk5V1N2VHBZNDRfWHh1MURW?oc=5",
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T10:56:43+00:00",
+        "source": "https://internationalfinance.com/",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYjBWYjRGcXRVam1mbmNBQmlKR1A3WXJ0d3NmLTQyT0MtWU5VX0lqOTduazI4bHBjQVd4N3cwaE9rbjNWMXhzZ3dlSW1KYUJqSDZrYnNYTUh4N0FiSXBkaDJEZVQ2NjUwUG9nSEFidEc2clpXNjk3YjZ0VnRkUGpEaEtZZi1CYzV2LXBiU2x2M1ItS05laDRsVnozcDB0N0hEMl92dVh4N0ZtR095TUpjMndLUldKMGV0NVRhT2EzYzI?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Anthropic's Dario Amodei calls for AI safety legislation with 5 key features",
+        "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
         "summary": "",
-        "meta": "Wed 2 Dec",
-        "publishedAt": "2026-12-02T03:06:14+00:00",
-        "source": "Mashable",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRUFCNFF5Rk9YTTd3MW1mMFZBbWo4RHoxRE9HdDZnMVBLbFdJUGRfQUVPU0NWYWxVMW1uU3loYUlLQi1zak91aXVTTkFPMnF3bHprQ3hBNTBRY1dRaHFHYjlkT0F6QTB6UkJ4VHB3WEczdTNOYXNvU0s4SU5fWUFGc2NZdnVaUUEwSUVWWg?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Ex-Anthropic researcher says safety-first race risks losing control of AI",
-        "summary": "",
-        "meta": "Wed 2 Dec",
-        "publishedAt": "2026-12-02T02:12:35+00:00",
-        "source": "Dealroom",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQlJ3S1RoeDFvNWhJNl9JeFBXUGE4VGpPNWxjaHdPeERUdVh6LURzak5EWTE4TVpuQjc5dW03TDQ5MDBpb25DSFZ1bzhGTGtBRHgwaW56Qmlpek80ZHktS0pWMm5XMHRycVA3ZkNKZFFtTlRmcDRLVWlLVFNib21pZGFidVcwZk9WYUJwYXRkNUhONTIta3lLV0F3WEtxb1FsOFplblFqa0ZLNGs?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "You can now use Claude by talking to your Apple Watch",
-        "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
-        "meta": "Tue 1 Dec",
-        "publishedAt": "2026-12-01T23:25:16+00:00",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-        "contentType": "article"
-      },
-      {
-        "title": "Anthropic seemed poised to end privacy — then its research dropped",
-        "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI ",
-        "meta": "Tue 1 Dec",
-        "publishedAt": "2026-12-01T21:07:43+00:00",
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T10:28:30+00:00",
         "source": "The Verge",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdzRrc0pISTZyMm5NZVRPbmxPZnRkQk81NVNWcExtakdVazV4Y01qMERqZGtZQU51eElYNzJULXVNUms3RXEzb0pFcFcwSWtpMUpZUHBpQTMybWd0dzUwRHFfZVd4OGR3aDVJSmV4UVF1MGU0TU5CR3J0bzNocU1MTUhNMGg4YmVVU3NHYVJWWU0tOVVEOTlIRU9tR2ltWjdFdnc0aWx4Nko1WTR1cktfVjJTenk?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response",
+        "title": "Police raid South Korean man's home over threat to Claude AI chatbot",
         "summary": "",
-        "meta": "Wed 2 Dec",
-        "publishedAt": "2026-12-02T06:54:35+00:00",
-        "source": "MarkTechPost",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMkJnX0YwNnRzcnhKRDFDcG5za3UzMDhPb2poeG85V2ZKYWtKLUtnalctSFMzTUJ2c1lsQm0xQ05oZUMzRTBYUWxBQUgxQjFRZ1l6OV9jYVpINnpmNXN3cEtaSUFtakR5V2dicEgxN0o1T3RpM3puUEF2NGFGc2RTaFJ5US02ajIyYXNaSmdYNkNDUEhzVGfSAZYBQVVfeXFMUDJCZ19GMDZ0c3J4SkQxQ3Buc2t1MzA4T29qaHhvOVdmSmFrSi1LZ2pXLUhTM01CdnNZbEJtMUNOaGVDM0UwWFFsQUFIMUIxUWdZejlfY2FaSDZ6ZjVzd3BLWklBbWpEeVdnYnBIMTdKNU90aTN6blBBdjRhRnNkU2hSeVEtNmoyMmFzWkpnWDZDQ1BIc1Rn?oc=5",
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T10:08:19+00:00",
+        "source": "Euronews.com",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeUtiTHh3SGR5OF90ajZSXzZ3aTh0blBNWWNHQUxXSEh3SXF5ZUxnd3dINjROa3ZFQkdyaldwM2VVV0htZDhvQkxPZFFIZVpVRlljRjBmeV9Fam5lSUtiSmcxOWpKWmVJM0VMWGhVdkNOelgwWXBKSGI4TlpwWWZUQUFvT2EtZGFIWGl0ZkY3MERIYko1c2kydTNhLXJMNjVOQ0VXUC0yRkRnVFZ1Rk1ZZV91MWF5elFGaWhuOA?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Exclusive: Google to roll out ads on Gemini",
+        "title": "Anthropic says study shows its users are as happy as non-AI users",
         "summary": "",
-        "meta": "Tue 1 Dec",
-        "publishedAt": "2026-12-01T15:07:32+00:00",
-        "source": "TBIJ",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLWRwbWFwT0toeGdZczRYdTROY3U1VWVibVAwbmcxbUFDOEkwTXdzNjJBck1KSnZNY1B3aTRLNWhMMG1MRmlCLTlVcXBBZUVPR05NcFNjblh0MjJGdWEydkVTSmJDVS1KMGVxOVdrWno1cmotc0gtTXpsSldnUDJIaVFlelRuaXAwc0t1RXBJUmVrNmtPTWp1eGl5VTg4cTFXYUI0NUlJdVd2T3dmNEpnTkZRYy1BRERpTGdiN3VB?oc=5",
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T03:57:14+00:00",
+        "source": "Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOamV2ckNvTE1kNURERm5VUEg2ZUpDNzZzclVxeVd5Rlh5Nl82SnRNbGExVWpZVzdnTTJXVmxHSHZpazBNNnlzZ01nUF9ERGRyczFHWWotYV9MWU9JaFd1cGpVYlU5REdDQ3R6RTlQeTdHczFpMF9BVXQ3ektUVk5vbTk1ZzFNRHVuamdNb0liYno0WG1OVXJQa29rX3B5Rkt1YkZjbUpBVnJpX21takhKY2UzN07SAboBQVVfeXFMUDFrNWxNMEl3dmVMdHpUZk9FLUV2SDZMSVBEX0x3dFVMdFhuc1lIcnhpZDk1VGhtSElnbDlkcDU0emJQYWhNbEVKLUNlcjhqeXlWSGlsY2JWZkVfakNRbW9UeUZkekVrZGlhMkxNa3hUQmt6c1hfZjhGN1RaNDdEc3d1V0lMc3VtTklxbEVEQWRNTFRhQVBiQ09QYnFlTmQ3b1A1eTZ0eEpweVZDZDVtN1BfUmctXzZkUzRB?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Moonshot AI opens Kimi for Science with up to $20,000 in research credits",
+        "title": "Excerpts from an internal adversarial review of the August 2026 Risk Report",
         "summary": "",
-        "meta": "Wed 2 Dec",
-        "publishedAt": "2026-12-02T00:33:24+00:00",
-        "source": "EdTech Innovation Hub",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcVpac1FGendSZk8tdEFWdkV6dW1UbVU3c3hRdHRDQzdEY2Y3eWxjR1VfTzlFY1ZtUEFUcGxicHFDaXdnSVhqNTRURTRVRlZ5NTJ3eHViV1lNRGd0MUtwOFNHRnFVaGhTY0R3TkNnUXM4T1hqcEFvam5ZSk5NZnJjZTZ1X3pPT0pPMHVUZXhMYlVHSUttb2lQZkYzRC1CbnAtMkY0d1A0b0ZDRW9YMHc4UW5n?oc=5",
-        "contentType": "article",
-        "liveChineseLab": true
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T00:17:52+00:00",
+        "source": "Anthropic",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wNVlFaTJrTUE0ZU14dDkzaW4xZlByNjMxNHlSNWJTZzNOdFhEU3JqSXU3RzNlSnJOR0Y4cWU0ekxGR2YzcnJZcHZqcnpBSzEtaEVxUkNHM0RnR0I5dnQ5U2VteHo0MWliSXRFWEJ3dmx3ODZjRklBQ0d5ZFhaaVk?oc=5",
+        "contentType": "article"
       },
       {
-        "title": "China’s Tech Stocks Led A Midweek Bounce After DeepSeek’s Release",
-        "summary": "",
-        "meta": "Tue 1 Dec",
-        "publishedAt": "2026-12-01T23:39:46+00:00",
-        "source": "Finimize",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSWYtemNVNlRQWi1VSnV2WmdWZS1xbEZPdk05c1ZYTU5DMDlyR3BKeHMzMmlyM0JqS2lmeTY0SW1lLXdMWVdRbWhuU3pyR1hHOUhSMkNha19aaHA2dXp4NUUyaEdmTDlWN1hoY2E3RWJUMGNJRGJhbHpYOXBPNXhEbG5sbi1kUTdTYkVYR0xVVGk3S21ka2V3?oc=5",
-        "contentType": "article",
-        "liveChineseLab": true
-      },
-      {
-        "title": "Olmicro 1.4B vs Qwen 3.8: a testbed against a 27B product",
-        "summary": "",
+        "title": "We're rolling out a new model training control for Search Services History.",
+        "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
         "meta": "Mon 30 Nov",
-        "publishedAt": "2026-11-30T18:20:19+00:00",
-        "source": "OrcaRouter",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmNGNoZjhnbFhLQmpYTWY0d0lyZk9oWGxTV0E5Q29yWmE2eW95bnNPaEg2RG1iV0xHT1NubnpNdHFBN3Y5NG8xbU1jQXBhUXl2SWxsNzRnX1ZhWUZPNUE?oc=5",
+        "publishedAt": "2026-11-30T15:00:00+00:00",
+        "source": "Google",
+        "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+        "contentType": "article"
+      },
+      {
+        "title": "OpenAI Launches 'dots' Personal Assistant in UK with Major Retail and Finance Partners",
+        "summary": "",
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T13:33:43+00:00",
+        "source": "FF News",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcVotZ0ctRXdkd3prNkxmTUlyVHBKSE1tNlF3QW1SZWtLSmFXUDFSWGNLVmxvMElyTGEyZ0lVeDRWcWx5dElvaU50NV9nekFjY2dzRUpEdkt2MkV3dDRpUUNySVA4SFR2WDJ2cFFJbWxaRG1wUFlhY2I3TkVzaUxaUm5mTG9VWUdmNEtDZWtB?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "DeepSeek and MiniMax Post Embodied AI Jobs on Same Day as Major Model Developers Pivot Toward Robotics",
+        "summary": "",
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T12:35:00+00:00",
+        "source": "BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HU3JMdW5oUFVMMjYxTnlGQ3BhelVEUUJ6T3Z6SXozRTBRUUlZWUU5bUZ0S3oyZExORU1XZU1acjlPMFUyUDRTb3VWdDRSakwtNEZ4Z2pXT2s2eWZrOFBTQnhWcDdMNVpXSUZaXzQyemo2NHAwTWc?oc=5",
+        "contentType": "article",
+        "liveChineseLab": true
+      },
+      {
+        "title": "MiniMax Accelerates Adoption of Chinese-Made AI Chips; MINIMAX-W Jumps Over 21% Intraday",
+        "summary": "",
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T08:15:00+00:00",
+        "source": "BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03U0F3ZkdueElabVgzekkxTTdxTVRkNE1PeWx0ZXAteFpvZVhUZmt6OGVmeERYUFA1YU0zN3NzVG5nVXk1Z3RkdV9pZlZfNHNVeENLTUNaUXpzSVMyTWpMLUdIMlRJQmFLT2d0YWhacDJYY0tLVUE?oc=5",
+        "contentType": "article",
+        "liveChineseLab": true
+      },
+      {
+        "title": "ByteDance opens Doubao Work’s AI coworkers to enterprise customers",
+        "summary": "",
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T07:13:06+00:00",
+        "source": "TechNode",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSm9aZGJDcm9hbGh1ekcyMmYyM2otZ2d1Q0ZjVnhJeGhvVjRvcFVXVlAxU09YamNYT3U0UEZiMmJTWlZIYzRrRHhuVk82RWMwOXpBa0hNWXV2WWZEUUpLT1FiMHFHOHU5cGgyMDd6T1VRNVV6djhRRjIwNkVxQjVoRWJicEQzYUpRUG1HbG1Wa2s4WEVROWhUWWRQdGhpbHc?oc=5",
         "contentType": "article",
         "liveChineseLab": true
       }
@@ -1479,33 +1453,34 @@
         "Romance"
       ],
       "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-02",
-      "preferenceScore": 536.3
+      "generatedDate": "2026-12-03",
+      "preferenceScore": 528.3
     },
     {
-      "title": "Forensics: Catching the Killer",
-      "summary": "True crime series exploring the huge part forensic science plays in murder investigations and catching killers.",
-      "meta": "Sky Crime · Available since Sat 28 Nov",
-      "source": "Sky Crime",
-      "channel": "Sky Crime",
-      "releaseDate": "2026-11-28",
-      "releaseDateLabel": "Available since Sat 28 Nov",
-      "url": "https://www.nowtv.com/watch/forensics-catching-the-killer/iYEQYZaTURDhxqFbdBt679",
-      "badge": "True crime",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/483/1207937.jpg",
-      "artworkAlt": "Forensics: Catching the Killer programme artwork",
+      "title": "World War II: Behind Enemy Lines",
+      "summary": "Scattered and outnumbered after their D-Day jump into Nazi-occupied France, the 101st Airborne's elite paratroopers must regroup and secure Carentan.",
+      "meta": "Netflix · Available since yesterday",
+      "source": "Netflix",
+      "channel": "Netflix",
+      "releaseDate": "2026-12-02",
+      "releaseDateLabel": "Available since yesterday",
+      "url": "https://www.netflix.com/title/81958050",
+      "badge": "Documentary",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635895.jpg",
+      "artworkAlt": "World War II: Behind Enemy Lines programme artwork",
       "artworkSource": "TVMaze",
-      "airdate": "2026-11-28",
-      "showId": 59349,
-      "episodeId": 3823892,
+      "airdate": "2026-12-02",
+      "showId": 96176,
+      "episodeId": 3841248,
       "contentType": "tv-pick",
       "programmeType": "Documentary",
       "genres": [
-        "Crime"
+        "War",
+        "History"
       ],
       "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-02",
-      "preferenceScore": 529.2
+      "generatedDate": "2026-12-03",
+      "preferenceScore": 492.9
     },
     {
       "title": "Strike",
@@ -1531,8 +1506,8 @@
         "Mystery"
       ],
       "interestLane": "dark-scripted",
-      "generatedDate": "2026-12-02",
-      "preferenceScore": 476.0
+      "generatedDate": "2026-12-03",
+      "preferenceScore": 484.0
     },
     {
       "title": "Death in Paradise",
@@ -1558,17 +1533,17 @@
         "Mystery"
       ],
       "interestLane": "dark-scripted",
-      "generatedDate": "2026-12-02",
-      "preferenceScore": 465.0
+      "generatedDate": "2026-12-03",
+      "preferenceScore": 457.0
     },
     {
       "title": "Unreported World",
       "summary": "In southern Thailand, Anja Popp investigates the use of endangered monkeys to harvest coconuts, despite years of international pressure to end the practice. She also joins conservationist…",
-      "meta": "Channel 4 · Fri 4 Dec, 7:30pm",
+      "meta": "Channel 4 · Tomorrow, 7:30pm",
       "source": "Channel 4",
       "channel": "Channel 4",
       "releaseDate": "2026-12-04",
-      "releaseDateLabel": "Fri 4 Dec, 7:30pm",
+      "releaseDateLabel": "Tomorrow, 7:30pm",
       "url": "http://www.channel4.com/programmes/unreported-world/",
       "badge": "Documentary",
       "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/223/557889.jpg",
@@ -1581,41 +1556,35 @@
       "programmeType": "Documentary",
       "genres": [],
       "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-02",
-      "preferenceScore": 441.0
+      "generatedDate": "2026-12-03",
+      "preferenceScore": 448.9
     },
     {
-      "title": "Trinity",
-      "summary": "After a crisis aboard her nuclear submarine, Cmdr. Katherine Decker faces pressure to close ranks as Defense Secretary Webb Preston digs for answers.",
-      "meta": "Netflix · Available since yesterday",
-      "source": "Netflix",
-      "channel": "Netflix",
-      "releaseDate": "2026-12-01",
-      "releaseDateLabel": "Available since yesterday",
-      "url": "https://www.netflix.com/title/81696435",
-      "badge": "Thriller",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635489.jpg",
-      "artworkAlt": "Trinity programme artwork",
+      "title": "Shetland",
+      "summary": "Calder must test Paddy's theory that Linden harmed his patients. Sandy reels from the attack on Donald. Graeme's world is upended by an accusation from Peter.",
+      "meta": "BBC One · Today, 9pm",
+      "source": "BBC One",
+      "channel": "BBC One",
+      "releaseDate": "2026-12-03",
+      "releaseDateLabel": "Today, 9pm",
+      "url": "http://www.bbc.co.uk/programmes/p01s711r",
+      "badge": "Crime",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/653/1633224.jpg",
+      "artworkAlt": "Shetland programme artwork",
       "artworkSource": "TVMaze",
-      "airdate": "2026-12-01",
-      "showId": 85583,
-      "episodeId": 3804410,
+      "airdate": "2026-12-03",
+      "showId": 1852,
+      "episodeId": 3822961,
       "contentType": "tv-pick",
       "programmeType": "Scripted",
       "genres": [
         "Drama",
-        "Thriller"
+        "Crime",
+        "Mystery"
       ],
       "interestLane": "dark-scripted",
-      "generatedDate": "2026-12-02",
-      "preferenceScore": 434.9
+      "generatedDate": "2026-12-03",
+      "preferenceScore": 431.0
     }
-  ],
-  "refreshStatus": {
-    "date": "2026-12-02",
-    "degraded": false,
-    "carriedForward": {},
-    "toppedUpSections": {},
-    "failedSteps": {}
-  }
+  ]
 }
