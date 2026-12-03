@@ -26,42 +26,33 @@
     "imageHeight": 2560
   },
   "weather": {
-    "temp": "13°",
+    "temp": "9°",
     "summary": "Light rain",
     "condition": "Light rain",
     "currentRainChance": 60,
     "daily": [
       {
-        "date": "2026-12-02",
-        "high": 14,
-        "low": 6,
-        "summary": "Heavy rain",
-        "condition": "Heavy rain",
-        "rainChance": 95,
-        "source": "Met Office"
-      },
-      {
         "date": "2026-12-03",
         "high": 10,
-        "low": 8,
-        "summary": "Mist",
-        "condition": "Mist",
-        "rainChance": 80,
+        "low": 9,
+        "summary": "Light rain",
+        "condition": "Light rain",
+        "rainChance": 70,
         "source": "Met Office"
       },
       {
         "date": "2026-12-04",
-        "high": 11,
+        "high": 12,
         "low": 6,
         "summary": "Fog",
         "condition": "Fog",
-        "rainChance": 20,
+        "rainChance": 30,
         "source": "Met Office"
       },
       {
         "date": "2026-12-05",
         "high": 10,
-        "low": 6,
+        "low": 8,
         "summary": "Fog",
         "condition": "Fog",
         "rainChance": 10,
@@ -69,163 +60,143 @@
       },
       {
         "date": "2026-12-06",
-        "high": 9,
-        "low": 4,
+        "high": 10,
+        "low": 5,
         "summary": "Mist",
         "condition": "Mist",
-        "rainChance": 20,
+        "rainChance": 10,
         "source": "Met Office"
       },
       {
         "date": "2026-12-07",
         "high": 8,
-        "low": 4,
-        "summary": "Cloudy",
-        "condition": "Cloudy",
-        "rainChance": 10,
+        "low": 3,
+        "summary": "Fog",
+        "condition": "Fog",
+        "rainChance": 4,
         "source": "Met Office"
       },
       {
         "date": "2026-12-08",
-        "high": 7,
+        "high": 9,
         "low": 5,
         "summary": "Cloudy",
         "condition": "Cloudy",
         "rainChance": 10,
         "source": "Met Office"
+      },
+      {
+        "date": "2026-12-09",
+        "high": 10,
+        "low": 6,
+        "summary": "Cloudy",
+        "condition": "Cloudy",
+        "rainChance": 20,
+        "source": "Met Office"
       }
     ],
     "hourly": [
       {
-        "time": "04:00",
-        "temp": 13,
-        "rainChance": 50,
-        "condition": "Light rain",
-        "earlier": true
-      },
-      {
-        "time": "05:00",
-        "temp": 13,
-        "rainChance": 70,
-        "condition": "Light rain",
-        "earlier": true
-      },
-      {
-        "time": "06:00",
-        "temp": 13,
-        "rainChance": 60,
-        "condition": "Light rain",
-        "earlier": true
-      },
-      {
-        "time": "07:00",
-        "temp": 13,
-        "rainChance": 60,
-        "condition": "Light rain",
-        "earlier": true
-      },
-      {
         "time": "08:00",
-        "temp": 13,
+        "temp": 9,
         "rainChance": 70,
-        "condition": "Light rain",
-        "earlier": true
+        "condition": "Light rain"
       },
       {
         "time": "09:00",
-        "temp": 13,
-        "rainChance": 20,
-        "condition": "Overcast"
+        "temp": 9,
+        "rainChance": 60,
+        "condition": "Light rain"
       },
       {
         "time": "10:00",
-        "temp": 13,
+        "temp": 10,
         "rainChance": 60,
         "condition": "Light rain"
       },
       {
         "time": "11:00",
-        "temp": 13,
-        "rainChance": 80,
+        "temp": 10,
+        "rainChance": 50,
         "condition": "Light rain"
       },
       {
         "time": "12:00",
-        "temp": 13,
-        "rainChance": 95,
-        "condition": "Heavy rain"
+        "temp": 10,
+        "rainChance": 50,
+        "condition": "Mist"
       },
       {
         "time": "13:00",
-        "temp": 13,
-        "rainChance": 95,
-        "condition": "Heavy rain"
+        "temp": 10,
+        "rainChance": 70,
+        "condition": "Light rain"
       },
       {
         "time": "14:00",
-        "temp": 13,
-        "rainChance": 95,
-        "condition": "Heavy rain"
+        "temp": 10,
+        "rainChance": 70,
+        "condition": "Light rain"
       },
       {
         "time": "15:00",
-        "temp": 13,
-        "rainChance": 95,
-        "condition": "Heavy rain"
+        "temp": 10,
+        "rainChance": 70,
+        "condition": "Light rain"
       },
       {
         "time": "16:00",
-        "temp": 11,
-        "rainChance": 95,
-        "condition": "Heavy rain"
+        "temp": 10,
+        "rainChance": 70,
+        "condition": "Light rain"
       },
       {
         "time": "17:00",
         "temp": 10,
-        "rainChance": 95,
-        "condition": "Heavy rain"
+        "rainChance": 70,
+        "condition": "Light rain"
       },
       {
         "time": "18:00",
         "temp": 10,
-        "rainChance": 95,
-        "condition": "Heavy rain"
+        "rainChance": 60,
+        "condition": "Light rain"
       },
       {
         "time": "19:00",
         "temp": 10,
-        "rainChance": 90,
-        "condition": "Heavy rain"
+        "rainChance": 50,
+        "condition": "Light rain"
       },
       {
         "time": "20:00",
         "temp": 10,
-        "rainChance": 90,
-        "condition": "Heavy rain"
+        "rainChance": 50,
+        "condition": "Fog"
       },
       {
         "time": "21:00",
-        "temp": 9,
-        "rainChance": 90,
-        "condition": "Heavy rain"
+        "temp": 10,
+        "rainChance": 30,
+        "condition": "Fog"
       },
       {
         "time": "22:00",
-        "temp": 9,
-        "rainChance": 80,
-        "condition": "Light rain"
+        "temp": 10,
+        "rainChance": 30,
+        "condition": "Fog"
       },
       {
         "time": "23:00",
-        "temp": 9,
-        "rainChance": 80,
-        "condition": "Light rain"
+        "temp": 10,
+        "rainChance": 20,
+        "condition": "Fog"
       }
     ],
-    "hourlyDate": "2026-12-02",
+    "hourlyDate": "2026-12-03",
     "bestOutdoor": {
       "label": "Check hourly Met Office forecast",
-      "detail": "Heavy rain expected · rain chance around 95%",
+      "detail": "Light rain expected · rain chance around 70%",
       "source": "Met Office"
     },
     "source": "Met Office",
