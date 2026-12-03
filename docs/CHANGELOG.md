@@ -1,3 +1,11 @@
+## 3 December 2026: One Dida suggestion a day; Hi Sofia (master brief v7.19)
+
+- **Pete**: "Make it just 1 suggestion a day for Dida. Make it so if my wife Sofia opens it on her phone it says Hi Sofia."
+- `js/dida-activities.js`: `DAILY_COUNT = 1`; the rotation advances one activity per day (was four), so all 12 come round every 12 days. `js/living-sky.js` `didaTile()`: a single `.dida-solo` card (picture with `Today's adventure` badge beside the title and numbered steps); sheet shows the one card. `css/living-sky.css`: `.dida-solo` layout.
+- `js/app.js` `greetingFor(profile)`: `Hi Sofia` for Sofia, time-of-day greeting for Pete; used by `render()` and `living-sky.js` `refreshGreeting()`. Assumption: "on her phone" means her brief on any device.
+- `scripts/responsive_ui_check.py`: expects `Hi Sofia` and one Dida card. Version tags bumped.
+- **Validation**: Playwright on a 390 px phone (Sofia: `Hi Sofia`, one Dida card) and 1440 px desktop (Pete: `Good evening, Pete`, one Dida card), no page errors. `responsive_ui_check.py` passes on mobile, desktop and widescreen.
+
 ## 1 December 2026: Local news newest first; culture-and-records fact of the day (master brief v7.18)
 
 - **Pete**: "Local news is still not in most recent order. Now that we have geog quizz, make the fact of the day around cultures, traditions, guiness world records or crazy mind blowing facts."

@@ -142,15 +142,18 @@
     }
   ];
 
+  const DAILY_COUNT = 1;
+
   function getDailyActivities(pool, date = new Date()) {
     // Days since unix epoch in UTC
     const dayNumber = Math.floor(Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()) / 86400000);
-    // 20734 is 8 Oct 2026. (dayNumber - 20734) * 4 ensures 8 Oct starts at 0 with Autumn colour hunt.
-    const baseOffset = ((dayNumber - 20734) * 4) % pool.length;
+    // 20734 is 8 Oct 2026. 3 Dec 2026 (Pete): one suggestion a day, so the
+    // rotation moves one activity per day through the whole pool.
+    const baseOffset = (dayNumber - 20734) % pool.length;
     const startIndex = (baseOffset + pool.length) % pool.length;
     
     const selected = [];
-    for (let i = 0; i < 4; i++) {
+    for (let i = 0; i < DAILY_COUNT; i++) {
       selected.push(pool[(startIndex + i) % pool.length]);
     }
     return selected;

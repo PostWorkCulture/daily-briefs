@@ -425,25 +425,26 @@
     }
     face.innerHTML = `<ul class="sky-coming">${rows.map(r => `<li class="coming-${r.k}"><b>${esc(r.t)}</b><span>${when(days(r.d))} · ${r.d.toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' })}</span></li>`).join('')}</ul>`;
   }
-  /* Dida (v7.5): all four of today's activities as a playful picture mosaic.
-     The pictures are the original clay/storybook illustrations (not photos of
-     Dida), shown at their native 16:9 like the Dida page. */
+  /* Dida (v7.19, 3 Dec 2026): one suggestion a day, shown as a single playful
+     card: the clay/storybook illustration (not a photo of Dida) beside its
+     title and three steps, with the floating confetti behind. */
   function didaTile() {
-    const cards = [...document.querySelectorAll('#didaContent .dida-card')];
+    const card = document.querySelector('#didaContent .dida-card');
     const face = $('#didaFace'), detail = $('#didaDetail');
     if (!face) return;
-    if (!cards.length) { face.innerHTML = '<p class="sky-empty">Today’s activities are loading.</p>'; return; }
-    const acts = cards.slice(0, 4).map(card => ({
+    if (!card) { face.innerHTML = '<p class="sky-empty">Today’s activity is loading.</p>'; return; }
+    const a = {
       src: card.querySelector('img')?.getAttribute('src') || '',
       alt: card.querySelector('img')?.alt || '',
       title: card.querySelector('.dida-card-title')?.textContent.trim() || '',
-      colour: card.querySelector('.dida-card-title')?.style.color || '#ffd166'
-    }));
-    const palette = acts.map(a => a.colour);
+      colour: card.querySelector('.dida-card-title')?.style.color || '#ffd166',
+      steps: [...card.querySelectorAll('.dida-step-text')].map(s => s.textContent.trim())
+    };
+    const palette = [a.colour, '#ffd166', '#7ee0c3', '#ff8fab'];
     const confetti = Array.from({ length: 16 }, (_, i) =>
       `<i style="--c:${esc(palette[i % palette.length])};--x:${(i * 61) % 100}%;--d:${(7 + (i * 37) % 7).toFixed(1)}s;--delay:${((i * 53) % 70) / 10}s;--s:${6 + (i * 29) % 9}px"></i>`).join('');
-    face.innerHTML = `<div class="dida-play"><div class="dida-confetti" aria-hidden="true">${confetti}</div><div class="dida-mosaic">${acts.map((a, i) => `<figure class="dida-mini" style="--c:${esc(a.colour)};--i:${i}"><div class="dida-mini-art">${a.src ? `<img src="${esc(a.src)}" alt="${esc(a.alt)}" loading="lazy" decoding="async">` : ''}${i === 0 ? '<span class="dida-mini-badge">Today’s adventure</span>' : ''}</div><figcaption><b>${esc(a.title)}</b></figcaption></figure>`).join('')}</div></div>`;
-    detail.innerHTML = `<div class="dida-grid sheet-dida">${cards.slice(0, 4).map(c => c.outerHTML).join('')}</div><div class="sheet-actions"><button type="button" data-goto-view="dida">Open Dida</button></div>`;
+    face.innerHTML = `<div class="dida-play"><div class="dida-confetti" aria-hidden="true">${confetti}</div><figure class="dida-mini dida-solo" style="--c:${esc(a.colour)};--i:0"><div class="dida-mini-art">${a.src ? `<img src="${esc(a.src)}" alt="${esc(a.alt)}" loading="lazy" decoding="async">` : ''}<span class="dida-mini-badge">Today’s adventure</span></div><figcaption><b>${esc(a.title)}</b>${a.steps.length ? `<ol>${a.steps.map(t => `<li>${esc(t)}</li>`).join('')}</ol>` : ''}</figcaption></figure></div>`;
+    detail.innerHTML = `<div class="dida-grid sheet-dida">${card.outerHTML}</div><div class="sheet-actions"><button type="button" data-goto-view="dida">Open Dida</button></div>`;
   }
   function worldDetail(fact = {}) {
     const detail = $('#worldDetail');
@@ -476,7 +477,7 @@
   }
   function refreshGreeting(data) {
     const el = $('#greeting');
-    if (el && typeof greetingPhrase === 'function' && typeof meta !== 'undefined') el.textContent = `${greetingPhrase()}, ${meta[appState()?.profile || 'pete']?.name || ''}`;
+    if (el && typeof greetingFor === 'function') el.textContent = greetingFor(appState()?.profile || 'pete');
     const summary = $('#skySummary');
     if (summary && data) summary.textContent = summaryLine(data);
   }

@@ -217,7 +217,7 @@ def check_profile_routes(browser) -> None:
             for attempt in range(2):
                 try:
                     page.wait_for_function(
-                        f"/^Good (?:morning|afternoon|evening), {profile.title()}$/.test(document.querySelector('#greeting')?.textContent?.trim() || '') && "
+                        (f"/^Hi Sofia$/.test(" if profile == 'sofia' else f"/^Good (?:morning|afternoon|evening), {profile.title()}$/.test(") + f"document.querySelector('#greeting')?.textContent?.trim() || '') && "
                         f"document.querySelector('#primaryNav')?.dataset.profile === '{profile}'",
                         timeout=15000,
                     )
@@ -327,7 +327,7 @@ def check_viewport(browser, name: str) -> None:
             )
         page.evaluate("() => window.loadProfile('sofia')")
         page.wait_for_function(
-            "/^Good (?:morning|afternoon|evening), Sofia$/.test(document.querySelector('#greeting')?.textContent?.trim() || '')"
+            "/^Hi Sofia$/.test(document.querySelector('#greeting')?.textContent?.trim() || '')"
         )
         page.evaluate("() => window.loadProfile('pete')")
         page.wait_for_function(
@@ -1318,7 +1318,7 @@ def check_viewport(browser, name: str) -> None:
         for profile in ("pete", "sofia"):
             page.evaluate(f"() => window.loadProfile('{profile}')")
             page.wait_for_function(
-                f"/^Good (?:morning|afternoon|evening), {profile.title()}$/.test(document.querySelector('#greeting')?.textContent?.trim() || '')"
+                (f"/^Hi Sofia$/.test(" if profile == 'sofia' else f"/^Good (?:morning|afternoon|evening), {profile.title()}$/.test(") + f"document.querySelector('#greeting')?.textContent?.trim() || '')"
             )
             nav_click(page, "news")
             news_groups = page.evaluate(
@@ -1513,12 +1513,13 @@ def check_viewport(browser, name: str) -> None:
             }
             """
         )
-        if dida["cardCount"] != 4:
-            failures.append(f"Dida does not show exactly 4 activity cards: {dida['cardCount']}")
+        # 3 Dec 2026 (v7.19): one Dida suggestion a day.
+        if dida["cardCount"] != 1:
+            failures.append(f"Dida does not show exactly 1 activity card: {dida['cardCount']}")
         if not dida["hasImages"]:
             failures.append("Dida activity cards are missing images")
-        if len(dida["colors"]) < 4:
-            failures.append(f"Dida card titles do not use different colours: {dida['colors']}")
+        if not all(t["color"] for t in dida["titles"]):
+            failures.append(f"Dida card title has no colour: {dida['titles']}")
         if dida["hasAutumnHunt"] and len(dida["autumnSteps"]) != 3:
             failures.append(f"Autumn Colour Hunt does not have 3 steps: {dida['autumnSteps']}")
         if any(len(s) != 3 for s in dida["steps"]):
@@ -1545,7 +1546,7 @@ def check_viewport(browser, name: str) -> None:
 
         page.evaluate("() => window.loadProfile('sofia')")
         page.wait_for_function(
-            "/^Good (?:morning|afternoon|evening), Sofia$/.test(document.querySelector('#greeting')?.textContent?.trim() || '')"
+            "/^Hi Sofia$/.test(document.querySelector('#greeting')?.textContent?.trim() || '')"
         )
         ordered = page.locator('#primaryNav button').evaluate_all("els => els.filter(e => getComputedStyle(e).display !== 'none').map(e => e.dataset.viewTarget)")
         if ordered.index('fun') + 1 != ordered.index('news'):

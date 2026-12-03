@@ -37,7 +37,7 @@ After every material change, report: Missing; Unexpectedly changed; Newly added;
 - [ ] Coming up text remains wholly inside the left graphite column and does not overlap the right-side artwork.
 - [ ] `prefers-reduced-motion` disables scripted smooth scrolling, navigation animation, and visible transition duration; keyboard focus retains a real outline.
 - [ ] v7 Living sky: the full-page gradient follows time of day and the written Met Office condition (pre-dawn indigo, sunrise amber, overcast grey-blue, dusk warm, night near-black) and every tile picks up its tint; greeting, date and tile titles stay light and readable on every sky.
-- [ ] Header shows the date and the edition name (e.g. `Morning edition`, no time), then the huge light Geist greeting (`Good morning/afternoon/evening, Pete|Sofia`), then the template summary (weather + first calendar event + next Arsenal game for Pete only).
+- [ ] Header shows the date and the edition name (e.g. `Morning edition`, no time), then the huge light Geist greeting (`Good morning/afternoon/evening, Pete`; v7.19: `Hi Sofia` for Sofia), then the template summary (weather + first calendar event + next Arsenal game for Pete only).
 - [ ] Your day line runs 06:00–midnight: real Met Office hourly temperatures only (an honest note when absent), sunrise/sunset labels, timed calendar events as bands, wettest window hatched only from written rain/shower conditions, bin day and birthday markers, pulsing now dot.
 - [ ] Home order (v7.10): header, Your day, Weather (2×2), Today (2×1), Coming up, Arsenal (Pete only), Local news (full), Geography (full), AI, Sweden (Sofia only), TV Picks (3, full), Dida, footer (fact of the day, refresh time).
 - [ ] Geography shows the same 3 questions for Pete and Sofia, a new set each London day; a tap reveals the right answer, an explanation and a working Wikipedia link; answers survive a reload; `python -m unittest tests.test_geo_quiz` passes. Markets and UK News do not appear.
@@ -102,6 +102,7 @@ After every material change, report: Missing; Unexpectedly changed; Newly added;
 - [ ] Every Local News story has headline or summary evidence for the approved KT8 cluster; broad Surrey, Elmbridge, or London references and foreign/unrelated namesakes are rejected. Only stories from the last seven days are eligible; the window and geography are never widened to pad the section.
 - [ ] Local News shows up to 12 stories (fewer when the seven-day window is short), prioritises named local publications and family or child activities, and excludes routine sports results unless the item covers an opening, major change, or major event.
 - [ ] Local, AI and Sweden contain only stories published in the last seven days, at refresh, in carried top-ups and in the browser; the UK News section is gone.
+- [ ] v7.19: Dida shows exactly one activity a day (Home tile, sheet and Dida page), with its picture, title and three steps; it changes the next day.
 - [ ] Dida has one page-level title followed by exactly three graphite age-six zones with bright green titles and outlines.
 - [ ] Birthday months use a full-width single card, two balanced half-width cards, or three equal cards on one Chromebook row.
 - [ ] All offered sources and destinations are real and clickable.

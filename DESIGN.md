@@ -58,7 +58,7 @@ Tiles have a 24 px radius, the translucent `--glass` fill with no backdrop blur 
 
 - Shell: the existing `.app-shell` widths (compact ≤1180 px on Chromebook, fluid to 1,920 px on widescreen). No side rail and no bottom bar since v7.1.
 - **Bento grid** `#skyBento`: 4 columns (gap 16 px) above 820 px; 2 columns at ≤820 px; 1 column (gap 12 px) at ≤560 px. `grid-auto-flow: row dense`.
-- Spans (4-column): Weather 2×2 · Today 2×1 · Arsenal 1×1 · Coming up 1×1 (2×1 when Arsenal is hidden, `.tile-pair`) · Local news full · TV Picks full · Dida full row (4 pictures across; 2×2 at ≤820 px) · AI 2 (full when Sweden is hidden, `.tile-wide`) · Sweden 2 · Birthday full. At 2 columns every 2-wide tile becomes full width; at 1 column everything is full width.
+- Spans (4-column): Weather 2×2 · Today 2×1 · Arsenal 1×1 · Coming up 1×1 (2×1 when Arsenal is hidden, `.tile-pair`) · Local news full · TV Picks full · Dida full row (one activity: picture beside steps; stacked at ≤820 px) · AI 2 (full when Sweden is hidden, `.tile-wide`) · Sweden 2 · Birthday full. At 2 columns every 2-wide tile becomes full width; at 1 column everything is full width.
 - **Home order**: header → Your day → bento (Weather, Today, Coming up, Arsenal, Local news, Geography, AI, Sweden, TV Picks, Dida; v7.16: Geography above AI; v7.14: Birthday tile removed; v7.9, 29 Nov 2026: Coming up before Arsenal, AI above TV Picks) → footer (Fact of the day, refresh time).
 
 ## 4. Components
@@ -87,7 +87,7 @@ A header row (`.tile-head` with a title `<button class="tile-open">` and a kicke
 | Coming up | Bin type, next birthday (`Name’s birthday (turning N)`), next festive date, each with a countdown, in date order | Supplied-artwork reminder cards, `Days out nearby` (Fun), `All birthdays` |
 | Local news | 6 headlines (2 columns) | Up to 12, `Open News` |
 | TV Picks | Exact-artwork cards (3), Hide | Picks with blurbs and links, hidden-picks restore panel |
-| Dida | 2×2 mosaic of today's four activities (16:9 illustrations framed in each activity colour, colourful titles, `Today's adventure` badge on the first); cards bob (5.5 s, staggered), pictures drift (14 s), hover lifts and tilts with a springy ease; confetti bubbles in the activity colours rise behind | All four activity cards with steps, `Open Dida` |
+| Dida | v7.19: today's one activity (`.dida-solo`): 16:9 illustration framed in the activity colour with the `Today's adventure` badge, beside the title (24 px desktop, 19 px mobile) and three steps with numbered colour discs; picture left 1.15fr / text 1fr on desktop, stacked at ≤820 px; card bobs (6.5 s), picture drifts (14 s), hover lifts; confetti rises behind | The activity card with steps, `Open Dida` |
 | AI / Sweden | 4 headlines, newest first; AI always Claude/Anthropic first (stock items last in that group), then Google/DeepMind, other labs, Chinese labs, each newest first; non-article pages hidden | Up to 10, `Open AI` / `Open News` |
 | Today’s Around the World Quiz (`#geoTile`, both profiles, full row) | 3 multiple-choice questions side by side (stacked at ≤820 px): numbered question, 2×2 answer buttons (44 px min). A tap locks the question: the right answer turns green, a wrong pick red, then a one-line explanation and `Wikipedia ↗` fade in. Kicker reads `3 questions a day`, then `2/3 today · 4-day streak`. After a round: `2/3 today · Another round?` + Yes (white pill) / No (glass pill); extra rounds show a `ROUND N` label; No collapses the tile to `Done for today · score` + `Play another round` | Yesterday's answers with explanations and sources |
 
@@ -145,6 +145,7 @@ Counts scale with tile area. The effect pauses off-screen (IntersectionObserver)
 
 ## 8. Design history
 
+- **v7.19, 3 Dec 2026**: Dida shows one activity a day (picture beside title and numbered steps) instead of the four-picture mosaic; Sofia's greeting reads `Hi Sofia`.
 - **v7.17, 1 Dec 2026**: menu becomes a small translucent right-aligned panel with a fluid glide highlight, pointer-following colour glow and springy dots (was a full-screen white menu).
 
 - **v7.16, 1 Dec 2026**: Geography moves above AI; after a round an `Another round?` line with a white Yes pill and a glass No pill; No collapses the tile to a one-line bar with `Play another round`.

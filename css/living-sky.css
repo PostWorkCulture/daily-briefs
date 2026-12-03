@@ -177,7 +177,15 @@ html body #tvTile .watch-card:first-child b{font-size:19px!important}
 @keyframes dida-bob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-5px) rotate(calc((var(--i) - 1.5) * .6deg))}}
 @keyframes dida-drift{from{transform:scale(1.02) translateX(-1.5%)}to{transform:scale(1.08) translateX(1.5%)}}
 @keyframes dida-rise{0%{transform:translateY(0) rotate(0);opacity:0}12%{opacity:.55}85%{opacity:.35}100%{transform:translateY(-420px) rotate(240deg);opacity:0}}
+.dida-solo{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr);gap:14px;animation-duration:6.5s}
+.dida-solo figcaption b{font-size:20px}
+.dida-solo ol{margin:4px 0 0;padding:0;list-style:none;counter-reset:s;display:grid;gap:8px}
+.dida-solo li{counter-increment:s;display:grid;grid-template-columns:24px 1fr;gap:8px;font-size:15px;line-height:1.45;color:var(--sky-ink)}
+.dida-solo li::before{content:counter(s);display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--c);color:#0b1020;font-size:12px;font-weight:700}
+.dida-solo:hover .dida-mini-art{transform:translateY(-6px) rotate(-1deg) scale(1.02)}
+@media(min-width:821px){.dida-solo{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;align-items:center}.dida-solo figcaption b{font-size:24px}}
 @media(max-width:560px){.dida-mosaic{gap:10px}.dida-mini figcaption b{font-size:13px}}
+@media(max-width:560px){.tile-dida .dida-solo figcaption b{font-size:19px}.dida-solo li{font-size:14px}}
 @media(prefers-reduced-motion:reduce){.dida-mini,.dida-mini-art img,.dida-confetti i{animation:none!important}.dida-confetti{display:none}.dida-mini-art{transition:none}}
 
 /* Around the world (fact first, full-colour image) */

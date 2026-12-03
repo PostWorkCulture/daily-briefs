@@ -1,10 +1,15 @@
 # MASTER BRIEF - CURRENT
 
-Version 7.18, 1 December 2026. Owner: Pete.
+Version 7.19, 3 December 2026. Owner: Pete.
 Repo: PostWorkCulture/daily-briefs
 Live: https://postworkculture.github.io/daily-briefs/
 
 This is the single source of truth. Preserve every requirement unless Pete explicitly supersedes it. Never change or remove an unrelated section, route, control, field, data source, link, colour treatment, or responsive behaviour. Flag conflicts before editing. Update this file and CHANGELOG.md after approved specification changes. Run QA-CHECKLIST.md after material work.
+
+## One Dida suggestion a day; Hi Sofia (v7.19, 3 December 2026)
+
+- Pete: "Make it just 1 suggestion a day for Dida." Dida shows one activity a day, on the Home tile, its detail sheet and the Dida page. The rotation moves one activity per day through the 12-activity pool (repeats every 12 days). The Home tile shows the activity's illustration with the `Today's adventure` badge beside its title and three numbered steps (picture above on mobile). Supersedes the four-activity mosaic of v7.5/v7.6.
+- Pete: "Make it so if my wife Sofia opens it on her phone it says Hi Sofia." Sofia's brief greets her with `Hi Sofia` on every device and at every time of day. Pete keeps `Good morning/afternoon/evening, Pete`.
 
 ## Local news strictly newest first; fact of the day on culture and records (v7.18, 1 December 2026)
 
