@@ -126,7 +126,7 @@ for profile in ('pete','sofia'):
     if local_image and Path(local_image).exists():
         from PIL import Image as _Image
         with _Image.open(local_image) as _pic:
-            assert _pic.width>=2200 and _pic.height>=1000, f'{profile}: fact of the day picture is only {_pic.width}x{_pic.height} (needs 2200x1000)'
+            assert _pic.width>=1920 and _pic.height>=900, f'{profile}: fact of the day picture is only {_pic.width}x{_pic.height} (needs the 1920x900 rendition of a 2200x1000 original)'
     else:
         # Resilience rule: a missing picture never stops publication; the fact shows text-only.
         print(f'::warning title=Fact of the day picture::{profile}: no high-resolution picture cached; fact shown text-only')

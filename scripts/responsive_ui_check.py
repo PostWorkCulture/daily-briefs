@@ -982,7 +982,6 @@ def check_viewport(browser, name: str) -> None:
               };
               const canvasTitleSelectors = [
                 '#greeting',
-                '#homeRemindersSection .tile-head h2',
                 '#calendarSection .tile-head h2',
                 '#tvTile .tile-head h2',
                 '#view-news > .tab-panel > .section-head h2',
@@ -1112,6 +1111,17 @@ def check_viewport(browser, name: str) -> None:
             )
         if any(colour not in {approved_ink, sky_ink} for colour in visual["canvasTitleColours"]):
             failures.append(f"titles on the black canvas do not use the approved light ink: {visual['canvasTitleColours']}")
+        # v7.21: Coming up is a white writing pad (dark ink, pink dates, handwriting).
+        pad = page.evaluate(
+            """() => {
+              const t = document.querySelector('#homeRemindersSection');
+              const b = t?.querySelector('.sky-coming b'), d = t?.querySelector('.sky-coming span');
+              return t && b ? {bg: getComputedStyle(t).backgroundColor, item: getComputedStyle(b).color,
+                font: getComputedStyle(b).fontFamily, date: d ? getComputedStyle(d).color : ''} : null;
+            }"""
+        )
+        if pad and (pad["bg"] != "rgb(255, 254, 250)" or "Caveat" not in pad["font"] or pad["date"] != "rgb(224, 80, 143)"):
+            failures.append(f"Coming up is not the white writing pad with pink dates: {pad}")
         if any(ratio < 4.5 for ratio in visual["canvasTitleContrasts"]):
             failures.append(f"titles on the black canvas fall below 4.5:1 contrast: {visual['canvasTitleContrasts']}")
         if visual["weatherTitleColour"] not in {approved_ink, sky_ink}:

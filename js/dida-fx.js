@@ -110,8 +110,8 @@
     tilt(nx, ny, sx = .5) {
       const art = this.zone?.querySelector('.dida-mini-art');
       if (!art) return;
-      art.style.setProperty('--rx', `${(-ny * 5).toFixed(2)}deg`);
-      art.style.setProperty('--ry', `${(nx * 7).toFixed(2)}deg`);
+      art.style.setProperty('--rx', `${(-ny * 3).toFixed(2)}deg`);
+      art.style.setProperty('--ry', `${(nx * 4).toFixed(2)}deg`);
       art.style.setProperty('--sheen', `${(sx * 100).toFixed(1)}%`);
       art.classList.toggle('is-tilting', !!(nx || ny));
     }

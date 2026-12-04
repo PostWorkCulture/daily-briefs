@@ -30,7 +30,7 @@ A responsive personal morning dashboard with separate personalised briefs for Pe
 
 `scripts/run_refresh.py` runs the pipeline and never lets one failing component stop publication: a component whose sources fail is carried forward from the last published edition and recorded in `data/refresh-status.json`.
 
-1. `refresh.py` – news, AI, Sweden, Fun, calendar, Around-the-world fact, base weather and Arsenal block
+1. `refresh.py` – news, AI, Sweden, Fun, calendar, fact of the day (picture sizes from the Commons API; 1,920 px standard rendition cached), base weather and Arsenal block
 2. `enrich_weather_v2.py` – Met Office forecast and England temperature extremes with exact-place photos
 3. `enrich_arsenal.py`, `finalize_arsenal.py`, `enrich_next_fixture.py` – latest result, trusted transfers, next fixture
 4. `enrich_tv_picks.py` – three TV Picks (1–2 documentaries) from TVMaze
