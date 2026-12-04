@@ -1,32 +1,35 @@
 {
-  "updatedLabel": "Friday, 4 December 2026 · refreshed 2:02pm",
+  "updatedLabel": "Friday, 4 December 2026 · refreshed 2:18pm",
   "edition": {
     "date": "2026-12-04",
     "slot": "afternoon",
     "label": "Afternoon edition",
-    "publishedAt": "2026-12-04T14:02:09.167773+00:00"
+    "publishedAt": "2026-12-04T14:18:53.206488+00:00"
   },
   "worldFact": {
-    "id": "gagaku-imperial-court-music",
+    "id": "italy-pantelleria-bush-vines",
     "editorialPriority": "human-first",
-    "category": "Ancient court music tradition",
-    "country": "Japan",
-    "place": "Gagaku",
+    "category": "Living agricultural craft tradition",
+    "country": "Italy",
+    "place": "Vite ad alberello of Pantelleria",
     "source": "UNESCO Intangible Cultural Heritage",
-    "sourceUrl": "https://ich.unesco.org/en/RL/gagaku-00265",
-    "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Bugaku%20%28Izumo%20Taisha%29.jpg?width=2400",
-    "imagePage": "https://commons.wikimedia.org/wiki/File:Bugaku%20%28Izumo%20Taisha%29.jpg",
-    "photoCredit": "Kano School · Public domain",
-    "fact": "Gagaku has been performed in Japan's imperial court for more than a millennium, blending wind instruments like the sho mouth organ with ancient dance and precise ritual.",
-    "locationContext": "Kyoto and Tokyo · Japan",
+    "sourceUrl": "https://ich.unesco.org/en/RL/traditional-agricultural-practice-of-cultivating-the-vite-ad-alberello-head-trained-bush-vines-of-the-community-of-pantelleria-00720",
+    "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Piana_di_ghirlanda_pantelleria.JPG?width=2400",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Piana_di_ghirlanda_pantelleria.JPG",
+    "photoCredit": "Fabio ingrosso · CC BY 2.0",
+    "fact": "Farmers on the windswept volcanic island of Pantelleria dig deep stone hollows to plant head-trained dwarf vines below ground level, harvesting sweet Zibibbo grapes by hand in desert winds.",
+    "locationContext": "Pantelleria Island, Strait of Sicily · southern Italy",
     "date": "2026-12-04",
-    "sequence": 96
+    "sequence": 96,
+    "localImage": "assets/scenery/world-fact.webp?v=ebcd976b3a1a",
+    "imageWidth": 1920,
+    "imageHeight": 1280
   },
   "weather": {
     "temp": "12°",
-    "summary": "Fog",
-    "condition": "Fog",
-    "currentRainChance": 20,
+    "summary": "Mist",
+    "condition": "Mist",
+    "currentRainChance": 10,
     "daily": [
       {
         "date": "2026-12-04",
@@ -34,13 +37,13 @@
         "low": 6,
         "summary": "Fog",
         "condition": "Fog",
-        "rainChance": 30,
+        "rainChance": 20,
         "source": "Met Office"
       },
       {
         "date": "2026-12-05",
         "high": 10,
-        "low": 5,
+        "low": 6,
         "summary": "Fog",
         "condition": "Fog",
         "rainChance": 4,
@@ -49,7 +52,7 @@
       {
         "date": "2026-12-06",
         "high": 10,
-        "low": 4,
+        "low": 5,
         "summary": "Fog",
         "condition": "Fog",
         "rainChance": 10,
@@ -76,7 +79,7 @@
       {
         "date": "2026-12-09",
         "high": 10,
-        "low": 7,
+        "low": 8,
         "summary": "Overcast",
         "condition": "Overcast",
         "rainChance": 30,
@@ -85,10 +88,10 @@
       {
         "date": "2026-12-10",
         "high": 10,
-        "low": 6,
-        "summary": "Light rain",
-        "condition": "Light rain",
-        "rainChance": 20,
+        "low": 5,
+        "summary": "Cloudy",
+        "condition": "Cloudy",
+        "rainChance": 30,
         "source": "Met Office"
       }
     ],
@@ -159,19 +162,19 @@
       {
         "time": "14:00",
         "temp": 12,
-        "rainChance": 20,
+        "rainChance": 10,
         "condition": "Mist"
       },
       {
         "time": "15:00",
         "temp": 12,
-        "rainChance": 20,
-        "condition": "Fog"
+        "rainChance": 10,
+        "condition": "Mist"
       },
       {
         "time": "16:00",
         "temp": 11,
-        "rainChance": 30,
+        "rainChance": 20,
         "condition": "Fog"
       },
       {
@@ -188,7 +191,7 @@
       },
       {
         "time": "19:00",
-        "temp": 9,
+        "temp": 10,
         "rainChance": 4,
         "condition": "Fog"
       },
@@ -220,7 +223,7 @@
     "hourlyDate": "2026-12-04",
     "bestOutdoor": {
       "label": "Good outdoor day",
-      "detail": "Fog · rain chance around 30%",
+      "detail": "Fog · rain chance around 20%",
       "source": "Met Office"
     },
     "source": "Met Office",
@@ -297,21 +300,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "Football 10-11am",
-      "summary": "",
-      "url": "",
-      "start": "2026-12-06T00:00:00+00:00",
-      "end": "2026-12-07T00:00:00+00:00",
-      "date": "2026-12-06",
-      "time": "All day",
-      "allDay": true,
-      "color": "#51b749",
-      "colorId": "10",
-      "googleEventId": "6os6cc9lcdij6b9gc4qj0b9k6lh34b9p6sojeb9j6go3cp1i6or66d1k6c",
-      "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
-    {
       "title": "See Kate and Family",
       "summary": "",
       "url": "",
@@ -323,6 +311,21 @@
       "color": "#ff887c",
       "colorId": "4",
       "googleEventId": "chgj4dr468sjabb56go38b9k60o38b9o6lijib9jc9j3gc326cpj8dr6ck",
+      "calendarColorSource": "google",
+      "feed": "4886e929"
+    },
+    {
+      "title": "Football 10-11am",
+      "summary": "",
+      "url": "",
+      "start": "2026-12-06T00:00:00+00:00",
+      "end": "2026-12-07T00:00:00+00:00",
+      "date": "2026-12-06",
+      "time": "All day",
+      "allDay": true,
+      "color": "#51b749",
+      "colorId": "10",
+      "googleEventId": "6os6cc9lcdij6b9gc4qj0b9k6lh34b9p6sojeb9j6go3cp1i6or66d1k6c",
       "calendarColorSource": "google",
       "feed": "4886e929"
     },
@@ -477,21 +480,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "Pete Office",
-      "summary": "",
-      "url": "",
-      "start": "2026-12-21T00:00:00+00:00",
-      "end": "2026-12-22T00:00:00+00:00",
-      "date": "2026-12-21",
-      "time": "All day",
-      "allDay": true,
-      "color": "#7ae7bf",
-      "colorId": "2",
-      "googleEventId": "2qhtko3pett9rat8mhqjbjl1vi",
-      "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
-    {
       "title": "XMAS BREAK",
       "summary": "",
       "url": "",
@@ -504,6 +492,21 @@
       "colorId": null,
       "googleEventId": "6o0e4m1jmitqlmslvre7r3rbf6",
       "calendarColorSource": "calendar-default",
+      "feed": "4886e929"
+    },
+    {
+      "title": "Pete Office",
+      "summary": "",
+      "url": "",
+      "start": "2026-12-21T00:00:00+00:00",
+      "end": "2026-12-22T00:00:00+00:00",
+      "date": "2026-12-21",
+      "time": "All day",
+      "allDay": true,
+      "color": "#7ae7bf",
+      "colorId": "2",
+      "googleEventId": "2qhtko3pett9rat8mhqjbjl1vi",
+      "calendarColorSource": "google",
       "feed": "4886e929"
     },
     {
@@ -1313,12 +1316,12 @@
         "contentType": "article"
       },
       {
-        "title": "OHB Sweden to build Sterna weather constellation",
+        "title": "France detains pro-Palestinian Swedish academic Andreas Malm",
         "summary": "",
         "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T11:32:37+00:00",
-        "source": "ESA",
-        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPcDFwTVJMbzVQNTluNTRZcm5yckgzTDlCaGhnZDRJSW5JRGJfNkotanMyM2pqRkR6eHhIZ0Q1XzJYbm54YVFxekxmbWJqLWF5VG5xSkJWdE11d1czY204OTFtWmlrX2pRTGE2ZDlmWlpxZ2U5Qk83YUdaTmp1R0l1MVRpSHJ1LWwtbmw5T2E0Tm9RLXdpQkVkN3RweWVad1hNNEx4anpiTnh6cmg4YW1MZjJmbnBPN2tLXzd5VkdJN0R1NEZmQ18xcXk4ZGxxaEtGMHFtd2FiNU9pcG04RDBzNUlvckVIdHhUVDMxdGM0NURzWWo3TVA0b3ZMcGVzamVlWHF1XzhkX0NRY1dt?oc=5",
+        "publishedAt": "2026-12-04T11:33:48+00:00",
+        "source": "The New Arab",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcXYzaFg3eG5hbVJwMkFWdnNuQWFnZmxYVXh5TlNNWDFjd3B0bk9DckJhbFJTTlpwUjlPYUFJWVRraTUtTlRVc2JwTDR6QWZwNFBtYVhaWlVrYnd0aDV1TkhrQXNnUnJxRnktZHlxREluYUJoZThJQzhpNjBMR3FhUi1WejlPNnZsMnNBc1B1aDJxZDjSAZgBQVVfeXFMUGJndlA3Q3dLZXM0Zzg0LUJ6N2RvSzlxOEcxb3F5Sjl1MUhpazZ5LXE1R3BVeWJxN1h1aGpHODJ6VjV4dDFDaUFqdVQ1bFNrLVpsZVIySGpTZFFnaEdINEJsakdNSnUxcDBETTduMnMtUlY1Z0VVb2FHWENpbzNIU1V0QllVQk5vSXFiNWYzV1VnNEhkNVhsNjU?oc=5",
         "contentType": "article"
       }
     ],
@@ -1470,6 +1473,15 @@
     ],
     "AI": [
       {
+        "title": "Anthropic's Claude for Excel Takes On Invoice Cleanup and Dashboard Building as Add-in Cites Its Cells",
+        "summary": "",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T13:55:00+00:00",
+        "source": "BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54UUp3ZDZNNU5mZEFTakZReVc2cVFPaDFQWlkwcmJyN3AxamZuNnowSU1qbm9SeFU2OHhveFZMZk52MXBiZFh3Z0pWdTFQU0ZGVTRkelp4bXlvdFd0TFVSY08wbnFycFhjMkRwZUMtX0NILXFMcFE?oc=5",
+        "contentType": "article"
+      },
+      {
         "title": "Anthropic Joins Astana AI Hackathon, Its First in Central Asia",
         "summary": "",
         "meta": "Fri 4 Dec",
@@ -1488,12 +1500,12 @@
         "contentType": "article"
       },
       {
-        "title": "Post-Quantum Cryptography After Anthropic and the NSA",
+        "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
         "summary": "",
-        "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T19:36:45+00:00",
-        "source": "GitGuardian Blog",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5FdkhLLWZKeGpteEVYRmdoX3lNY0ZOVjl5MXFibjNPUURxS1dHWlBWU21oNjJ3M0dubGJ6S2Y2VVpGdzhTODFXcVZPbC1nVy1SV3NVeDljSXQ5ZllnQnI3VVRmUUNiZ0dROG84Ni1KQ2tMMGdBWHBPRQ?oc=5",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T01:18:00+00:00",
+        "source": "CNBC",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ0RKaHM4RlZRRG9tRDZEZDc5RkJGaUNGb0NrVl9BbGxaTVBCRkZuZnU1VWtLVnJGSXBvUHl0VUNLZWJ4MURsZ21HR2RQRnhvOHozRnJLalM4Wk5MWU5kUUEzcUs5SmYwdkNfOXpXOHRXNnlxUzBQR0NhRVZWTXZ5VlVqb2ZvcVNN0gGOAUFVX3lxTE1KWDlYc1RRZmtZUDV1SUxaX1ZEWG9lWnJyX2htVUk4dnJNVDJZbWpNUnd4b0NwWllzS19VVEJpZ19FVFV1M0ZBNXZDRnpyU1BSZFBjeHZ6bGd3TUgyZmZueEVZUnBFNU9Ba2pQS1Y2NWUtRGRVSWVVZ0dKOXNPOG4wYkNGMnpORDFIUGJkNEE?oc=5",
         "contentType": "article"
       },
       {
@@ -1503,15 +1515,6 @@
         "publishedAt": "2026-12-03T19:09:10+00:00",
         "source": "Anthropic",
         "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qX0RRaWRJUzB0V2FOd1ltZWtfTUI4eENWTlZLSHBLMVNjZjFPYmx2TjRRUHAyVVRlbng1dF9hb0R4OTlrcE43NkhFQzI1SUdtdnZ2QmpmTXpPWXpi?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Containing AI agents with honeytokens",
-        "summary": "",
-        "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T16:09:11+00:00",
-        "source": "Anthropic",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LMGRTd0hTMFhiVGZ6bXZQaV9qdlhwTTF6WnNZbndLRWlpY3VZMkZ5MGVNM0JnbDBhVlFkZU1hUDZUZmJYRmNWemtiS0JldnFuWWhaM0E0U0NfQQ?oc=5",
         "contentType": "article"
       },
       {
