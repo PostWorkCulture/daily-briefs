@@ -68,7 +68,7 @@
         const cls = picked ? (o === q.answer ? ' is-answer' : o === picked ? ' is-picked' : '') : '';
         return `<button type="button" class="geo-opt${cls}" data-geo-q="${esc(q.id)}" data-geo-opt="${esc(o)}"${picked ? ' disabled' : ''}>${esc(o)}</button>`;
       }).join('');
-      return `<li class="geo-q${picked ? ' is-done' : ''}" style="--q:${i}"><p class="geo-text"><span class="geo-n">${i + 1}</span>${esc(q.question)}</p><div class="geo-opts" role="group" aria-label="Answers">${opts}</div><div aria-live="polite">${picked ? resultHtml(q, picked) : ''}</div></li>`;
+      return `<li class="geo-q${picked ? ' is-done' : ''}" style="--q:${i};--p:${(((i + 1) / qs.length) * 100).toFixed(1)}%"><p class="geo-text"><span class="geo-n">${i + 1}</span>${esc(q.question)}</p><div class="geo-opts" role="group" aria-label="Answers">${opts}</div><div aria-live="polite">${picked ? resultHtml(q, picked) : ''}</div></li>`;
     }).join('')}</ol>`;
   }
 
@@ -86,7 +86,8 @@
     const total = Array.from({ length: rounds }, (_, k) => roundSet(today, k)).reduce((t, qs) => [t[0] + score(qs, mine), t[1] + qs.length], [0, 0]);
     const totalText = rounds > 1 ? `${total[0]}/${total[1]} across ${rounds} rounds` : dailyScore;
     tile?.classList.toggle('geo-min', ui.min && roundDone);
-    if (kicker) kicker.textContent = dailyDone ? dailyScore : '3 questions a day';
+    // v7.22 (4 Dec 2026): Spotlight mini-quiz chip with today's progress.
+    if (kicker) kicker.innerHTML = `<span class="qz-chip">Mini quiz · ${esc(dailyDone ? dailyScore : `${daily.filter(q => mine[q.id]).length} / ${daily.length}`)}</span>`;
     if (ui.min && roundDone) {
       face.innerHTML = `<div class="geo-mini"><p>Done for today · ${esc(totalText)}</p>${ui.extra < MAX_EXTRA ? '<button type="button" class="geo-pill" data-geo-round="yes">Play another round</button>' : ''}</div>`;
     } else {

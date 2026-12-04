@@ -1,3 +1,10 @@
+## 4 December 2026: Spotlight mini quiz; Coming up highlighted (master brief v7.22)
+
+- **Pete**: "Spotlight for quiz." "Also let's roll back the coming up and instead just give it a slightly different, more special background colour to show that it's different and more important than the other cards."
+- `css/geo-quiz.css`, `js/geo-quiz.js`: Spotlight (circling gradient edge, per-card progress bar `--p`, lettered answers, `Mini quiz` chip with answered count, then score and streak).
+- `css/living-sky.css`: writing pad removed; `.tile-coming` warm amber-to-rose tint, warm edge and glow. `index.html`: Caveat font removed; version tags bumped. `scripts/responsive_ui_check.py`: Coming up's title is back in the light-ink check; new check that its background differs from the other tiles.
+- **Validation**: Playwright on desktop and phone: fresh quiz, one answer (`Mini quiz · 1 / 3`), full round (`Mini quiz · 2/3 today`, Another round prompt), no page errors; Coming up screenshot beside Weather, Today and Arsenal. `responsive_ui_check.py` passes on mobile, desktop and widescreen; 228 tests pass.
+
 ## 4 December 2026: AI last for Sofia; Coming up writing pad; smaller Dida picture; fact picture fix (master brief v7.21)
 
 - **Pete**: "Yes, fix the fact picture and also move AI to the bottom of Sofia's brief." "Make the activity picture in Dida slightly smaller so it doesn't cross out of its frame box." "Change Coming up to be more of a writing pad/shopping list style - show that before publish too." "Option A out of the 3 for Coming up but with a white background, and use a pink instead of the red writing." Quiz restyle: three previews shown, waiting for Pete's choice (not published).

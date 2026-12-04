@@ -1,10 +1,15 @@
 # MASTER BRIEF - CURRENT
 
-Version 7.21, 4 December 2026. Owner: Pete.
+Version 7.22, 4 December 2026. Owner: Pete.
 Repo: PostWorkCulture/daily-briefs
 Live: https://postworkculture.github.io/daily-briefs/
 
 This is the single source of truth. Preserve every requirement unless Pete explicitly supersedes it. Never change or remove an unrelated section, route, control, field, data source, link, colour treatment, or responsive behaviour. Flag conflicts before editing. Update this file and CHANGELOG.md after approved specification changes. Run QA-CHECKLIST.md after material work.
+
+## Spotlight mini quiz; Coming up highlighted (v7.22, 4 December 2026)
+
+- Pete chose **Spotlight** (option C of three previews) for the Geography tile, so it "stands out slightly in a subtle way and appears more like a mini quiz": a thin green-blue gradient edge slowly circles the tile; each question card has a progress bar for its place in the round (one third, two thirds, full); answers are lettered A–D; the kicker is a `Mini quiz · answered / 3` chip, showing today's score and streak once the daily round is done. Questions, rounds and behaviour are unchanged; the circling edge stops under reduced motion.
+- Pete: "Roll back the Coming up and instead just give it a slightly different, more special background colour to show that it's different and more important than the other cards." The v7.21 writing pad is removed. Coming up is the normal card with light text on a warm amber-to-rose glass tint, a soft warm edge and a gentle warm glow. Supersedes the v7.21 Coming up section.
 
 ## AI last for Sofia; Coming up writing pad; smaller Dida picture; fact picture fix (v7.21, 4 December 2026)
 
