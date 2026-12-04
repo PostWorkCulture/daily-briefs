@@ -1,10 +1,10 @@
 {
-  "updatedLabel": "Friday, 4 December 2026 · refreshed 7:49pm",
+  "updatedLabel": "Friday, 4 December 2026 · refreshed 8:41pm",
   "edition": {
     "date": "2026-12-04",
     "slot": "evening",
     "label": "Evening edition",
-    "publishedAt": "2026-12-04T19:49:55.293325+00:00"
+    "publishedAt": "2026-12-04T20:41:31.645809+00:00"
   },
   "worldFact": {
     "id": "italy-pantelleria-bush-vines",
@@ -34,7 +34,7 @@
       {
         "date": "2026-12-04",
         "high": 11,
-        "low": 8,
+        "low": 7,
         "summary": "Fog",
         "condition": "Fog",
         "rainChance": 4,
@@ -52,7 +52,7 @@
       {
         "date": "2026-12-06",
         "high": 10,
-        "low": 7,
+        "low": 6,
         "summary": "Mist",
         "condition": "Mist",
         "rainChance": 10,
@@ -78,7 +78,7 @@
       },
       {
         "date": "2026-12-09",
-        "high": 10,
+        "high": 11,
         "low": 8,
         "summary": "Overcast",
         "condition": "Overcast",
@@ -88,7 +88,7 @@
       {
         "date": "2026-12-10",
         "high": 10,
-        "low": 5,
+        "low": 6,
         "summary": "Cloudy",
         "condition": "Cloudy",
         "rainChance": 30,
@@ -198,11 +198,12 @@
         "time": "19:00",
         "temp": 10,
         "rainChance": 4,
-        "condition": "Fog"
+        "condition": "Fog",
+        "earlier": true
       },
       {
         "time": "20:00",
-        "temp": 9,
+        "temp": 10,
         "rainChance": 4,
         "condition": "Fog"
       },
@@ -305,21 +306,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "Football 10-11am",
-      "summary": "",
-      "url": "",
-      "start": "2026-12-06T00:00:00+00:00",
-      "end": "2026-12-07T00:00:00+00:00",
-      "date": "2026-12-06",
-      "time": "All day",
-      "allDay": true,
-      "color": "#51b749",
-      "colorId": "10",
-      "googleEventId": "6os6cc9lcdij6b9gc4qj0b9k6lh34b9p6sojeb9j6go3cp1i6or66d1k6c",
-      "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
-    {
       "title": "See Kate and Family",
       "summary": "",
       "url": "",
@@ -331,6 +317,21 @@
       "color": "#ff887c",
       "colorId": "4",
       "googleEventId": "chgj4dr468sjabb56go38b9k60o38b9o6lijib9jc9j3gc326cpj8dr6ck",
+      "calendarColorSource": "google",
+      "feed": "4886e929"
+    },
+    {
+      "title": "Football 10-11am",
+      "summary": "",
+      "url": "",
+      "start": "2026-12-06T00:00:00+00:00",
+      "end": "2026-12-07T00:00:00+00:00",
+      "date": "2026-12-06",
+      "time": "All day",
+      "allDay": true,
+      "color": "#51b749",
+      "colorId": "10",
+      "googleEventId": "6os6cc9lcdij6b9gc4qj0b9k6lh34b9p6sojeb9j6go3cp1i6or66d1k6c",
       "calendarColorSource": "google",
       "feed": "4886e929"
     },
@@ -470,17 +471,17 @@
       "feed": "4886e929"
     },
     {
-      "title": "FULL DAYS",
+      "title": "Pete Office",
       "summary": "",
       "url": "",
       "start": "2026-12-21T00:00:00+00:00",
-      "end": "2027-01-01T00:00:00+00:00",
+      "end": "2026-12-22T00:00:00+00:00",
       "date": "2026-12-21",
       "time": "All day",
       "allDay": true,
       "color": "#7ae7bf",
       "colorId": "2",
-      "googleEventId": "3v3g7b8i8ak713e7kb0udbupru",
+      "googleEventId": "2qhtko3pett9rat8mhqjbjl1vi",
       "calendarColorSource": "google",
       "feed": "4886e929"
     },
@@ -500,17 +501,17 @@
       "feed": "4886e929"
     },
     {
-      "title": "Pete Office",
+      "title": "FULL DAYS",
       "summary": "",
       "url": "",
       "start": "2026-12-21T00:00:00+00:00",
-      "end": "2026-12-22T00:00:00+00:00",
+      "end": "2027-01-01T00:00:00+00:00",
       "date": "2026-12-21",
       "time": "All day",
       "allDay": true,
       "color": "#7ae7bf",
       "colorId": "2",
-      "googleEventId": "2qhtko3pett9rat8mhqjbjl1vi",
+      "googleEventId": "3v3g7b8i8ak713e7kb0udbupru",
       "calendarColorSource": "google",
       "feed": "4886e929"
     },
@@ -620,21 +621,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "Clara's b-day party",
-      "summary": "",
-      "url": "",
-      "start": "2027-01-03T00:00:00+00:00",
-      "end": "2027-01-04T00:00:00+00:00",
-      "date": "2027-01-03",
-      "time": "All day",
-      "allDay": true,
-      "color": "#dbadff",
-      "colorId": "3",
-      "googleEventId": "ccrm6dr560oj0b9k70s30b9kccojibb164om8bb16krm6or3cpgjee35cg",
-      "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
-    {
       "title": "Football 10-11am",
       "summary": "",
       "url": "",
@@ -646,6 +632,21 @@
       "color": "#51b749",
       "colorId": "10",
       "googleEventId": "cks68cpgcdh36b9h6sqmab9k6ssjebb168om6b9h61gjaohmc4o3ee1pcg",
+      "calendarColorSource": "google",
+      "feed": "4886e929"
+    },
+    {
+      "title": "Clara's b-day party",
+      "summary": "",
+      "url": "",
+      "start": "2027-01-03T00:00:00+00:00",
+      "end": "2027-01-04T00:00:00+00:00",
+      "date": "2027-01-03",
+      "time": "All day",
+      "allDay": true,
+      "color": "#dbadff",
+      "colorId": "3",
+      "googleEventId": "ccrm6dr560oj0b9k70s30b9kccojibb164om8bb16krm6or3cpgjee35cg",
       "calendarColorSource": "google",
       "feed": "4886e929"
     },
@@ -1303,15 +1304,6 @@
         "contentType": "article"
       },
       {
-        "title": "Sweden's Kristersson begins second term as prime minister after months of talks",
-        "summary": "",
-        "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T14:46:38+00:00",
-        "source": "DW.com",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaHBPNGZvTGEtNjlDdHg0VGFtazNJd0pkMWI0UEhBTmpmMGNQTmV4RWE4OGQyUXdRejF2TUNieXcyc1plT0JlRk9CTDVWSWYySlBzSnpXcUxMWmJOeFpWcmZuTF84UmRXVnpBWTIwZWYwd3BwUkNuR0phYTl4QTU3TXpTMlhUaGVYSmt1OS1HMVZoak5tdV9OdC1fUGhOUdIBngFBVV95cUxPc2hwYjdYZ0hoR3RzWjBpaXcyUkVUM1M0a3FyQ1liNUVQclpJRVBoOUJsU2hIemFnaDFqRURtLTF6RTA4WmJyVnBVTEJsRzdqZmxQSE84NFpPUklsdHgyWHoxRmNQbmhORTZNQ2ctRXRJcXFweFIySWRjWkJvOXlGOTVhaEFVRmxyYWxldGV5X2cwbmc1aXhfLU1BZnF5UQ?oc=5",
-        "contentType": "article"
-      },
-      {
         "title": "Sweden’s Kristersson opens door to euro debate as minority coalition gets to work",
         "summary": "",
         "meta": "Fri 4 Dec",
@@ -1336,6 +1328,15 @@
         "publishedAt": "2026-12-04T09:45:54+00:00",
         "source": "Anadolu Ajansı",
         "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMU1XUjF1TGt5LVhucWRETnFEWWxNdC1DU0pzUDRtSzNrVzM5NHZZdWRrTi1zZllzSElxSHZ1UmFneFo1OWVVSWVGWENfTi1vdjN3RG1wNlRTeWVueHg5bDNTOHppamFhR3NUSDJ2UnJWOU9aZXgzaE9wWjJsTEVPeEtkVDZZRmZPckpJOW5td21pN01BanJjd3FRUE1HcjZBWmFWdnRtM0YxLXh1aW1ldVVGWlNwd1U?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Felix Rosenqvist Returns To Sweden As Borg-Warner Trophy Unveiled",
+        "summary": "",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T20:06:22+00:00",
+        "source": "Forbes",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQU205OHpGc3JFdlVGTVBsNEpsZXkyTDdJMTU0N2JfZnN0NDI1WnNWN29xNnAwSHplQkF5QV9sMjNuRFJSUFdubnNoVjFKU3U5VG1MTGJZekx1NkF6bDA3TzJFYjNZTEJLLU1Xc3dRZ1JWb1VHeENzOWozTEN3S09kYU5ySFFfR2I4blktVkNsNHRjbmxrS0l0SnF6bktYUWxvYzZ0NTlBRnhOMlRHRnI5TkxYT2dDZTA3TlE?oc=5",
         "contentType": "article"
       },
       {
@@ -1505,15 +1506,6 @@
         "contentType": "article"
       },
       {
-        "title": "EU Readies Formal AI Act Probes Into OpenAI and Anthropic Over Model Escapes",
-        "summary": "",
-        "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T19:10:16+00:00",
-        "source": "BigGo Finance",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yYnJvOXdrYVFEX0RheGh5VjF4b2tyU2hOQW9oVHk3Y1RxZm42bFBBNlpGZjllZGlLRG5MRGRtTk9sRzVYUllUQTRUbjBKX3dFenlTc3NKUjRiQnpZY1NXdENlODltVW1oX0FhTnBwTGs1bTd3cEE?oc=5",
-        "contentType": "article"
-      },
-      {
         "title": "Anthropic Report Details AI Misuse Cases That Could Support Biological Weapons Development",
         "summary": "",
         "meta": "Fri 4 Dec",
@@ -1523,21 +1515,12 @@
         "contentType": "article"
       },
       {
-        "title": "1+ 1 = 30: What Anthropic’s Cryptography Means for Security When Combined With Quantum Computing",
+        "title": "Is Anyone at Anthropic Listening?",
         "summary": "",
         "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T15:55:41+00:00",
-        "source": "IonQ",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMEVjNmtHdjRzNEJKQXk2aGt6RXhkTFQ1MzJZOXd2MlcxYjRoVjNORzVJOHE3T1Vxa3hxSTlIejVaWVFlTWxLREZzTzI2SW5fVGQ3Xy13cTYxMnZjZTY0SEZBbzFZTnN1ZXZTcGFPMlpwQlF2S0REaV9PaldCUUcyOE9DLXBub095TDVpdEVCVmRKLU1VWTZDUEhQZEpFVnA5OGRhRllsNkV1V1R4eXNkUzk5MXJaOHpUejZxREJ2OUlQWWc?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Anthropic Joins Astana AI Hackathon, Its First in Central Asia",
-        "summary": "",
-        "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T11:45:16+00:00",
-        "source": "The Times Of Central Asia",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBERzNlNDF1bGFIZVdYVlBXM1N2TXVyLVViVU15Qm9mck9EcGE3eFNBUktleFI2cGdPcWZPeHYtcDdYLTZRa0tFYzZCWWRnVFgzRWpqNUFOVmlrZ0dfRE1sWDAxbzNnckU?oc=5",
+        "publishedAt": "2026-12-04T14:00:40+00:00",
+        "source": "IEEE Spectrum",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBobFkxVEdEWF9WWW56eXNzRTZXSzRlUVc2cVVjR0tKZXY4c1o1U0ZyWUZCRTZOLWNUbGlhTUkwN01ESUZVWmVPdV8wYlRiVXh5WUx1dkdjc0ZSUGRW?oc=5",
         "contentType": "article"
       },
       {
@@ -1550,12 +1533,30 @@
         "contentType": "article"
       },
       {
-        "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+        "title": "Introducing mid-conversation instructions in the Gemini API",
+        "summary": "Mid-conversation instruction and tool changes preview",
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T18:00:00+00:00",
+        "source": "Google",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+        "contentType": "article"
+      },
+      {
+        "title": "The latest AI news we announced in November 2026",
+        "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T17:00:00+00:00",
+        "source": "Google",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+        "contentType": "article"
+      },
+      {
+        "title": "OpenAI solved a huge problem in computer science and didn’t even notice",
         "summary": "",
         "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T01:18:00+00:00",
-        "source": "CNBC",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ0RKaHM4RlZRRG9tRDZEZDc5RkJGaUNGb0NrVl9BbGxaTVBCRkZuZnU1VWtLVnJGSXBvUHl0VUNLZWJ4MURsZ21HR2RQRnhvOHozRnJLalM4Wk5MWU5kUUEzcUs5SmYwdkNfOXpXOHRXNnlxUzBQR0NhRVZWTXZ5VlVqb2ZvcVNN0gGOAUFVX3lxTE1KWDlYc1RRZmtZUDV1SUxaX1ZEWG9lWnJyX2htVUk4dnJNVDJZbWpNUnd4b0NwWllzS19VVEJpZ19FVFV1M0ZBNXZDRnpyU1BSZFBjeHZ6bGd3TUgyZmZueEVZUnBFNU9Ba2pQS1Y2NWUtRGRVSWVVZ0dKOXNPOG4wYkNGMnpORDFIUGJkNEE?oc=5",
+        "publishedAt": "2026-12-04T19:29:52+00:00",
+        "source": "New Scientist",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNVdnOE9xbWctUXgtU09sckVvVGtOa1RaMk5BN2J2aXFVWlRMY0xiYVJDN2pDNENlYUFLd1RFODJReW9laXI0bDJhMWFVbVlRV3k1LWdmQ1o1MjdBY3VsMTNJbVFLbXVRdFJaeE9tZjdzV3BsSGZVa2o2dkRhRjZvUXgydVZvY0dJLWpBU0pjbERqb3I0M1V4WmZVcVN1RTQyRk01NTVlcG16TW5FZFZEUHFwYkFmV1E?oc=5",
         "contentType": "article"
       },
       {
