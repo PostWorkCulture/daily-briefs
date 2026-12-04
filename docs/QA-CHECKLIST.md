@@ -102,6 +102,7 @@ After every material change, report: Missing; Unexpectedly changed; Newly added;
 - [ ] Every Local News story has headline or summary evidence for the approved KT8 cluster; broad Surrey, Elmbridge, or London references and foreign/unrelated namesakes are rejected. Only stories from the last seven days are eligible; the window and geography are never widened to pad the section.
 - [ ] Local News shows up to 12 stories (fewer when the seven-day window is short), prioritises named local publications and family or child activities, and excludes routine sports results unless the item covers an opening, major change, or major event.
 - [ ] Local, AI and Sweden contain only stories published in the last seven days, at refresh, in carried top-ups and in the browser; the UK News section is gone.
+- [ ] v7.24: no "Refreshed …" text anywhere on either brief; the footer ends with the Fact of the day.
 - [ ] v7.23: no menu button on either brief; every destination opens from its Home tile's sheet and has a visible way back.
 - [ ] v7.22: the Geography tile shows the circling gradient edge, a progress bar per card, lettered answers and the `Mini quiz` chip counting answers; Coming up has the warm amber-to-rose tint with light text, unlike the other tiles.
 - [ ] v7.21: Sofia's last Home tile is AI; the Dida picture and its frame stay inside the tile when tilted; the fact of the day shows a picture of at least 1,920 × 900 whose Commons original is at least 2,200 × 1,000.

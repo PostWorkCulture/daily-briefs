@@ -1,3 +1,9 @@
+## 4 December 2026: Refresh time removed from the footer (master brief v7.24)
+
+- **Pete**: "Remove the e.g. refreshed 8:41pm text from both too."
+- `js/living-sky.js` `footer()`: the `.sky-refresh` line is no longer rendered (without the time it would only repeat the header date). Version tag bumped.
+- **Validation**: Playwright (phone, both profiles): no "refreshed" text on the page, Fact of the day still shown, no page errors. `responsive_ui_check.py` passes on mobile, desktop and widescreen.
+
 ## 4 December 2026: Burger menu removed (master brief v7.23)
 
 - **Pete**: "Make Sofia's AI section the same format and rules as mine." No difference found: both data files hold the same 10 AI stories (one `ai` list in `refresh.py`), and in Playwright both Home AI tiles are full width (`tile-ai tile-wide`) with the same 4 stories, and the AI pages are identical. Asked Pete what differs; a cached older copy on Sofia's phone is the likely cause (unverified).
