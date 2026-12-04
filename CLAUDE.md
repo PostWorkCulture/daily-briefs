@@ -68,7 +68,7 @@ Never record invented data, sources or test results. Mark anything unverified as
 - **Open items**:
   - Arsenal last result (24 Nov, 1–1 v Dortmund) lacks summary/stadium in the sources, so the 18 Nov result is carried forward until the sources supply them.
   - Geography bank lasts 89 days (until 25 Feb 2027), then repeats; add questions before then (append whole days of 2 `europe` + 1 `world`, keep the total a multiple of 3). Wikipedia links unverified from the sandbox.
-  - 4 Dec fact picture: fixed in v7.21 (see changelog); confirm the next GitHub refresh replaces Gagaku with a fact that has a cached 1,920 px picture. Many catalogue facts have small Commons originals (12 of the 15 checked on 4 Dec): the usable reserve is smaller than `fact_reserve.py` reports.
+  - 4 Dec fact picture: fixed in v7.21 and **verified** by the push-triggered refresh (run 47352561800, 14:18 UTC): Gagaku replaced by `italy-pantelleria-bush-vines` with a cached 1,920 × 1,280 picture. Many catalogue facts have small Commons originals (12 of the 15 checked on 4 Dec): the usable reserve is smaller than `fact_reserve.py` reports.
   - Quiz restyle: previews A Game card, B Scorecard, C Spotlight (`artifacts/preview-quiz-options.jpg`, not committed) shown to Pete; waiting for his choice.
   - Fun is empty: no catalogue events fall in the window; `data/fun-catalog.json` needs new verified events (catalogue maintenance).
   - Fact catalogue: 74 unused entries point at missing Commons files and 11+ are undersized (12 Nov audit); the picture check now skips them, but the reserve of usable facts is smaller than the 90 "unused" reported. Pete to decide on replenishment.
