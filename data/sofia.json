@@ -1,10 +1,10 @@
 {
-  "updatedLabel": "Friday, 4 December 2026 · refreshed 5:03am",
+  "updatedLabel": "Friday, 4 December 2026 · refreshed 2:02pm",
   "edition": {
     "date": "2026-12-04",
-    "slot": "morning",
-    "label": "Morning edition",
-    "publishedAt": "2026-12-04T05:03:26.143949+00:00"
+    "slot": "afternoon",
+    "label": "Afternoon edition",
+    "publishedAt": "2026-12-04T14:02:09.167773+00:00"
   },
   "worldFact": {
     "id": "gagaku-imperial-court-music",
@@ -23,7 +23,7 @@
     "sequence": 96
   },
   "weather": {
-    "temp": "10°",
+    "temp": "12°",
     "summary": "Fog",
     "condition": "Fog",
     "currentRainChance": 20,
@@ -39,35 +39,35 @@
       },
       {
         "date": "2026-12-05",
-        "high": 11,
-        "low": 7,
-        "summary": "Fog",
-        "condition": "Fog",
-        "rainChance": 10,
-        "source": "Met Office"
-      },
-      {
-        "date": "2026-12-06",
         "high": 10,
-        "low": 6,
-        "summary": "Mist",
-        "condition": "Mist",
-        "rainChance": 20,
-        "source": "Met Office"
-      },
-      {
-        "date": "2026-12-07",
-        "high": 9,
-        "low": 3,
+        "low": 5,
         "summary": "Fog",
         "condition": "Fog",
         "rainChance": 4,
         "source": "Met Office"
       },
       {
+        "date": "2026-12-06",
+        "high": 10,
+        "low": 4,
+        "summary": "Fog",
+        "condition": "Fog",
+        "rainChance": 10,
+        "source": "Met Office"
+      },
+      {
+        "date": "2026-12-07",
+        "high": 9,
+        "low": 4,
+        "summary": "Fog",
+        "condition": "Fog",
+        "rainChance": 10,
+        "source": "Met Office"
+      },
+      {
         "date": "2026-12-08",
         "high": 9,
-        "low": 7,
+        "low": 6,
         "summary": "Mist",
         "condition": "Mist",
         "rainChance": 20,
@@ -79,15 +79,15 @@
         "low": 7,
         "summary": "Overcast",
         "condition": "Overcast",
-        "rainChance": 20,
+        "rainChance": 30,
         "source": "Met Office"
       },
       {
         "date": "2026-12-10",
         "high": 10,
         "low": 6,
-        "summary": "Cloudy",
-        "condition": "Cloudy",
+        "summary": "Light rain",
+        "condition": "Light rain",
         "rainChance": 20,
         "source": "Met Office"
       }
@@ -111,43 +111,50 @@
         "time": "07:00",
         "temp": 10,
         "rainChance": 20,
-        "condition": "Fog"
+        "condition": "Fog",
+        "earlier": true
       },
       {
         "time": "08:00",
         "temp": 10,
         "rainChance": 20,
-        "condition": "Fog"
+        "condition": "Fog",
+        "earlier": true
       },
       {
         "time": "09:00",
         "temp": 10,
         "rainChance": 10,
-        "condition": "Fog"
+        "condition": "Fog",
+        "earlier": true
       },
       {
         "time": "10:00",
         "temp": 11,
         "rainChance": 10,
-        "condition": "Fog"
+        "condition": "Fog",
+        "earlier": true
       },
       {
         "time": "11:00",
         "temp": 11,
         "rainChance": 20,
-        "condition": "Mist"
+        "condition": "Mist",
+        "earlier": true
       },
       {
         "time": "12:00",
         "temp": 11,
         "rainChance": 20,
-        "condition": "Mist"
+        "condition": "Mist",
+        "earlier": true
       },
       {
         "time": "13:00",
         "temp": 12,
         "rainChance": 20,
-        "condition": "Mist"
+        "condition": "Mist",
+        "earlier": true
       },
       {
         "time": "14:00",
@@ -158,25 +165,25 @@
       {
         "time": "15:00",
         "temp": 12,
-        "rainChance": 30,
-        "condition": "Mist"
+        "rainChance": 20,
+        "condition": "Fog"
       },
       {
         "time": "16:00",
+        "temp": 11,
+        "rainChance": 30,
+        "condition": "Fog"
+      },
+      {
+        "time": "17:00",
         "temp": 11,
         "rainChance": 20,
         "condition": "Fog"
       },
       {
-        "time": "17:00",
+        "time": "18:00",
         "temp": 10,
         "rainChance": 10,
-        "condition": "Fog"
-      },
-      {
-        "time": "18:00",
-        "temp": 9,
-        "rainChance": 4,
         "condition": "Fog"
       },
       {
@@ -205,7 +212,7 @@
       },
       {
         "time": "23:00",
-        "temp": 8,
+        "temp": 7,
         "rainChance": 4,
         "condition": "Fog"
       }
@@ -455,21 +462,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "XMAS BREAK",
-      "summary": "",
-      "url": "",
-      "start": "2026-12-21T00:00:00+00:00",
-      "end": "2027-01-01T00:00:00+00:00",
-      "date": "2026-12-21",
-      "time": "All day",
-      "allDay": true,
-      "color": null,
-      "colorId": null,
-      "googleEventId": "6o0e4m1jmitqlmslvre7r3rbf6",
-      "calendarColorSource": "calendar-default",
-      "feed": "4886e929"
-    },
-    {
       "title": "FULL DAYS",
       "summary": "",
       "url": "",
@@ -497,6 +489,21 @@
       "colorId": "2",
       "googleEventId": "2qhtko3pett9rat8mhqjbjl1vi",
       "calendarColorSource": "google",
+      "feed": "4886e929"
+    },
+    {
+      "title": "XMAS BREAK",
+      "summary": "",
+      "url": "",
+      "start": "2026-12-21T00:00:00+00:00",
+      "end": "2027-01-01T00:00:00+00:00",
+      "date": "2026-12-21",
+      "time": "All day",
+      "allDay": true,
+      "color": null,
+      "colorId": null,
+      "googleEventId": "6o0e4m1jmitqlmslvre7r3rbf6",
+      "calendarColorSource": "calendar-default",
       "feed": "4886e929"
     },
     {
@@ -981,47 +988,60 @@
     }
   ],
   "lead": {
-    "title": "Swedish Dockworkers’ Union v. Sweden",
+    "title": "Swedish prime minister unveils new Cabinet, names Ebba Busch foreign minister",
     "summary": "",
-    "meta": "Thu 3 Dec",
-    "publishedAt": "2026-12-03T14:54:20+00:00",
-    "source": "ECHR",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1GYzhOTGdQdlA4ODZPcTE0QVNfZk5OMFlNSkgzaFVrR2JOZ1ZfOVJPLUpuamlUWmppdDhhbUc4OHh1cWdDa3VESVN0NjNyTFFTYmNkN3VuUW4zX3dpZklXOWcwcEx6OUQ3akh0X1pjRQ?oc=5",
+    "meta": "Fri 4 Dec",
+    "publishedAt": "2026-12-04T09:45:54+00:00",
+    "source": "Anadolu Ajansı",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMU1XUjF1TGt5LVhucWRETnFEWWxNdC1DU0pzUDRtSzNrVzM5NHZZdWRrTi1zZllzSElxSHZ1UmFneFo1OWVVSWVGWENfTi1vdjN3RG1wNlRTeWVueHg5bDNTOHppamFhR3NUSDJ2UnJWOU9aZXgzaE9wWjJsTEVPeEtkVDZZRmZPckpJOW5td21pN01BanJjd3FRUE1HcjZBWmFWdnRtM0YxLXh1aW1ldVVGWlNwd1U?oc=5",
     "contentType": "article"
   },
   "interests": [
     {
-      "title": "Swedish Dockworkers’ Union v. Sweden",
+      "title": "Swedish prime minister unveils new Cabinet, names Ebba Busch foreign minister",
       "summary": "",
-      "meta": "Thu 3 Dec",
-      "publishedAt": "2026-12-03T14:54:20+00:00",
-      "source": "ECHR",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1GYzhOTGdQdlA4ODZPcTE0QVNfZk5OMFlNSkgzaFVrR2JOZ1ZfOVJPLUpuamlUWmppdDhhbUc4OHh1cWdDa3VESVN0NjNyTFFTYmNkN3VuUW4zX3dpZklXOWcwcEx6OUQ3akh0X1pjRQ?oc=5",
+      "meta": "Fri 4 Dec",
+      "publishedAt": "2026-12-04T09:45:54+00:00",
+      "source": "Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMU1XUjF1TGt5LVhucWRETnFEWWxNdC1DU0pzUDRtSzNrVzM5NHZZdWRrTi1zZllzSElxSHZ1UmFneFo1OWVVSWVGWENfTi1vdjN3RG1wNlRTeWVueHg5bDNTOHppamFhR3NUSDJ2UnJWOU9aZXgzaE9wWjJsTEVPeEtkVDZZRmZPckpJOW5td21pN01BanJjd3FRUE1HcjZBWmFWdnRtM0YxLXh1aW1ldVVGWlNwd1U?oc=5",
       "contentType": "article",
       "section": "Sweden"
     },
     {
-      "title": "Festive party nights and live music bring Christmas cheer to Teddington riverside venue",
+      "title": "REVIEW: Kingston’s Rose Theatre brings mischief and mayhem with ‘The Wind in the Willows’",
       "summary": "",
-      "meta": "Thu 3 Dec",
-      "publishedAt": "2026-12-03T17:37:54+00:00",
-      "source": "Teddington Nub News",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUXNsZTdhc3E4VmtiSHpUbk5URUlqMEFxc1RxN2tILWk4OVhSdHlhMFltdHlqMDdmLWdscnhvSlpVeGRHSlBqRTBlVkRiYkNlYjRSOTdVOWZrd2xJclpOdnRfWlhwQXF2bVV1U2xvN2ViOTl6N3d5SnI2YlU0czFJZ3VVVmQ2Y0c5OXROM1NoOXJGdmNOQkhaZ3FXMjkyYWc3ZVowMXp0dXRVdG9wVzBmU1N5UXJabHlxWHBZbFpRcDJmbWhjbDRMR180TnNydENSNzVRNmV1eGFFbkxxMWc?oc=5",
+      "meta": "Fri 4 Dec",
+      "publishedAt": "2026-12-04T11:19:31+00:00",
+      "source": "Kingston Nub News",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPazFTcjJXRWRTZ1oyNkhQT2RtR2ZyRnRCdHVtNVdWWXV6M1BjMC1ZMG9aUDdXSWVLUUlqU0lJVXd3ZkxMVGp2TVZOVGlJb0lJalVTay1MMzFoNncwOGZMUFp4VzhCYVBhbVNJQ3FRTlJHdUg2dVk5SUFCV0dyTklKVE01Mjh6ZEJ0TFhfUm5yZ3Nfbmo4LXJzN1hRQmlmcS1xTEQxdl9NQ2RRYVdjb0Vab2ZlbFpPU2NkdG9VZW1mRXhBdUthazZ4NzNZbkNtRDk1Wkp2d2kycVF6Qm5NRUdv?oc=5",
       "contentType": "article",
       "localPublication": true,
-      "familyActivity": true,
+      "familyActivity": false,
       "homeArea": false,
       "section": "Local"
     },
     {
-      "title": "Silo Media Player",
-      "summary": "",
-      "meta": "Tue 10 Nov",
-      "publishedAt": "2026-11-10T08:00:00+00:00",
-      "source": "Apple",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aQUxQeVU1VUZmeUhMZE9PU2cxSTE1ZUN3emdwQWZQRURpVDQ4ZHlIUjVaazBFdGJiQzA0SlZBQ1hjLWV5Nk5WRVlucXZQWG8xSlJ2TUw0VzRCZDlfelVuZ2NhcXNLVWdDRWkwcQ?oc=5",
-      "contentType": "article",
-      "preferenceScore": 130,
+      "title": "Global Eye",
+      "summary": "Award-winning investigations - revealing secrets, rooting out injustice, and exposing crime, corruption, and abuse. The biggest stories from BBC correspondents all over the world.",
+      "meta": "BBC Two · Mon 7 Dec, 7pm",
+      "source": "BBC Two",
+      "channel": "BBC Two",
+      "releaseDate": "2026-12-07",
+      "releaseDateLabel": "Mon 7 Dec, 7pm",
+      "url": "https://www.bbc.co.uk/programmes/m002j92n",
+      "badge": "Documentary",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/587/1467592.jpg",
+      "artworkAlt": "Global Eye programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-07",
+      "showId": 87011,
+      "episodeId": 3829211,
+      "contentType": "tv-pick",
+      "programmeType": "Documentary",
+      "genres": [],
+      "interestLane": "dark-documentary",
+      "generatedDate": "2026-12-04",
+      "preferenceScore": 609.7,
       "section": "Watch"
     }
   ],
@@ -1103,315 +1123,6 @@
       "preferenceScore": 520.3
     }
   ],
-  "sections": {
-    "Sweden": [
-      {
-        "title": "Swedish Dockworkers’ Union v. Sweden",
-        "summary": "",
-        "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T14:54:20+00:00",
-        "source": "ECHR",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1GYzhOTGdQdlA4ODZPcTE0QVNfZk5OMFlNSkgzaFVrR2JOZ1ZfOVJPLUpuamlUWmppdDhhbUc4OHh1cWdDa3VESVN0NjNyTFFTYmNkN3VuUW4zX3dpZklXOWcwcEx6OUQ3akh0X1pjRQ?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Coca-Cola shifts eight million litres of beverages annually to rail in Sweden",
-        "summary": "",
-        "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T23:33:49+00:00",
-        "source": "RAILMARKET.com",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSVQ0Q05Ib0lZQ2ZuRFlQNkFfcS12eVFQYlJ0d1ZNRjRveU4zcFktUURTOG04VUlKRjAxMHVSYnlPQzRzS29IVndnMTF5VXFpZzZTMXQzaGhPXzFKd1gzUk14c2lYOFd5M0VRVUMxZzhvSmZxN2ZzU25zVG03MWNad1dwSUNfTEhPdXNXQzN0Y0h5N3d4enZMTUpjVFJqX3AxZEZXU3BTSUNhLW1uWGV0eHNDWmx2cldJbnlEbVQwcmQ0Zw?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Slättö and GIC enter joint venture to deliver residential assets in Sweden",
-        "summary": "",
-        "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T15:26:46+00:00",
-        "source": "IPE Real Assets",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUHVWRUVsUGpPNlNFbTZqbkF0d3RsMlFRanhPeWJ0WXVfUjczZEJwZEdJcW1kbjBaNVBCaGF0bmo2MjlYS0pJX0hUQ1Ewck1RQWJlSjY1V0pGXzdDaF8tRTB4cm5XM3paZzBhLTVHNUJRczV0OGlMWkZGckVOaTdycjFQZzU1RlpkMVlfeWxKRFdVelV1czdaUm16QXdWT1dLZnpKTjdnZlp6bVJxME1NX1lDSDJMUGdxMHhGVzdvRkljWURJVEtVaUVXZ2J0Zw?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Ulf Kristersson re-elected as Swedish prime minister despite losing election",
-        "summary": "",
-        "meta": "Tue 1 Dec",
-        "publishedAt": "2026-12-01T02:30:00+00:00",
-        "source": "The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYmRmZWtXVG5mNnJmTG5nZlRaMGFqd04ydGdFSlh5QTR1QWpLMzBybTBnWmh3ZHZSZFRXWS1vTUlvN08wai1JcE5BQ1JqU0RsQVl2N1prVlhRTl9sQXVLZXFrdjZwZVhsekxzSEdTOGhRU0J0UENkRHdmNW5HVUs1VHZ3SFpwckZ1WlhMNHNSelVkSUhrN2xVM2h6UHkzOG93emRfR2RGZWVJdUJBUVBzaw?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Sweden: Transition Period to 90% Median Salary Rules for Minimum Salary Ends",
-        "summary": "",
-        "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T17:37:11+00:00",
-        "source": "Fragomen",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON0NObDlQc2JnRWZFR0FaUFpldUczVVdlV0hFdHZyT3d5eWpXTVdTMnA5WFk4WC1NMDdfVlIyN2tFREhDdFFtTG4xYUtEQzYyMVFMTUtrOXhHUHNxTy1VM1c0bndVSHB5Qm1ZdmlZUjNpNzhQTWU3THgzY1FpSEZ4VjhhaGlrdDZQT0tESmF0MU9jTWZ3NEFYd3ZIOG5kM1dYcmt4eGZSc09DYjM4T25GbkVtZw?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "GIC and Slättö form €900m Swedish residential partnership",
-        "summary": "",
-        "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T14:21:43+00:00",
-        "source": "Green Street News",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOd0RLUlpxS25ZWFY1UWdINTdxQ2tDUkFBMnpOR0ZRZXJybXF2X2x2bi1tZ2Z1R2FlczZSaU5nUWpOdlN5MEpYTzNhYUZvVk9ENWNrNjlLTnRGVWQtVTZVb1k2OFdkbGxUSlZNbU1ZSHZPN2JmOGNLN1hQMjAzVE5wS0RJdnFIbElMdHJlM2dSSV9qZw?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Sweden: New ViDA VAT rules take effect in January 2027",
-        "summary": "",
-        "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T12:01:35+00:00",
-        "source": "Global VAT Compliance",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUGliMnZvN2lNNF9sT015ZGVnSHlDOV9fQThiWjBrV0xURjl2R2g2allFaUw0WUR4dEdiVVBSM0Z4bHJsUzlwcWVMeWpHMTNBUVRYMkpGVG5ZNnk2RE1WalZZQ1RrT2pkSS1JNUpkeHpaRlJrVS04ZVJTVk5XUHcyeUowUQ?oc=5",
-        "contentType": "article"
-      }
-    ],
-    "Local news": [
-      {
-        "title": "Festive party nights and live music bring Christmas cheer to Teddington riverside venue",
-        "summary": "",
-        "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T17:37:54+00:00",
-        "source": "Teddington Nub News",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUXNsZTdhc3E4VmtiSHpUbk5URUlqMEFxc1RxN2tILWk4OVhSdHlhMFltdHlqMDdmLWdscnhvSlpVeGRHSlBqRTBlVkRiYkNlYjRSOTdVOWZrd2xJclpOdnRfWlhwQXF2bVV1U2xvN2ViOTl6N3d5SnI2YlU0czFJZ3VVVmQ2Y0c5OXROM1NoOXJGdmNOQkhaZ3FXMjkyYWc3ZVowMXp0dXRVdG9wVzBmU1N5UXJabHlxWHBZbFpRcDJmbWhjbDRMR180TnNydENSNzVRNmV1eGFFbkxxMWc?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": true,
-        "homeArea": false
-      },
-      {
-        "title": "Emergency utility works trigger temporary traffic lights in Hampton",
-        "summary": "",
-        "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T16:37:57+00:00",
-        "source": "Teddington Nub News",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPT2NhbGhPS19QQUhLaU5kOFJaSlNuQnh5RGRyTEZ0OUZIdU5FdU54V1hYd0xGbUhIemJiQmR0M2hWRmRwb0oyaXBDczVLdVpVYzdYY29JeTFkejkyRHR6UWlvbVVmOVBFbTUycnQ0YTd3Zl90ZVROeXZ3SVpJUTR6NHdMNUFRQmpuSE8wMXdRelU0ekFDbGVDMG8tNVhuWXlEQ3F6eFVtUElHYUduSzRvY1dQUWR2aXlXeWc?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Teddington: free event offers expert advice to help cut home energy bills",
-        "summary": "",
-        "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T16:13:27+00:00",
-        "source": "Teddington Nub News",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSTY0NEFsbzRDSGthaVNweFB1TjVkcTc1R3p4SUlLM0hyNUEwVnRKTVVJVldONnZHc3R0UWVjUmlnY0kzUnJ6M1RkVVdrMEp1ZDl6QXlieklVa05nZ2lDU21fRVlDcDVQWWZZQnRaSGJSRUg4VkcycU14S0pZSjBtLU52Y2FMN1lDYjBaa1ltWE55NXNibjRWM0RoMnFnZmNyUUExZEk2SmFmVG50M19uYkc3cDhlRDJWcHRZdmlVUHk?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "'Already too many HGVs': Esher residents push back at plans to increase lorry traffic at council depot",
-        "summary": "",
-        "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T12:01:00+00:00",
-        "source": "Surrey Live",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZzRNamdKRUY0dC1TTFc1ZTgzRXFwR1pqWmFiUEFXVEhkRUE1WHVyVTRoQkd0Q1F2ZDAxYmNkZTJNSzVOckZ5ZW1jOThOTUJFaVhuazNfc1l1QnZ4dThTbW9zSTJrQ2hVYmthN2tJR2o5bU51NlRRdUdvYmRuZzVhZGxTRHAySWZFYVotd1BvZk3SAZYBQVVfeXFMTlVKMWZBeGJ2LTNoQmdWakJ4Mk1CWVE2V2llTjFHTjEwSnY1RGp0S3FXQVAxVEFHb2tkSW9WblVNOUVhVHp6dEJmT24wYVFVbWlTQk5Hb2N2UWhLN1BVY0duRXlhT3hWb24waFNacWw0dnpsazQ4ZWV0T1JyeF9Yb0NsLXZod0RRWnhqRktMNW5VYkh2dzRR?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Industrial unit in Sunbury-on-Thames let to new occupier following refurbishment",
-        "summary": "",
-        "meta": "Wed 2 Dec",
-        "publishedAt": "2026-12-02T06:03:44+00:00",
-        "source": "Insider Media Ltd",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWmdERllPbE5vemFaNHRLRGxrWmdYTjRRaVpUWEpBcGx6eGNORmtUTWlRTWNsc2N5NV9OR1I1eVk0SVlWZXpUZjQ2Wm05Z1EtX1hwQlU0MXJvSTNjRnYzdHh3c0FEMnhuN3NpMHc1SHhIWW5QMTVBdkhaU2huOUJnczJybzNXcjQwMVVVbUdzN213SjZYbmY2X3cybnJIZ0lZM25Ed2FNS2FKazYzWkZtRkFMUUctazVSdGpjelAwMFN6MEk?oc=5",
-        "contentType": "article",
-        "localPublication": false,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Hassle-free Christmas tree doorstep collection service to return to Teddington",
-        "summary": "",
-        "meta": "Tue 1 Dec",
-        "publishedAt": "2026-12-01T13:04:42+00:00",
-        "source": "Teddington Nub News",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTXl1VEtvTzZLaHBlZWgzaVBFTjVDS2xXVjg3dC1uR0JTeHQ0UEdHaXVXZW5jd1NvQ0h2MENyQVJSUjJIVzJ0Z21kUXhEdHJEVmdMOWMyYlJTUHVMei13bTl6dUNqRXNHcFpnbnYtVFBUR1NqX2x1V0VXbjd1OEZoUlVEeXM3WjRUT3BhTDVWZWZjcENwcDFUWngtOGs1RWx6am0xR0x3VkRicXl3NHdCbFZUUzBXN0pmZVVmMFdoZlcwZzRvTlc3cw?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": true,
-        "homeArea": false
-      },
-      {
-        "title": "Volunteer elves to collect real Christmas trees from Kingston doorsteps for charity",
-        "summary": "",
-        "meta": "Tue 1 Dec",
-        "publishedAt": "2026-12-01T13:02:34+00:00",
-        "source": "Kingston Nub News",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVU04ZTRDRjB0T0JyT2VidVpWSVh3TzRPOFZUSHp0Q2VfYnZqbjJwVktqcFZScGtkb3lUbHlXLUhTX19zZTV2TWwwM2Rrc3ppOWhJQVA4bDhXWGYxZ2NQUFJQTnBUVUsxanlhV0Z6djZKY0FCdHo0Tm1CMEtJTWh0NV9sT1I2VnhNZzl3MU0yX2taYmZZUERYaVRXUVhrNllVLWZzU2Y3QV9QWXNGWHFPcjBzT3dTRndvdk9QT3pFZHYxOUVOazA5R2pNYVQ?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": true,
-        "homeArea": false
-      },
-      {
-        "title": "‘We’ve got two’: Sixth-tier Walton & Hersham brutally troll Man United over embarrassing record",
-        "summary": "",
-        "meta": "Tue 1 Dec",
-        "publishedAt": "2026-12-01T08:00:00+00:00",
-        "source": "Tribuna.com",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY3NhQVl2WVp3bWhDUUd1bENXdmFMdGl1SnJUaVdvdFVuVk55Z2I5ekpaYlRDUnpnOVRSV2xMLVhNcXhMbkszS0ZLLVVNXzRRQzY3NkFoNWxZcVJsZTlRZi03b1NLSDdfTzVkU3lBWFJiRHM2QmppQWgzcnVYaERsM1M1TURWUGR0ekFjd3VrWFJ4MVhH0gGaAUFVX3lxTE5peWhFaUVETEd4UnhFcDdPS0RzNG1VLW1XWElaYW90YUtnWWxabXd3Nnk1eFhKekdCbGNDYVg3MkFaeTN1aEllWDJQSWpoQkh6MU1FV1ZSYTdvdDRCaUpiazRIdjRsNnd4R1FndmRjTF9ZQmoyT0NEWkdMeXlPOWZCUDFRUDFLNUZ1MF90c3RQbXZoeExhRW53dVE?oc=5",
-        "contentType": "article",
-        "localPublication": false,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Sell before Christmas or wait until January? The honest answer for a Teddington seller",
-        "summary": "",
-        "meta": "Mon 30 Nov",
-        "publishedAt": "2026-11-30T17:04:36+00:00",
-        "source": "Teddington Nub News",
-        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNekVEUENmUXF4ZGhrS1h4UldkbjZvR1QySUxtbUdRYkpxY0pVc20zekFIZEF0Rkh1ZzZXZWRqQnJfRmxRTlYzMjg4WmdON19BUDNJUkNTVU8zRFNEN01VM3NMbmdGQjN3OUtQZ0VpbGhkU3U4NnpCLUV0WG5QWjdXWF9kVlVsd2ZRZFVYdFA0Ulc0djRFN1BPR0RKRE5yQWNjYzgwaDYyYTd4eFBETDhUQ1hXTnZoSlVFWUJVaUk2Sm1GcE1ncl9FVTBMS0lvVmRxNHRWc3c3VGQ2aDVEN1RNcXdxX2g?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": true,
-        "homeArea": false
-      },
-      {
-        "title": "Charity appeal seeks 50 Christmas hampers for unpaid carers across Kingston",
-        "summary": "",
-        "meta": "Mon 30 Nov",
-        "publishedAt": "2026-11-30T12:47:26+00:00",
-        "source": "Kingston Nub News",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeE1RN2lfMjR5ZVp2NzkxREx6aVB3NUZha3NEbkRqWFFoeFdsdkZnQU9xMU91WUZLajFMVTJxTHZWM0hOQmp1dGp1aEF2VTdmWUNDMnN0d0dNbUxvWGVtR19UTmpKdkNTeGI2NGRaVXMwSFNYMGxEc3ZPakp1el9QWV85OTN0S1N1c05KbzFBclVaSmwxc0dsb2FGLXJHLVNrNVBYN3pJLWhpV2tEUTJ5VVc2UmktZ2stWjRienB6RTZTTTg?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": true,
-        "homeArea": false
-      },
-      {
-        "title": "Surbiton Sets Sail for Broadway",
-        "summary": "",
-        "meta": "Mon 30 Nov",
-        "publishedAt": "2026-11-30T02:41:45+00:00",
-        "source": "London Now",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBISTgtOW5EMEo1T2oyMVNxVFNCd2phdXpGbFZaTnpwbWsycFU5YlhobkRwTWtuRTRDUFE0NEc1cmFJYVJVV3hfSGwwY0FEcGlVS1dvczF6VGRzVFFlUkUw?oc=5",
-        "contentType": "article",
-        "localPublication": false,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "IN PICTURES: Thousands attend Teddington’s annual Christmas Lights Up event",
-        "summary": "",
-        "meta": "Fri 27 Nov",
-        "publishedAt": "2026-11-27T17:17:23+00:00",
-        "source": "Teddington Nub News",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxON0VzejdfM2Q3emkwajdwbVhGc3ZnZlVTUko2YkNwOWJGbUdqRUZIWktNb01QTU1DZHpLZmQyakw4TldQTjdvU1JMRmdpamZxMzRocVEyekRQcjVEX1FuTXhTakx1bjkwRHY1eE9HemVtQzZ1akpyalAtcnowRFlxclFFNGhyOXE5WjRmR19US1pWcG11anBYc2ktOHpRS2N2d3A5NGJ2N01EMzhEQ211aVRnOW5vUHVpTnNkNnhmR0s0WGM3QmEzemJqU1ltVEMz?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": true,
-        "homeArea": false
-      }
-    ],
-    "AI": [
-      {
-        "title": "Bill Gates Warns Of Anthropic, OpenAI And Elon Musk's 'Unprecedented' Power",
-        "summary": "",
-        "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T20:39:28+00:00",
-        "source": "Forbes",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV1MwLTlDeDlXbUl3U193Q2FoXzlCSmNCLW9VbjFRUDdSY0VuYTZ0NkZWbTY1U1Y3QkpuZWVjNER5RS1hdUJMb011dmRVRzQzUklqRVFQVUJPZzgxclJ5YUdUQUR1VmZ5dnhqaERQc2NKX0FxWUtGTFJ1NzJ5MHlzM0lNWkFUd2UtMXJvQzFSRVRWYlhua09ES1hFNlltZ2ZUYWdGeEgyZk9wWEg4RzcxTDBDTkJnaHpmU3hXZmtVZ29BclU?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Post-Quantum Cryptography After Anthropic and the NSA",
-        "summary": "",
-        "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T19:36:45+00:00",
-        "source": "GitGuardian Blog",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5FdkhLLWZKeGpteEVYRmdoX3lNY0ZOVjl5MXFibjNPUURxS1dHWlBWU21oNjJ3M0dubGJ6S2Y2VVpGdzhTODFXcVZPbC1nVy1SV3NVeDljSXQ5ZllnQnI3VVRmUUNiZ0dROG84Ni1KQ2tMMGdBWHBPRQ?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Looking back on the 2026 midterms",
-        "summary": "",
-        "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T19:09:10+00:00",
-        "source": "Anthropic",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qX0RRaWRJUzB0V2FOd1ltZWtfTUI4eENWTlZLSHBLMVNjZjFPYmx2TjRRUHAyVVRlbng1dF9hb0R4OTlrcE43NkhFQzI1SUdtdnZ2QmpmTXpPWXpi?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Containing AI agents with honeytokens",
-        "summary": "",
-        "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T16:09:11+00:00",
-        "source": "Anthropic",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LMGRTd0hTMFhiVGZ6bXZQaV9qdlhwTTF6WnNZbndLRWlpY3VZMkZ5MGVNM0JnbDBhVlFkZU1hUDZUZmJYRmNWemtiS0JldnFuWWhaM0E0U0NfQQ?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Introducing mid-conversation instructions in the Gemini API",
-        "summary": "Mid-conversation instruction and tool changes preview",
-        "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T18:00:00+00:00",
-        "source": "Google",
-        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-        "contentType": "article"
-      },
-      {
-        "title": "OpenAI trails fourth-quarter targets with $50B annualized revenue",
-        "summary": "",
-        "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T02:04:57+00:00",
-        "source": "Crypto Briefing",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZMW8zVEFiTWZiYXYwU1hpVjVtVC1idngtNVY1Qk1jV2hLbDRFQUE0M3JDMG4tbGVtamNpX2l1MDZLeUo0MzlUcXo5X3o1MXpkQjBIR1MtNDQyQUJxT3E2d2pvUjBFQncwY0xkX2YxNWhJUQ?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-        "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-        "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T00:35:52+00:00",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-        "contentType": "article"
-      },
-      {
-        "title": "DeepSeek May Halt Open-Weight Release of Frontier Models Over Cyber Risks",
-        "summary": "",
-        "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T20:39:22+00:00",
-        "source": "PYMNTS.com",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONFo0aHJSQzhOOVlPdHgtaDVoZjVsQkhCVi1PWlpKbkwybGtubnRMQUZRTnczR29FUmRLM2JEOFRQWHcwSi1obXdDN2F5MkxTQ25BVFdKTTVrM2ctdmJmWVJqTXdSS3FkRDJ5T09IRUdSNXdNVFFqTm5pMHRja19KYWstM0w3U2RBVGdfU01nRmNYS1kwX3hwT0h0RWxPMy1TbEZCVnhReEVqYlV6eWF2WTlNYnpKMHBIZVFDaFdyVFJmbHJrN3l5MkFXRQ?oc=5",
-        "contentType": "article",
-        "liveChineseLab": true
-      },
-      {
-        "title": "For my next party trick, I'll prove I, Qwen, read minds",
-        "summary": "",
-        "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T17:51:35+00:00",
-        "source": "The Register",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdXc5Smt0bkJGQ0xEajI5OWxTaFJTbHFjWVhrOXFKX1JtZUxESjJWTHFKRl9saDNJa0NjY0J4RXFxa0dPQWdqdzJ0M1hBc1JPVF9CSDFzNUlYUnVlQl9nbkhGQllZOEZuX09wSUNDNDB4UFNUWFdiM1QwVEc3NklYNFBmZXFUajdxei1ZdTVpTHNRZzBNRXZzYlA3WEpzY0t0TExEOVYzYko0dw?oc=5",
-        "contentType": "article",
-        "liveChineseLab": true
-      },
-      {
-        "title": "MiniMax M4 vs DeepSeek V4.1 Pro: Only One Has a Price",
-        "summary": "",
-        "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T17:49:24+00:00",
-        "source": "OrcaRouter",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43UDVVMHF4bEZnWEp6MUFBOGdqT2wwbXNqekF1QzRZRkRjZU9TOS1UQk9BdHlJcGN2VzJJa24ycDIxY2p3SDA3a1RhaDk0V2RsM2ZNMmEyaDRHbk5rY2sya1RkLTlXQ1VsNnBwX1ZqQQ?oc=5",
-        "contentType": "article",
-        "liveChineseLab": true
-      }
-    ],
-    "Fun": []
-  },
   "watchAlternatives": [
     {
       "title": "Forensics: Catching the Killer",
@@ -1563,6 +1274,297 @@
       "preferenceScore": 433.3
     }
   ],
+  "sections": {
+    "Sweden": [
+      {
+        "title": "Swedish prime minister unveils new Cabinet, names Ebba Busch foreign minister",
+        "summary": "",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T09:45:54+00:00",
+        "source": "Anadolu Ajansı",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMU1XUjF1TGt5LVhucWRETnFEWWxNdC1DU0pzUDRtSzNrVzM5NHZZdWRrTi1zZllzSElxSHZ1UmFneFo1OWVVSWVGWENfTi1vdjN3RG1wNlRTeWVueHg5bDNTOHppamFhR3NUSDJ2UnJWOU9aZXgzaE9wWjJsTEVPeEtkVDZZRmZPckpJOW5td21pN01BanJjd3FRUE1HcjZBWmFWdnRtM0YxLXh1aW1ldVVGWlNwd1U?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Sweden’s Kristersson opens door to euro debate as minority coalition gets to work",
+        "summary": "",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T13:25:00+00:00",
+        "source": "POLITICO.eu",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZDB0a3FheUpvMGhJT0pPY01fS2NFV2ZGS0NPUGwyQ2lmeEQtWTNYUXRWME5GSW1CY2piZDZYTGM1Vk9tN0hQUWFFREhKcjVjc0xiU2NDWGtNMktvYmZHbl9KWm9zUDZDaURlQ0FiSjBfbXEyOGVLZ1hJVm4tRXNMNXFHTi05b1g1Y1Y1eGZXQzdDZmRrOFNTeDQzSVZORTdNOHFV?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "WHO designates Swedish Centre for Rural Health as new collaborating centre",
+        "summary": "",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T05:38:03+00:00",
+        "source": "World Health Organization (WHO)",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZnhMdDVKNVlRa2ZEOFQyeFhmd1lOY2JEcEQ1MkZib2NnU0s0SWhKc3Ywdm52ejRGYmJOQmVzVURPYjNWcXB3VFo3TmlKN1FmUTVMQm1GalhDWGw4eWNlWlZCVnpYU052Q3A4NGpkbXVhYi01aGk4T1pMdU92bDIyQjlQc2h0OGl4QVVVMWZtcGQ2emt0aXBPcTlsTkl6RzJGTjJyNFpwNDd0YU1yZmtINEhHeWtZcXZNYVhYMGxPTQ?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Scotland can 'definitely' win in Sweden - Taylor",
+        "summary": "",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T13:50:41+00:00",
+        "source": "BBC",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUWo5STdzSXJLV3lWUE9qZlhfUTZKUTd3T3JibUJtVWRqVmhZWm54aE9kbVFic2tMNFF6ZmVNZDBIQXMySjYwUG9qMDVUWk9ONklzMmtRd0tnUU96Y3N6ZWRoWGNXNHhyclpjaHgwbDFybGNyMkc1R29aZG5uSnNhYlZ4ZXNlcGx2SUFpZ1V0QzhveUpxSG9adm9wZjQxaVFSUmlCai0yM2pHOUE3WmZIR05oa1l5dHJaMXRtUmhUTko4VTZwa2VvYVIweExfUUJrQkJQVWVET0kyb0FUZ1k1aUg0d2RMdw?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "OHB Sweden to build Sterna weather constellation",
+        "summary": "",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T11:32:37+00:00",
+        "source": "ESA",
+        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPcDFwTVJMbzVQNTluNTRZcm5yckgzTDlCaGhnZDRJSW5JRGJfNkotanMyM2pqRkR6eHhIZ0Q1XzJYbm54YVFxekxmbWJqLWF5VG5xSkJWdE11d1czY204OTFtWmlrX2pRTGE2ZDlmWlpxZ2U5Qk83YUdaTmp1R0l1MVRpSHJ1LWwtbmw5T2E0Tm9RLXdpQkVkN3RweWVad1hNNEx4anpiTnh6cmg4YW1MZjJmbnBPN2tLXzd5VkdJN0R1NEZmQ18xcXk4ZGxxaEtGMHFtd2FiNU9pcG04RDBzNUlvckVIdHhUVDMxdGM0NURzWWo3TVA0b3ZMcGVzamVlWHF1XzhkX0NRY1dt?oc=5",
+        "contentType": "article"
+      }
+    ],
+    "Local news": [
+      {
+        "title": "REVIEW: Kingston’s Rose Theatre brings mischief and mayhem with ‘The Wind in the Willows’",
+        "summary": "",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T11:19:31+00:00",
+        "source": "Kingston Nub News",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPazFTcjJXRWRTZ1oyNkhQT2RtR2ZyRnRCdHVtNVdWWXV6M1BjMC1ZMG9aUDdXSWVLUUlqU0lJVXd3ZkxMVGp2TVZOVGlJb0lJalVTay1MMzFoNncwOGZMUFp4VzhCYVBhbVNJQ3FRTlJHdUg2dVk5SUFCV0dyTklKVE01Mjh6ZEJ0TFhfUm5yZ3Nfbmo4LXJzN1hRQmlmcS1xTEQxdl9NQ2RRYVdjb0Vab2ZlbFpPU2NkdG9VZW1mRXhBdUthazZ4NzNZbkNtRDk1Wkp2d2kycVF6Qm5NRUdv?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Shop Local in Kingston | Building Maintenance",
+        "summary": "",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T08:25:53+00:00",
+        "source": "Kingston Nub News",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ySnNCcnFsTmpUU1VULThZQnhIeVJjVnBQSnJoUW1lSXdGNy1CVkFCUGNsQlpoOS00VHlBSGpqNEViMW4xZUdtMUFicUw4WjVJT0N3RUhiM3ZQMVZjVHh0UW84ck5HZFVXcFE?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Festive party nights and live music bring Christmas cheer to Teddington riverside venue",
+        "summary": "",
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T17:37:54+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUXNsZTdhc3E4VmtiSHpUbk5URUlqMEFxc1RxN2tILWk4OVhSdHlhMFltdHlqMDdmLWdscnhvSlpVeGRHSlBqRTBlVkRiYkNlYjRSOTdVOWZrd2xJclpOdnRfWlhwQXF2bVV1U2xvN2ViOTl6N3d5SnI2YlU0czFJZ3VVVmQ2Y0c5OXROM1NoOXJGdmNOQkhaZ3FXMjkyYWc3ZVowMXp0dXRVdG9wVzBmU1N5UXJabHlxWHBZbFpRcDJmbWhjbDRMR180TnNydENSNzVRNmV1eGFFbkxxMWc?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": true,
+        "homeArea": false
+      },
+      {
+        "title": "'Already too many HGVs': Esher residents push back at plans to increase lorry traffic at council depot",
+        "summary": "",
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T12:01:00+00:00",
+        "source": "Surrey Live",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZzRNamdKRUY0dC1TTFc1ZTgzRXFwR1pqWmFiUEFXVEhkRUE1WHVyVTRoQkd0Q1F2ZDAxYmNkZTJNSzVOckZ5ZW1jOThOTUJFaVhuazNfc1l1QnZ4dThTbW9zSTJrQ2hVYmthN2tJR2o5bU51NlRRdUdvYmRuZzVhZGxTRHAySWZFYVotd1BvZk3SAZYBQVVfeXFMTlVKMWZBeGJ2LTNoQmdWakJ4Mk1CWVE2V2llTjFHTjEwSnY1RGp0S3FXQVAxVEFHb2tkSW9WblVNOUVhVHp6dEJmT24wYVFVbWlTQk5Hb2N2UWhLN1BVY0duRXlhT3hWb24waFNacWw0dnpsazQ4ZWV0T1JyeF9Yb0NsLXZod0RRWnhqRktMNW5VYkh2dzRR?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Industrial unit in Sunbury-on-Thames let to new occupier following refurbishment",
+        "summary": "",
+        "meta": "Wed 2 Dec",
+        "publishedAt": "2026-12-02T06:03:44+00:00",
+        "source": "Insider Media Ltd",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWmdERllPbE5vemFaNHRLRGxrWmdYTjRRaVpUWEpBcGx6eGNORmtUTWlRTWNsc2N5NV9OR1I1eVk0SVlWZXpUZjQ2Wm05Z1EtX1hwQlU0MXJvSTNjRnYzdHh3c0FEMnhuN3NpMHc1SHhIWW5QMTVBdkhaU2huOUJnczJybzNXcjQwMVVVbUdzN213SjZYbmY2X3cybnJIZ0lZM25Ed2FNS2FKazYzWkZtRkFMUUctazVSdGpjelAwMFN6MEk?oc=5",
+        "contentType": "article",
+        "localPublication": false,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Hassle-free Christmas tree doorstep collection service to return to Teddington",
+        "summary": "",
+        "meta": "Tue 1 Dec",
+        "publishedAt": "2026-12-01T13:04:42+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTXl1VEtvTzZLaHBlZWgzaVBFTjVDS2xXVjg3dC1uR0JTeHQ0UEdHaXVXZW5jd1NvQ0h2MENyQVJSUjJIVzJ0Z21kUXhEdHJEVmdMOWMyYlJTUHVMei13bTl6dUNqRXNHcFpnbnYtVFBUR1NqX2x1V0VXbjd1OEZoUlVEeXM3WjRUT3BhTDVWZWZjcENwcDFUWngtOGs1RWx6am0xR0x3VkRicXl3NHdCbFZUUzBXN0pmZVVmMFdoZlcwZzRvTlc3cw?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": true,
+        "homeArea": false
+      },
+      {
+        "title": "Volunteer elves to collect real Christmas trees from Kingston doorsteps for charity",
+        "summary": "",
+        "meta": "Tue 1 Dec",
+        "publishedAt": "2026-12-01T13:02:34+00:00",
+        "source": "Kingston Nub News",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVU04ZTRDRjB0T0JyT2VidVpWSVh3TzRPOFZUSHp0Q2VfYnZqbjJwVktqcFZScGtkb3lUbHlXLUhTX19zZTV2TWwwM2Rrc3ppOWhJQVA4bDhXWGYxZ2NQUFJQTnBUVUsxanlhV0Z6djZKY0FCdHo0Tm1CMEtJTWh0NV9sT1I2VnhNZzl3MU0yX2taYmZZUERYaVRXUVhrNllVLWZzU2Y3QV9QWXNGWHFPcjBzT3dTRndvdk9QT3pFZHYxOUVOazA5R2pNYVQ?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": true,
+        "homeArea": false
+      },
+      {
+        "title": "Empty building in Hampton Wick set to become new shop open until late",
+        "summary": "",
+        "meta": "Tue 1 Dec",
+        "publishedAt": "2026-12-01T11:32:32+00:00",
+        "source": "Kingston Nub News",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbjZQNmdYVlBkbWhXd0ZBeEFWOUFMWWwtZ2kwelE4bjF5RUxxaHFZZFVUa2ZMX1BmUVV1QzN2Qzc5OWZ4b2UxWDJpX3ZyREllQjlSaC1VRzhac1dLR1pXbnA0N1ZhMXhrdWdmNkI3c2xneGZnbmFZczVwYldtWDZNRFhJRWhQM2pOVHFiblVjVE95NmNmdHZ2YW5rWnIxMi1wLVJIZTN5OU5fV1BKM0Q4RkR1YWRVRmlnUVE?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Surbiton residents can save up to £720 on a Christmas ski trip to Austria",
+        "summary": "",
+        "meta": "Tue 1 Dec",
+        "publishedAt": "2026-12-01T09:12:32+00:00",
+        "source": "Kingston Nub News",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOVUxaVJLcjM2UWVCS2xqSFZzY3JaZ04tdENPeXh6N3FuRnVaRWVjaFQ4QS13T0NBS1ZCQ1NZaDNlOVMwdHFyTGhPYXVEWWhNSWZOc1RyQy1NcVQwWUx6NzZScFF2c2RJazdCbm5sZ1JDX0hQc3VHVFZkcm54NlVrVkw5RW1wRV8zVHAyS2o2Smc0Rmd5MGFLQkhSYmM3OEZzYmlVbHlFcXMzak44UXJnMHdZdFQ1eUpkbld1WEtZeG5Bemg5QVB1TkUzR0tIeVVj?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": true,
+        "homeArea": false
+      },
+      {
+        "title": "‘We’ve got two’: Sixth-tier Walton & Hersham brutally troll Man United over embarrassing record",
+        "summary": "",
+        "meta": "Tue 1 Dec",
+        "publishedAt": "2026-12-01T08:00:00+00:00",
+        "source": "Tribuna.com",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY3NhQVl2WVp3bWhDUUd1bENXdmFMdGl1SnJUaVdvdFVuVk55Z2I5ekpaYlRDUnpnOVRSV2xMLVhNcXhMbkszS0ZLLVVNXzRRQzY3NkFoNWxZcVJsZTlRZi03b1NLSDdfTzVkU3lBWFJiRHM2QmppQWgzcnVYaERsM1M1TURWUGR0ekFjd3VrWFJ4MVhH0gGaAUFVX3lxTE5peWhFaUVETEd4UnhFcDdPS0RzNG1VLW1XWElaYW90YUtnWWxabXd3Nnk1eFhKekdCbGNDYVg3MkFaeTN1aEllWDJQSWpoQkh6MU1FV1ZSYTdvdDRCaUpiazRIdjRsNnd4R1FndmRjTF9ZQmoyT0NEWkdMeXlPOWZCUDFRUDFLNUZ1MF90c3RQbXZoeExhRW53dVE?oc=5",
+        "contentType": "article",
+        "localPublication": false,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Sell before Christmas or wait until January? The honest answer for a Teddington seller",
+        "summary": "",
+        "meta": "Mon 30 Nov",
+        "publishedAt": "2026-11-30T17:04:36+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNekVEUENmUXF4ZGhrS1h4UldkbjZvR1QySUxtbUdRYkpxY0pVc20zekFIZEF0Rkh1ZzZXZWRqQnJfRmxRTlYzMjg4WmdON19BUDNJUkNTVU8zRFNEN01VM3NMbmdGQjN3OUtQZ0VpbGhkU3U4NnpCLUV0WG5QWjdXWF9kVlVsd2ZRZFVYdFA0Ulc0djRFN1BPR0RKRE5yQWNjYzgwaDYyYTd4eFBETDhUQ1hXTnZoSlVFWUJVaUk2Sm1GcE1ncl9FVTBMS0lvVmRxNHRWc3c3VGQ2aDVEN1RNcXdxX2g?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": true,
+        "homeArea": false
+      },
+      {
+        "title": "IN PICTURES: Thousands attend Teddington’s annual Christmas Lights Up event",
+        "summary": "",
+        "meta": "Fri 27 Nov",
+        "publishedAt": "2026-11-27T17:17:23+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxON0VzejdfM2Q3emkwajdwbVhGc3ZnZlVTUko2YkNwOWJGbUdqRUZIWktNb01QTU1DZHpLZmQyakw4TldQTjdvU1JMRmdpamZxMzRocVEyekRQcjVEX1FuTXhTakx1bjkwRHY1eE9HemVtQzZ1akpyalAtcnowRFlxclFFNGhyOXE5WjRmR19US1pWcG11anBYc2ktOHpRS2N2d3A5NGJ2N01EMzhEQ211aVRnOW5vUHVpTnNkNnhmR0s0WGM3QmEzemJqU1ltVEMz?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": true,
+        "homeArea": false
+      }
+    ],
+    "AI": [
+      {
+        "title": "Anthropic Joins Astana AI Hackathon, Its First in Central Asia",
+        "summary": "",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T11:45:16+00:00",
+        "source": "The Times Of Central Asia",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBERzNlNDF1bGFIZVdYVlBXM1N2TXVyLVViVU15Qm9mck9EcGE3eFNBUktleFI2cGdPcWZPeHYtcDdYLTZRa0tFYzZCWWRnVFgzRWpqNUFOVmlrZ0dfRE1sWDAxbzNnckU?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Anthropic’s AI bug tests uncover previously undisclosed flaws in macOS, Linux and Rust",
+        "summary": "",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T09:17:04+00:00",
+        "source": "Help Net Security",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSlRfb2NmQVRfZVc2VEM5VGhoalBGd3ljaTdnVzBMb0pqY0JVdWhab01wV3VCbFUxa0xZUDl6RjctQmhENFZfWjU2eHJlcGlXak5kZUQ2TTFHUlF2T0UtUWZ2VU8zZXpWZ1lIZVZDSVBudjhkSkJpQzJwdnN6UkNYOHJfcTdDejNYSlE?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Post-Quantum Cryptography After Anthropic and the NSA",
+        "summary": "",
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T19:36:45+00:00",
+        "source": "GitGuardian Blog",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5FdkhLLWZKeGpteEVYRmdoX3lNY0ZOVjl5MXFibjNPUURxS1dHWlBWU21oNjJ3M0dubGJ6S2Y2VVpGdzhTODFXcVZPbC1nVy1SV3NVeDljSXQ5ZllnQnI3VVRmUUNiZ0dROG84Ni1KQ2tMMGdBWHBPRQ?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Looking back on the 2026 midterms",
+        "summary": "",
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T19:09:10+00:00",
+        "source": "Anthropic",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qX0RRaWRJUzB0V2FOd1ltZWtfTUI4eENWTlZLSHBLMVNjZjFPYmx2TjRRUHAyVVRlbng1dF9hb0R4OTlrcE43NkhFQzI1SUdtdnZ2QmpmTXpPWXpi?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Containing AI agents with honeytokens",
+        "summary": "",
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T16:09:11+00:00",
+        "source": "Anthropic",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LMGRTd0hTMFhiVGZ6bXZQaV9qdlhwTTF6WnNZbndLRWlpY3VZMkZ5MGVNM0JnbDBhVlFkZU1hUDZUZmJYRmNWemtiS0JldnFuWWhaM0E0U0NfQQ?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Introducing mid-conversation instructions in the Gemini API",
+        "summary": "Mid-conversation instruction and tool changes preview",
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T18:00:00+00:00",
+        "source": "Google",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+        "contentType": "article"
+      },
+      {
+        "title": "The latest AI news we announced in November 2026",
+        "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T17:00:00+00:00",
+        "source": "Google",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+        "contentType": "article"
+      },
+      {
+        "title": "DeepSeek unveils AI risk management policy",
+        "summary": "",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T10:02:15+00:00",
+        "source": "chinadailyhk",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Fb1FBTnVqN21NeFYzeS1BbmRyd3pRRkdBQkl2ZjhSMmhmeGZlMXBvZk1BYW5LMk90cF9mMHdiWVZpUzVzY3lDVjktekxQN0JYaXUwSjJtaGg?oc=5",
+        "contentType": "article",
+        "liveChineseLab": true
+      },
+      {
+        "title": "Chinese AI Firm MiniMax Surges 48% After Launching Flagship Model",
+        "summary": "",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T07:52:00+00:00",
+        "source": "Caixin Global",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdUpjczV4WnppV3NzeXE1WlNtcUVjSVdIbGV2cENlMzI3NmN1TVRlYU9IcEdSUkd3Z3VPMDVESlpOMnc4d3hfVkhfbi1fVlpTR0JDWTdYeFYzVUFuVE5kLUtDRWc5QWdsUS1aUWhZaVFoQUsxb2F0a3VSZFd2OHFENV8zSFgzYWlvTEEtMUF4Yi1EbllZMVlZLVNmeU9YUTd1U1FObmZ1Y25RSTg0NzJTblozZUFLN3pkNHBB?oc=5",
+        "contentType": "article",
+        "liveChineseLab": true
+      },
+      {
+        "title": "For my next party trick, I'll prove I, Qwen, read minds",
+        "summary": "",
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T17:51:35+00:00",
+        "source": "The Register",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdXc5Smt0bkJGQ0xEajI5OWxTaFJTbHFjWVhrOXFKX1JtZUxESjJWTHFKRl9saDNJa0NjY0J4RXFxa0dPQWdqdzJ0M1hBc1JPVF9CSDFzNUlYUnVlQl9nbkhGQllZOEZuX09wSUNDNDB4UFNUWFdiM1QwVEc3NklYNFBmZXFUajdxei1ZdTVpTHNRZzBNRXZzYlA3WEpzY0t0TExEOVYzYko0dw?oc=5",
+        "contentType": "article",
+        "liveChineseLab": true
+      }
+    ],
+    "Fun": []
+  },
   "refreshStatus": {
     "date": "2026-12-04",
     "degraded": false,
