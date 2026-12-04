@@ -45,7 +45,7 @@ STREAMING_SERVICES = {
     "Sky Go",
 }
 
-EXCLUDED_TYPES = {"Animation", "Game Show", "News", "Reality", "Talk Show"}
+EXCLUDED_TYPES = {"Animation", "Game Show", "News", "Talk Show"}
 EXCLUDED_TITLES = re.compile(
     r"\b(?:eastenders|emmerdale|hollyoaks|coronation street|loose women|good morning britain|"
     r"this morning|news at|squawk box|countdown|gary barlow|wine tour|love island|"\
@@ -59,10 +59,9 @@ SPORTS_TERMS = re.compile(
     r"darts|snooker|horse racing|wrestling|wwe|ufc)\b",
     re.I,
 )
-ALLOWED_MAJOR_SPORTS = re.compile(
-    r"\b(?:world cup|uefa euro(?:s|\s*20\d{2})?|uefa european championship|wimbledon)\b",
-    re.I,
-)
+# v7.25 (4 Dec 2026): Pete's TV list: crime documentaries, crime or scandal docs,
+# murder docs, police series (24 Hours in Custody and similar), new Apple TV+ series
+# or seasons, and new seasons of top shows. Sci-fi and sport are no longer lanes.
 INTEREST_WEIGHTS = {
     "true crime": 90,
     "murder": 78,
@@ -70,8 +69,9 @@ INTEREST_WEIGHTS = {
     "homicide": 72,
     "killer": 62,
     "crime": 52,
-    "thriller": 45,
-    "mystery": 42,
+    "custody": 50,
+    "police": 48,
+    "detective": 40,
     "documentary": 40,
     "docuseries": 40,
     "investigation": 46,
@@ -82,23 +82,22 @@ INTEREST_WEIGHTS = {
     "abuse": 42,
     "prison": 34,
     "conspiracy": 32,
-    "silo": 120,
-    "science-fiction": 52,
-    "sci-fi": 52,
-    "world cup": 65,
-    "wimbledon": 65,
-    "uefa euro": 65,
-    "history": 20,
 }
 
 DARK_DOCUMENTARY_TERMS = re.compile(
     r"\b(?:true crimes?|murders?|murdered|murderers?|homicides?|killers?|crimes?|criminals?|"
     r"police|detectives?|investigat(?:e|es|ed|ing|ion|ions|ive)|scandals?|frauds?|corruption|"
     r"injustice|cults?|abuse|prisons?|missing persons?|disappear(?:s|ed|ance)?|"
-    r"vanish(?:es|ed)?|conspirac(?:y|ies)|terrorism|terrorists?|9/11|hitler)\b",
+    r"vanish(?:es|ed)?|conspirac(?:y|ies)|terrorism|terrorists?|heists?|trials?|unsolved|"
+    r"custody|cops?|forensics?)\b",
     re.I,
 )
-DARK_SCRIPTED_GENRES = {"Crime", "Thriller", "Mystery"}
+POLICE_TERMS = re.compile(
+    r"\b(?:police|policing|cops?|custody|detectives?|murder squad|homicide|forensics?|"
+    r"crime scene|interrogat(?:e|es|ed|ion|ions))\b",
+    re.I,
+)
+TOP_SHOW_WEIGHT = 90  # TVMaze popularity (0-100), the stand-in for "top 10"
 LOW_FIT_DOCUMENTARY_GENRES = {"Nature", "Travel", "Medical", "Food", "Home and Garden"}
 LOW_FIT_DOCUMENTARY_TERMS = re.compile(
     r"\b(?:wildlife|wild kingdom|nature|gardening|gardener|gardeners|travel|travelogue|"
@@ -254,6 +253,8 @@ def category_label(show: dict[str, Any], haystack: str) -> str:
     genres = [str(item) for item in show.get("genres") or []]
     if show_type == "Documentary":
         return "Documentary"
+    if show_type == "Reality" or "Reality" in genres:
+        return "Police"
     for preferred in ("Crime", "Thriller", "Mystery", "Science-Fiction", "Sports", "Drama"):
         if preferred in genres or preferred == show_type:
             return "Sci-fi" if preferred == "Science-Fiction" else preferred
@@ -263,27 +264,30 @@ def category_label(show: dict[str, Any], haystack: str) -> str:
 def preference_lane(show: dict[str, Any], episode: dict[str, Any], haystack: str, source: str) -> str | None:
     show_type = str(show.get("type") or "").strip()
     genres = {str(item) for item in show.get("genres") or []}
+    reality = show_type == "Reality" or "Reality" in genres
 
     if show_type == "Sports" or SPORTS_TERMS.search(haystack):
-        return "major-sport" if ALLOWED_MAJOR_SPORTS.search(haystack) else None
+        return None
+
+    # Police series such as 24 Hours in Custody: factual or reality police shows.
+    if reality:
+        return "police-series" if POLICE_TERMS.search(haystack) else None
 
     if show_type == "Documentary":
         if genres & LOW_FIT_DOCUMENTARY_GENRES or LOW_FIT_DOCUMENTARY_TERMS.search(f"{source} {haystack}"):
             return None
-        if "Crime" in genres or "War" in genres or DARK_DOCUMENTARY_TERMS.search(haystack):
+        if "Crime" in genres or DARK_DOCUMENTARY_TERMS.search(haystack):
             return "dark-documentary"
         return None
 
-    if "Science-Fiction" in genres or re.search(r"\b(?:silo|science-fiction|sci-fi)\b", haystack):
-        return "sci-fi"
-
-    if source == "Apple TV+" and episode.get("number") == 1:
+    premiere = episode.get("number") == 1
+    if source == "Apple TV+" and premiere:
         return "apple-premiere"
+    if premiere and int(show.get("weight") or 0) >= TOP_SHOW_WEIGHT and "Comedy" not in genres:
+        return "top-season"
 
-    if show_type == "Scripted" and genres & DARK_SCRIPTED_GENRES:
-        if "Comedy" in genres:
-            return None
-        return "dark-scripted"
+    if show_type == "Scripted" and "Crime" in genres and "Comedy" not in genres and POLICE_TERMS.search(haystack):
+        return "police-series"
 
     return None
 
@@ -311,7 +315,7 @@ def candidate(episode: dict[str, Any], day: date, client: requests.Session | Non
         return None
     show_type = str(show.get("type") or "").strip()
     genres = [str(item) for item in show.get("genres") or []]
-    if show_type in EXCLUDED_TYPES or "Reality" in genres:
+    if show_type in EXCLUDED_TYPES:
         return None
     language = str(show.get("language") or "").lower()
     if language and language != "english":
@@ -360,16 +364,15 @@ def candidate(episode: dict[str, Any], day: date, client: requests.Session | Non
         score += 42
     score += {
         "dark-documentary": 72,
-        "dark-scripted": 38,
-        "sci-fi": 48,
+        "police-series": 52,
         "apple-premiere": 54,
-        "major-sport": 44,
+        "top-season": 50,
     }[lane]
     score += PREFERRED_SERVICE_WEIGHTS.get(source, 0)
     if source in PREFERRED_CRIME_SCANDAL_SERVICES and (
         CRIME_SCANDAL_TERMS.search(haystack)
         or "Crime" in genres
-        or lane in ("dark-documentary", "dark-scripted")
+        or lane in ("dark-documentary", "police-series")
     ):
         score += CRIME_SCANDAL_PREFERRED_BONUS
     if episode.get("number") == 1:

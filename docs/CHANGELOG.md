@@ -1,3 +1,11 @@
+## 4 December 2026: TV Picks follow Pete's crime and police list (master brief v7.25)
+
+- **Pete**: "TV picks should be: Crime Documentaries / New Apple Series or new season of existing top 10 announced / Any crime or scandal docs / Murder docs / Police series like 24 hours in custody or similar etc."
+- `scripts/enrich_tv_picks.py` `preference_lane()`: lanes are now `dark-documentary` (crime, murder, scandal, police or forensic documentaries; war/history no longer qualify on their own), `police-series` (police reality/factual shows such as 24 Hours in Custody, and scripted Crime dramas with police or detective terms), `apple-premiere` (Apple TV+ episode 1) and `top-season` (episode 1 of a show with TVMaze weight ≥ 90, the stand-in for "top 10"). Sci-fi, sport and generic thriller/mystery lanes removed; Reality is no longer excluded outright (only police reality passes). Weights for `silo`, sci-fi and sport removed; `police`, `custody` and `detective` added.
+- `validate_brief.py` and `responsive_ui_check.py` accept the new lanes (and still the old ones, so today's carried-forward picks pass).
+- Tests: sport is never eligible; police series and top-show seasons are eligible; Silo no longer qualifies. 230 tests pass.
+- **Unverified**: TVMaze is blocked from the sandbox; the push-triggered refresh on GitHub is the first real run.
+
 ## 4 December 2026: Refresh time removed from the footer (master brief v7.24)
 
 - **Pete**: "Remove the e.g. refreshed 8:41pm text from both too."

@@ -95,7 +95,7 @@ def check_icon_metadata_files() -> None:
         if current_fact.get("editorialPriority") != "human-first":
             raise AssertionError(f"{profile} current world fact is not human-first")
         tv_picks = profile_data.get("watch") or []
-        allowed_tv_lanes = {"dark-documentary", "dark-scripted", "sci-fi", "apple-premiere", "major-sport"}
+        allowed_tv_lanes = {"dark-documentary", "police-series", "apple-premiere", "top-season", "dark-scripted", "sci-fi", "major-sport"}
         # v7 (27 Nov 2026): three picks. Editions generated before v7 carried five.
         legacy_edition = all(str(pick.get("generatedDate") or "") < "2026-11-27" for pick in tv_picks)
         if len(tv_picks) != 3 and not (legacy_edition and len(tv_picks) == 5):

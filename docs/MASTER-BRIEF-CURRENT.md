@@ -1,10 +1,16 @@
 # MASTER BRIEF - CURRENT
 
-Version 7.24, 4 December 2026. Owner: Pete.
+Version 7.25, 4 December 2026. Owner: Pete.
 Repo: PostWorkCulture/daily-briefs
 Live: https://postworkculture.github.io/daily-briefs/
 
 This is the single source of truth. Preserve every requirement unless Pete explicitly supersedes it. Never change or remove an unrelated section, route, control, field, data source, link, colour treatment, or responsive behaviour. Flag conflicts before editing. Update this file and CHANGELOG.md after approved specification changes. Run QA-CHECKLIST.md after material work.
+
+## TV Picks: crime, scandal, police and big new seasons (v7.25, 4 December 2026)
+
+- Pete: "TV picks should be: Crime Documentaries / New Apple Series or new season of existing top 10 announced / Any crime or scandal docs / Murder docs / Police series like 24 hours in custody or similar etc."
+- Eligible lanes (hard rule): crime, murder or scandal documentaries (`dark-documentary`); police series, factual or scripted, such as `24 Hours in Custody` (`police-series`; police reality shows are allowed, other reality is not); a new Apple TV+ series or season (episode 1, `apple-premiere`); a new season of a top show on any eligible service (episode 1 and TVMaze popularity weight of at least 90 as the stand-in for "top 10", `top-season`; unverified as a match for real top-10 charts).
+- No longer eligible: sci-fi/`Silo`, sport (including World Cup, Euros and Wimbledon), generic thrillers and mysteries, and war or history documentaries without a crime or scandal angle. Unchanged: 3 picks, 1–2 documentaries, 6 alternatives, preference for Netflix, BBC and Channel 4, then Apple TV+, and every other exclusion. Supersedes the eligibility list in the TV Picks section below.
 
 ## No refresh time in the footer (v7.24, 4 December 2026)
 

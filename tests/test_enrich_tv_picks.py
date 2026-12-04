@@ -61,28 +61,55 @@ class TvPickTests(unittest.TestCase):
         self.assertIsNone(tv.candidate(generic, date(2026, 8, 27)))
         self.assertIsNone(tv.candidate(episode("EastEnders", episode_id=3), date(2026, 8, 27)))
 
-    def test_sport_is_limited_to_world_cup_euros_and_wimbledon(self) -> None:
-        routine = episode(
-            "Premier League Highlights",
-            episode_id=40,
-            show_type="Sports",
-            genres=["Sports"],
-        )
-        self.assertIsNone(tv.candidate(routine, date(2026, 8, 27)))
-
-        allowed = (
-            "FIFA World Cup Review",
-            "UEFA Euro 2028 Preview",
-            "Wimbledon Centre Court",
-        )
-        for index, title in enumerate(allowed, start=41):
+    def test_sport_is_never_eligible(self) -> None:
+        for index, title in enumerate(("Premier League Highlights", "FIFA World Cup Review", "Wimbledon Centre Court"), start=40):
             with self.subTest(title=title):
-                item = tv.candidate(
-                    episode(title, episode_id=index, show_type="Sports", genres=["Sports"]),
-                    date(2026, 8, 27),
+                self.assertIsNone(
+                    tv.candidate(episode(title, episode_id=index, show_type="Sports", genres=["Sports"]), date(2026, 8, 27))
                 )
-                self.assertIsNotNone(item)
 
+    def test_police_series_like_24_hours_in_custody_are_eligible(self) -> None:
+        custody = tv.candidate(
+            episode(
+                "24 Hours in Custody",
+                episode_id=90,
+                show_type="Reality",
+                genres=["Crime"],
+                source="Channel 4",
+                number=3,
+                summary="Detectives in Luton question a suspect after a stabbing.",
+            ),
+            date(2026, 8, 27),
+        )
+        police_drama = tv.candidate(
+            episode(
+                "Police Station Drama",
+                episode_id=91,
+                show_type="Scripted",
+                genres=["Drama", "Crime"],
+                source="BBC One",
+                number=4,
+                summary="A detective inspector reopens a cold case.",
+            ),
+            date(2026, 8, 27),
+        )
+        dating = tv.candidate(
+            episode("Island Dating", episode_id=92, show_type="Reality", genres=["Romance"], summary="Singles meet in the sun."),
+            date(2026, 8, 27),
+        )
+        assert custody is not None and police_drama is not None
+        self.assertEqual(custody["interestLane"], "police-series")
+        self.assertEqual(police_drama["interestLane"], "police-series")
+        self.assertIsNone(dating)
+
+    def test_new_season_of_a_top_show_is_eligible(self) -> None:
+        top = episode("Top Drama", episode_id=93, show_type="Scripted", genres=["Drama"], source="Netflix", number=1)
+        top["show"]["weight"] = 98
+        ordinary = episode("Middling Drama", episode_id=94, show_type="Scripted", genres=["Drama"], source="Netflix", number=1)
+        item = tv.candidate(top, date(2026, 8, 27))
+        assert item is not None
+        self.assertEqual(item["interestLane"], "top-season")
+        self.assertIsNone(tv.candidate(ordinary, date(2026, 8, 27)))
 
     def test_reality_and_gary_barlow_are_never_eligible(self) -> None:
         self.assertIsNone(
@@ -100,7 +127,7 @@ class TvPickTests(unittest.TestCase):
 
     def test_off_topic_documentaries_are_ineligible(self) -> None:
         dark = tv.candidate(
-            episode("Silo: The New Mystery", episode_id=72, show_type="Scripted", genres=["Science-Fiction"], source="Apple TV+"),
+            episode("Silo: The New Mystery", episode_id=72, show_type="Scripted", genres=["Science-Fiction"], source="Apple TV+", number=4),
             date(2026, 8, 27),
         )
         preferred = tv.candidate(
@@ -151,13 +178,12 @@ class TvPickTests(unittest.TestCase):
             ),
             date(2026, 8, 27),
         )
-        assert dark is not None and preferred is not None
+        assert preferred is not None
+        self.assertIsNone(dark)  # v7.25: sci-fi is no longer a lane
         self.assertIsNone(travel)
         self.assertIsNone(nature)
         self.assertIsNone(cultural)
         self.assertIsNone(routine_enforcement)
-        self.assertEqual(dark["programmeType"], "Scripted")
-        self.assertEqual(dark["genres"], ["Science-Fiction"])
 
     def test_generic_and_comedy_programmes_cannot_fill_the_list(self) -> None:
         generic_drama = episode(
@@ -220,7 +246,7 @@ class TvPickTests(unittest.TestCase):
     def scripted(count: int, start: int = 40) -> list[dict]:
         return [
             tv.candidate(
-                episode(f"Dark Thriller {i}", episode_id=start + i, show_type="Scripted", genres=["Drama", "Thriller"]),
+                episode(f"Police Drama {i}", episode_id=start + i, show_type="Scripted", genres=["Drama", "Crime"], summary="A detective hunts a suspect."),
                 date(2026, 8, 27),
             )
             for i in range(1, count + 1)

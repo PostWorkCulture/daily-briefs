@@ -52,7 +52,7 @@ for profile in ('pete','sofia'):
     assert len(data.get('watchAlternatives') or [])<=6, f'{profile}: more than 6 TV Pick alternatives'
     assert all((x.get('title') or '').strip() for x in picks), f'{profile}: unnamed TV Pick'
     assert len({x.get('title','').casefold() for x in picks})==len(picks), f'{profile}: duplicate TV Pick'
-    allowed_tv_lanes={'dark-documentary','dark-scripted','sci-fi','apple-premiere','major-sport'}
+    allowed_tv_lanes={'dark-documentary','police-series','apple-premiere','top-season','dark-scripted','sci-fi','major-sport'}
     assert all(x.get('interestLane') in allowed_tv_lanes for x in picks), f'{profile}: TV Picks contain off-profile filler'
     doc_count=sum(x.get('interestLane')=='dark-documentary' for x in picks)
     assert 1<=doc_count<=2, f'{profile}: TV Picks must include 1-2 documentaries (found {doc_count})'

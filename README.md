@@ -33,7 +33,7 @@ A responsive personal morning dashboard with separate personalised briefs for Pe
 1. `refresh.py` – news, AI, Sweden, Fun, calendar, fact of the day (picture sizes from the Commons API; 1,920 px standard rendition cached), base weather and Arsenal block
 2. `enrich_weather_v2.py` – Met Office forecast and England temperature extremes with exact-place photos
 3. `enrich_arsenal.py`, `finalize_arsenal.py`, `enrich_next_fixture.py` – latest result, trusted transfers, next fixture
-4. `enrich_tv_picks.py` – three TV Picks (1–2 documentaries) from TVMaze
+4. `enrich_tv_picks.py` – three TV Picks (1–2 documentaries) from TVMaze: crime, murder or scandal docs, police series, new Apple TV+ series or seasons, new seasons of top shows (v7.25)
 5. `refresh_story_images.py` – exact publisher images for stories (orphaned cached images are pruned)
 6. `validate_brief.py` – protected-rule validator; the final gate before commit
 
