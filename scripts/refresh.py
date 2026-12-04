@@ -18,6 +18,8 @@ def safe_strftime(dt: date | datetime, fmt: str) -> str:
 
 from io import BytesIO
 import hashlib
+import time
+from urllib.parse import unquote, urlparse
 from PIL import Image, ImageOps
 import feedparser
 import requests
@@ -264,14 +266,112 @@ FACT_IMAGE_CHECK_LIMIT = 15
 _FACT_IMAGES: dict[str, "Image.Image"] = {}
 
 
+# 4 Dec 2026: the 4 Dec fact (Gagaku) was published text-only. Wikimedia now
+# serves only its standard thumbnail widths (https://w.wiki/GHai): other widths
+# (such as the old ?width=2400) get HTTP 400 and original files get HTTP 429, and
+# 12 of the next 15 candidates had originals below the minimum anyway, so the
+# 15-download limit ran out. Now the Commons API gives every candidate's original
+# size up front (no download), the 1,920 px standard rendition of an original of
+# at least 2,200 x 1,000 is downloaded, 429s are retried after a pause, and only
+# real downloads count towards the limit.
+FACT_IMAGE_RENDITION = 1920
+FACT_IMAGE_CACHED_MIN = (1920, 900)
+COMMONS_API = "https://commons.wikimedia.org/w/api.php"
+_COMMONS_INFO: dict[str, dict | None] = {}
+
+
+def _get_with_retry(url: str, **kwargs):
+    """GET that waits and retries when Wikimedia rate-limits (HTTP 429)."""
+    pauses = [4, 10, 20]
+    while True:
+        response = requests.get(url, **kwargs)
+        if getattr(response, "status_code", 200) != 429 or not pauses:
+            break
+        advised = str((getattr(response, "headers", None) or {}).get("Retry-After") or "")
+        pause = pauses.pop(0)
+        time.sleep(min(30, max(pause, int(advised)) if advised.isdigit() else pause))
+    response.raise_for_status()
+    return response
+
+
+def commons_title(src: str) -> str:
+    """'File:Name.jpg' from a Special:Redirect/file or Special:FilePath link; '' otherwise."""
+    match = re.search(r"/Special:(?:Redirect/file|FilePath)/(.+)$", urlparse(src).path)
+    return f"File:{unquote(match.group(1)).replace('_', ' ')}" if match else ""
+
+
+def commons_prefetch(srcs: list[str]) -> None:
+    """Original sizes and URLs for many Commons files, 50 per API call."""
+    titles = [t for t in dict.fromkeys(commons_title(s) for s in srcs) if t and t not in _COMMONS_INFO]
+    for start in range(0, len(titles), 50):
+        batch = titles[start:start + 50]
+        try:
+            data = _get_with_retry(COMMONS_API, params={
+                "action": "query", "titles": "|".join(batch), "prop": "imageinfo",
+                "iiprop": "size|url", "format": "json", "redirects": 1,
+            }, headers=UA, timeout=25).json()
+        except Exception:
+            continue
+        query = data.get("query") or {}
+        alias = {row["to"]: row["from"] for key in ("normalized", "redirects") for row in query.get(key, [])}
+        found = {}
+        for page in (query.get("pages") or {}).values():
+            row = (page.get("imageinfo") or [None])[0]
+            name = page.get("title", "")
+            while name in alias:
+                name = alias[name]
+            found[name] = ({"width": int(row["width"]), "height": int(row["height"]),
+                            "url": str(row.get("url") or "").split("?", 1)[0]} if row else None)
+        for title in batch:
+            _COMMONS_INFO[title] = found.get(title)
+
+
+def commons_image_info(src: str) -> dict | None:
+    """Original size and URL of a Commons file (None if unknown or not on Commons)."""
+    title = commons_title(src)
+    if not title:
+        return None
+    if title not in _COMMONS_INFO:
+        commons_prefetch([src])
+    return _COMMONS_INFO.get(title)
+
+
+def commons_rendition(url: str, width: int = FACT_IMAGE_RENDITION) -> str:
+    """Standard-width thumbnail URL for an upload.wikimedia.org original."""
+    match = re.match(r"(https://upload\.wikimedia\.org/wikipedia/commons)/(\w/\w\w)/([^/?]+)$", url)
+    if not match:
+        return ""
+    base, shard, name = match.groups()
+    return f"{base}/thumb/{shard}/{name}/{width}px-{name}"
+
+
+def fact_picture_too_small(item: dict) -> bool:
+    """True when the Commons API says the original is below the minimum."""
+    info = commons_image_info(str(item.get("image") or ""))
+    return bool(info) and (info["width"] < FACT_IMAGE_MIN[0] or info["height"] < FACT_IMAGE_MIN[1])
+
+
+def fact_picture_minimum(item: dict) -> tuple[int, int]:
+    """Minimum size of the downloaded picture: the 1,920 px rendition of a checked
+    Commons original, or the full 2,200 x 1,000 for anything else."""
+    return FACT_IMAGE_CACHED_MIN if commons_image_info(str(item.get("image") or "")) else FACT_IMAGE_MIN
+
+
 def download_fact_image(item: dict):
     src = str(item.get("image") or "")
     if not src.startswith("https://"):
         return None
-    # Wikimedia requires a descriptive user agent; browser-like agents are refused (28 Nov 2026).
-    response = requests.get(src, headers={**UA, "Accept": "image/avif,image/webp,image/*,*/*;q=0.8"}, timeout=30)
-    response.raise_for_status()
-    return ImageOps.exif_transpose(Image.open(BytesIO(response.content))).convert("RGB")
+    info = commons_image_info(src)
+    urls = [commons_rendition(info["url"]) if info else "", src]
+    last_error: Exception | None = None
+    for url in dict.fromkeys(u for u in urls if u):
+        try:
+            # Wikimedia requires a descriptive user agent; browser-like agents are refused (28 Nov 2026).
+            response = _get_with_retry(url, headers={**UA, "Accept": "image/avif,image/webp,image/*,*/*;q=0.8"}, timeout=30)
+            return ImageOps.exif_transpose(Image.open(BytesIO(response.content))).convert("RGB")
+        except Exception as exc:
+            last_error = exc
+    raise last_error or ValueError("no picture URL")
 
 
 def check_fact_image(item: dict) -> bool:
@@ -279,14 +379,19 @@ def check_fact_image(item: dict) -> bool:
     fid = str(item.get("id") or "")
     if fid in _FACT_IMAGES:
         return True
+    if fact_picture_too_small(item):
+        info = commons_image_info(str(item.get("image") or ""))
+        warn("World fact image", f"{fid}: original picture is {info['width']}x{info['height']}, below {FACT_IMAGE_MIN[0]}x{FACT_IMAGE_MIN[1]}; fact skipped")
+        return False
     try:
         image = download_fact_image(item)
     except Exception as exc:
         warn("World fact image", f"{fid}: picture unavailable ({type(exc).__name__}); fact skipped")
         return False
-    if image is None or image.width < FACT_IMAGE_MIN[0] or image.height < FACT_IMAGE_MIN[1]:
+    need = fact_picture_minimum(item)
+    if image is None or image.width < need[0] or image.height < need[1]:
         size = f"{image.width}x{image.height}" if image is not None else "none"
-        warn("World fact image", f"{fid}: picture is {size}, below {FACT_IMAGE_MIN[0]}x{FACT_IMAGE_MIN[1]}; fact skipped")
+        warn("World fact image", f"{fid}: picture is {size}, below {need[0]}x{need[1]}; fact skipped")
         return False
     _FACT_IMAGES[fid] = image
     return True
@@ -385,7 +490,18 @@ def world_fact_for_today(image_check=None) -> dict:
         if image_check is None:
             selected = ordered[0] if ordered else None
         else:
-            selected = next((item for item in ordered[:FACT_IMAGE_CHECK_LIMIT] if image_check(item)), None)
+            # Sizes come from one Commons API call; only real downloads count to the limit.
+            commons_prefetch([str(item.get("image") or "") for item in ordered])
+            selected, downloads = None, 0
+            for item in ordered:
+                if downloads >= FACT_IMAGE_CHECK_LIMIT:
+                    break
+                if fact_picture_too_small(item):
+                    continue
+                downloads += 1
+                if image_check(item):
+                    selected = item
+                    break
             if selected is None and ordered:
                 raise RuntimeError("No unused human-first fact has a high-resolution picture; refusing to publish a low-resolution fact")
         if selected is None:
@@ -415,15 +531,12 @@ def cache_world_fact_image(fact: dict) -> None:
         fact["imageWidth"], fact["imageHeight"] = preloaded.width, preloaded.height
         return
     try:
-        response = requests.get(
-            src,
-            headers={**UA, "Accept": "image/avif,image/webp,image/*,*/*;q=0.8"},
-            timeout=25,
-        )
-        response.raise_for_status()
-        image = ImageOps.exif_transpose(Image.open(BytesIO(response.content))).convert("RGB")
-        if image.width < FACT_IMAGE_MIN[0] or image.height < FACT_IMAGE_MIN[1]:
-            raise ValueError(f"picture is {image.width}x{image.height}, below {FACT_IMAGE_MIN[0]}x{FACT_IMAGE_MIN[1]}")
+        image = download_fact_image(fact)
+        if image is None:
+            raise ValueError("no picture")
+        need = fact_picture_minimum(fact)
+        if fact_picture_too_small(fact) or image.width < need[0] or image.height < need[1]:
+            raise ValueError(f"picture is {image.width}x{image.height}, below {need[0]}x{need[1]}")
         image.save(output, "WEBP", quality=88, method=6)
     except Exception as exc:
         # Never pair today's fact with yesterday's photo: drop the stale cache

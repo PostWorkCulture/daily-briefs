@@ -1,10 +1,17 @@
 # MASTER BRIEF - CURRENT
 
-Version 7.20, 4 December 2026. Owner: Pete.
+Version 7.21, 4 December 2026. Owner: Pete.
 Repo: PostWorkCulture/daily-briefs
 Live: https://postworkculture.github.io/daily-briefs/
 
 This is the single source of truth. Preserve every requirement unless Pete explicitly supersedes it. Never change or remove an unrelated section, route, control, field, data source, link, colour treatment, or responsive behaviour. Flag conflicts before editing. Update this file and CHANGELOG.md after approved specification changes. Run QA-CHECKLIST.md after material work.
+
+## AI last for Sofia; Coming up writing pad; smaller Dida picture; fact picture fix (v7.21, 4 December 2026)
+
+- Pete: "Move AI to the bottom of Sofia's brief." In Sofia's Home, AI is the last tile (after Dida). Pete's order is unchanged (AI above TV Picks). Sweden stays above Local-news-side order (after Geography).
+- Pete: "Change Coming up to be more of a writing pad/shopping list style", chosen from three previews: "Option A … but with a white background … use a pink instead of the red writing." Coming up is a white ruled writing pad: blue rules, a red margin line, a tick box per item, items handwritten (Caveat) in dark ink, dates in pink beneath each item. Content and order are unchanged.
+- Pete: "Make the activity picture in Dida slightly smaller so it doesn't cross out of its frame box." The picture is 92% of its column with a margin, half the picture and half the text on desktop, and the tilt is gentler, so it stays inside the tile and its frame.
+- Fact of the day picture (Pete: "fix the fact picture"): Wikimedia now serves only standard thumbnail widths, refusing the old 2,400 px links (HTTP 400) and rate-limiting original files (HTTP 429), and most of the next catalogue facts have small originals, so the 4 Dec fact was published text-only. Pictures are now checked by their original size through the Commons API (still at least 2,200 × 1,000) and the 1,920 px standard rendition is shown; the published picture must be at least 1,920 × 900 (was 2,200 × 1,000). Supersedes the cached-size part of the 28 Nov rule. The browser rule (shown only at ≥1,600 × 900) is unchanged.
 
 ## Sweden above AI; high-quality Dida motion (v7.20, 4 December 2026)
 

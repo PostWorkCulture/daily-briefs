@@ -100,6 +100,39 @@ class FactImageTests(unittest.TestCase):
                 self.assertTrue(refresh.check_fact_image(fact("big")))
         refresh._FACT_IMAGES.clear()
 
+    def test_commons_title_from_redirect_link(self):
+        self.assertEqual(
+            refresh.commons_title("https://commons.wikimedia.org/wiki/Special:Redirect/file/Bugaku%20%28Izumo%20Taisha%29.jpg?width=2400"),
+            "File:Bugaku (Izumo Taisha).jpg")
+        self.assertEqual(refresh.commons_title("https://example.com/a.jpg"), "")
+
+    def test_small_original_is_skipped_without_downloading(self):
+        # 4 Dec 2026: Gagaku's Commons original is 429x189; the API size rules it out.
+        calls = []
+        refresh._FACT_IMAGES.clear()
+        with patch.object(refresh, "commons_image_info", lambda src: {"width": 429, "height": 189, "url": "u", "thumburl": ""}), \
+                patch.object(refresh.requests, "get", lambda *a, **k: calls.append(a) or None), \
+                patch.object(refresh, "warn", lambda *a, **k: None):
+            self.assertFalse(refresh.check_fact_image(fact("gagaku")))
+        self.assertEqual(calls, [])
+
+    def test_rate_limited_download_is_retried(self):
+        buf = BytesIO(); Image.new("RGB", (2560, 1600)).save(buf, "JPEG")
+        class Limited:
+            status_code = 429; headers = {"Retry-After": "1"}
+            def raise_for_status(self): raise refresh.requests.HTTPError("429")
+        class Ok:
+            status_code = 200; headers = {}; content = buf.getvalue()
+            def raise_for_status(self): pass
+        replies = [Limited(), Ok()]
+        sleeps = []
+        with patch.object(refresh.requests, "get", lambda *a, **k: replies.pop(0)), \
+                patch.object(refresh.time, "sleep", sleeps.append), \
+                patch.object(refresh, "commons_image_info", lambda src: None):
+            image = refresh.download_fact_image(fact("busy"))
+        self.assertEqual((image.width, image.height), (2560, 1600))
+        self.assertEqual(len(sleeps), 1)
+
 
 if __name__ == "__main__":
     unittest.main()

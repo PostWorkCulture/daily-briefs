@@ -521,6 +521,11 @@
     // 4 Dec 2026 (v7.20): Sofia's Sweden sits above AI, each a full-width row.
     $('#aiTile')?.classList.add('tile-wide');
     sweden?.classList.add('tile-wide');
+    // 4 Dec 2026 (v7.21): AI is the last tile in Sofia's brief; Pete keeps it above TV Picks.
+    const ai = $('#aiTile'), anchor = pete ? $('#tvTile') : null;
+    const last = $('#didaTile');
+    if (ai && pete && anchor && ai.nextElementSibling !== anchor) anchor.before(ai);
+    if (ai && !pete && last && last.nextElementSibling !== ai) last.after(ai);
     $('#homeRemindersSection')?.classList.toggle('tile-pair', $('#arsenalTile')?.hidden !== false);
   }
 

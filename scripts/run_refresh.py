@@ -135,6 +135,11 @@ def run_script(name: str, env_extra: dict | None = None) -> tuple[bool, str]:
         return False, f"{name} timed out after {STEP_TIMEOUT}s"
     if proc.stdout.strip():
         print(proc.stdout.rstrip(), flush=True)
+    # 4 Dec 2026: pass the step's warning annotations through; they were captured
+    # and dropped, which hid why the fact of the day had no picture.
+    for line in (proc.stderr or "").splitlines():
+        if line.startswith("::warning") or line.startswith("::error"):
+            print(line, file=sys.stderr, flush=True)
     if proc.returncode == 0:
         return True, ""
     tail = "\n".join((proc.stderr or "").strip().splitlines()[-6:])
