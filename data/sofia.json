@@ -1,10 +1,10 @@
 {
-  "updatedLabel": "Friday, 4 December 2026 · refreshed 2:18pm",
+  "updatedLabel": "Friday, 4 December 2026 · refreshed 4:46pm",
   "edition": {
     "date": "2026-12-04",
     "slot": "afternoon",
     "label": "Afternoon edition",
-    "publishedAt": "2026-12-04T14:18:53.206488+00:00"
+    "publishedAt": "2026-12-04T16:46:40.120983+00:00"
   },
   "worldFact": {
     "id": "italy-pantelleria-bush-vines",
@@ -26,10 +26,10 @@
     "imageHeight": 1280
   },
   "weather": {
-    "temp": "12°",
-    "summary": "Mist",
-    "condition": "Mist",
-    "currentRainChance": 10,
+    "temp": "11°",
+    "summary": "Fog",
+    "condition": "Fog",
+    "currentRainChance": 20,
     "daily": [
       {
         "date": "2026-12-04",
@@ -43,7 +43,7 @@
       {
         "date": "2026-12-05",
         "high": 10,
-        "low": 6,
+        "low": 7,
         "summary": "Fog",
         "condition": "Fog",
         "rainChance": 4,
@@ -52,9 +52,9 @@
       {
         "date": "2026-12-06",
         "high": 10,
-        "low": 5,
-        "summary": "Fog",
-        "condition": "Fog",
+        "low": 6,
+        "summary": "Mist",
+        "condition": "Mist",
         "rainChance": 10,
         "source": "Met Office"
       },
@@ -62,8 +62,8 @@
         "date": "2026-12-07",
         "high": 9,
         "low": 4,
-        "summary": "Fog",
-        "condition": "Fog",
+        "summary": "Mist",
+        "condition": "Mist",
         "rainChance": 10,
         "source": "Met Office"
       },
@@ -163,13 +163,15 @@
         "time": "14:00",
         "temp": 12,
         "rainChance": 10,
-        "condition": "Mist"
+        "condition": "Mist",
+        "earlier": true
       },
       {
         "time": "15:00",
         "temp": 12,
         "rainChance": 10,
-        "condition": "Mist"
+        "condition": "Mist",
+        "earlier": true
       },
       {
         "time": "16:00",
@@ -186,7 +188,7 @@
       {
         "time": "18:00",
         "temp": 10,
-        "rainChance": 10,
+        "rainChance": 20,
         "condition": "Fog"
       },
       {
@@ -203,7 +205,7 @@
       },
       {
         "time": "21:00",
-        "temp": 8,
+        "temp": 9,
         "rainChance": 4,
         "condition": "Fog"
       },
@@ -215,7 +217,7 @@
       },
       {
         "time": "23:00",
-        "temp": 7,
+        "temp": 8,
         "rainChance": 4,
         "condition": "Fog"
       }
@@ -300,21 +302,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "See Kate and Family",
-      "summary": "",
-      "url": "",
-      "start": "2026-12-06T00:00:00+00:00",
-      "end": "2026-12-07T00:00:00+00:00",
-      "date": "2026-12-06",
-      "time": "All day",
-      "allDay": true,
-      "color": "#ff887c",
-      "colorId": "4",
-      "googleEventId": "chgj4dr468sjabb56go38b9k60o38b9o6lijib9jc9j3gc326cpj8dr6ck",
-      "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
-    {
       "title": "Football 10-11am",
       "summary": "",
       "url": "",
@@ -326,6 +313,21 @@
       "color": "#51b749",
       "colorId": "10",
       "googleEventId": "6os6cc9lcdij6b9gc4qj0b9k6lh34b9p6sojeb9j6go3cp1i6or66d1k6c",
+      "calendarColorSource": "google",
+      "feed": "4886e929"
+    },
+    {
+      "title": "See Kate and Family",
+      "summary": "",
+      "url": "",
+      "start": "2026-12-06T00:00:00+00:00",
+      "end": "2026-12-07T00:00:00+00:00",
+      "date": "2026-12-06",
+      "time": "All day",
+      "allDay": true,
+      "color": "#ff887c",
+      "colorId": "4",
+      "googleEventId": "chgj4dr468sjabb56go38b9k60o38b9o6lijib9jc9j3gc326cpj8dr6ck",
       "calendarColorSource": "google",
       "feed": "4886e929"
     },
@@ -615,21 +617,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "Football 10-11am",
-      "summary": "",
-      "url": "",
-      "start": "2027-01-03T00:00:00+00:00",
-      "end": "2027-01-04T00:00:00+00:00",
-      "date": "2027-01-03",
-      "time": "All day",
-      "allDay": true,
-      "color": "#51b749",
-      "colorId": "10",
-      "googleEventId": "cks68cpgcdh36b9h6sqmab9k6ssjebb168om6b9h61gjaohmc4o3ee1pcg",
-      "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
-    {
       "title": "Clara's b-day party",
       "summary": "",
       "url": "",
@@ -641,6 +628,21 @@
       "color": "#dbadff",
       "colorId": "3",
       "googleEventId": "ccrm6dr560oj0b9k70s30b9kccojibb164om8bb16krm6or3cpgjee35cg",
+      "calendarColorSource": "google",
+      "feed": "4886e929"
+    },
+    {
+      "title": "Football 10-11am",
+      "summary": "",
+      "url": "",
+      "start": "2027-01-03T00:00:00+00:00",
+      "end": "2027-01-04T00:00:00+00:00",
+      "date": "2027-01-03",
+      "time": "All day",
+      "allDay": true,
+      "color": "#51b749",
+      "colorId": "10",
+      "googleEventId": "cks68cpgcdh36b9h6sqmab9k6ssjebb168om6b9h61gjaohmc4o3ee1pcg",
       "calendarColorSource": "google",
       "feed": "4886e929"
     },
@@ -991,36 +993,36 @@
     }
   ],
   "lead": {
-    "title": "Swedish prime minister unveils new Cabinet, names Ebba Busch foreign minister",
+    "title": "France expels pro-Palestinian Swedish academic",
     "summary": "",
     "meta": "Fri 4 Dec",
-    "publishedAt": "2026-12-04T09:45:54+00:00",
-    "source": "Anadolu Ajansı",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMU1XUjF1TGt5LVhucWRETnFEWWxNdC1DU0pzUDRtSzNrVzM5NHZZdWRrTi1zZllzSElxSHZ1UmFneFo1OWVVSWVGWENfTi1vdjN3RG1wNlRTeWVueHg5bDNTOHppamFhR3NUSDJ2UnJWOU9aZXgzaE9wWjJsTEVPeEtkVDZZRmZPckpJOW5td21pN01BanJjd3FRUE1HcjZBWmFWdnRtM0YxLXh1aW1ldVVGWlNwd1U?oc=5",
+    "publishedAt": "2026-12-04T16:35:53+00:00",
+    "source": "Arab News",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdElDQ3BJSWlhR3R4OENNb2NMSjhtN1VibXVnOFI5QlBXTGZVREhLTktycmotLXFFNG11ejFiRTY0ZHAxbXpOd0NLR2M3cUxaRVA3eUpwSktQT2d5cEFTVGVqNXhCWk9GMlVQdzkyazJzbzRiLTg5aEZtNXdvdW9CX25yQ0FrTFo4anp2Y0xB?oc=5",
     "contentType": "article"
   },
   "interests": [
     {
-      "title": "Swedish prime minister unveils new Cabinet, names Ebba Busch foreign minister",
+      "title": "France expels pro-Palestinian Swedish academic",
       "summary": "",
       "meta": "Fri 4 Dec",
-      "publishedAt": "2026-12-04T09:45:54+00:00",
-      "source": "Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMU1XUjF1TGt5LVhucWRETnFEWWxNdC1DU0pzUDRtSzNrVzM5NHZZdWRrTi1zZllzSElxSHZ1UmFneFo1OWVVSWVGWENfTi1vdjN3RG1wNlRTeWVueHg5bDNTOHppamFhR3NUSDJ2UnJWOU9aZXgzaE9wWjJsTEVPeEtkVDZZRmZPckpJOW5td21pN01BanJjd3FRUE1HcjZBWmFWdnRtM0YxLXh1aW1ldVVGWlNwd1U?oc=5",
+      "publishedAt": "2026-12-04T16:35:53+00:00",
+      "source": "Arab News",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdElDQ3BJSWlhR3R4OENNb2NMSjhtN1VibXVnOFI5QlBXTGZVREhLTktycmotLXFFNG11ejFiRTY0ZHAxbXpOd0NLR2M3cUxaRVA3eUpwSktQT2d5cEFTVGVqNXhCWk9GMlVQdzkyazJzbzRiLTg5aEZtNXdvdW9CX25yQ0FrTFo4anp2Y0xB?oc=5",
       "contentType": "article",
       "section": "Sweden"
     },
     {
-      "title": "REVIEW: Kingston’s Rose Theatre brings mischief and mayhem with ‘The Wind in the Willows’",
+      "title": "Tickets Alert: Half-price tickets to visit Hampton Court Palace",
       "summary": "",
       "meta": "Fri 4 Dec",
-      "publishedAt": "2026-12-04T11:19:31+00:00",
-      "source": "Kingston Nub News",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPazFTcjJXRWRTZ1oyNkhQT2RtR2ZyRnRCdHVtNVdWWXV6M1BjMC1ZMG9aUDdXSWVLUUlqU0lJVXd3ZkxMVGp2TVZOVGlJb0lJalVTay1MMzFoNncwOGZMUFp4VzhCYVBhbVNJQ3FRTlJHdUg2dVk5SUFCV0dyTklKVE01Mjh6ZEJ0TFhfUm5yZ3Nfbmo4LXJzN1hRQmlmcS1xTEQxdl9NQ2RRYVdjb0Vab2ZlbFpPU2NkdG9VZW1mRXhBdUthazZ4NzNZbkNtRDk1Wkp2d2kycVF6Qm5NRUdv?oc=5",
+      "publishedAt": "2026-12-04T16:18:30+00:00",
+      "source": "ianVisits",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb2FrTnh5MU5ZTGtRdVBHWVNPMXVYWmJpTHlmUXhkWEl1eE1iZEE0dGtEaEZ5eGtvUzFUcnlhY1BDU2l5dmZwZEJ0UXVoU1JPLWI5SlhTR3hKM3g3anJWUWhSZGZfcUNxa1JrTjhPeEFrMHhGbFQ4bGZ2TmtERGoyejJXTm91NF9mRFdraUJXdEY1M3dGLTRDMHlULVJvc2NLQVR4QnB4bjdodw?oc=5",
       "contentType": "article",
-      "localPublication": true,
+      "localPublication": false,
       "familyActivity": false,
-      "homeArea": false,
+      "homeArea": true,
       "section": "Local"
     },
     {
@@ -1280,12 +1282,12 @@
   "sections": {
     "Sweden": [
       {
-        "title": "Swedish prime minister unveils new Cabinet, names Ebba Busch foreign minister",
+        "title": "France expels pro-Palestinian Swedish academic",
         "summary": "",
         "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T09:45:54+00:00",
-        "source": "Anadolu Ajansı",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMU1XUjF1TGt5LVhucWRETnFEWWxNdC1DU0pzUDRtSzNrVzM5NHZZdWRrTi1zZllzSElxSHZ1UmFneFo1OWVVSWVGWENfTi1vdjN3RG1wNlRTeWVueHg5bDNTOHppamFhR3NUSDJ2UnJWOU9aZXgzaE9wWjJsTEVPeEtkVDZZRmZPckpJOW5td21pN01BanJjd3FRUE1HcjZBWmFWdnRtM0YxLXh1aW1ldVVGWlNwd1U?oc=5",
+        "publishedAt": "2026-12-04T16:35:53+00:00",
+        "source": "Arab News",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdElDQ3BJSWlhR3R4OENNb2NMSjhtN1VibXVnOFI5QlBXTGZVREhLTktycmotLXFFNG11ejFiRTY0ZHAxbXpOd0NLR2M3cUxaRVA3eUpwSktQT2d5cEFTVGVqNXhCWk9GMlVQdzkyazJzbzRiLTg5aEZtNXdvdW9CX25yQ0FrTFo4anp2Y0xB?oc=5",
         "contentType": "article"
       },
       {
@@ -1298,6 +1300,24 @@
         "contentType": "article"
       },
       {
+        "title": "Sweden Introduces A 160-Night Rule For Tax Residence",
+        "summary": "",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T15:49:25+00:00",
+        "source": "Legal 500",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOX1RGNHVTR1BTMXhlMmxMVFo2TElzVHRyTFE2VU9qWDEtalpiZW5GaVpzcFJnNHVOVUt4WENFVi1sUmE3VlFUZ0RsZWE5SC1qcHlyQ1FyTWlEMFlEVV90RklfR3Y4dUFQdDljOTFuSFVlcjBYMG1YQXBlWUNmUmJ4VmxpdDNJLTdSekh6Y1ZKejVtcUdUeVZzUWowb0RSWnhLSFpn?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Swedish prime minister unveils new Cabinet, names Ebba Busch foreign minister",
+        "summary": "",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T09:45:54+00:00",
+        "source": "Anadolu Ajansı",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMU1XUjF1TGt5LVhucWRETnFEWWxNdC1DU0pzUDRtSzNrVzM5NHZZdWRrTi1zZllzSElxSHZ1UmFneFo1OWVVSWVGWENfTi1vdjN3RG1wNlRTeWVueHg5bDNTOHppamFhR3NUSDJ2UnJWOU9aZXgzaE9wWjJsTEVPeEtkVDZZRmZPckpJOW5td21pN01BanJjd3FRUE1HcjZBWmFWdnRtM0YxLXh1aW1ldVVGWlNwd1U?oc=5",
+        "contentType": "article"
+      },
+      {
         "title": "WHO designates Swedish Centre for Rural Health as new collaborating centre",
         "summary": "",
         "meta": "Fri 4 Dec",
@@ -1307,25 +1327,40 @@
         "contentType": "article"
       },
       {
-        "title": "Scotland can 'definitely' win in Sweden - Taylor",
+        "title": "Swedish Krona Under Pressure as Inflation Undershoots Forecasts",
         "summary": "",
         "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T13:50:41+00:00",
-        "source": "BBC",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUWo5STdzSXJLV3lWUE9qZlhfUTZKUTd3T3JibUJtVWRqVmhZWm54aE9kbVFic2tMNFF6ZmVNZDBIQXMySjYwUG9qMDVUWk9ONklzMmtRd0tnUU96Y3N6ZWRoWGNXNHhyclpjaHgwbDFybGNyMkc1R29aZG5uSnNhYlZ4ZXNlcGx2SUFpZ1V0QzhveUpxSG9adm9wZjQxaVFSUmlCai0yM2pHOUE3WmZIR05oa1l5dHJaMXRtUmhUTko4VTZwa2VvYVIweExfUUJrQkJQVWVET0kyb0FUZ1k1aUg0d2RMdw?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "France detains pro-Palestinian Swedish academic Andreas Malm",
-        "summary": "",
-        "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T11:33:48+00:00",
-        "source": "The New Arab",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcXYzaFg3eG5hbVJwMkFWdnNuQWFnZmxYVXh5TlNNWDFjd3B0bk9DckJhbFJTTlpwUjlPYUFJWVRraTUtTlRVc2JwTDR6QWZwNFBtYVhaWlVrYnd0aDV1TkhrQXNnUnJxRnktZHlxREluYUJoZThJQzhpNjBMR3FhUi1WejlPNnZsMnNBc1B1aDJxZDjSAZgBQVVfeXFMUGJndlA3Q3dLZXM0Zzg0LUJ6N2RvSzlxOEcxb3F5Sjl1MUhpazZ5LXE1R3BVeWJxN1h1aGpHODJ6VjV4dDFDaUFqdVQ1bFNrLVpsZVIySGpTZFFnaEdINEJsakdNSnUxcDBETTduMnMtUlY1Z0VVb2FHWENpbzNIU1V0QllVQk5vSXFiNWYzV1VnNEhkNVhsNjU?oc=5",
+        "publishedAt": "2026-12-04T13:47:38+00:00",
+        "source": "Pound Sterling Live",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWg2NFNhV1M4YmV6SjQxWEUxbEx1Ni1pQmt0TGFDeFJYbHZLdlNjcEZEWHdwRTFNMXVQSTFleHpPa3RDdGp5V0pUU0szTHA1Unc3N215ek1WSjRBNnItUHhXLW5uemJrNU40RXlQc1BiSDd0QVNIYWhLNE95OEhKMVpMTDNqb2pHdkUzbzRMNVFuR3FkUmN4NkduWHBHUQ?oc=5",
         "contentType": "article"
       }
     ],
     "Local news": [
+      {
+        "title": "Tickets Alert: Half-price tickets to visit Hampton Court Palace",
+        "summary": "",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T16:18:30+00:00",
+        "source": "ianVisits",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb2FrTnh5MU5ZTGtRdVBHWVNPMXVYWmJpTHlmUXhkWEl1eE1iZEE0dGtEaEZ5eGtvUzFUcnlhY1BDU2l5dmZwZEJ0UXVoU1JPLWI5SlhTR3hKM3g3anJWUWhSZGZfcUNxa1JrTjhPeEFrMHhGbFQ4bGZ2TmtERGoyejJXTm91NF9mRFdraUJXdEY1M3dGLTRDMHlULVJvc2NLQVR4QnB4bjdodw?oc=5",
+        "contentType": "article",
+        "localPublication": false,
+        "familyActivity": false,
+        "homeArea": true
+      },
+      {
+        "title": "A field in Walton-on-Thames that once housed an World War Two aircraft hangar could be turned into dozens of new homes. More here: https://bbc.in/4jAhl0o",
+        "summary": "",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T15:34:22+00:00",
+        "source": "Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYkFvREJpdE1XSHk0aHJncjJFQW1hR0xEbDNhZUFrWUVVVUxJSDFGdmFpaEM5cVhCYmF5SUQ1ZHFOMU9vRERYaWtnQ191TmhldFhKTHlyeHh3YzJVeDlkdHBUNElUYXFCdUtNVEN6cjI4V0dtbFhYcWpVTE85YnU3andHaHBydjh5OERnbjlGcXhyZEJGcmVPbHE4bVZLM0xkZkh2aEpaY0RvaGpzWkxsQW92UDMxT2JybVE2dkR5RU8xUno2VHR3VVVkd0ZWSkpRdVQzZVZn?oc=5",
+        "contentType": "article",
+        "localPublication": false,
+        "familyActivity": false,
+        "homeArea": false
+      },
       {
         "title": "REVIEW: Kingston’s Rose Theatre brings mischief and mayhem with ‘The Wind in the Willows’",
         "summary": "",
@@ -1333,18 +1368,6 @@
         "publishedAt": "2026-12-04T11:19:31+00:00",
         "source": "Kingston Nub News",
         "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPazFTcjJXRWRTZ1oyNkhQT2RtR2ZyRnRCdHVtNVdWWXV6M1BjMC1ZMG9aUDdXSWVLUUlqU0lJVXd3ZkxMVGp2TVZOVGlJb0lJalVTay1MMzFoNncwOGZMUFp4VzhCYVBhbVNJQ3FRTlJHdUg2dVk5SUFCV0dyTklKVE01Mjh6ZEJ0TFhfUm5yZ3Nfbmo4LXJzN1hRQmlmcS1xTEQxdl9NQ2RRYVdjb0Vab2ZlbFpPU2NkdG9VZW1mRXhBdUthazZ4NzNZbkNtRDk1Wkp2d2kycVF6Qm5NRUdv?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Shop Local in Kingston | Building Maintenance",
-        "summary": "",
-        "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T08:25:53+00:00",
-        "source": "Kingston Nub News",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ySnNCcnFsTmpUU1VULThZQnhIeVJjVnBQSnJoUW1lSXdGNy1CVkFCUGNsQlpoOS00VHlBSGpqNEViMW4xZUdtMUFicUw4WjVJT0N3RUhiM3ZQMVZjVHh0UW84ck5HZFVXcFE?oc=5",
         "contentType": "article",
         "localPublication": true,
         "familyActivity": false,
@@ -1435,18 +1458,6 @@
         "homeArea": false
       },
       {
-        "title": "‘We’ve got two’: Sixth-tier Walton & Hersham brutally troll Man United over embarrassing record",
-        "summary": "",
-        "meta": "Tue 1 Dec",
-        "publishedAt": "2026-12-01T08:00:00+00:00",
-        "source": "Tribuna.com",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY3NhQVl2WVp3bWhDUUd1bENXdmFMdGl1SnJUaVdvdFVuVk55Z2I5ekpaYlRDUnpnOVRSV2xMLVhNcXhMbkszS0ZLLVVNXzRRQzY3NkFoNWxZcVJsZTlRZi03b1NLSDdfTzVkU3lBWFJiRHM2QmppQWgzcnVYaERsM1M1TURWUGR0ekFjd3VrWFJ4MVhH0gGaAUFVX3lxTE5peWhFaUVETEd4UnhFcDdPS0RzNG1VLW1XWElaYW90YUtnWWxabXd3Nnk1eFhKekdCbGNDYVg3MkFaeTN1aEllWDJQSWpoQkh6MU1FV1ZSYTdvdDRCaUpiazRIdjRsNnd4R1FndmRjTF9ZQmoyT0NEWkdMeXlPOWZCUDFRUDFLNUZ1MF90c3RQbXZoeExhRW53dVE?oc=5",
-        "contentType": "article",
-        "localPublication": false,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
         "title": "Sell before Christmas or wait until January? The honest answer for a Teddington seller",
         "summary": "",
         "meta": "Mon 30 Nov",
@@ -1473,6 +1484,15 @@
     ],
     "AI": [
       {
+        "title": "How does Anthropic make money? Mostly from businesses paying per use of Claude",
+        "summary": "",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T15:03:51+00:00",
+        "source": "Nacionale",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdEVJOEFVR1dXVjVCeV9OUklnYjBWN1hYTjB3Y1U1enpJLW9ZNVVrd0tZemotTHpyVFBLQnFzbmhOSVFoalJkbTBHZmV5d1FaWFl0cGxYOGtuUGV4SndtdjNXSDl5Q3VlenRTYTZObWp6ajdWNGpiLWUxVzQxWjJueHdmdzRoWDVRYTB4NHpNTGlPV1RXWEk2eHhaTldvR1VJNXFRRHZCbXNqejZhdGFzNENtbnk4TmpaQ2c?oc=5",
+        "contentType": "article"
+      },
+      {
         "title": "Anthropic's Claude for Excel Takes On Invoice Cleanup and Dashboard Building as Add-in Cites Its Cells",
         "summary": "",
         "meta": "Fri 4 Dec",
@@ -1491,12 +1511,12 @@
         "contentType": "article"
       },
       {
-        "title": "Anthropic’s AI bug tests uncover previously undisclosed flaws in macOS, Linux and Rust",
+        "title": "Looking back on the 2026 midterms",
         "summary": "",
         "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T09:17:04+00:00",
-        "source": "Help Net Security",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSlRfb2NmQVRfZVc2VEM5VGhoalBGd3ljaTdnVzBMb0pqY0JVdWhab01wV3VCbFUxa0xZUDl6RjctQmhENFZfWjU2eHJlcGlXak5kZUQ2TTFHUlF2T0UtUWZ2VU8zZXpWZ1lIZVZDSVBudjhkSkJpQzJwdnN6UkNYOHJfcTdDejNYSlE?oc=5",
+        "publishedAt": "2026-12-04T03:04:46+00:00",
+        "source": "Anthropic",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qX0RRaWRJUzB0V2FOd1ltZWtfTUI4eENWTlZLSHBLMVNjZjFPYmx2TjRRUHAyVVRlbng1dF9hb0R4OTlrcE43NkhFQzI1SUdtdnZ2QmpmTXpPWXpi?oc=5",
         "contentType": "article"
       },
       {
@@ -1509,12 +1529,12 @@
         "contentType": "article"
       },
       {
-        "title": "Looking back on the 2026 midterms",
+        "title": "Post-Quantum Cryptography After Anthropic and the NSA",
         "summary": "",
         "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T19:09:10+00:00",
-        "source": "Anthropic",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qX0RRaWRJUzB0V2FOd1ltZWtfTUI4eENWTlZLSHBLMVNjZjFPYmx2TjRRUHAyVVRlbng1dF9hb0R4OTlrcE43NkhFQzI1SUdtdnZ2QmpmTXpPWXpi?oc=5",
+        "publishedAt": "2026-12-03T22:19:10+00:00",
+        "source": "GitGuardian Blog",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5FdkhLLWZKeGpteEVYRmdoX3lNY0ZOVjl5MXFibjNPUURxS1dHWlBWU21oNjJ3M0dubGJ6S2Y2VVpGdzhTODFXcVZPbC1nVy1SV3NVeDljSXQ5ZllnQnI3VVRmUUNiZ0dROG84Ni1KQ2tMMGdBWHBPRQ?oc=5",
         "contentType": "article"
       },
       {
@@ -1527,21 +1547,22 @@
         "contentType": "article"
       },
       {
-        "title": "The latest AI news we announced in November 2026",
-        "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
-        "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T17:00:00+00:00",
-        "source": "Google",
-        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-        "contentType": "article"
-      },
-      {
-        "title": "DeepSeek unveils AI risk management policy",
+        "title": "DeepSeek and Moonshot AI Develop Robotics AI",
         "summary": "",
         "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T10:02:15+00:00",
-        "source": "chinadailyhk",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Fb1FBTnVqN21NeFYzeS1BbmRyd3pRRkdBQkl2ZjhSMmhmeGZlMXBvZk1BYW5LMk90cF9mMHdiWVZpUzVzY3lDVjktekxQN0JYaXUwSjJtaGg?oc=5",
+        "publishedAt": "2026-12-04T11:29:34+00:00",
+        "source": "ForkLog",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDMmJleF9Qc0Z1YUtPTVpJMjJqT3dRelFWNGtKZmxyMkItV1N4MHNvOGdJTElWbFFqX2FOTjhfWG1mTHk2Mm9JMlAwZnJMdGNOejFiRXpPa1k3MU9GZEJQN2J3aDJYRWpmRm0zakt3eGVDbTU3RzVz?oc=5",
+        "contentType": "article",
+        "liveChineseLab": true
+      },
+      {
+        "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
+        "summary": "",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T10:17:36+00:00",
+        "source": "The Decoder",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTnpNN1BSaURjdEU0ZzJGbWUyemE2dDQySVRiZzdZMFdtWUF5Ny02TGNXRUpXbXZuenJTODFwVFdDbExLTGs5VWxzaGNnMDQtWnJpMzNIVWJsS1RmWjhwYzM1TVptWGxxY2ZpYUVSX1QxSkJFOFpuRVZTOTVQNU1zWVZ3SDdBbDZkUmg2UDRWbDNRUDJCVDlWWTlWaWtNbFJwaElxOHhBVVZXQnAxdHdxTk9XYw?oc=5",
         "contentType": "article",
         "liveChineseLab": true
       },
@@ -1552,16 +1573,6 @@
         "publishedAt": "2026-12-04T07:52:00+00:00",
         "source": "Caixin Global",
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdUpjczV4WnppV3NzeXE1WlNtcUVjSVdIbGV2cENlMzI3NmN1TVRlYU9IcEdSUkd3Z3VPMDVESlpOMnc4d3hfVkhfbi1fVlpTR0JDWTdYeFYzVUFuVE5kLUtDRWc5QWdsUS1aUWhZaVFoQUsxb2F0a3VSZFd2OHFENV8zSFgzYWlvTEEtMUF4Yi1EbllZMVlZLVNmeU9YUTd1U1FObmZ1Y25RSTg0NzJTblozZUFLN3pkNHBB?oc=5",
-        "contentType": "article",
-        "liveChineseLab": true
-      },
-      {
-        "title": "For my next party trick, I'll prove I, Qwen, read minds",
-        "summary": "",
-        "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T17:51:35+00:00",
-        "source": "The Register",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdXc5Smt0bkJGQ0xEajI5OWxTaFJTbHFjWVhrOXFKX1JtZUxESjJWTHFKRl9saDNJa0NjY0J4RXFxa0dPQWdqdzJ0M1hBc1JPVF9CSDFzNUlYUnVlQl9nbkhGQllZOEZuX09wSUNDNDB4UFNUWFdiM1QwVEc3NklYNFBmZXFUajdxei1ZdTVpTHNRZzBNRXZzYlA3WEpzY0t0TExEOVYzYko0dw?oc=5",
         "contentType": "article",
         "liveChineseLab": true
       }
