@@ -491,10 +491,9 @@
     const el = $('#skyFooter');
     if (!el) return;
     const fact = data.worldFact || {};
-    const refreshed = /refreshed\s+(.+)$/i.exec(data.updatedLabel || '');
-    const date = String(data.updatedLabel || '').replace(/\s*·\s*refreshed\b.*$/i, '');
     const pic = fact.localImage || '';
-    el.innerHTML = `${fact.id ? `<figure class="sky-fact${pic ? ' has-pic' : ''}">${pic ? `<a class="sky-fact-media" href="${esc(fact.sourceUrl)}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img alt="" decoding="async" loading="lazy" data-src="${esc(pic)}"></a>` : ''}<figcaption class="sky-fact-copy"><span>Fact of the day</span><a href="${esc(fact.sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(fact.fact)}</a><small>${esc([fact.place, fact.locationContext || fact.country].filter(Boolean).join(' · '))}${fact.photoCredit ? ` · Photo ${esc(fact.photoCredit)}` : ''}</small></figcaption></figure>` : ''}<p class="sky-refresh">${refreshed ? `Refreshed ${esc(refreshed[1])} · ${esc(date)}` : esc(date)}</p>`;
+    el.innerHTML = `${fact.id ? `<figure class="sky-fact${pic ? ' has-pic' : ''}">${pic ? `<a class="sky-fact-media" href="${esc(fact.sourceUrl)}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img alt="" decoding="async" loading="lazy" data-src="${esc(pic)}"></a>` : ''}<figcaption class="sky-fact-copy"><span>Fact of the day</span><a href="${esc(fact.sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(fact.fact)}</a><small>${esc([fact.place, fact.locationContext || fact.country].filter(Boolean).join(' · '))}${fact.photoCredit ? ` · Photo ${esc(fact.photoCredit)}` : ''}</small></figcaption></figure>` : ''}`;
+    // v7.24 (4 Dec 2026): Pete removed the "Refreshed 8:41pm" footer line; the date is in the header.
   }
 
   /* The fact picture appears only once it has loaded at high resolution; a small

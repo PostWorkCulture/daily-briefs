@@ -1,10 +1,14 @@
 # MASTER BRIEF - CURRENT
 
-Version 7.23, 4 December 2026. Owner: Pete.
+Version 7.24, 4 December 2026. Owner: Pete.
 Repo: PostWorkCulture/daily-briefs
 Live: https://postworkculture.github.io/daily-briefs/
 
 This is the single source of truth. Preserve every requirement unless Pete explicitly supersedes it. Never change or remove an unrelated section, route, control, field, data source, link, colour treatment, or responsive behaviour. Flag conflicts before editing. Update this file and CHANGELOG.md after approved specification changes. Run QA-CHECKLIST.md after material work.
+
+## No refresh time in the footer (v7.24, 4 December 2026)
+
+- Pete: "Remove the e.g. refreshed 8:41pm text from both too." The footer line under the Fact of the day (`Refreshed 8:41pm · date`) is removed from both briefs; the date and edition name stay in the header. Supersedes the footer refresh-time line in earlier Home order lists.
 
 ## No burger menu (v7.23, 4 December 2026)
 

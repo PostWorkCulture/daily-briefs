@@ -147,6 +147,7 @@ Counts scale with tile area. The effect pauses off-screen (IntersectionObserver)
 
 ## 8. Design history
 
+- **v7.24, 4 Dec 2026**: footer refresh line (`.sky-refresh`) removed; the footer is just the Fact of the day.
 - **v7.23, 4 Dec 2026**: burger menu button removed from both briefs (`.sky-menu-button` hidden); navigation is tiles → sheets → destinations and back links. The hidden `#primaryNav` stays in the page for internal use (`window.skyMenu`).
 - **v7.22, 4 Dec 2026**: Geography becomes the Spotlight mini quiz (circling gradient edge, per-card progress bar, lettered answers, Mini quiz chip); Coming up writing pad rolled back to the normal card with a warm amber-to-rose tint and glow.
 - **v7.21, 4 Dec 2026**: Coming up becomes a white ruled writing pad (blue rules, red margin, tick boxes, Caveat handwriting, pink dates); Dida picture at 92% of a half-width column with a gentler ±3°/±4° tilt; AI is the last tile for Sofia.
