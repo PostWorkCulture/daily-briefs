@@ -602,6 +602,9 @@
     if (open) setTimeout(() => nav.querySelector('button:not([hidden]).active, button:not([hidden])')?.focus({ preventScroll: true }), 30);
     else if (nav.contains(document.activeElement)) menuButton.focus({ preventScroll: true });
   }
+  // v7.23 (4 Dec 2026): Pete removed the burger menu button; navigation is the
+  // page itself. The hidden menu stays for internal use (window.skyMenu).
+  window.skyMenu = setMenu;
   if (menuButton && nav) {
     menuButton.addEventListener('click', () => setMenu(!document.documentElement.classList.contains('menu-open')));
     nav.addEventListener('click', e => { if (e.target.closest('[data-view-target]')) setTimeout(() => setMenu(false), 0); });

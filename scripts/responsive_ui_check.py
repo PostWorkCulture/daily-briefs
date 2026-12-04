@@ -169,16 +169,17 @@ def open_sheet(page, tile_selector: str) -> None:
 
 
 def open_menu(page) -> None:
-    """v7.1: primary navigation is a hidden white menu behind #skyMenuButton."""
+    """v7.23: the menu button is gone (Pete, 4 Dec 2026); the hidden navigation
+    is still driven internally, so the check opens it through window.skyMenu."""
     if not page.evaluate("document.documentElement.classList.contains('menu-open')"):
-        page.locator('#skyMenuButton').click()
+        page.evaluate("window.skyMenu(true)")
         page.wait_for_function("document.documentElement.classList.contains('menu-open')", timeout=5000)
         page.wait_for_timeout(450)
 
 
 def close_menu(page) -> None:
     if page.evaluate("document.documentElement.classList.contains('menu-open')"):
-        page.locator('#skyMenuButton').click()
+        page.evaluate("window.skyMenu(false)")
         page.wait_for_function("!document.documentElement.classList.contains('menu-open')", timeout=5000)
         page.wait_for_function("getComputedStyle(document.querySelector('#primaryNav')).visibility === 'hidden'", timeout=5000)
         page.mouse.move(1, 1)
@@ -1223,20 +1224,10 @@ def check_viewport(browser, name: str) -> None:
             "dida": "rgb(155, 224, 83)",
             "birthdays": "rgb(255, 150, 205)",
         }
-        # v7.1: each destination keeps its colour as the menu's hover/focus dot.
-        open_menu(page)
-        for target, expected_colour in expected_nav_hover_colours.items():
-            nav_button = page.locator(f'#primaryNav [data-view-target="{target}"]')
-            nav_button.hover()
-            dot = {}
-            for _settle in range(12):
-                dot = nav_button.evaluate("el => ({colour: getComputedStyle(el, '::before').backgroundColor, transform: getComputedStyle(el, '::before').transform})")
-                if dot["colour"] == expected_colour and dot["transform"] in ("none", "matrix(1, 0, 0, 1, 0, 0)"):
-                    break
-                page.wait_for_timeout(100)
-            if dot.get("colour") != expected_colour or dot.get("transform") not in ("none", "matrix(1, 0, 0, 1, 0, 0)"):
-                failures.append(f"{target} menu colour does not appear on hover: {dot} != {expected_colour}")
-        close_menu(page)
+        # v7.23: no visible menu button on either brief.
+        menu_button_shown = page.evaluate("(() => { const b = document.querySelector('#skyMenuButton'); return !!b && getComputedStyle(b).display !== 'none' && b.getBoundingClientRect().width > 0; })()")
+        if menu_button_shown:
+            failures.append("the burger menu button is still visible")
 
         if result["pageScrollWidth"] > result["viewportWidth"] + 1:
             failures.append(
@@ -1302,18 +1293,14 @@ def check_viewport(browser, name: str) -> None:
             menu_state = page.evaluate(
                 """
                 () => {
-                  const b = document.querySelector('#skyMenuButton').getBoundingClientRect();
                   const nav = getComputedStyle(document.querySelector('#primaryNav'));
-                  return {active: document.querySelector('.brief-view.active')?.dataset.view, hidden: nav.visibility === 'hidden',
-                          buttonTop: b.top, buttonWidth: b.width, viewportHeight: innerHeight};
+                  return {active: document.querySelector('.brief-view.active')?.dataset.view, hidden: nav.visibility === 'hidden'};
                 }
                 """
             )
             if (
                 menu_state["active"] != target_name
                 or not menu_state["hidden"]
-                or menu_state["buttonTop"] < 0
-                or menu_state["buttonWidth"] < 44
             ):
                 failures.append(f"hidden menu did not navigate and tuck away after {target_name}: {menu_state}")
             if target_name != "home" and not page.locator(f'#view-{target_name} .sky-back').is_visible():

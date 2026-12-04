@@ -1,3 +1,11 @@
+## 4 December 2026: Burger menu removed (master brief v7.23)
+
+- **Pete**: "Make Sofia's AI section the same format and rules as mine." No difference found: both data files hold the same 10 AI stories (one `ai` list in `refresh.py`), and in Playwright both Home AI tiles are full width (`tile-ai tile-wide`) with the same 4 stories, and the AI pages are identical. Asked Pete what differs; a cached older copy on Sofia's phone is the likely cause (unverified).
+- **Pete**: "Then remove the burger menu from both, it's not needed."
+- `index.html`: `#skyMenuButton` hidden; `css/living-sky.css`: `.sky-menu-button{display:none!important}`; `js/living-sky.js`: `window.skyMenu` exposes the internal menu toggle. Version tags bumped.
+- `scripts/responsive_ui_check.py`: `open_menu`/`close_menu` use `window.skyMenu`; the menu hover-colour check is replaced by a check that no menu button is visible; the navigation loop no longer measures the button.
+- **Validation**: Playwright on a phone for both profiles: menu button not visible; from each Home tile's sheet, every destination opens (Calendar, Fun, Birthdays, News, AI, Dida, and Arsenal for Pete) with a visible back link; no page errors. `responsive_ui_check.py` passes on mobile, desktop and widescreen; 228 tests pass.
+
 ## 4 December 2026: Spotlight mini quiz; Coming up highlighted (master brief v7.22)
 
 - **Pete**: "Spotlight for quiz." "Also let's roll back the coming up and instead just give it a slightly different, more special background colour to show that it's different and more important than the other cards."

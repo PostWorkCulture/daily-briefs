@@ -1,10 +1,14 @@
 # MASTER BRIEF - CURRENT
 
-Version 7.22, 4 December 2026. Owner: Pete.
+Version 7.23, 4 December 2026. Owner: Pete.
 Repo: PostWorkCulture/daily-briefs
 Live: https://postworkculture.github.io/daily-briefs/
 
 This is the single source of truth. Preserve every requirement unless Pete explicitly supersedes it. Never change or remove an unrelated section, route, control, field, data source, link, colour treatment, or responsive behaviour. Flag conflicts before editing. Update this file and CHANGELOG.md after approved specification changes. Run QA-CHECKLIST.md after material work.
+
+## No burger menu (v7.23, 4 December 2026)
+
+- Pete: "Remove the burger menu from both, it's not needed." Neither brief shows a menu button. The page itself is the navigation: each Home tile opens its detail sheet, whose button leads to the destination (`Month view` → Calendar, `Days out nearby` → Fun, `All birthdays` → Birthdays, `Open match centre` → Arsenal (Pete), `Open News`, `Open AI`, `Open Dida`), and every destination has `← Today's brief` back to Home. Every destination remains reachable. Supersedes the v7.1 hidden menu and the v7.17 menu panel as user-facing navigation.
 
 ## Spotlight mini quiz; Coming up highlighted (v7.22, 4 December 2026)
 

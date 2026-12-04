@@ -109,7 +109,7 @@ Counts scale with tile area. The effect pauses off-screen (IntersectionObserver)
 
 ### Hidden white menu (`#skyMenuButton` + `#primaryNav`)
 - Trigger: a 46 px frosted circle (two white lines), fixed top right (safe-area aware). While scrolling down it tucks to 78% size at 40% opacity; scrolling up, hover or focus restores it. Open, it turns into a navy circle with a white ×.
-- Menu (v7.17): a compact translucent panel, `min(264px, 100vw − 28px)` wide, right-aligned 56 px below the button, 24 px radius, white at 50–74% opacity with `blur(26px) saturate(170%)`, a 1 px white inner edge and a deep soft shadow. It springs open from the button (scale .9 → 1, `cubic-bezier(.2,1.25,.3,1)`); items (17 px/400, 46 px rows) slide in from the right with a 32 ms stagger. Hover/focus: a frosted **glide** pill (`.nav-glide`) springs between rows (.55 s overshoot) and carries a soft glow in the destination colour that follows the pointer; the row eases 5 px right with slightly opened letter-spacing; the 9 px destination dot pops in with an overshoot and a coloured halo. The active row keeps its dot and weight 500. Icons hidden; Sofia's menu omits Arsenal; Inbox stays hidden.
+- Menu: **removed from view in v7.23** (no button). Former spec, v7.17: a compact translucent panel, `min(264px, 100vw − 28px)` wide, right-aligned 56 px below the button, 24 px radius, white at 50–74% opacity with `blur(26px) saturate(170%)`, a 1 px white inner edge and a deep soft shadow. It springs open from the button (scale .9 → 1, `cubic-bezier(.2,1.25,.3,1)`); items (17 px/400, 46 px rows) slide in from the right with a 32 ms stagger. Hover/focus: a frosted **glide** pill (`.nav-glide`) springs between rows (.55 s overshoot) and carries a soft glow in the destination colour that follows the pointer; the row eases 5 px right with slightly opened letter-spacing; the 9 px destination dot pops in with an overshoot and a coloured halo. The active row keeps its dot and weight 500. Icons hidden; Sofia's menu omits Arsenal; Inbox stays hidden.
 - Behaviour: choosing a destination, Esc or a click/tap outside the panel closes it; the page behind is `inert` while open. Reduced motion: no springs, slides or glide movement.
 
 ### Back link (`.sky-back`)
@@ -147,6 +147,7 @@ Counts scale with tile area. The effect pauses off-screen (IntersectionObserver)
 
 ## 8. Design history
 
+- **v7.23, 4 Dec 2026**: burger menu button removed from both briefs (`.sky-menu-button` hidden); navigation is tiles → sheets → destinations and back links. The hidden `#primaryNav` stays in the page for internal use (`window.skyMenu`).
 - **v7.22, 4 Dec 2026**: Geography becomes the Spotlight mini quiz (circling gradient edge, per-card progress bar, lettered answers, Mini quiz chip); Coming up writing pad rolled back to the normal card with a warm amber-to-rose tint and glow.
 - **v7.21, 4 Dec 2026**: Coming up becomes a white ruled writing pad (blue rules, red margin, tick boxes, Caveat handwriting, pink dates); Dida picture at 92% of a half-width column with a gentler ±3°/±4° tilt; AI is the last tile for Sofia.
 - **v7.20, 4 Dec 2026**: Dida motion rebuilt on canvas to Weather-rain quality (iridescent bubbles, glints, glows, pointer tilt and sheen); Sofia's Sweden is a full-width row above AI.
