@@ -84,7 +84,7 @@ html body #skyBento>.tile{margin:0!important;align-self:stretch}
 .tile-coming.tile-pair{grid-column:span 2}
 .tile-full{grid-column:1/-1}
 .tile-dida,.tile-world,.tile-ai,.tile-sweden{grid-column:span 2}
-.tile-ai.tile-wide{grid-column:1/-1}
+.tile-ai.tile-wide,.tile-sweden.tile-wide{grid-column:1/-1}
 .sky-empty{margin:0;color:var(--sky-faint);font-size:14px}
 .sky-more{margin:6px 0 0;font-size:12px;color:var(--sky-faint)}
 
@@ -136,7 +136,7 @@ html body #skyBento>.tile{margin:0!important;align-self:stretch}
 /* News lists */
 .sky-story-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 22px}
 .tile-ai .sky-story-list,.tile-sweden .sky-story-list,.sheet-list{grid-template-columns:1fr}
-.tile-ai.tile-wide .sky-story-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tile-ai.tile-wide .sky-story-list,.tile-sweden.tile-wide .sky-story-list{grid-template-columns:repeat(2,minmax(0,1fr))}
 .sky-story{display:flex;flex-direction:column;gap:3px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.08);color:inherit;text-decoration:none;min-width:0}
 .sky-story:hover .sky-story-title,.sky-story:focus-visible .sky-story-title{text-decoration:underline;text-underline-offset:3px}
 .sky-story:focus-visible{outline:2px solid #fff;outline-offset:2px;border-radius:6px}
@@ -157,36 +157,37 @@ html body #tvTile .watch-card:first-child b{font-size:19px!important}
 
 /* Dida (v7.5): playful mosaic of today's four activities */
 .tile-dida{overflow:hidden;grid-column:1/-1!important}
-@media(min-width:821px){.tile-dida .dida-mosaic{grid-template-columns:repeat(4,minmax(0,1fr))}}
+/* v7.20 (4 Dec 2026): canvas bubbles, glints and glows (js/dida-fx.js) behind
+   the card; the picture tilts in 3D towards the pointer with a moving sheen. */
+.dida-fx{position:absolute;inset:0;z-index:0;pointer-events:none;border-radius:inherit;overflow:hidden}
+.dida-fx-canvas{position:absolute;inset:0;display:block}
 .dida-play{position:relative;height:100%}
-.dida-mosaic{position:relative;z-index:1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.dida-mini{margin:0;display:flex;flex-direction:column;gap:8px;transform-origin:50% 80%;
-  animation:dida-bob 5.5s ease-in-out infinite;animation-delay:calc(var(--i) * -1.3s)}
-.dida-mini-art{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:rgba(255,255,255,.08);
-  box-shadow:0 0 0 2px color-mix(in srgb,var(--c) 55%,transparent),0 10px 24px rgba(0,0,0,.22);
-  transition:transform .45s cubic-bezier(.34,1.56,.64,1),box-shadow .3s}
-.dida-mini-art img{width:100%;height:100%;object-fit:cover;display:block;animation:dida-drift 14s ease-in-out infinite alternate;animation-delay:calc(var(--i) * -3.5s)}
-.dida-mini:hover .dida-mini-art{transform:translateY(-6px) rotate(calc((var(--i) - 1.5) * 1.4deg)) scale(1.04);box-shadow:0 0 0 3px var(--c),0 18px 34px rgba(0,0,0,.3)}
+.dida-mini{margin:0;display:flex;flex-direction:column;gap:8px}
 .dida-mini figcaption{display:flex;flex-direction:column;gap:3px;min-width:0}
-.dida-mini figcaption b{font-size:15px;font-weight:600;line-height:1.25;color:var(--c);text-shadow:0 1px 10px rgba(0,0,0,.25)}
-.dida-mini-badge{position:absolute;left:10px;top:10px;box-shadow:0 4px 14px rgba(0,0,0,.25);font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#0b1020;background:var(--c);padding:3px 8px;border-radius:999px}
-.dida-confetti{position:absolute;inset:-20px -20px -20px -20px;z-index:0;pointer-events:none;overflow:hidden}
-.dida-confetti i{position:absolute;left:var(--x);bottom:-20px;width:var(--s);height:var(--s);border-radius:50%;background:var(--c);opacity:0;
-  animation:dida-rise var(--d) linear infinite;animation-delay:var(--delay)}
-.dida-confetti i:nth-child(3n){border-radius:3px;transform:rotate(20deg)}
-@keyframes dida-bob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-5px) rotate(calc((var(--i) - 1.5) * .6deg))}}
-@keyframes dida-drift{from{transform:scale(1.02) translateX(-1.5%)}to{transform:scale(1.08) translateX(1.5%)}}
-@keyframes dida-rise{0%{transform:translateY(0) rotate(0);opacity:0}12%{opacity:.55}85%{opacity:.35}100%{transform:translateY(-420px) rotate(240deg);opacity:0}}
-.dida-solo{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr);gap:14px;animation-duration:6.5s}
+.dida-mini figcaption b{font-weight:600;line-height:1.25;color:var(--c);text-shadow:0 1px 10px rgba(0,0,0,.25)}
+.dida-mini-badge{position:absolute;left:10px;top:10px;z-index:2;box-shadow:0 4px 14px rgba(0,0,0,.25);font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#0b1020;background:var(--c);padding:3px 8px;border-radius:999px}
+.dida-solo{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr);gap:14px;perspective:1000px}
+.dida-solo .dida-mini-art{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:rgba(255,255,255,.08);
+  transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateZ(0);transform-style:preserve-3d;
+  box-shadow:0 0 0 2px color-mix(in srgb,var(--c) 60%,transparent),0 14px 30px rgba(0,0,0,.26),0 0 46px color-mix(in srgb,var(--c) 22%,transparent);
+  transition:transform .7s cubic-bezier(.2,.9,.25,1),box-shadow .4s}
+.dida-solo .dida-mini-art.is-tilting{transition:transform .14s linear,box-shadow .3s;
+  box-shadow:0 0 0 3px var(--c),0 22px 40px rgba(0,0,0,.32),0 0 60px color-mix(in srgb,var(--c) 35%,transparent)}
+.dida-solo .dida-mini-art img{width:100%;height:100%;object-fit:cover;display:block;animation:dida-drift 16s ease-in-out infinite alternate}
+.dida-sheen{position:absolute;inset:0;z-index:1;pointer-events:none;mix-blend-mode:screen;opacity:0;transition:opacity .35s;
+  background:linear-gradient(105deg,transparent calc(var(--sheen,50%) - 28%),rgba(255,255,255,.26) var(--sheen,50%),transparent calc(var(--sheen,50%) + 28%))}
+.is-tilting .dida-sheen{opacity:1}
+.dida-solo .dida-mini-art::after{content:"";position:absolute;inset:-20% -60%;z-index:1;pointer-events:none;mix-blend-mode:screen;
+  background:linear-gradient(105deg,transparent 42%,rgba(255,255,255,.2) 50%,transparent 58%);transform:translateX(-70%);animation:dida-glide 7.5s cubic-bezier(.45,0,.2,1) infinite 1.5s}
 .dida-solo figcaption b{font-size:20px}
 .dida-solo ol{margin:4px 0 0;padding:0;list-style:none;counter-reset:s;display:grid;gap:8px}
 .dida-solo li{counter-increment:s;display:grid;grid-template-columns:24px 1fr;gap:8px;font-size:15px;line-height:1.45;color:var(--sky-ink)}
-.dida-solo li::before{content:counter(s);display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--c);color:#0b1020;font-size:12px;font-weight:700}
-.dida-solo:hover .dida-mini-art{transform:translateY(-6px) rotate(-1deg) scale(1.02)}
+.dida-solo li::before{content:counter(s);display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--c);color:#0b1020;font-size:12px;font-weight:700;box-shadow:0 0 14px color-mix(in srgb,var(--c) 55%,transparent)}
+@keyframes dida-drift{from{transform:scale(1.03) translateX(-1.5%)}to{transform:scale(1.09) translateX(1.5%)}}
+@keyframes dida-glide{0%,70%{transform:translateX(-70%)}100%{transform:translateX(70%)}}
 @media(min-width:821px){.dida-solo{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;align-items:center}.dida-solo figcaption b{font-size:24px}}
-@media(max-width:560px){.dida-mosaic{gap:10px}.dida-mini figcaption b{font-size:13px}}
 @media(max-width:560px){.tile-dida .dida-solo figcaption b{font-size:19px}.dida-solo li{font-size:14px}}
-@media(prefers-reduced-motion:reduce){.dida-mini,.dida-mini-art img,.dida-confetti i{animation:none!important}.dida-confetti{display:none}.dida-mini-art{transition:none}}
+@media(prefers-reduced-motion:reduce){.dida-solo .dida-mini-art img,.dida-solo .dida-mini-art::after{animation:none!important}.dida-solo .dida-mini-art::after{display:none}.dida-solo .dida-mini-art{transition:none;transform:none}.dida-fx{display:none}}
 
 /* Around the world (fact first, full-colour image) */
 html body #sceneryPanel.tile{display:flex!important;grid-template-columns:none!important}
@@ -256,9 +257,9 @@ html body #sceneryPanel .scenery-card{height:auto!important;min-height:200px!imp
 @media(max-width:560px){
   .sky-hero{padding-top:20px}
   .bento{grid-template-columns:1fr;gap:12px}
-  .tile,.tile-weather,.tile-today,.tile-arsenal,.tile-coming,.tile-coming.tile-pair,.tile-dida,.tile-world,.tile-ai,.tile-sweden,.tile-ai.tile-wide{grid-column:1/-1}
+  .tile,.tile-weather,.tile-today,.tile-arsenal,.tile-coming,.tile-coming.tile-pair,.tile-dida,.tile-world,.tile-ai,.tile-sweden,.tile-ai.tile-wide,.tile-sweden.tile-wide{grid-column:1/-1}
   .tile{padding:18px}
-  .sky-story-list,.tile-ai.tile-wide .sky-story-list{grid-template-columns:1fr}
+  .sky-story-list,.tile-ai.tile-wide .sky-story-list,.tile-sweden.tile-wide .sky-story-list{grid-template-columns:1fr}
   .today-cols{grid-template-columns:1fr;gap:14px}
   #sceneryPanel .world-face{grid-template-columns:1fr}
   html body #tvTile .watch-strip{grid-template-columns:1fr!important}

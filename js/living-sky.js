@@ -425,12 +425,14 @@
     }
     face.innerHTML = `<ul class="sky-coming">${rows.map(r => `<li class="coming-${r.k}"><b>${esc(r.t)}</b><span>${when(days(r.d))} · ${r.d.toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' })}</span></li>`).join('')}</ul>`;
   }
-  /* Dida (v7.19, 3 Dec 2026): one suggestion a day, shown as a single playful
-     card: the clay/storybook illustration (not a photo of Dida) beside its
-     title and three steps, with the floating confetti behind. */
+  /* Dida (v7.19, 3 Dec 2026): one suggestion a day, shown as a single card:
+     the clay/storybook illustration (not a photo of Dida) beside its title and
+     three steps. v7.20 (4 Dec 2026): the CSS confetti is replaced by a canvas
+     layer of iridescent bubbles, glints and glows (js/dida-fx.js), as high
+     quality as the Weather rain; the picture tilts towards the pointer. */
   function didaTile() {
     const card = document.querySelector('#didaContent .dida-card');
-    const face = $('#didaFace'), detail = $('#didaDetail');
+    const tile = $('#didaTile'), face = $('#didaFace'), detail = $('#didaDetail');
     if (!face) return;
     if (!card) { face.innerHTML = '<p class="sky-empty">Today’s activity is loading.</p>'; return; }
     const a = {
@@ -440,11 +442,13 @@
       colour: card.querySelector('.dida-card-title')?.style.color || '#ffd166',
       steps: [...card.querySelectorAll('.dida-step-text')].map(s => s.textContent.trim())
     };
-    const palette = [a.colour, '#ffd166', '#7ee0c3', '#ff8fab'];
-    const confetti = Array.from({ length: 16 }, (_, i) =>
-      `<i style="--c:${esc(palette[i % palette.length])};--x:${(i * 61) % 100}%;--d:${(7 + (i * 37) % 7).toFixed(1)}s;--delay:${((i * 53) % 70) / 10}s;--s:${6 + (i * 29) % 9}px"></i>`).join('');
-    face.innerHTML = `<div class="dida-play"><div class="dida-confetti" aria-hidden="true">${confetti}</div><figure class="dida-mini dida-solo" style="--c:${esc(a.colour)};--i:0"><div class="dida-mini-art">${a.src ? `<img src="${esc(a.src)}" alt="${esc(a.alt)}" loading="lazy" decoding="async">` : ''}<span class="dida-mini-badge">Today’s adventure</span></div><figcaption><b>${esc(a.title)}</b>${a.steps.length ? `<ol>${a.steps.map(t => `<li>${esc(t)}</li>`).join('')}</ol>` : ''}</figcaption></figure></div>`;
+    face.innerHTML = `<div class="dida-play"><figure class="dida-mini dida-solo" style="--c:${esc(a.colour)}"><div class="dida-mini-art">${a.src ? `<img src="${esc(a.src)}" alt="${esc(a.alt)}" loading="lazy" decoding="async">` : ''}<span class="dida-sheen" aria-hidden="true"></span><span class="dida-mini-badge">Today’s adventure</span></div><figcaption><b>${esc(a.title)}</b>${a.steps.length ? `<ol>${a.steps.map(t => `<li>${esc(t)}</li>`).join('')}</ol>` : ''}</figcaption></figure></div>`;
     detail.innerHTML = `<div class="dida-grid sheet-dida">${card.outerHTML}</div><div class="sheet-actions"><button type="button" data-goto-view="dida">Open Dida</button></div>`;
+    if (tile) {
+      let fxHost = tile.querySelector(':scope > .dida-fx');
+      if (!fxHost) { fxHost = document.createElement('div'); fxHost.className = 'dida-fx'; fxHost.setAttribute('aria-hidden', 'true'); tile.prepend(fxHost); }
+      window.didaFx?.mount(fxHost, a.colour);
+    }
   }
   function worldDetail(fact = {}) {
     const detail = $('#worldDetail');
@@ -514,7 +518,9 @@
     const sweden = $('#swedenTile');
     const hasSweden = !pete;
     if (sweden) sweden.hidden = !hasSweden;
-    $('#aiTile')?.classList.toggle('tile-wide', !hasSweden);
+    // 4 Dec 2026 (v7.20): Sofia's Sweden sits above AI, each a full-width row.
+    $('#aiTile')?.classList.add('tile-wide');
+    sweden?.classList.add('tile-wide');
     $('#homeRemindersSection')?.classList.toggle('tile-pair', $('#arsenalTile')?.hidden !== false);
   }
 

@@ -1,3 +1,10 @@
+## 4 December 2026: Sweden above AI; high-quality Dida motion (master brief v7.20)
+
+- **Pete**: "In Sofias move sweden above AI section. In both briefs change the Dida card effect to something much higher quality, same quality as the rain in weather."
+- `index.html`: `#swedenTile` now precedes `#aiTile`; `js/living-sky.js` `layout()` makes both `.tile-wide` (full rows); `css/living-sky.css` `.tile-sweden.tile-wide`.
+- New `js/dida-fx.js` (`window.didaFx.mount(host, colour)`): canvas bubbles, glints and bokeh, pointer repel, tap to pop, 3D picture tilt with sheen; DPR-aware, pauses off-screen/hidden, off under reduced motion. `didaTile()` mounts it on a stable `.dida-fx` layer in `#didaTile`; the CSS confetti and bob are removed. Version tags bumped.
+- **Validation**: Playwright screenshots (phone and desktop, both profiles): bubbles render behind the card, hover tilts the picture, no page errors; Sofia: Sweden top 1421 px, AI 1629 px, both 1382 px wide on desktop. 225 tests pass. `responsive_ui_check.py` passes on mobile, desktop and widescreen, run on a scratch copy whose fact picture was a local stand-in: today's edition has no `localImage` for the fact (Wikimedia picture not cached), so the check's picture wait fails in the sandbox with or without this change.
+
 ## 3 December 2026: One Dida suggestion a day; Hi Sofia (master brief v7.19)
 
 - **Pete**: "Make it just 1 suggestion a day for Dida. Make it so if my wife Sofia opens it on her phone it says Hi Sofia."

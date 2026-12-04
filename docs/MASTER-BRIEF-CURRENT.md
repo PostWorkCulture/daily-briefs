@@ -1,10 +1,15 @@
 # MASTER BRIEF - CURRENT
 
-Version 7.19, 3 December 2026. Owner: Pete.
+Version 7.20, 4 December 2026. Owner: Pete.
 Repo: PostWorkCulture/daily-briefs
 Live: https://postworkculture.github.io/daily-briefs/
 
 This is the single source of truth. Preserve every requirement unless Pete explicitly supersedes it. Never change or remove an unrelated section, route, control, field, data source, link, colour treatment, or responsive behaviour. Flag conflicts before editing. Update this file and CHANGELOG.md after approved specification changes. Run QA-CHECKLIST.md after material work.
+
+## Sweden above AI; high-quality Dida motion (v7.20, 4 December 2026)
+
+- Pete: "In Sofia's move Sweden above AI section." In Sofia's Home, Sweden comes directly above AI; both are full-width rows (two story columns on desktop) so Sweden is above AI on every screen size. Pete's Home is unchanged (AI full width, no Sweden). Supersedes the side-by-side AI/Sweden pair.
+- Pete: "In both briefs change the Dida card effect to something much higher quality, same quality as the rain in weather." The Dida tile's CSS confetti and bobbing are replaced by a canvas effect built like the Weather rain: iridescent soap bubbles (turning thin-film rainbow rim, specular highlight, gentle squash) rise and wobble and pop into a ring and droplet spray; four-point glints twinkle and soft glows drift in the activity colour. Bubbles drift away from the pointer and pop when tapped. The picture tilts in 3D towards the pointer with a moving sheen and a slow light sweep. Pauses off-screen and in hidden tabs; all motion off under reduced motion.
 
 ## One Dida suggestion a day; Hi Sofia (v7.19, 3 December 2026)
 
