@@ -26,18 +26,18 @@
     "imageHeight": 1280
   },
   "weather": {
-    "temp": "11°",
+    "temp": "10°",
     "summary": "Fog",
     "condition": "Fog",
-    "currentRainChance": 20,
+    "currentRainChance": 4,
     "daily": [
       {
         "date": "2026-12-04",
-        "high": 12,
-        "low": 6,
+        "high": 11,
+        "low": 8,
         "summary": "Fog",
         "condition": "Fog",
-        "rainChance": 20,
+        "rainChance": 4,
         "source": "Met Office"
       },
       {
@@ -52,7 +52,7 @@
       {
         "date": "2026-12-06",
         "high": 10,
-        "low": 6,
+        "low": 7,
         "summary": "Mist",
         "condition": "Mist",
         "rainChance": 10,
@@ -62,14 +62,14 @@
         "date": "2026-12-07",
         "high": 9,
         "low": 4,
-        "summary": "Mist",
-        "condition": "Mist",
-        "rainChance": 10,
+        "summary": "Fog",
+        "condition": "Fog",
+        "rainChance": 4,
         "source": "Met Office"
       },
       {
         "date": "2026-12-08",
-        "high": 9,
+        "high": 10,
         "low": 6,
         "summary": "Mist",
         "condition": "Mist",
@@ -177,18 +177,20 @@
         "time": "16:00",
         "temp": 11,
         "rainChance": 20,
-        "condition": "Fog"
+        "condition": "Fog",
+        "earlier": true
       },
       {
         "time": "17:00",
         "temp": 11,
         "rainChance": 20,
-        "condition": "Fog"
+        "condition": "Fog",
+        "earlier": true
       },
       {
         "time": "18:00",
         "temp": 10,
-        "rainChance": 20,
+        "rainChance": 4,
         "condition": "Fog"
       },
       {
@@ -211,7 +213,7 @@
       },
       {
         "time": "22:00",
-        "temp": 8,
+        "temp": 9,
         "rainChance": 4,
         "condition": "Fog"
       },
@@ -225,7 +227,7 @@
     "hourlyDate": "2026-12-04",
     "bestOutdoor": {
       "label": "Good outdoor day",
-      "detail": "Fog · rain chance around 20%",
+      "detail": "Fog · rain chance around 4%",
       "source": "Met Office"
     },
     "source": "Met Office",
