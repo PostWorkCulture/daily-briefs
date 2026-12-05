@@ -23,14 +23,14 @@
     "sequence": 97
   },
   "weather": {
-    "temp": "11°",
-    "summary": "Mist",
-    "condition": "Mist",
+    "temp": "9°",
+    "summary": "Fog",
+    "condition": "Fog",
     "currentRainChance": 4,
     "daily": [
       {
         "date": "2026-12-05",
-        "high": 11,
+        "high": 10,
         "low": 7,
         "summary": "Fog",
         "condition": "Fog",
@@ -49,7 +49,7 @@
       {
         "date": "2026-12-07",
         "high": 8,
-        "low": 4,
+        "low": 5,
         "summary": "Mist",
         "condition": "Mist",
         "rainChance": 4,
@@ -58,7 +58,7 @@
       {
         "date": "2026-12-08",
         "high": 9,
-        "low": 8,
+        "low": 6,
         "summary": "Mist",
         "condition": "Mist",
         "rainChance": 20,
@@ -76,7 +76,7 @@
       {
         "date": "2026-12-10",
         "high": 10,
-        "low": 5,
+        "low": 6,
         "summary": "Cloudy",
         "condition": "Cloudy",
         "rainChance": 50,
@@ -97,19 +97,22 @@
         "time": "13:00",
         "temp": 10,
         "rainChance": 4,
-        "condition": "Mist"
+        "condition": "Mist",
+        "earlier": true
       },
       {
         "time": "14:00",
         "temp": 11,
         "rainChance": 4,
-        "condition": "Mist"
+        "condition": "Mist",
+        "earlier": true
       },
       {
         "time": "15:00",
         "temp": 10,
         "rainChance": 4,
-        "condition": "Mist"
+        "condition": "Mist",
+        "earlier": true
       },
       {
         "time": "16:00",
@@ -137,13 +140,13 @@
       },
       {
         "time": "20:00",
-        "temp": 9,
+        "temp": 8,
         "rainChance": 4,
         "condition": "Fog"
       },
       {
         "time": "21:00",
-        "temp": 8,
+        "temp": 7,
         "rainChance": 4,
         "condition": "Fog"
       },
