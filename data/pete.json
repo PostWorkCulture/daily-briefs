@@ -1,10 +1,10 @@
 {
-  "updatedLabel": "Saturday, 5 December 2026 · refreshed 1:07pm",
+  "updatedLabel": "Saturday, 5 December 2026 · refreshed 7:26pm",
   "edition": {
     "date": "2026-12-05",
-    "slot": "afternoon",
-    "label": "Afternoon edition",
-    "publishedAt": "2026-12-05T13:07:33.542648+00:00"
+    "slot": "evening",
+    "label": "Evening edition",
+    "publishedAt": "2026-12-05T19:26:32.035454+00:00"
   },
   "worldFact": {
     "id": "gagaku-imperial-court-music",
@@ -23,7 +23,7 @@
     "sequence": 97
   },
   "weather": {
-    "temp": "9°",
+    "temp": "8°",
     "summary": "Fog",
     "condition": "Fog",
     "currentRainChance": 4,
@@ -43,13 +43,13 @@
         "low": 6,
         "summary": "Mist",
         "condition": "Mist",
-        "rainChance": 10,
+        "rainChance": 4,
         "source": "Met Office"
       },
       {
         "date": "2026-12-07",
         "high": 8,
-        "low": 5,
+        "low": 4,
         "summary": "Mist",
         "condition": "Mist",
         "rainChance": 4,
@@ -61,25 +61,25 @@
         "low": 6,
         "summary": "Mist",
         "condition": "Mist",
-        "rainChance": 20,
+        "rainChance": 10,
         "source": "Met Office"
       },
       {
         "date": "2026-12-09",
         "high": 13,
         "low": 7,
-        "summary": "Cloudy",
-        "condition": "Cloudy",
-        "rainChance": 20,
+        "summary": "Overcast",
+        "condition": "Overcast",
+        "rainChance": 40,
         "source": "Met Office"
       },
       {
         "date": "2026-12-10",
-        "high": 10,
+        "high": 9,
         "low": 6,
         "summary": "Cloudy",
         "condition": "Cloudy",
-        "rainChance": 50,
+        "rainChance": 40,
         "source": "Met Office"
       },
       {
@@ -118,19 +118,22 @@
         "time": "16:00",
         "temp": 10,
         "rainChance": 4,
-        "condition": "Fog"
+        "condition": "Fog",
+        "earlier": true
       },
       {
         "time": "17:00",
         "temp": 9,
         "rainChance": 4,
-        "condition": "Fog"
+        "condition": "Fog",
+        "earlier": true
       },
       {
         "time": "18:00",
         "temp": 9,
         "rainChance": 4,
-        "condition": "Fog"
+        "condition": "Fog",
+        "earlier": true
       },
       {
         "time": "19:00",
@@ -146,7 +149,7 @@
       },
       {
         "time": "21:00",
-        "temp": 7,
+        "temp": 8,
         "rainChance": 4,
         "condition": "Fog"
       },
@@ -423,21 +426,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "XMAS BREAK",
-      "summary": "",
-      "url": "",
-      "start": "2026-12-21T00:00:00+00:00",
-      "end": "2027-01-01T00:00:00+00:00",
-      "date": "2026-12-21",
-      "time": "All day",
-      "allDay": true,
-      "color": null,
-      "colorId": null,
-      "googleEventId": "6o0e4m1jmitqlmslvre7r3rbf6",
-      "calendarColorSource": "calendar-default",
-      "feed": "4886e929"
-    },
-    {
       "title": "Pete Office",
       "summary": "",
       "url": "",
@@ -450,6 +438,21 @@
       "colorId": "2",
       "googleEventId": "2qhtko3pett9rat8mhqjbjl1vi",
       "calendarColorSource": "google",
+      "feed": "4886e929"
+    },
+    {
+      "title": "XMAS BREAK",
+      "summary": "",
+      "url": "",
+      "start": "2026-12-21T00:00:00+00:00",
+      "end": "2027-01-01T00:00:00+00:00",
+      "date": "2026-12-21",
+      "time": "All day",
+      "allDay": true,
+      "color": null,
+      "colorId": null,
+      "googleEventId": "6o0e4m1jmitqlmslvre7r3rbf6",
+      "calendarColorSource": "calendar-default",
       "feed": "4886e929"
     },
     {
@@ -558,21 +561,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "Football 10-11am",
-      "summary": "",
-      "url": "",
-      "start": "2027-01-03T00:00:00+00:00",
-      "end": "2027-01-04T00:00:00+00:00",
-      "date": "2027-01-03",
-      "time": "All day",
-      "allDay": true,
-      "color": "#51b749",
-      "colorId": "10",
-      "googleEventId": "cks68cpgcdh36b9h6sqmab9k6ssjebb168om6b9h61gjaohmc4o3ee1pcg",
-      "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
-    {
       "title": "Clara's b-day party",
       "summary": "",
       "url": "",
@@ -584,6 +572,21 @@
       "color": "#dbadff",
       "colorId": "3",
       "googleEventId": "ccrm6dr560oj0b9k70s30b9kccojibb164om8bb16krm6or3cpgjee35cg",
+      "calendarColorSource": "google",
+      "feed": "4886e929"
+    },
+    {
+      "title": "Football 10-11am",
+      "summary": "",
+      "url": "",
+      "start": "2027-01-03T00:00:00+00:00",
+      "end": "2027-01-04T00:00:00+00:00",
+      "date": "2027-01-03",
+      "time": "All day",
+      "allDay": true,
+      "color": "#51b749",
+      "colorId": "10",
+      "googleEventId": "cks68cpgcdh36b9h6sqmab9k6ssjebb168om6b9h61gjaohmc4o3ee1pcg",
       "calendarColorSource": "google",
       "feed": "4886e929"
     },
@@ -1004,12 +1007,12 @@
         "contentType": "article"
       },
       {
-        "title": "Angry Arteta explains surprise Arsenal decision as plan revealed",
+        "title": "Arsenal XI vs Tottenham: Predicted lineup and confirmed team news",
         "summary": "",
         "meta": "Sat 5 Dec",
-        "publishedAt": "2026-12-05T10:38:56+00:00",
+        "publishedAt": "2026-12-05T18:51:45+00:00",
         "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOTR0RUxkWEE0UzRENi1UY0phYTB2N011U3BrWmgySFRkT0JQUjBpOGxKT05IS0FwVGltY1NjNXgzMU9GUkF6R1ltNmJsS3YwamdydldXRkVxT0YtbXJSZkVIakhKVDZjbGo0d2xmQkp0d1l1Y3ZuX21RZE1WTW9aYnBaekJJc2Y4Q25fSXV3MTdKeWNFVjBBUDd6bw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQa3FuRUJzZURDQVNJb1Uyc2t5OG1pV2JDT3EzeHE5M2luZXVPZ29YRk55MTlQQUhYb3VuWnkzYm5SeGVtV0ExSlFGLXNKY2Z1MlNhZGVwUEtQRDNpTGVNakhqZGZiOFh3WVpvV2Jua0NXZUltVXgxZmNMd0xhekdUdmcxR3lzX2ROcWxEVC05MGV0UWpmNmN0YXNaRU5ZWE1PY0k0ZnhXUVR2WHdWRGE4NkhMWmZtRzdLMlJvR2pwWjU5VFBGQjF3NDNFX0J3S2ZLRTRBQ19sbmlXcVFCcGd6d1NUQjk3TUtO?oc=5",
         "contentType": "article"
       },
       {
@@ -1022,21 +1025,21 @@
         "contentType": "article"
       },
       {
-        "title": "Arsenal line-ups vs Tottenham decided as William Saliba and Ezri Konsa BOTH start",
+        "title": "Tottenham XI vs Arsenal: Predicted lineup and confirmed team news",
         "summary": "",
         "meta": "Sat 5 Dec",
-        "publishedAt": "2026-12-05T07:03:11+00:00",
-        "source": "Football London",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVFdrT1N2TVpDYmw0eFB0bEtXVXo4MWdPT1VDTVRCa2xZbVd4TUJzaUJhY0ZEcW9ySHN3eVNzcFJaVkJTTTNHdjB0UWctNm5RMVpKd2Foa1FEWGJfSXlJX3k2RWRGSEZFT3hUQlpIaU50LXJjX19MX0h5VjNQMHNaR0VMbW4xSlUyRzZzZ01LVWMwcGxI0gGaAUFVX3lxTE5RYTRkaUNjdXdzVF9mWk9nZmoyMFdaTk9NenpOZWc5NWVxeVNQbGhySUlVUzVTRTJSc3J5aHdhenZwWGp2WnQ3ck1MdTNqdlZvUmw0TXRkTXhkOUVZYWF6Slk1SkFZRnp0MnVZcHF5OW1OZFRIVlVMUVRVMUhTcGhIS3ROSUJraUVuZWx3RUc2Y2VmQ1E0TVNVVUE?oc=5",
+        "publishedAt": "2026-12-05T16:27:03+00:00",
+        "source": "London Evening Standard",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONEdNQTQyWnJyVW9ueTFhRzhzMGNvUzdMTnhzem12aEE5T2drM0IxY1hWS08yZGRqWXRsV3F4QzdpVjh6aHZUWEZxbGUweG9RcUZYVW9lajJGQ09Tbkd5ODAxcmdtZFl3YkRTeTVtWl9pNlJJaUxaTDVjODZUQll4T0F5WUdSemg3d3hZTDFLT0tIWDE2V29BakwyNDRxakZmbFFFNEo2bEc1WnQ0aU9OZXJDWWtUUHU1V1lxakRlTG1BYVExXzNNZU9GOGhEd0pyRGh4cW1Oa1dQMkwyRE5ZWFRIWnFZdHhi?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Preview: Tottenham Hotspur v Arsenal",
+        "title": "the best decision LEAH WILLIAMSON EVER made",
         "summary": "",
         "meta": "Sat 5 Dec",
-        "publishedAt": "2026-12-05T07:49:29+00:00",
+        "publishedAt": "2026-12-05T17:11:15+00:00",
         "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM01OUTF2dE1ReXVURWpPMEpBaGpjVUphcC1CZUZnTS1Vd3A3TDdxUFI3TWlqeVVwMmV2bG13bHRYTlgwTm5hVmg4ZHI2ZVNobDlWdWtmMmNlaTJtR3dTMGV0ZnVPQUVzRi1aY1ZneEtZQV85dDI3US0xcU1meENqV1M5bw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRGxNcDhWeEE1akZ4Zl9yakJfM3lYYjB3czlxZHVrVzRmMEJmZ3l1ZF9mLUpFR2JsSHhfeFFoUkQ3b1lSVnlJMU9HZHNhMHh4dHBCRl9wTl9qVDJlUEFKeGVwYTRPM0lxMUNMdnBySVB4b2JuaVJiVF91TnA5R0N5Y0VjUWJ5ZWNQdHY1eEFsQThDcWNa?oc=5",
         "contentType": "article"
       }
     ],
@@ -1134,22 +1137,22 @@
     ]
   },
   "lead": {
-    "title": "Anthropic investor warns of ‘human extinction’ in years without AI safeguards",
+    "title": "I had Gemini and Claude build my family a bill-splitting app; we only kept one",
     "summary": "",
     "meta": "Sat 5 Dec",
-    "publishedAt": "2026-12-05T11:27:08+00:00",
-    "source": "London Evening Standard",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMUxKOURPSzlKYVJNdEhITzhETlljbWFMeXhRbzF2eFVCQmdDRjlIVzlkb2lDSWNhZEtMQ0cwdzBGaFNVT05uQkZYSWVJNDFzVEVYYm1laVJhUGZqRlFjal9ONWR3cFFmMzlGbEFnd20xc2pNaHJTbm9TRVVBS283a056OXp5TUdqUm1NQjBUbE96YnY2cGhfS09ERWJKZzE0WVdGZVhpQQ?oc=5",
+    "publishedAt": "2026-12-05T18:45:10+00:00",
+    "source": "Android Police",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdVVsYm1nMWppVURITXBKQ3huZkxpZXViRDZEQURzWktRaUFEWEhjMkFjbXJlSW1RY3B1YzlfZHVELTE5b3UzSjVfNHdiemd1SDU4a0tkZUNpSHRZVnlvZVVncVc3Y2pNd25FNWpQNENucFNmSE9fNFB1X0QwV0F0Mm9BT1V0SGY1aXBVM0pFMVVjQjZ6eDhZ?oc=5",
     "contentType": "article"
   },
   "interests": [
     {
-      "title": "Anthropic investor warns of ‘human extinction’ in years without AI safeguards",
+      "title": "I had Gemini and Claude build my family a bill-splitting app; we only kept one",
       "summary": "",
       "meta": "Sat 5 Dec",
-      "publishedAt": "2026-12-05T11:27:08+00:00",
-      "source": "London Evening Standard",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMUxKOURPSzlKYVJNdEhITzhETlljbWFMeXhRbzF2eFVCQmdDRjlIVzlkb2lDSWNhZEtMQ0cwdzBGaFNVT05uQkZYSWVJNDFzVEVYYm1laVJhUGZqRlFjal9ONWR3cFFmMzlGbEFnd20xc2pNaHJTbm9TRVVBS283a056OXp5TUdqUm1NQjBUbE96YnY2cGhfS09ERWJKZzE0WVdGZVhpQQ?oc=5",
+      "publishedAt": "2026-12-05T18:45:10+00:00",
+      "source": "Android Police",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdVVsYm1nMWppVURITXBKQ3huZkxpZXViRDZEQURzWktRaUFEWEhjMkFjbXJlSW1RY3B1YzlfZHVELTE5b3UzSjVfNHdiemd1SDU4a0tkZUNpSHRZVnlvZVVncVc3Y2pNd25FNWpQNENucFNmSE9fNFB1X0QwV0F0Mm9BT1V0SGY1aXBVM0pFMVVjQjZ6eDhZ?oc=5",
       "contentType": "article",
       "section": "AI"
     },
@@ -1255,396 +1258,6 @@
       "preferenceScore": 470.0
     }
   ],
-  "sections": {
-    "AI": [
-      {
-        "title": "Anthropic investor warns of ‘human extinction’ in years without AI safeguards",
-        "summary": "",
-        "meta": "Sat 5 Dec",
-        "publishedAt": "2026-12-05T11:27:08+00:00",
-        "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMUxKOURPSzlKYVJNdEhITzhETlljbWFMeXhRbzF2eFVCQmdDRjlIVzlkb2lDSWNhZEtMQ0cwdzBGaFNVT05uQkZYSWVJNDFzVEVYYm1laVJhUGZqRlFjal9ONWR3cFFmMzlGbEFnd20xc2pNaHJTbm9TRVVBS283a056OXp5TUdqUm1NQjBUbE96YnY2cGhfS09ERWJKZzE0WVdGZVhpQQ?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
-        "summary": "",
-        "meta": "Sat 5 Dec",
-        "publishedAt": "2026-12-05T10:12:38+00:00",
-        "source": "The Decoder",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb2Z3YVgzUm5wRktFUmNUZVNqQ250Njd4U2Y2TDlKQ1ZFTWNaYl9zcjViS09pcmQ0b0NWRnROWks3a0g2MjVsT3djVzBuYURJZEVldXh4ajFhLXowTk1mSzlkaGgzUEswSE9STzE1LUJrTEpkTmtfNHQzTzdHTWRwcVd0YzU2QVRMTDQ4bDBUWFdTdTdqX1pjVFAzeDlZdTJtSGNJ?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Exclusive: Anthropic CEO calls for stronger regulation of AI - ABC News",
-        "summary": "",
-        "meta": "Sat 5 Dec",
-        "publishedAt": "2026-12-05T09:46:39+00:00",
-        "source": "Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTnFDeXdUaGRRY3FzRWFMbVpRbFBrVXVhOHNDWDRMaFQ1T1kzclBENEtWa3R5UDBDQktzb3Z3N0FYUjJsejBwZUY5eURuejdvaFg4eXJrSndRLWdvTGtDcVdwOFdXeHZlVWo4eXJDc3ZGWlg0aTZwak1ySWwtS3hkSzNmdVR3MEhGXzdGRDRjV3dpMzVTOFhDX0o1Z3FBSDBqamfSAacBQVVfeXFMTzVVZEpXZk9NbHhzV241am1weGozclJlMUV6WFd1VFFQSnhoLXhibFlnVnNQaGRsUm5QNjFtT2F4ZXdQUk9BN0VCbHgweEUySVhkMjRHZDROSmRoem1FUGwzTXVVd2wxZWkycDdWZld1RW5JaFJJd0tQMkx2VlkwNG9wS3Z6blByVkFpLV9lbEhjMjNSTDdoQzROTDhPbnlGbTdlRHJIUE0?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "AWS, Anthropic & OpenAI: This Week's Top Five Stories in AI",
-        "summary": "",
-        "meta": "Sat 5 Dec",
-        "publishedAt": "2026-12-05T09:30:00+00:00",
-        "source": "AI Magazine",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV3BmWlZfVFhjb3lYZVdISGU5WFJFTVczMldIc1pYd3FsYzZ2Mk9UdWpNR0NwdU1SdTgyUWZzellvSGZmUnBsUS1MUXdoMGYtQnB2VDlhay1ZQ1llTmpRQ1VzWjhBRDh0dlFDMF80RkJlZjQwSkxCWWNITGdfbGp0SE9OM0QtRDcwX1NPS3FTQk9NT0szSE1yWjJpV3RkQTJIeElKQTNXTl9qUkpiTG1BMnc4Yw?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Adobe and Microsoft Both Have to Answer Anthropic. Only 1 Looks Well Protected to Me.",
-        "summary": "",
-        "meta": "Sat 5 Dec",
-        "publishedAt": "2026-12-05T06:13:00+00:00",
-        "source": "Nasdaq",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZG84c2Z3Q0ZraGwtSTZZNnlpLUc5STYwWmRQTTdHdGpuMy03aEl4RjJxNjItcGhZa2VlcWt0dDFmZkNKcHhDR1AtUEV2VmZYN2tEUGtxb1BtZldyU1N0Yl9iNjdRckJlS1dhS0ZyVWtQSHFKcFR1SnNmUFZVeldNaE16Z0xHS1lSY2haYnJNaDZqZUF2VnFIVVJETWpwVGhiblJjSnNrSmhfZms2SVE?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Helpful, Honest, and Harmless Robots",
-        "summary": "",
-        "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T22:09:26+00:00",
-        "source": "Anthropic Alignment Science Blog",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96UDFGVngxQ2pGRnRoQWdOZEpfTGNlZmJrYnNNRjYwVy1ROTVCNGxlRFFacG1zUVRoaFppT29vSjlUenpKRkVOb0xRZWVOTEwydU9sbFBKeUZvZzh3?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Introducing mid-conversation instructions in the Gemini API",
-        "summary": "Mid-conversation instruction and tool changes preview",
-        "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T18:00:00+00:00",
-        "source": "Google",
-        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-        "contentType": "article"
-      },
-      {
-        "title": "Qwen 4-35B-A3B vs Qwen 3.6 35B-A3B: Is It 6x Cheaper?",
-        "summary": "",
-        "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T14:58:28+00:00",
-        "source": "OrcaRouter",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA2M0hsLWdFSVYzanpKcEttbmJ2NnVJaUFGZl9HTG1JQ0doejAxalR4VC01LW1aRjZ2dDZDaVRpaGR1S1Q5YzdjSDhGbG8tYnJ6RTJ3TWNlTDlYQlhIcGYwZ1NTa1dkZm1ZckRMSFlOdDVjYW8?oc=5",
-        "contentType": "article",
-        "liveChineseLab": true
-      },
-      {
-        "title": "China: MiniMax Introduces 2.74tn Parameter Model M4",
-        "summary": "",
-        "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T14:21:07+00:00",
-        "source": "AI Magazine",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWFZ2TGFlc2xicnFVNDJuU24zOXRNbGhseDR1djlrY1NGN3JrWnh0R1BLdWoxNUZ6NnhUaGNDaDlhRnV5TnA3bV94MnVuTzUwWDM5TXNaVU9rOHJDQm41VmthNmlOYUZWeUJHSk56TS16OUlqV2pRVkdUX01HMmpiVVpkQVpoTFRCZ3AyZjBnMkdHT3FST1VkZ0pJLXBibjhORVNMMmh1alhxRG9w?oc=5",
-        "contentType": "article",
-        "liveChineseLab": true
-      },
-      {
-        "title": "DeepSeek and Moonshot AI Develop Robotics AI",
-        "summary": "",
-        "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T11:29:34+00:00",
-        "source": "ForkLog",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDMmJleF9Qc0Z1YUtPTVpJMjJqT3dRelFWNGtKZmxyMkItV1N4MHNvOGdJTElWbFFqX2FOTjhfWG1mTHk2Mm9JMlAwZnJMdGNOejFiRXpPa1k3MU9GZEJQN2J3aDJYRWpmRm0zakt3eGVDbTU3RzVz?oc=5",
-        "contentType": "article",
-        "liveChineseLab": true
-      }
-    ],
-    "Arsenal news": [
-      {
-        "title": "Every word from Mikel Arteta's pre-Tottenham presser",
-        "summary": "",
-        "meta": "Sat 5 Dec",
-        "publishedAt": "2026-12-05T07:49:29+00:00",
-        "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUW8xWURXV3owMDNERV9IX0pLZ1RjczNGamRuQW9mT1AyZjNaVVItcndCN3ZKM3R3N29RNEFwZDVJQURlYXZlcmZQaFRUV1Jnb05Zakh0Ui16YTRkT1JmcHlTemp6U0prYk5nVmtGWTlId29kYWIyTXkxSWl4ajJLNjdxbEdrcDkwMk9pS25Ud2YyRFM1SWZ6Mw?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Angry Arteta explains surprise Arsenal decision as plan revealed",
-        "summary": "",
-        "meta": "Sat 5 Dec",
-        "publishedAt": "2026-12-05T10:38:56+00:00",
-        "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOTR0RUxkWEE0UzRENi1UY0phYTB2N011U3BrWmgySFRkT0JQUjBpOGxKT05IS0FwVGltY1NjNXgzMU9GUkF6R1ltNmJsS3YwamdydldXRkVxT0YtbXJSZkVIakhKVDZjbGo0d2xmQkp0d1l1Y3ZuX21RZE1WTW9aYnBaekJJc2Y4Q25fSXV3MTdKeWNFVjBBUDd6bw?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Injury update: Who will be fit to face Spurs?",
-        "summary": "",
-        "meta": "Sat 5 Dec",
-        "publishedAt": "2026-12-05T07:49:29+00:00",
-        "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMjdYSmtYWHV4VkItYm14UWY1cmJzQ2NDNHd1b2NtOFpyYmhUOHBwRzVibnZ1TUpWQXUwUXBZMW5KV1hpeWw0RGFZeGs5a3RmQXdGSE5SUHlwNVFfc1ZET0g2SDVmTGpfZTNfa3RfdU5NOHFnVGJCYjJoNjNnMlBXZk13eWZDZUNaX1ZLekRB?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Arsenal line-ups vs Tottenham decided as William Saliba and Ezri Konsa BOTH start",
-        "summary": "",
-        "meta": "Sat 5 Dec",
-        "publishedAt": "2026-12-05T07:03:11+00:00",
-        "source": "Football London",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVFdrT1N2TVpDYmw0eFB0bEtXVXo4MWdPT1VDTVRCa2xZbVd4TUJzaUJhY0ZEcW9ySHN3eVNzcFJaVkJTTTNHdjB0UWctNm5RMVpKd2Foa1FEWGJfSXlJX3k2RWRGSEZFT3hUQlpIaU50LXJjX19MX0h5VjNQMHNaR0VMbW4xSlUyRzZzZ01LVWMwcGxI0gGaAUFVX3lxTE5RYTRkaUNjdXdzVF9mWk9nZmoyMFdaTk9NenpOZWc5NWVxeVNQbGhySUlVUzVTRTJSc3J5aHdhenZwWGp2WnQ3ck1MdTNqdlZvUmw0TXRkTXhkOUVZYWF6Slk1SkFZRnp0MnVZcHF5OW1OZFRIVlVMUVRVMUhTcGhIS3ROSUJraUVuZWx3RUc2Y2VmQ1E0TVNVVUE?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Preview: Tottenham Hotspur v Arsenal",
-        "summary": "",
-        "meta": "Sat 5 Dec",
-        "publishedAt": "2026-12-05T07:49:29+00:00",
-        "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM01OUTF2dE1ReXVURWpPMEpBaGpjVUphcC1CZUZnTS1Vd3A3TDdxUFI3TWlqeVVwMmV2bG13bHRYTlgwTm5hVmg4ZHI2ZVNobDlWdWtmMmNlaTJtR3dTMGV0ZnVPQUVzRi1aY1ZneEtZQV85dDI3US0xcU1meENqV1M5bw?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Arsenal XI vs Tottenham: Predicted lineup and confirmed team news",
-        "summary": "",
-        "meta": "Sat 5 Dec",
-        "publishedAt": "2026-12-05T09:29:19+00:00",
-        "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQa3FuRUJzZURDQVNJb1Uyc2t5OG1pV2JDT3EzeHE5M2luZXVPZ29YRk55MTlQQUhYb3VuWnkzYm5SeGVtV0ExSlFGLXNKY2Z1MlNhZGVwUEtQRDNpTGVNakhqZGZiOFh3WVpvV2Jua0NXZUltVXgxZmNMd0xhekdUdmcxR3lzX2ROcWxEVC05MGV0UWpmNmN0YXNaRU5ZWE1PY0k0ZnhXUVR2WHdWRGE4NkhMWmZtRzdLMlJvR2pwWjU5VFBGQjF3NDNFX0J3S2ZLRTRBQ19sbmlXcVFCcGd6d1NUQjk3TUtO?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Training gallery: Set for the north London derby",
-        "summary": "",
-        "meta": "Sat 5 Dec",
-        "publishedAt": "2026-12-05T07:49:29+00:00",
-        "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOV2kxWWpRT2dKNzFBYUlvc21HeWkzb21YMWs5anRvMlRLM2NFcFJ3RjM5M3J0WDlxb0RhUFBQRFNrcXpLNXZ4VFJzZ3ZnVWxhRUxBT2lBV3pmMFJSSG95NV82M093eHBpVkh6a1QxV2Jud0NmUXdLSVF1ZktEX3gxRVZSZUQyY090UVlncUQySkdoR0E?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Arsenal XI vs Tottenham: Confirmed team news and predicted lineup",
-        "summary": "",
-        "meta": "Sat 5 Dec",
-        "publishedAt": "2026-12-05T01:26:51+00:00",
-        "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMTNTRXE4dVF3c29wcFMxZUlsdWU3a3RlbGxndDJKUHF4SlFRQTBDVHViXzBjMWt6WEdDaXhQMXZxaHlLMFdPcGRWZFdLOExuaVJjbi1QVkFuWlFLRGFOeW0zMHQyU3o5Q2pJaHJVMFFYQXBZQm53Z3E1aXVpQndUWTFxTlo1M2NOZ05vWmVXamI2c3ZyT2Y0Y0lqT2xIVWxCUUhhVENJVWZHRHhOWDJzR0I4V1lFcXVvWDB4S2JkOWdtc1FLTVNNQjYteWZNNGgtalR3STlYNzNTVDBQRXJ4ZEIwSHhVTDZva1g4UFdn?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "De Zerbi dismisses Arsenal's form ahead of North London derby",
-        "summary": "Tottenham head coach Roberto De Zerbi says Arsenal's current form of three consecutive league draws \"doesn't matter\" ahead of Sunday's North London derby.",
-        "meta": "Sat 5 Dec",
-        "publishedAt": "2026-12-05T10:13:26+00:00",
-        "source": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/videos/cm36g8g415rdo?at_medium=RSS&at_campaign=rss",
-        "contentType": "article"
-      },
-      {
-        "title": "'No plans' to loan out teenager Dowman - Arteta",
-        "summary": "Arsenal manager Mikel Arteta says \"there are no plans to do that\" when asked if the Premier League champions were looking to loan out teenage midfielder Max Dowman in the January transfer window.",
-        "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T16:00:12+00:00",
-        "source": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c6pw4ng7kg15o?at_medium=RSS&at_campaign=rss",
-        "contentType": "article"
-      },
-      {
-        "title": "Arteta hits back at reporter questioning Arsenal's form",
-        "summary": "Arsenal manager Mikel Arteta responded after being questioned by a journalist about his side recording four successive draws.",
-        "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T15:41:59+00:00",
-        "source": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/videos/ck9d7vzgnpgqo?at_medium=RSS&at_campaign=rss",
-        "contentType": "article"
-      },
-      {
-        "title": "Maresca wants to hear VAR audio from Arsenal game",
-        "summary": "Manchester City boss Enzo Maresca says he wants 'consistency' from Pro Ref after they admitted a VAR error in the game against Arsenal.",
-        "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T11:50:27+00:00",
-        "source": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/videos/c5gm34dm99wwo?at_medium=RSS&at_campaign=rss",
-        "contentType": "article"
-      },
-      {
-        "title": "'I don't see a world where Tottenham win the derby'",
-        "summary": "Needless to say, Arsenal fan MK and Tottenham fan Kish Patel don't agree on the outcome of this weekend's North London derby",
-        "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T11:49:30+00:00",
-        "source": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/videos/cky86yep5wjdo?at_medium=RSS&at_campaign=rss",
-        "contentType": "article"
-      },
-      {
-        "title": "Pro Ref admits VAR error over Gyokeres handball",
-        "summary": "Referees' body Pro Ref tells Manchester City there should have been an on-field VAR penalty review for handball by Arsenal's Viktor Gyokeres on Sunday.",
-        "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T11:08:51+00:00",
-        "source": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cwq6ev29m383o?at_medium=RSS&at_campaign=rss",
-        "contentType": "article"
-      },
-      {
-        "title": "Arsenal fan wants investment in January after another draw",
-        "summary": "Arsenal fan MK was left frustrated with his club's attack after a fourth consecutive draw in all competitions",
-        "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T07:46:12+00:00",
-        "source": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/videos/c6d71zn4e1yno?at_medium=RSS&at_campaign=rss",
-        "contentType": "article"
-      },
-      {
-        "title": "Change of striker but same story as lack of killer instinct hurts Arsenal",
-        "summary": "Arsenal draw for their fourth successive match as a failure to take chances continues to hurt them.",
-        "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T00:36:57+00:00",
-        "source": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/articles/ck24e60gdq1zo?at_medium=RSS&at_campaign=rss",
-        "contentType": "article"
-      }
-    ],
-    "Local news": [
-      {
-        "title": "Tickets Alert: Half-price tickets to visit Hampton Court Palace",
-        "summary": "",
-        "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T22:17:51+00:00",
-        "source": "ianVisits",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb2FrTnh5MU5ZTGtRdVBHWVNPMXVYWmJpTHlmUXhkWEl1eE1iZEE0dGtEaEZ5eGtvUzFUcnlhY1BDU2l5dmZwZEJ0UXVoU1JPLWI5SlhTR3hKM3g3anJWUWhSZGZfcUNxa1JrTjhPeEFrMHhGbFQ4bGZ2TmtERGoyejJXTm91NF9mRFdraUJXdEY1M3dGLTRDMHlULVJvc2NLQVR4QnB4bjdodw?oc=5",
-        "contentType": "article",
-        "localPublication": false,
-        "familyActivity": false,
-        "homeArea": true
-      },
-      {
-        "title": "A field in Walton-on-Thames that once housed an World War Two aircraft hangar could be turned into dozens of new homes. More here: https://bbc.in/4jAhl0o",
-        "summary": "",
-        "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T15:34:22+00:00",
-        "source": "Facebook",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMUs1N3cyU1VkWlVXZGFTX2xUSVRKX1dzVVhybW9KclhGWVBuM09VenlnZzVRLUlLd0Rma3BfODF1bTJXTTFjdnBUZEpKd0FPU1BTOGFURkRtQXFfYkFwaGV2dzVuRWJ1a3FydXJRNzVYNEZGc0JZbWZJMHk1TF9UUUJVSU41UmNNQVpQSXEtX1lkWndVMjV1Z1I3cm1kRG1QTzMzWHhZM2s3TEljeGMtMHNocGhXVzEza2dHT1FmUEhOWnRENldMS053Qm96ZXNqUFZIM3A0MA?oc=5",
-        "contentType": "article",
-        "localPublication": false,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "REVIEW: Kingston’s Rose Theatre brings mischief and mayhem with ‘The Wind in the Willows’",
-        "summary": "",
-        "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T11:19:31+00:00",
-        "source": "Kingston Nub News",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPazFTcjJXRWRTZ1oyNkhQT2RtR2ZyRnRCdHVtNVdWWXV6M1BjMC1ZMG9aUDdXSWVLUUlqU0lJVXd3ZkxMVGp2TVZOVGlJb0lJalVTay1MMzFoNncwOGZMUFp4VzhCYVBhbVNJQ3FRTlJHdUg2dVk5SUFCV0dyTklKVE01Mjh6ZEJ0TFhfUm5yZ3Nfbmo4LXJzN1hRQmlmcS1xTEQxdl9NQ2RRYVdjb0Vab2ZlbFpPU2NkdG9VZW1mRXhBdUthazZ4NzNZbkNtRDk1Wkp2d2kycVF6Qm5NRUdv?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Shop Local in Kingston | Building Maintenance",
-        "summary": "",
-        "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T08:25:53+00:00",
-        "source": "Kingston Nub News",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ySnNCcnFsTmpUU1VULThZQnhIeVJjVnBQSnJoUW1lSXdGNy1CVkFCUGNsQlpoOS00VHlBSGpqNEViMW4xZUdtMUFicUw4WjVJT0N3RUhiM3ZQMVZjVHh0UW84ck5HZFVXcFE?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Kingston footpath to close for five months during construction work",
-        "summary": "",
-        "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T05:00:00+00:00",
-        "source": "Surrey Comet",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORDhLUGh0cDlRdXhPbXExcUpKMFFjN3pzWUpGZlRheDE1NUxyM2tVb1dRekotdmN4Vk1lN1ROU0pkQy1fY09ycklpLXJPbHVhUDdmcFF6Y2NMcUgweU1GUFRuOEFRWGhkVGhjNGl3RUZUSUdmMUhnX1lDUTk1YWNFQnM4MGxNU0V2dG1LUHFMY1pZdnNZOGFYZlVoMjNHOVU?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Festive party nights and live music bring Christmas cheer to Teddington riverside venue",
-        "summary": "",
-        "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T17:37:54+00:00",
-        "source": "Teddington Nub News",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUXNsZTdhc3E4VmtiSHpUbk5URUlqMEFxc1RxN2tILWk4OVhSdHlhMFltdHlqMDdmLWdscnhvSlpVeGRHSlBqRTBlVkRiYkNlYjRSOTdVOWZrd2xJclpOdnRfWlhwQXF2bVV1U2xvN2ViOTl6N3d5SnI2YlU0czFJZ3VVVmQ2Y0c5OXROM1NoOXJGdmNOQkhaZ3FXMjkyYWc3ZVowMXp0dXRVdG9wVzBmU1N5UXJabHlxWHBZbFpRcDJmbWhjbDRMR180TnNydENSNzVRNmV1eGFFbkxxMWc?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": true,
-        "homeArea": false
-      },
-      {
-        "title": "'Already too many HGVs': Esher residents push back at plans to increase lorry traffic at council depot",
-        "summary": "",
-        "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T12:01:00+00:00",
-        "source": "Surrey Live",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZzRNamdKRUY0dC1TTFc1ZTgzRXFwR1pqWmFiUEFXVEhkRUE1WHVyVTRoQkd0Q1F2ZDAxYmNkZTJNSzVOckZ5ZW1jOThOTUJFaVhuazNfc1l1QnZ4dThTbW9zSTJrQ2hVYmthN2tJR2o5bU51NlRRdUdvYmRuZzVhZGxTRHAySWZFYVotd1BvZk3SAZYBQVVfeXFMTlVKMWZBeGJ2LTNoQmdWakJ4Mk1CWVE2V2llTjFHTjEwSnY1RGp0S3FXQVAxVEFHb2tkSW9WblVNOUVhVHp6dEJmT24wYVFVbWlTQk5Hb2N2UWhLN1BVY0duRXlhT3hWb24waFNacWw0dnpsazQ4ZWV0T1JyeF9Yb0NsLXZod0RRWnhqRktMNW5VYkh2dzRR?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "From Surbiton to the big stage – a new musical takes flight",
-        "summary": "",
-        "meta": "Wed 2 Dec",
-        "publishedAt": "2026-12-02T10:27:53+00:00",
-        "source": "Time & Leisure",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rREN6dnVwSjR0ZWN0ZHBkampoTnRncy1wbi04RzAweEh3UFBSSHZhWnd4WkFMSjcxMmQzUVREc2RQXzJfbjR5RHIzbWdRUDNtaC1nRUIyRzB2TnZQVnNoRE5rYlNlX3Z4MFByVlZNVjloOHZ2aHgxZDJSX09YUQ?oc=5",
-        "contentType": "article",
-        "localPublication": false,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Industrial unit in Sunbury-on-Thames let to new occupier following refurbishment",
-        "summary": "",
-        "meta": "Wed 2 Dec",
-        "publishedAt": "2026-12-02T06:03:44+00:00",
-        "source": "Insider Media Ltd",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWmdERllPbE5vemFaNHRLRGxrWmdYTjRRaVpUWEpBcGx6eGNORmtUTWlRTWNsc2N5NV9OR1I1eVk0SVlWZXpUZjQ2Wm05Z1EtX1hwQlU0MXJvSTNjRnYzdHh3c0FEMnhuN3NpMHc1SHhIWW5QMTVBdkhaU2huOUJnczJybzNXcjQwMVVVbUdzN213SjZYbmY2X3cybnJIZ0lZM25Ed2FNS2FKazYzWkZtRkFMUUctazVSdGpjelAwMFN6MEk?oc=5",
-        "contentType": "article",
-        "localPublication": false,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Hassle-free Christmas tree doorstep collection service to return to Teddington",
-        "summary": "",
-        "meta": "Tue 1 Dec",
-        "publishedAt": "2026-12-01T13:04:42+00:00",
-        "source": "Teddington Nub News",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTXl1VEtvTzZLaHBlZWgzaVBFTjVDS2xXVjg3dC1uR0JTeHQ0UEdHaXVXZW5jd1NvQ0h2MENyQVJSUjJIVzJ0Z21kUXhEdHJEVmdMOWMyYlJTUHVMei13bTl6dUNqRXNHcFpnbnYtVFBUR1NqX2x1V0VXbjd1OEZoUlVEeXM3WjRUT3BhTDVWZWZjcENwcDFUWngtOGs1RWx6am0xR0x3VkRicXl3NHdCbFZUUzBXN0pmZVVmMFdoZlcwZzRvTlc3cw?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": true,
-        "homeArea": false
-      },
-      {
-        "title": "Volunteer elves to collect real Christmas trees from Kingston doorsteps for charity",
-        "summary": "",
-        "meta": "Tue 1 Dec",
-        "publishedAt": "2026-12-01T13:02:34+00:00",
-        "source": "Kingston Nub News",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVU04ZTRDRjB0T0JyT2VidVpWSVh3TzRPOFZUSHp0Q2VfYnZqbjJwVktqcFZScGtkb3lUbHlXLUhTX19zZTV2TWwwM2Rrc3ppOWhJQVA4bDhXWGYxZ2NQUFJQTnBUVUsxanlhV0Z6djZKY0FCdHo0Tm1CMEtJTWh0NV9sT1I2VnhNZzl3MU0yX2taYmZZUERYaVRXUVhrNllVLWZzU2Y3QV9QWXNGWHFPcjBzT3dTRndvdk9QT3pFZHYxOUVOazA5R2pNYVQ?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": true,
-        "homeArea": false
-      },
-      {
-        "title": "Empty building in Hampton Wick set to become new shop open until late",
-        "summary": "",
-        "meta": "Tue 1 Dec",
-        "publishedAt": "2026-12-01T11:32:32+00:00",
-        "source": "Kingston Nub News",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbjZQNmdYVlBkbWhXd0ZBeEFWOUFMWWwtZ2kwelE4bjF5RUxxaHFZZFVUa2ZMX1BmUVV1QzN2Qzc5OWZ4b2UxWDJpX3ZyREllQjlSaC1VRzhac1dLR1pXbnA0N1ZhMXhrdWdmNkI3c2xneGZnbmFZczVwYldtWDZNRFhJRWhQM2pOVHFiblVjVE95NmNmdHZ2YW5rWnIxMi1wLVJIZTN5OU5fV1BKM0Q4RkR1YWRVRmlnUVE?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      }
-    ],
-    "Fun": []
-  },
   "watchAlternatives": [
     {
       "title": "Forensics: Catching the Killer",
@@ -1789,6 +1402,396 @@
       "preferenceScore": 436.6
     }
   ],
+  "sections": {
+    "AI": [
+      {
+        "title": "I had Gemini and Claude build my family a bill-splitting app; we only kept one",
+        "summary": "",
+        "meta": "Sat 5 Dec",
+        "publishedAt": "2026-12-05T18:45:10+00:00",
+        "source": "Android Police",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdVVsYm1nMWppVURITXBKQ3huZkxpZXViRDZEQURzWktRaUFEWEhjMkFjbXJlSW1RY3B1YzlfZHVELTE5b3UzSjVfNHdiemd1SDU4a0tkZUNpSHRZVnlvZVVncVc3Y2pNd25FNWpQNENucFNmSE9fNFB1X0QwV0F0Mm9BT1V0SGY1aXBVM0pFMVVjQjZ6eDhZ?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Anthropic and OpenAI 'agressively' changing their systems to cope with AI advances",
+        "summary": "",
+        "meta": "Sat 5 Dec",
+        "publishedAt": "2026-12-05T18:01:50+00:00",
+        "source": "Sky News",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUlBTWmxkMy1rZURHc0gybk1uSl9DR0VzRHFDNERuaE1Wd29xN1ZBVm9SRG1VdHZvY3N3NnhCLWhCb205aUhkTlJrcTdkYVRYR1NxMnhFQVJ0WUxyQmY5ajRCVl9KTlVGUjRYNnVteThnUmJZaFh1WmhOc1N3eFBvU2paZFBxX3o1cUxpN0ljWWJRLUpXaU8wbHZ5NkdrUldnY1Fkbnh6bVNRdGV4cmJWRHVJbUFfRW8?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "SpaceX and Anthropic Were the 2 Biggest IPOs This Year. Here’s the One I’d Buy Today",
+        "summary": "",
+        "meta": "Sat 5 Dec",
+        "publishedAt": "2026-12-05T17:50:00+00:00",
+        "source": "Nasdaq",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ216VWNDVEJ2eHhWUmREdFJfQnl4dS1PX3lBbU9kaVRqSjJXNkZJaU1uN1lCYmFfc3hQV0thX20yMDBvdUVsYzNyUmN4enhDMlpVdGRqb0ZlSFkyY3VWR1pVdnp1Y29yMmx2WGVLX1h4N00ydDJqbU5hY21UMjBwcnJ0TkROQWZPM2IyeS05NkZXSnMxZkQ3OXdwcFduN19OX3c?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "summary": "",
+        "meta": "Sat 5 Dec",
+        "publishedAt": "2026-12-05T17:35:04+00:00",
+        "source": "OpenAI",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xSEIwcG4ycnFXZUJOQmVkYWxsX2lMbngyQ1FtbWo1VzFwRWczWWhVMHktaksyZXgxQTFBbXF4T1RyVkNETjJXYTZseHZlSUNmdEZVaTJSLTVkdXFiVTNFNTlIbFpfZ3FmcC1QdjF5NDVic2ZLdU45eGN3?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Introducing mid-conversation instructions in the Gemini API",
+        "summary": "Mid-conversation instruction and tool changes preview",
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T18:00:00+00:00",
+        "source": "Google",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+        "contentType": "article"
+      },
+      {
+        "title": "The latest AI news we announced in November 2026",
+        "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T17:00:00+00:00",
+        "source": "Google",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+        "contentType": "article"
+      },
+      {
+        "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+        "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+        "meta": "Sat 5 Dec",
+        "publishedAt": "2026-12-05T18:51:03+00:00",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+        "contentType": "article"
+      },
+      {
+        "title": "Qwen 4-35B-A3B vs Qwen 3.6 35B-A3B: Is It 6x Cheaper?",
+        "summary": "",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T14:58:28+00:00",
+        "source": "OrcaRouter",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA2M0hsLWdFSVYzanpKcEttbmJ2NnVJaUFGZl9HTG1JQ0doejAxalR4VC01LW1aRjZ2dDZDaVRpaGR1S1Q5YzdjSDhGbG8tYnJ6RTJ3TWNlTDlYQlhIcGYwZ1NTa1dkZm1ZckRMSFlOdDVjYW8?oc=5",
+        "contentType": "article",
+        "liveChineseLab": true
+      },
+      {
+        "title": "China: MiniMax Introduces 2.74tn Parameter Model M4",
+        "summary": "",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T14:21:07+00:00",
+        "source": "AI Magazine",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWFZ2TGFlc2xicnFVNDJuU24zOXRNbGhseDR1djlrY1NGN3JrWnh0R1BLdWoxNUZ6NnhUaGNDaDlhRnV5TnA3bV94MnVuTzUwWDM5TXNaVU9rOHJDQm41VmthNmlOYUZWeUJHSk56TS16OUlqV2pRVkdUX01HMmpiVVpkQVpoTFRCZ3AyZjBnMkdHT3FST1VkZ0pJLXBibjhORVNMMmh1alhxRG9w?oc=5",
+        "contentType": "article",
+        "liveChineseLab": true
+      },
+      {
+        "title": "DeepSeek and Moonshot AI Develop Robotics AI",
+        "summary": "",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T11:29:34+00:00",
+        "source": "ForkLog",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDMmJleF9Qc0Z1YUtPTVpJMjJqT3dRelFWNGtKZmxyMkItV1N4MHNvOGdJTElWbFFqX2FOTjhfWG1mTHk2Mm9JMlAwZnJMdGNOejFiRXpPa1k3MU9GZEJQN2J3aDJYRWpmRm0zakt3eGVDbTU3RzVz?oc=5",
+        "contentType": "article",
+        "liveChineseLab": true
+      }
+    ],
+    "Arsenal news": [
+      {
+        "title": "Every word from Mikel Arteta's pre-Tottenham presser",
+        "summary": "",
+        "meta": "Sat 5 Dec",
+        "publishedAt": "2026-12-05T07:49:29+00:00",
+        "source": "Arsenal.com",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUW8xWURXV3owMDNERV9IX0pLZ1RjczNGamRuQW9mT1AyZjNaVVItcndCN3ZKM3R3N29RNEFwZDVJQURlYXZlcmZQaFRUV1Jnb05Zakh0Ui16YTRkT1JmcHlTemp6U0prYk5nVmtGWTlId29kYWIyTXkxSWl4ajJLNjdxbEdrcDkwMk9pS25Ud2YyRFM1SWZ6Mw?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Arsenal XI vs Tottenham: Predicted lineup and confirmed team news",
+        "summary": "",
+        "meta": "Sat 5 Dec",
+        "publishedAt": "2026-12-05T18:51:45+00:00",
+        "source": "London Evening Standard",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQa3FuRUJzZURDQVNJb1Uyc2t5OG1pV2JDT3EzeHE5M2luZXVPZ29YRk55MTlQQUhYb3VuWnkzYm5SeGVtV0ExSlFGLXNKY2Z1MlNhZGVwUEtQRDNpTGVNakhqZGZiOFh3WVpvV2Jua0NXZUltVXgxZmNMd0xhekdUdmcxR3lzX2ROcWxEVC05MGV0UWpmNmN0YXNaRU5ZWE1PY0k0ZnhXUVR2WHdWRGE4NkhMWmZtRzdLMlJvR2pwWjU5VFBGQjF3NDNFX0J3S2ZLRTRBQ19sbmlXcVFCcGd6d1NUQjk3TUtO?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Injury update: Who will be fit to face Spurs?",
+        "summary": "",
+        "meta": "Sat 5 Dec",
+        "publishedAt": "2026-12-05T07:49:29+00:00",
+        "source": "Arsenal.com",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMjdYSmtYWHV4VkItYm14UWY1cmJzQ2NDNHd1b2NtOFpyYmhUOHBwRzVibnZ1TUpWQXUwUXBZMW5KV1hpeWw0RGFZeGs5a3RmQXdGSE5SUHlwNVFfc1ZET0g2SDVmTGpfZTNfa3RfdU5NOHFnVGJCYjJoNjNnMlBXZk13eWZDZUNaX1ZLekRB?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Tottenham XI vs Arsenal: Predicted lineup and confirmed team news",
+        "summary": "",
+        "meta": "Sat 5 Dec",
+        "publishedAt": "2026-12-05T16:27:03+00:00",
+        "source": "London Evening Standard",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONEdNQTQyWnJyVW9ueTFhRzhzMGNvUzdMTnhzem12aEE5T2drM0IxY1hWS08yZGRqWXRsV3F4QzdpVjh6aHZUWEZxbGUweG9RcUZYVW9lajJGQ09Tbkd5ODAxcmdtZFl3YkRTeTVtWl9pNlJJaUxaTDVjODZUQll4T0F5WUdSemg3d3hZTDFLT0tIWDE2V29BakwyNDRxakZmbFFFNEo2bEc1WnQ0aU9OZXJDWWtUUHU1V1lxakRlTG1BYVExXzNNZU9GOGhEd0pyRGh4cW1Oa1dQMkwyRE5ZWFRIWnFZdHhi?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "the best decision LEAH WILLIAMSON EVER made",
+        "summary": "",
+        "meta": "Sat 5 Dec",
+        "publishedAt": "2026-12-05T17:11:15+00:00",
+        "source": "Arsenal.com",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRGxNcDhWeEE1akZ4Zl9yakJfM3lYYjB3czlxZHVrVzRmMEJmZ3l1ZF9mLUpFR2JsSHhfeFFoUkQ3b1lSVnlJMU9HZHNhMHh4dHBCRl9wTl9qVDJlUEFKeGVwYTRPM0lxMUNMdnBySVB4b2JuaVJiVF91TnA5R0N5Y0VjUWJ5ZWNQdHY1eEFsQThDcWNa?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Preview: Tottenham Hotspur v Arsenal",
+        "summary": "",
+        "meta": "Sat 5 Dec",
+        "publishedAt": "2026-12-05T07:49:29+00:00",
+        "source": "Arsenal.com",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM01OUTF2dE1ReXVURWpPMEpBaGpjVUphcC1CZUZnTS1Vd3A3TDdxUFI3TWlqeVVwMmV2bG13bHRYTlgwTm5hVmg4ZHI2ZVNobDlWdWtmMmNlaTJtR3dTMGV0ZnVPQUVzRi1aY1ZneEtZQV85dDI3US0xcU1meENqV1M5bw?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Training gallery: Final touches before Tottenham",
+        "summary": "",
+        "meta": "Sat 5 Dec",
+        "publishedAt": "2026-12-05T16:53:01+00:00",
+        "source": "Arsenal.com",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZll5TVk0WGYyU3BVdFc0aHg1WVlENUQ0bjlzemJPcHlwQU51R2hwWExhcTJ4NVZRRTFSWEVDbml0VWhvVDYyNzQ3MjhHLU1vUUZrSXdtd0U4alVqUXRRSXdCdWltRVBZUW9tdkpKT2pIbEg2Y2JEaXk5Uk5yUWctMVo1OTJ1MlVIU1pHSmttV2Y4UWc?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Go inside training ahead of Tottenham trip",
+        "summary": "",
+        "meta": "Sat 5 Dec",
+        "publishedAt": "2026-12-05T10:40:39+00:00",
+        "source": "Arsenal.com",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNelFUYzdaUUhLZzg5R0dGUzY1U25mSVh3MDJoaTV4T05jUFNBTzYtUElaV3VtUExCdWtSVVRBcXl2M1pWVGNERU43LXJEaURPQW9oMFpjWUNEc2RnZzhVWTdMaDZXVk05QjFWTFBvOHVVaGNfb01HdGljaEVzQlY0ZkRIWnNkYjFlYnJLdg?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "De Zerbi dismisses Arsenal's form ahead of North London derby",
+        "summary": "Tottenham head coach Roberto De Zerbi says Arsenal's current form of three consecutive league draws \"doesn't matter\" ahead of Sunday's North London derby.",
+        "meta": "Sat 5 Dec",
+        "publishedAt": "2026-12-05T10:13:26+00:00",
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cm36g8g415rdo?at_medium=RSS&at_campaign=rss",
+        "contentType": "article"
+      },
+      {
+        "title": "'No plans' to loan out teenager Dowman - Arteta",
+        "summary": "Arsenal manager Mikel Arteta says \"there are no plans to do that\" when asked if the Premier League champions were looking to loan out teenage midfielder Max Dowman in the January transfer window.",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T16:00:12+00:00",
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c6pw4ng7kg15o?at_medium=RSS&at_campaign=rss",
+        "contentType": "article"
+      },
+      {
+        "title": "Arteta hits back at reporter questioning Arsenal's form",
+        "summary": "Arsenal manager Mikel Arteta responded after being questioned by a journalist about his side recording four successive draws.",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T15:41:59+00:00",
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/videos/ck9d7vzgnpgqo?at_medium=RSS&at_campaign=rss",
+        "contentType": "article"
+      },
+      {
+        "title": "Maresca wants to hear VAR audio from Arsenal game",
+        "summary": "Manchester City boss Enzo Maresca says he wants 'consistency' from Pro Ref after they admitted a VAR error in the game against Arsenal.",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T11:50:27+00:00",
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/videos/c5gm34dm99wwo?at_medium=RSS&at_campaign=rss",
+        "contentType": "article"
+      },
+      {
+        "title": "'I don't see a world where Tottenham win the derby'",
+        "summary": "Needless to say, Arsenal fan MK and Tottenham fan Kish Patel don't agree on the outcome of this weekend's North London derby",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T11:49:30+00:00",
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cky86yep5wjdo?at_medium=RSS&at_campaign=rss",
+        "contentType": "article"
+      },
+      {
+        "title": "Pro Ref admits VAR error over Gyokeres handball",
+        "summary": "Referees' body Pro Ref tells Manchester City there should have been an on-field VAR penalty review for handball by Arsenal's Viktor Gyokeres on Sunday.",
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T11:08:51+00:00",
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cwq6ev29m383o?at_medium=RSS&at_campaign=rss",
+        "contentType": "article"
+      },
+      {
+        "title": "Arsenal fan wants investment in January after another draw",
+        "summary": "Arsenal fan MK was left frustrated with his club's attack after a fourth consecutive draw in all competitions",
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T07:46:12+00:00",
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/videos/c6d71zn4e1yno?at_medium=RSS&at_campaign=rss",
+        "contentType": "article"
+      },
+      {
+        "title": "Change of striker but same story as lack of killer instinct hurts Arsenal",
+        "summary": "Arsenal draw for their fourth successive match as a failure to take chances continues to hurt them.",
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T00:36:57+00:00",
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/ck24e60gdq1zo?at_medium=RSS&at_campaign=rss",
+        "contentType": "article"
+      }
+    ],
+    "Local news": [
+      {
+        "title": "Tickets Alert: Half-price tickets to visit Hampton Court Palace",
+        "summary": "",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T22:17:51+00:00",
+        "source": "ianVisits",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb2FrTnh5MU5ZTGtRdVBHWVNPMXVYWmJpTHlmUXhkWEl1eE1iZEE0dGtEaEZ5eGtvUzFUcnlhY1BDU2l5dmZwZEJ0UXVoU1JPLWI5SlhTR3hKM3g3anJWUWhSZGZfcUNxa1JrTjhPeEFrMHhGbFQ4bGZ2TmtERGoyejJXTm91NF9mRFdraUJXdEY1M3dGLTRDMHlULVJvc2NLQVR4QnB4bjdodw?oc=5",
+        "contentType": "article",
+        "localPublication": false,
+        "familyActivity": false,
+        "homeArea": true
+      },
+      {
+        "title": "A field in Walton-on-Thames that once housed an World War Two aircraft hangar could be turned into dozens of new homes. More here: https://bbc.in/4jAhl0o",
+        "summary": "",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T15:34:22+00:00",
+        "source": "Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMUs1N3cyU1VkWlVXZGFTX2xUSVRKX1dzVVhybW9KclhGWVBuM09VenlnZzVRLUlLd0Rma3BfODF1bTJXTTFjdnBUZEpKd0FPU1BTOGFURkRtQXFfYkFwaGV2dzVuRWJ1a3FydXJRNzVYNEZGc0JZbWZJMHk1TF9UUUJVSU41UmNNQVpQSXEtX1lkWndVMjV1Z1I3cm1kRG1QTzMzWHhZM2s3TEljeGMtMHNocGhXVzEza2dHT1FmUEhOWnRENldMS053Qm96ZXNqUFZIM3A0MA?oc=5",
+        "contentType": "article",
+        "localPublication": false,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "REVIEW: Kingston’s Rose Theatre brings mischief and mayhem with ‘The Wind in the Willows’",
+        "summary": "",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T11:19:31+00:00",
+        "source": "Kingston Nub News",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPazFTcjJXRWRTZ1oyNkhQT2RtR2ZyRnRCdHVtNVdWWXV6M1BjMC1ZMG9aUDdXSWVLUUlqU0lJVXd3ZkxMVGp2TVZOVGlJb0lJalVTay1MMzFoNncwOGZMUFp4VzhCYVBhbVNJQ3FRTlJHdUg2dVk5SUFCV0dyTklKVE01Mjh6ZEJ0TFhfUm5yZ3Nfbmo4LXJzN1hRQmlmcS1xTEQxdl9NQ2RRYVdjb0Vab2ZlbFpPU2NkdG9VZW1mRXhBdUthazZ4NzNZbkNtRDk1Wkp2d2kycVF6Qm5NRUdv?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Shop Local in Kingston | Building Maintenance",
+        "summary": "",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T08:25:53+00:00",
+        "source": "Kingston Nub News",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ySnNCcnFsTmpUU1VULThZQnhIeVJjVnBQSnJoUW1lSXdGNy1CVkFCUGNsQlpoOS00VHlBSGpqNEViMW4xZUdtMUFicUw4WjVJT0N3RUhiM3ZQMVZjVHh0UW84ck5HZFVXcFE?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Kingston footpath to close for five months during construction work",
+        "summary": "",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T05:00:00+00:00",
+        "source": "Surrey Comet",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORDhLUGh0cDlRdXhPbXExcUpKMFFjN3pzWUpGZlRheDE1NUxyM2tVb1dRekotdmN4Vk1lN1ROU0pkQy1fY09ycklpLXJPbHVhUDdmcFF6Y2NMcUgweU1GUFRuOEFRWGhkVGhjNGl3RUZUSUdmMUhnX1lDUTk1YWNFQnM4MGxNU0V2dG1LUHFMY1pZdnNZOGFYZlVoMjNHOVU?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Teddington: free event offers expert advice to help cut home energy bills",
+        "summary": "",
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T16:13:27+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSTY0NEFsbzRDSGthaVNweFB1TjVkcTc1R3p4SUlLM0hyNUEwVnRKTVVJVldONnZHc3R0UWVjUmlnY0kzUnJ6M1RkVVdrMEp1ZDl6QXlieklVa05nZ2lDU21fRVlDcDVQWWZZQnRaSGJSRUg4VkcycU14S0pZSjBtLU52Y2FMN1lDYjBaa1ltWE55NXNibjRWM0RoMnFnZmNyUUExZEk2SmFmVG50M19uYkc3cDhlRDJWcHRZdmlVUHk?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "'Already too many HGVs': Esher residents push back at plans to increase lorry traffic at council depot",
+        "summary": "",
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T12:01:00+00:00",
+        "source": "Surrey Live",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZzRNamdKRUY0dC1TTFc1ZTgzRXFwR1pqWmFiUEFXVEhkRUE1WHVyVTRoQkd0Q1F2ZDAxYmNkZTJNSzVOckZ5ZW1jOThOTUJFaVhuazNfc1l1QnZ4dThTbW9zSTJrQ2hVYmthN2tJR2o5bU51NlRRdUdvYmRuZzVhZGxTRHAySWZFYVotd1BvZk3SAZYBQVVfeXFMTlVKMWZBeGJ2LTNoQmdWakJ4Mk1CWVE2V2llTjFHTjEwSnY1RGp0S3FXQVAxVEFHb2tkSW9WblVNOUVhVHp6dEJmT24wYVFVbWlTQk5Hb2N2UWhLN1BVY0duRXlhT3hWb24waFNacWw0dnpsazQ4ZWV0T1JyeF9Yb0NsLXZod0RRWnhqRktMNW5VYkh2dzRR?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "From Surbiton to the big stage – a new musical takes flight",
+        "summary": "",
+        "meta": "Wed 2 Dec",
+        "publishedAt": "2026-12-02T10:27:53+00:00",
+        "source": "Time & Leisure",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rREN6dnVwSjR0ZWN0ZHBkampoTnRncy1wbi04RzAweEh3UFBSSHZhWnd4WkFMSjcxMmQzUVREc2RQXzJfbjR5RHIzbWdRUDNtaC1nRUIyRzB2TnZQVnNoRE5rYlNlX3Z4MFByVlZNVjloOHZ2aHgxZDJSX09YUQ?oc=5",
+        "contentType": "article",
+        "localPublication": false,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Industrial unit in Sunbury-on-Thames let to new occupier following refurbishment",
+        "summary": "",
+        "meta": "Wed 2 Dec",
+        "publishedAt": "2026-12-02T06:03:44+00:00",
+        "source": "Insider Media Ltd",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWmdERllPbE5vemFaNHRLRGxrWmdYTjRRaVpUWEpBcGx6eGNORmtUTWlRTWNsc2N5NV9OR1I1eVk0SVlWZXpUZjQ2Wm05Z1EtX1hwQlU0MXJvSTNjRnYzdHh3c0FEMnhuN3NpMHc1SHhIWW5QMTVBdkhaU2huOUJnczJybzNXcjQwMVVVbUdzN213SjZYbmY2X3cybnJIZ0lZM25Ed2FNS2FKazYzWkZtRkFMUUctazVSdGpjelAwMFN6MEk?oc=5",
+        "contentType": "article",
+        "localPublication": false,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Empty building in Hampton Wick set to become new shop open until late",
+        "summary": "",
+        "meta": "Tue 1 Dec",
+        "publishedAt": "2026-12-01T17:31:34+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMENQUjQxSkxSWUVTbC0wVWEtaHg3MDZXMHV1N255LW5faFZkSHBxekRGRkp2TDFqXzZnbXZadHBVS1FwaklIVUhqMUpDZW15TWROX1BSOXowejhiLTlQMUhjVmJ1eU5rUldDNk5PNnIyWmZIUl9tSnVfQzREa0g2dDNhdnIzZ2FreGpjSm4teXhyNGZmTTVqNFBXc01QeWxGN0RYY0lrbENQUV84NkRmN0VJVVZIMEQ1a1hjMA?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Hassle-free Christmas tree doorstep collection service to return to Teddington",
+        "summary": "",
+        "meta": "Tue 1 Dec",
+        "publishedAt": "2026-12-01T13:04:42+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTXl1VEtvTzZLaHBlZWgzaVBFTjVDS2xXVjg3dC1uR0JTeHQ0UEdHaXVXZW5jd1NvQ0h2MENyQVJSUjJIVzJ0Z21kUXhEdHJEVmdMOWMyYlJTUHVMei13bTl6dUNqRXNHcFpnbnYtVFBUR1NqX2x1V0VXbjd1OEZoUlVEeXM3WjRUT3BhTDVWZWZjcENwcDFUWngtOGs1RWx6am0xR0x3VkRicXl3NHdCbFZUUzBXN0pmZVVmMFdoZlcwZzRvTlc3cw?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": true,
+        "homeArea": false
+      },
+      {
+        "title": "Volunteer elves to collect real Christmas trees from Kingston doorsteps for charity",
+        "summary": "",
+        "meta": "Tue 1 Dec",
+        "publishedAt": "2026-12-01T13:02:34+00:00",
+        "source": "Kingston Nub News",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVU04ZTRDRjB0T0JyT2VidVpWSVh3TzRPOFZUSHp0Q2VfYnZqbjJwVktqcFZScGtkb3lUbHlXLUhTX19zZTV2TWwwM2Rrc3ppOWhJQVA4bDhXWGYxZ2NQUFJQTnBUVUsxanlhV0Z6djZKY0FCdHo0Tm1CMEtJTWh0NV9sT1I2VnhNZzl3MU0yX2taYmZZUERYaVRXUVhrNllVLWZzU2Y3QV9QWXNGWHFPcjBzT3dTRndvdk9QT3pFZHYxOUVOazA5R2pNYVQ?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": true,
+        "homeArea": false
+      }
+    ],
+    "Fun": []
+  },
   "refreshStatus": {
     "date": "2026-12-05",
     "degraded": false,

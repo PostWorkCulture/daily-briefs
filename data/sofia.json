@@ -1,10 +1,10 @@
 {
-  "updatedLabel": "Saturday, 5 December 2026 · refreshed 1:07pm",
+  "updatedLabel": "Saturday, 5 December 2026 · refreshed 7:26pm",
   "edition": {
     "date": "2026-12-05",
-    "slot": "afternoon",
-    "label": "Afternoon edition",
-    "publishedAt": "2026-12-05T13:07:33.542648+00:00"
+    "slot": "evening",
+    "label": "Evening edition",
+    "publishedAt": "2026-12-05T19:26:32.035454+00:00"
   },
   "worldFact": {
     "id": "gagaku-imperial-court-music",
@@ -23,7 +23,7 @@
     "sequence": 97
   },
   "weather": {
-    "temp": "9°",
+    "temp": "8°",
     "summary": "Fog",
     "condition": "Fog",
     "currentRainChance": 4,
@@ -43,13 +43,13 @@
         "low": 6,
         "summary": "Mist",
         "condition": "Mist",
-        "rainChance": 10,
+        "rainChance": 4,
         "source": "Met Office"
       },
       {
         "date": "2026-12-07",
         "high": 8,
-        "low": 5,
+        "low": 4,
         "summary": "Mist",
         "condition": "Mist",
         "rainChance": 4,
@@ -61,25 +61,25 @@
         "low": 6,
         "summary": "Mist",
         "condition": "Mist",
-        "rainChance": 20,
+        "rainChance": 10,
         "source": "Met Office"
       },
       {
         "date": "2026-12-09",
         "high": 13,
         "low": 7,
-        "summary": "Cloudy",
-        "condition": "Cloudy",
-        "rainChance": 20,
+        "summary": "Overcast",
+        "condition": "Overcast",
+        "rainChance": 40,
         "source": "Met Office"
       },
       {
         "date": "2026-12-10",
-        "high": 10,
+        "high": 9,
         "low": 6,
         "summary": "Cloudy",
         "condition": "Cloudy",
-        "rainChance": 50,
+        "rainChance": 40,
         "source": "Met Office"
       },
       {
@@ -118,19 +118,22 @@
         "time": "16:00",
         "temp": 10,
         "rainChance": 4,
-        "condition": "Fog"
+        "condition": "Fog",
+        "earlier": true
       },
       {
         "time": "17:00",
         "temp": 9,
         "rainChance": 4,
-        "condition": "Fog"
+        "condition": "Fog",
+        "earlier": true
       },
       {
         "time": "18:00",
         "temp": 9,
         "rainChance": 4,
-        "condition": "Fog"
+        "condition": "Fog",
+        "earlier": true
       },
       {
         "time": "19:00",
@@ -146,7 +149,7 @@
       },
       {
         "time": "21:00",
-        "temp": 7,
+        "temp": 8,
         "rainChance": 4,
         "condition": "Fog"
       },
@@ -423,21 +426,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "XMAS BREAK",
-      "summary": "",
-      "url": "",
-      "start": "2026-12-21T00:00:00+00:00",
-      "end": "2027-01-01T00:00:00+00:00",
-      "date": "2026-12-21",
-      "time": "All day",
-      "allDay": true,
-      "color": null,
-      "colorId": null,
-      "googleEventId": "6o0e4m1jmitqlmslvre7r3rbf6",
-      "calendarColorSource": "calendar-default",
-      "feed": "4886e929"
-    },
-    {
       "title": "Pete Office",
       "summary": "",
       "url": "",
@@ -450,6 +438,21 @@
       "colorId": "2",
       "googleEventId": "2qhtko3pett9rat8mhqjbjl1vi",
       "calendarColorSource": "google",
+      "feed": "4886e929"
+    },
+    {
+      "title": "XMAS BREAK",
+      "summary": "",
+      "url": "",
+      "start": "2026-12-21T00:00:00+00:00",
+      "end": "2027-01-01T00:00:00+00:00",
+      "date": "2026-12-21",
+      "time": "All day",
+      "allDay": true,
+      "color": null,
+      "colorId": null,
+      "googleEventId": "6o0e4m1jmitqlmslvre7r3rbf6",
+      "calendarColorSource": "calendar-default",
       "feed": "4886e929"
     },
     {
@@ -558,21 +561,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "Football 10-11am",
-      "summary": "",
-      "url": "",
-      "start": "2027-01-03T00:00:00+00:00",
-      "end": "2027-01-04T00:00:00+00:00",
-      "date": "2027-01-03",
-      "time": "All day",
-      "allDay": true,
-      "color": "#51b749",
-      "colorId": "10",
-      "googleEventId": "cks68cpgcdh36b9h6sqmab9k6ssjebb168om6b9h61gjaohmc4o3ee1pcg",
-      "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
-    {
       "title": "Clara's b-day party",
       "summary": "",
       "url": "",
@@ -584,6 +572,21 @@
       "color": "#dbadff",
       "colorId": "3",
       "googleEventId": "ccrm6dr560oj0b9k70s30b9kccojibb164om8bb16krm6or3cpgjee35cg",
+      "calendarColorSource": "google",
+      "feed": "4886e929"
+    },
+    {
+      "title": "Football 10-11am",
+      "summary": "",
+      "url": "",
+      "start": "2027-01-03T00:00:00+00:00",
+      "end": "2027-01-04T00:00:00+00:00",
+      "date": "2027-01-03",
+      "time": "All day",
+      "allDay": true,
+      "color": "#51b749",
+      "colorId": "10",
+      "googleEventId": "cks68cpgcdh36b9h6sqmab9k6ssjebb168om6b9h61gjaohmc4o3ee1pcg",
       "calendarColorSource": "google",
       "feed": "4886e929"
     },
@@ -934,22 +937,22 @@
     }
   ],
   "lead": {
-    "title": "Swedish fan pays tribute to Cumbria radio service",
+    "title": "'Don't try to fight the season': Julmys, the Swedish art of 'Christmas cosiness'",
     "summary": "",
     "meta": "Sat 5 Dec",
-    "publishedAt": "2026-12-05T07:06:48+00:00",
+    "publishedAt": "2026-12-05T14:00:00+00:00",
     "source": "BBC",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KV0xzUlY3djVtWmtGX2RCUThPWVl1ZFRWcnFlVkduZUxOZ0NuUEg4dk83akp6YWloeERoUU9kZTBoc2tnbXdVRzZCZ1Vrc2o3X2dRWkZrUEtNd2c?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZEtua3hTcW9SelRpYllNMV9qQ25jWl9KVjF3Z2VtTFhHZWtrRXhqWmlKc3dNM1NOQ1Y1RXB1bjZnc1dQOF9sRlpDbE1UU2piMHh0YnpUUk02WW82VnBSTUxzNnhXS1JraFhrQzBqVExaNVNSNFh6OFFnVWJMQlJHWEtHYUdyMnhwajgwMmJBNjFMZw?oc=5",
     "contentType": "article"
   },
   "interests": [
     {
-      "title": "Swedish fan pays tribute to Cumbria radio service",
+      "title": "'Don't try to fight the season': Julmys, the Swedish art of 'Christmas cosiness'",
       "summary": "",
       "meta": "Sat 5 Dec",
-      "publishedAt": "2026-12-05T07:06:48+00:00",
+      "publishedAt": "2026-12-05T14:00:00+00:00",
       "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KV0xzUlY3djVtWmtGX2RCUThPWVl1ZFRWcnFlVkduZUxOZ0NuUEg4dk83akp6YWloeERoUU9kZTBoc2tnbXdVRzZCZ1Vrc2o3X2dRWkZrUEtNd2c?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZEtua3hTcW9SelRpYllNMV9qQ25jWl9KVjF3Z2VtTFhHZWtrRXhqWmlKc3dNM1NOQ1Y1RXB1bjZnc1dQOF9sRlpDbE1UU2piMHh0YnpUUk02WW82VnBSTUxzNnhXS1JraFhrQzBqVExaNVNSNFh6OFFnVWJMQlJHWEtHYUdyMnhwajgwMmJBNjFMZw?oc=5",
       "contentType": "article",
       "section": "Sweden"
     },
@@ -967,14 +970,27 @@
       "section": "Local"
     },
     {
-      "title": "'Severance' & 'Silo' Are Great, But Apple's Biggest Series Ever Is a 1,000-Day Streaming Smash",
-      "summary": "",
-      "meta": "Fri 4 Dec",
-      "publishedAt": "2026-12-04T11:01:18+00:00",
-      "source": "MovieWeb",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6QmcteUE0My1RNjB3ajdCT2ZRYklkdjM0MlNjMDFKUlZVT29pSG1fWUlxaUR0Vm1HVHoxbzBQRkswWGI0LXI0Z1BWc2ZHN1lHbDJVRUNyTk9PblVuMGtpVDZPMGcwQ2drZUp4OWpDX3d1ek9laHlTRA?oc=5",
-      "contentType": "article",
-      "preferenceScore": 130,
+      "title": "Global Eye",
+      "summary": "Award-winning investigations - revealing secrets, rooting out injustice, and exposing crime, corruption, and abuse. The biggest stories from BBC correspondents all over the world.",
+      "meta": "BBC Two · Mon 7 Dec, 7pm",
+      "source": "BBC Two",
+      "channel": "BBC Two",
+      "releaseDate": "2026-12-07",
+      "releaseDateLabel": "Mon 7 Dec, 7pm",
+      "url": "https://www.bbc.co.uk/programmes/m002j92n",
+      "badge": "Documentary",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/587/1467592.jpg",
+      "artworkAlt": "Global Eye programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-07",
+      "showId": 87011,
+      "episodeId": 3829211,
+      "contentType": "tv-pick",
+      "programmeType": "Documentary",
+      "genres": [],
+      "interestLane": "dark-documentary",
+      "generatedDate": "2026-12-05",
+      "preferenceScore": 620.0,
       "section": "Watch"
     }
   ],
@@ -1056,315 +1072,6 @@
       "preferenceScore": 470.0
     }
   ],
-  "sections": {
-    "Sweden": [
-      {
-        "title": "Swedish fan pays tribute to Cumbria radio service",
-        "summary": "",
-        "meta": "Sat 5 Dec",
-        "publishedAt": "2026-12-05T07:06:48+00:00",
-        "source": "BBC",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KV0xzUlY3djVtWmtGX2RCUThPWVl1ZFRWcnFlVkduZUxOZ0NuUEg4dk83akp6YWloeERoUU9kZTBoc2tnbXdVRzZCZ1Vrc2o3X2dRWkZrUEtNd2c?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Sweden: Nobel Week Lights festival transforms Stockholm with 19 installations",
-        "summary": "",
-        "meta": "Sat 5 Dec",
-        "publishedAt": "2026-12-05T08:15:10+00:00",
-        "source": "Africanews",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMHFLd21VLWxnZVBkZTBLS1NiWm4yUGw5V1daZmhpRUhDR256Z2lwYVVERUpfaEpMRFU0N3lZeHZUUDdNQ2hTSTA1RHBFX1BpdDdDcjRPNzh6YjFfSXBpOVFUNFFKNHFWeUxVMFRXaVFRQnpPdWdsV0pFSC11LTI4N0I0UHNLejNCby1YakdOczVHck93bjB0N2dHd3M2Mmp4VmpvZGU5RHRVNENLeUlUdTBOWnpzd9IBuwFBVV95cUxOTl9COGUxRjZBT1JaMWltVjlhdlVReFdwWmwtNUc5RUhsNXRZS0FzYkp6NXJBdnQ2a1A1WUMzR1JVaWZCV2dIc1M1VDNWLWVkZldGbTVOTk1Ub2YyYUIzUlpJYlJNY0llUlpWR0E1ZTNxdnljdFlPeUxJTTFQajhHc25BWi1TRVNSaFpUV2JXRk82bkQwQUd5TkMxOTEtR1ptMS1OZVZqenJINE9fcC1mX0ppdkJOcndSQ2xr?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Swedish climate academic Andreas Malm expelled from France after arrest",
-        "summary": "",
-        "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T15:49:00+00:00",
-        "source": "The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWW12ZXkzMENpOGw5SXZ1VGp0NXdja0N1dms3RVBJbkY4a09wUFBadkRwNnRlX09YUXdzWThmdEQ3cUF2MXJwbDBoVG11a3VDTVJRUTRJZmhpMXhydElmU0ltV2ZYdE8wYl9TTHRZUUV5V0wzZkFacVRoZFVBdnJQcFFLb3lVSjFxYkpiT2RmZkdWaVFmWFY5bEtCZEo?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Sweden’s new foreign minister volunteered with the IDF: could ties with Israel improve?",
-        "summary": "",
-        "meta": "Sat 5 Dec",
-        "publishedAt": "2026-12-05T11:07:28+00:00",
-        "source": "Ynetnews",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xdXQzNHdxVFdlX2gxbzcxbXhYQjdKVU1vV3VDZUhUM1R4b3VTaUlqYWJVY2JnUnFheWdjbXVNWHVjZkZ5SGtVQlpiOFkzRmY3ZHRHcmxB?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Video. Sweden: Nobel Week Lights festival transforms Stockholm with 19 installations",
-        "summary": "",
-        "meta": "Sat 5 Dec",
-        "publishedAt": "2026-12-05T08:15:03+00:00",
-        "source": "Euronews.com",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNGxscGhDMTAyekUtUEk4QWt6YXRVcmhnakE0U1J3QkhwNWhwV3E3QlVRSVhqclBnaTd3QlZ4ampkUmpRUi1jeWpROEZyUUJRZHFJbE55R3JvRkQ4YS1Bd1pIU2xWYjNhVmt4YWN4OTluVFFrVWRUNHk4TjFDc29lbFYyUVZla2ctN0lqR2t5VnphMXU0RjRoUGZVZllHa0xTQlZOZ3pYLVl3WS1hRmU2TjRMMHlPWjhmdnc?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "France expels pro-Palestinian Swedish academic",
-        "summary": "",
-        "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T16:35:53+00:00",
-        "source": "Arab News",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdElDQ3BJSWlhR3R4OENNb2NMSjhtN1VibXVnOFI5QlBXTGZVREhLTktycmotLXFFNG11ejFiRTY0ZHAxbXpOd0NLR2M3cUxaRVA3eUpwSktQT2d5cEFTVGVqNXhCWk9GMlVQdzkyazJzbzRiLTg5aEZtNXdvdW9CX25yQ0FrTFo4anp2Y0xB?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Nicole Holmén leads Swedish podium sweep with H&M Que Sera",
-        "summary": "",
-        "meta": "Sat 5 Dec",
-        "publishedAt": "2026-12-05T06:10:48+00:00",
-        "source": "Equnews International",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSFltb3M5eDFmUEZmMUExV19UeUxDLUpWb1VfNmRfZ3NnRmNqMTl4eVpIeTRYZWNOR0J1MElubW11a21DclRBYmVSVE1jT0RReFBSOHlJbXFtNWxuQ2QyVXBwSThiWUw1Y2pmdFlsN1ozdXRfa2xkRHdNdDNMQ3BtWWFnLXl1Y3AyTThvR096SG5mbDdpOEwwNkF1MFZ3Wno2OWc?oc=5",
-        "contentType": "article"
-      }
-    ],
-    "Local news": [
-      {
-        "title": "Tickets Alert: Half-price tickets to visit Hampton Court Palace",
-        "summary": "",
-        "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T22:17:51+00:00",
-        "source": "ianVisits",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb2FrTnh5MU5ZTGtRdVBHWVNPMXVYWmJpTHlmUXhkWEl1eE1iZEE0dGtEaEZ5eGtvUzFUcnlhY1BDU2l5dmZwZEJ0UXVoU1JPLWI5SlhTR3hKM3g3anJWUWhSZGZfcUNxa1JrTjhPeEFrMHhGbFQ4bGZ2TmtERGoyejJXTm91NF9mRFdraUJXdEY1M3dGLTRDMHlULVJvc2NLQVR4QnB4bjdodw?oc=5",
-        "contentType": "article",
-        "localPublication": false,
-        "familyActivity": false,
-        "homeArea": true
-      },
-      {
-        "title": "A field in Walton-on-Thames that once housed an World War Two aircraft hangar could be turned into dozens of new homes. More here: https://bbc.in/4jAhl0o",
-        "summary": "",
-        "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T15:34:22+00:00",
-        "source": "Facebook",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMUs1N3cyU1VkWlVXZGFTX2xUSVRKX1dzVVhybW9KclhGWVBuM09VenlnZzVRLUlLd0Rma3BfODF1bTJXTTFjdnBUZEpKd0FPU1BTOGFURkRtQXFfYkFwaGV2dzVuRWJ1a3FydXJRNzVYNEZGc0JZbWZJMHk1TF9UUUJVSU41UmNNQVpQSXEtX1lkWndVMjV1Z1I3cm1kRG1QTzMzWHhZM2s3TEljeGMtMHNocGhXVzEza2dHT1FmUEhOWnRENldMS053Qm96ZXNqUFZIM3A0MA?oc=5",
-        "contentType": "article",
-        "localPublication": false,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "REVIEW: Kingston’s Rose Theatre brings mischief and mayhem with ‘The Wind in the Willows’",
-        "summary": "",
-        "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T11:19:31+00:00",
-        "source": "Kingston Nub News",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPazFTcjJXRWRTZ1oyNkhQT2RtR2ZyRnRCdHVtNVdWWXV6M1BjMC1ZMG9aUDdXSWVLUUlqU0lJVXd3ZkxMVGp2TVZOVGlJb0lJalVTay1MMzFoNncwOGZMUFp4VzhCYVBhbVNJQ3FRTlJHdUg2dVk5SUFCV0dyTklKVE01Mjh6ZEJ0TFhfUm5yZ3Nfbmo4LXJzN1hRQmlmcS1xTEQxdl9NQ2RRYVdjb0Vab2ZlbFpPU2NkdG9VZW1mRXhBdUthazZ4NzNZbkNtRDk1Wkp2d2kycVF6Qm5NRUdv?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Shop Local in Kingston | Building Maintenance",
-        "summary": "",
-        "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T08:25:53+00:00",
-        "source": "Kingston Nub News",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ySnNCcnFsTmpUU1VULThZQnhIeVJjVnBQSnJoUW1lSXdGNy1CVkFCUGNsQlpoOS00VHlBSGpqNEViMW4xZUdtMUFicUw4WjVJT0N3RUhiM3ZQMVZjVHh0UW84ck5HZFVXcFE?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Kingston footpath to close for five months during construction work",
-        "summary": "",
-        "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T05:00:00+00:00",
-        "source": "Surrey Comet",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORDhLUGh0cDlRdXhPbXExcUpKMFFjN3pzWUpGZlRheDE1NUxyM2tVb1dRekotdmN4Vk1lN1ROU0pkQy1fY09ycklpLXJPbHVhUDdmcFF6Y2NMcUgweU1GUFRuOEFRWGhkVGhjNGl3RUZUSUdmMUhnX1lDUTk1YWNFQnM4MGxNU0V2dG1LUHFMY1pZdnNZOGFYZlVoMjNHOVU?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Festive party nights and live music bring Christmas cheer to Teddington riverside venue",
-        "summary": "",
-        "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T17:37:54+00:00",
-        "source": "Teddington Nub News",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUXNsZTdhc3E4VmtiSHpUbk5URUlqMEFxc1RxN2tILWk4OVhSdHlhMFltdHlqMDdmLWdscnhvSlpVeGRHSlBqRTBlVkRiYkNlYjRSOTdVOWZrd2xJclpOdnRfWlhwQXF2bVV1U2xvN2ViOTl6N3d5SnI2YlU0czFJZ3VVVmQ2Y0c5OXROM1NoOXJGdmNOQkhaZ3FXMjkyYWc3ZVowMXp0dXRVdG9wVzBmU1N5UXJabHlxWHBZbFpRcDJmbWhjbDRMR180TnNydENSNzVRNmV1eGFFbkxxMWc?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": true,
-        "homeArea": false
-      },
-      {
-        "title": "'Already too many HGVs': Esher residents push back at plans to increase lorry traffic at council depot",
-        "summary": "",
-        "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T12:01:00+00:00",
-        "source": "Surrey Live",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZzRNamdKRUY0dC1TTFc1ZTgzRXFwR1pqWmFiUEFXVEhkRUE1WHVyVTRoQkd0Q1F2ZDAxYmNkZTJNSzVOckZ5ZW1jOThOTUJFaVhuazNfc1l1QnZ4dThTbW9zSTJrQ2hVYmthN2tJR2o5bU51NlRRdUdvYmRuZzVhZGxTRHAySWZFYVotd1BvZk3SAZYBQVVfeXFMTlVKMWZBeGJ2LTNoQmdWakJ4Mk1CWVE2V2llTjFHTjEwSnY1RGp0S3FXQVAxVEFHb2tkSW9WblVNOUVhVHp6dEJmT24wYVFVbWlTQk5Hb2N2UWhLN1BVY0duRXlhT3hWb24waFNacWw0dnpsazQ4ZWV0T1JyeF9Yb0NsLXZod0RRWnhqRktMNW5VYkh2dzRR?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "From Surbiton to the big stage – a new musical takes flight",
-        "summary": "",
-        "meta": "Wed 2 Dec",
-        "publishedAt": "2026-12-02T10:27:53+00:00",
-        "source": "Time & Leisure",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rREN6dnVwSjR0ZWN0ZHBkampoTnRncy1wbi04RzAweEh3UFBSSHZhWnd4WkFMSjcxMmQzUVREc2RQXzJfbjR5RHIzbWdRUDNtaC1nRUIyRzB2TnZQVnNoRE5rYlNlX3Z4MFByVlZNVjloOHZ2aHgxZDJSX09YUQ?oc=5",
-        "contentType": "article",
-        "localPublication": false,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Industrial unit in Sunbury-on-Thames let to new occupier following refurbishment",
-        "summary": "",
-        "meta": "Wed 2 Dec",
-        "publishedAt": "2026-12-02T06:03:44+00:00",
-        "source": "Insider Media Ltd",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWmdERllPbE5vemFaNHRLRGxrWmdYTjRRaVpUWEpBcGx6eGNORmtUTWlRTWNsc2N5NV9OR1I1eVk0SVlWZXpUZjQ2Wm05Z1EtX1hwQlU0MXJvSTNjRnYzdHh3c0FEMnhuN3NpMHc1SHhIWW5QMTVBdkhaU2huOUJnczJybzNXcjQwMVVVbUdzN213SjZYbmY2X3cybnJIZ0lZM25Ed2FNS2FKazYzWkZtRkFMUUctazVSdGpjelAwMFN6MEk?oc=5",
-        "contentType": "article",
-        "localPublication": false,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Hassle-free Christmas tree doorstep collection service to return to Teddington",
-        "summary": "",
-        "meta": "Tue 1 Dec",
-        "publishedAt": "2026-12-01T13:04:42+00:00",
-        "source": "Teddington Nub News",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTXl1VEtvTzZLaHBlZWgzaVBFTjVDS2xXVjg3dC1uR0JTeHQ0UEdHaXVXZW5jd1NvQ0h2MENyQVJSUjJIVzJ0Z21kUXhEdHJEVmdMOWMyYlJTUHVMei13bTl6dUNqRXNHcFpnbnYtVFBUR1NqX2x1V0VXbjd1OEZoUlVEeXM3WjRUT3BhTDVWZWZjcENwcDFUWngtOGs1RWx6am0xR0x3VkRicXl3NHdCbFZUUzBXN0pmZVVmMFdoZlcwZzRvTlc3cw?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": true,
-        "homeArea": false
-      },
-      {
-        "title": "Volunteer elves to collect real Christmas trees from Kingston doorsteps for charity",
-        "summary": "",
-        "meta": "Tue 1 Dec",
-        "publishedAt": "2026-12-01T13:02:34+00:00",
-        "source": "Kingston Nub News",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVU04ZTRDRjB0T0JyT2VidVpWSVh3TzRPOFZUSHp0Q2VfYnZqbjJwVktqcFZScGtkb3lUbHlXLUhTX19zZTV2TWwwM2Rrc3ppOWhJQVA4bDhXWGYxZ2NQUFJQTnBUVUsxanlhV0Z6djZKY0FCdHo0Tm1CMEtJTWh0NV9sT1I2VnhNZzl3MU0yX2taYmZZUERYaVRXUVhrNllVLWZzU2Y3QV9QWXNGWHFPcjBzT3dTRndvdk9QT3pFZHYxOUVOazA5R2pNYVQ?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": true,
-        "homeArea": false
-      },
-      {
-        "title": "Empty building in Hampton Wick set to become new shop open until late",
-        "summary": "",
-        "meta": "Tue 1 Dec",
-        "publishedAt": "2026-12-01T11:32:32+00:00",
-        "source": "Kingston Nub News",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbjZQNmdYVlBkbWhXd0ZBeEFWOUFMWWwtZ2kwelE4bjF5RUxxaHFZZFVUa2ZMX1BmUVV1QzN2Qzc5OWZ4b2UxWDJpX3ZyREllQjlSaC1VRzhac1dLR1pXbnA0N1ZhMXhrdWdmNkI3c2xneGZnbmFZczVwYldtWDZNRFhJRWhQM2pOVHFiblVjVE95NmNmdHZ2YW5rWnIxMi1wLVJIZTN5OU5fV1BKM0Q4RkR1YWRVRmlnUVE?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      }
-    ],
-    "AI": [
-      {
-        "title": "Anthropic investor warns of ‘human extinction’ in years without AI safeguards",
-        "summary": "",
-        "meta": "Sat 5 Dec",
-        "publishedAt": "2026-12-05T11:27:08+00:00",
-        "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMUxKOURPSzlKYVJNdEhITzhETlljbWFMeXhRbzF2eFVCQmdDRjlIVzlkb2lDSWNhZEtMQ0cwdzBGaFNVT05uQkZYSWVJNDFzVEVYYm1laVJhUGZqRlFjal9ONWR3cFFmMzlGbEFnd20xc2pNaHJTbm9TRVVBS283a056OXp5TUdqUm1NQjBUbE96YnY2cGhfS09ERWJKZzE0WVdGZVhpQQ?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
-        "summary": "",
-        "meta": "Sat 5 Dec",
-        "publishedAt": "2026-12-05T10:12:38+00:00",
-        "source": "The Decoder",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb2Z3YVgzUm5wRktFUmNUZVNqQ250Njd4U2Y2TDlKQ1ZFTWNaYl9zcjViS09pcmQ0b0NWRnROWks3a0g2MjVsT3djVzBuYURJZEVldXh4ajFhLXowTk1mSzlkaGgzUEswSE9STzE1LUJrTEpkTmtfNHQzTzdHTWRwcVd0YzU2QVRMTDQ4bDBUWFdTdTdqX1pjVFAzeDlZdTJtSGNJ?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Exclusive: Anthropic CEO calls for stronger regulation of AI - ABC News",
-        "summary": "",
-        "meta": "Sat 5 Dec",
-        "publishedAt": "2026-12-05T09:46:39+00:00",
-        "source": "Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTnFDeXdUaGRRY3FzRWFMbVpRbFBrVXVhOHNDWDRMaFQ1T1kzclBENEtWa3R5UDBDQktzb3Z3N0FYUjJsejBwZUY5eURuejdvaFg4eXJrSndRLWdvTGtDcVdwOFdXeHZlVWo4eXJDc3ZGWlg0aTZwak1ySWwtS3hkSzNmdVR3MEhGXzdGRDRjV3dpMzVTOFhDX0o1Z3FBSDBqamfSAacBQVVfeXFMTzVVZEpXZk9NbHhzV241am1weGozclJlMUV6WFd1VFFQSnhoLXhibFlnVnNQaGRsUm5QNjFtT2F4ZXdQUk9BN0VCbHgweEUySVhkMjRHZDROSmRoem1FUGwzTXVVd2wxZWkycDdWZld1RW5JaFJJd0tQMkx2VlkwNG9wS3Z6blByVkFpLV9lbEhjMjNSTDdoQzROTDhPbnlGbTdlRHJIUE0?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "AWS, Anthropic & OpenAI: This Week's Top Five Stories in AI",
-        "summary": "",
-        "meta": "Sat 5 Dec",
-        "publishedAt": "2026-12-05T09:30:00+00:00",
-        "source": "AI Magazine",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV3BmWlZfVFhjb3lYZVdISGU5WFJFTVczMldIc1pYd3FsYzZ2Mk9UdWpNR0NwdU1SdTgyUWZzellvSGZmUnBsUS1MUXdoMGYtQnB2VDlhay1ZQ1llTmpRQ1VzWjhBRDh0dlFDMF80RkJlZjQwSkxCWWNITGdfbGp0SE9OM0QtRDcwX1NPS3FTQk9NT0szSE1yWjJpV3RkQTJIeElKQTNXTl9qUkpiTG1BMnc4Yw?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Adobe and Microsoft Both Have to Answer Anthropic. Only 1 Looks Well Protected to Me.",
-        "summary": "",
-        "meta": "Sat 5 Dec",
-        "publishedAt": "2026-12-05T06:13:00+00:00",
-        "source": "Nasdaq",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZG84c2Z3Q0ZraGwtSTZZNnlpLUc5STYwWmRQTTdHdGpuMy03aEl4RjJxNjItcGhZa2VlcWt0dDFmZkNKcHhDR1AtUEV2VmZYN2tEUGtxb1BtZldyU1N0Yl9iNjdRckJlS1dhS0ZyVWtQSHFKcFR1SnNmUFZVeldNaE16Z0xHS1lSY2haYnJNaDZqZUF2VnFIVVJETWpwVGhiblJjSnNrSmhfZms2SVE?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Helpful, Honest, and Harmless Robots",
-        "summary": "",
-        "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T22:09:26+00:00",
-        "source": "Anthropic Alignment Science Blog",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96UDFGVngxQ2pGRnRoQWdOZEpfTGNlZmJrYnNNRjYwVy1ROTVCNGxlRFFacG1zUVRoaFppT29vSjlUenpKRkVOb0xRZWVOTEwydU9sbFBKeUZvZzh3?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Introducing mid-conversation instructions in the Gemini API",
-        "summary": "Mid-conversation instruction and tool changes preview",
-        "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T18:00:00+00:00",
-        "source": "Google",
-        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-        "contentType": "article"
-      },
-      {
-        "title": "Qwen 4-35B-A3B vs Qwen 3.6 35B-A3B: Is It 6x Cheaper?",
-        "summary": "",
-        "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T14:58:28+00:00",
-        "source": "OrcaRouter",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA2M0hsLWdFSVYzanpKcEttbmJ2NnVJaUFGZl9HTG1JQ0doejAxalR4VC01LW1aRjZ2dDZDaVRpaGR1S1Q5YzdjSDhGbG8tYnJ6RTJ3TWNlTDlYQlhIcGYwZ1NTa1dkZm1ZckRMSFlOdDVjYW8?oc=5",
-        "contentType": "article",
-        "liveChineseLab": true
-      },
-      {
-        "title": "China: MiniMax Introduces 2.74tn Parameter Model M4",
-        "summary": "",
-        "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T14:21:07+00:00",
-        "source": "AI Magazine",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWFZ2TGFlc2xicnFVNDJuU24zOXRNbGhseDR1djlrY1NGN3JrWnh0R1BLdWoxNUZ6NnhUaGNDaDlhRnV5TnA3bV94MnVuTzUwWDM5TXNaVU9rOHJDQm41VmthNmlOYUZWeUJHSk56TS16OUlqV2pRVkdUX01HMmpiVVpkQVpoTFRCZ3AyZjBnMkdHT3FST1VkZ0pJLXBibjhORVNMMmh1alhxRG9w?oc=5",
-        "contentType": "article",
-        "liveChineseLab": true
-      },
-      {
-        "title": "DeepSeek and Moonshot AI Develop Robotics AI",
-        "summary": "",
-        "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T11:29:34+00:00",
-        "source": "ForkLog",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDMmJleF9Qc0Z1YUtPTVpJMjJqT3dRelFWNGtKZmxyMkItV1N4MHNvOGdJTElWbFFqX2FOTjhfWG1mTHk2Mm9JMlAwZnJMdGNOejFiRXpPa1k3MU9GZEJQN2J3aDJYRWpmRm0zakt3eGVDbTU3RzVz?oc=5",
-        "contentType": "article",
-        "liveChineseLab": true
-      }
-    ],
-    "Fun": []
-  },
   "watchAlternatives": [
     {
       "title": "Forensics: Catching the Killer",
@@ -1509,6 +1216,315 @@
       "preferenceScore": 436.6
     }
   ],
+  "sections": {
+    "Sweden": [
+      {
+        "title": "'Don't try to fight the season': Julmys, the Swedish art of 'Christmas cosiness'",
+        "summary": "",
+        "meta": "Sat 5 Dec",
+        "publishedAt": "2026-12-05T14:00:00+00:00",
+        "source": "BBC",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZEtua3hTcW9SelRpYllNMV9qQ25jWl9KVjF3Z2VtTFhHZWtrRXhqWmlKc3dNM1NOQ1Y1RXB1bjZnc1dQOF9sRlpDbE1UU2piMHh0YnpUUk02WW82VnBSTUxzNnhXS1JraFhrQzBqVExaNVNSNFh6OFFnVWJMQlJHWEtHYUdyMnhwajgwMmJBNjFMZw?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Sweden’s new government and pro-Israel foreign minister: Could ties with Israel improve?",
+        "summary": "",
+        "meta": "Sat 5 Dec",
+        "publishedAt": "2026-12-05T11:07:28+00:00",
+        "source": "Ynetnews",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xdXQzNHdxVFdlX2gxbzcxbXhYQjdKVU1vV3VDZUhUM1R4b3VTaUlqYWJVY2JnUnFheWdjbXVNWHVjZkZ5SGtVQlpiOFkzRmY3ZHRHcmxB?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "NATO's New Arctic Land Force Practised Rapid Reinforcement of Northern Finland",
+        "summary": "",
+        "meta": "Sat 5 Dec",
+        "publishedAt": "2026-12-05T19:19:17+00:00",
+        "source": "High North News",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTUNOd3kwMmFGdFRtME1xUVRQalhHVmI2bC1TZGVOZUJ5NDc5TW1qZXMxaW4yems3cHBtQThITnlvTnk5aHVZbWJMNS0yNEwzZGRIbi0ySDlrWXhRcjkwQ0NnOERZcF9sR1c1c3k1YnpOclJNNEVCaUJoVG1SdWktTjlYR084TU8xYmt2QXlJTDRybFZXTHdxNUgzdW52c3RWOXc5a2EyTUhnVW1mWXdFV3Y5cGJDbTFOMWpfQW5NX1o?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Sweden: Nobel Week Lights festival transforms Stockholm with 19 installations",
+        "summary": "",
+        "meta": "Sat 5 Dec",
+        "publishedAt": "2026-12-05T08:15:10+00:00",
+        "source": "Africanews",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMHFLd21VLWxnZVBkZTBLS1NiWm4yUGw5V1daZmhpRUhDR256Z2lwYVVERUpfaEpMRFU0N3lZeHZUUDdNQ2hTSTA1RHBFX1BpdDdDcjRPNzh6YjFfSXBpOVFUNFFKNHFWeUxVMFRXaVFRQnpPdWdsV0pFSC11LTI4N0I0UHNLejNCby1YakdOczVHck93bjB0N2dHd3M2Mmp4VmpvZGU5RHRVNENLeUlUdTBOWnpzd9IBuwFBVV95cUxOTl9COGUxRjZBT1JaMWltVjlhdlVReFdwWmwtNUc5RUhsNXRZS0FzYkp6NXJBdnQ2a1A1WUMzR1JVaWZCV2dIc1M1VDNWLWVkZldGbTVOTk1Ub2YyYUIzUlpJYlJNY0llUlpWR0E1ZTNxdnljdFlPeUxJTTFQajhHc25BWi1TRVNSaFpUV2JXRk82bkQwQUd5TkMxOTEtR1ptMS1OZVZqenJINE9fcC1mX0ppdkJOcndSQ2xr?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Preston woman opens her home to vintage shoppers as she embraces Swedish death cleaning",
+        "summary": "",
+        "meta": "Sat 5 Dec",
+        "publishedAt": "2026-12-05T18:00:00+00:00",
+        "source": "Blog Preston",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNN3czSE1xMFJabUctUE9POEZZSm9RcHBGTkNlN1RMQVFheVl4WDJmdzNPZUI0TVltZWtXS0RDUXozang3bzlsMzhUNVlYdS1KQ25hbzRyMHJzYmZQaHB6dWtRMnJYWGltOUNUMjhKeGRjZXR4Uk0wRW14TTEyMGdpNWZRekVvcjY2NUV4aW52cVRsZnNVbnhPeTZhbEdnVXJqOVZiZ3RsX1hYNkNJcngzbFhuUzRvTVJ2U2N5MmJVbWx0UDho0gHKAUFVX3lxTE1zWllCaDJMb09PY0poMFZfeDYtZUJiLU9IQ1YyRzJhS2M0NmxIZWlCUnlwU3pDblYtMF9QX3dMZWhyYlZvNHhELVpkaFRodmVCUXBxQ0FsaVNFeTcwM3dzczYweDVLOGJxWnJoaFhfNVY3cnE1VlBxMDRTUXNZdUh2amk3b0t4LXpwODFnOENOZ1JBemRxUi1vRDR4VWMySDRaU1dWQW9zTm1tdmVWelVoalZ5RzlwRjlIdERGRkxEUXFRV3c3YzMtVVE?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Swedish climate academic Andreas Malm expelled from France after arrest",
+        "summary": "",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T15:49:00+00:00",
+        "source": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWW12ZXkzMENpOGw5SXZ1VGp0NXdja0N1dms3RVBJbkY4a09wUFBadkRwNnRlX09YUXdzWThmdEQ3cUF2MXJwbDBoVG11a3VDTVJRUTRJZmhpMXhydElmU0ltV2ZYdE8wYl9TTHRZUUV5V0wzZkFacVRoZFVBdnJQcFFLb3lVSjFxYkpiT2RmZkdWaVFmWFY5bEtCZEo?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Israel supporter Ebba Busch selected as Sweden’s next foreign minister",
+        "summary": "",
+        "meta": "Sat 5 Dec",
+        "publishedAt": "2026-12-05T16:42:06+00:00",
+        "source": "The Times of Israel",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOWkxQTF3eEVnNE45amQxSEQwM181Ml9DeFNiZVdPaHlnNTBCOFFyRWIzdndVMXNMekpiYjdXTXEyY0VrMzMwQ0tLRjZuWEFGbU1mNkhRUmhCU2I0b3Y3bkVSS3liZXpuaWpvbVVjMkFNdW53bEdsaHNDazJmUVB2eHA2dWtNWm13eHFJY0Q3bUhWdHNkb0NIemoxNjM3UdIBowFBVV95cUxNUnZNXzNmRWVaZVNUMjZrM29fTVdZSm1pTTN2MzBQUjJuVE9wSm9mV0gxVXdSYVpDYTZVSm5ZTHJJNjNsTHdIeDVyVmlYaDhuOXBISDdVc1BqOUNsN0IyRkVHeTBNY3l6RTYxRzFaUEtkRXRJOUhhckYyZGFuRi1HQTNlNGI4YTRCVkpybjlVSFllc2duOU1TbDVqN0dUVWdabXN3?oc=5",
+        "contentType": "article"
+      }
+    ],
+    "Local news": [
+      {
+        "title": "Tickets Alert: Half-price tickets to visit Hampton Court Palace",
+        "summary": "",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T22:17:51+00:00",
+        "source": "ianVisits",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb2FrTnh5MU5ZTGtRdVBHWVNPMXVYWmJpTHlmUXhkWEl1eE1iZEE0dGtEaEZ5eGtvUzFUcnlhY1BDU2l5dmZwZEJ0UXVoU1JPLWI5SlhTR3hKM3g3anJWUWhSZGZfcUNxa1JrTjhPeEFrMHhGbFQ4bGZ2TmtERGoyejJXTm91NF9mRFdraUJXdEY1M3dGLTRDMHlULVJvc2NLQVR4QnB4bjdodw?oc=5",
+        "contentType": "article",
+        "localPublication": false,
+        "familyActivity": false,
+        "homeArea": true
+      },
+      {
+        "title": "A field in Walton-on-Thames that once housed an World War Two aircraft hangar could be turned into dozens of new homes. More here: https://bbc.in/4jAhl0o",
+        "summary": "",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T15:34:22+00:00",
+        "source": "Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMUs1N3cyU1VkWlVXZGFTX2xUSVRKX1dzVVhybW9KclhGWVBuM09VenlnZzVRLUlLd0Rma3BfODF1bTJXTTFjdnBUZEpKd0FPU1BTOGFURkRtQXFfYkFwaGV2dzVuRWJ1a3FydXJRNzVYNEZGc0JZbWZJMHk1TF9UUUJVSU41UmNNQVpQSXEtX1lkWndVMjV1Z1I3cm1kRG1QTzMzWHhZM2s3TEljeGMtMHNocGhXVzEza2dHT1FmUEhOWnRENldMS053Qm96ZXNqUFZIM3A0MA?oc=5",
+        "contentType": "article",
+        "localPublication": false,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "REVIEW: Kingston’s Rose Theatre brings mischief and mayhem with ‘The Wind in the Willows’",
+        "summary": "",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T11:19:31+00:00",
+        "source": "Kingston Nub News",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPazFTcjJXRWRTZ1oyNkhQT2RtR2ZyRnRCdHVtNVdWWXV6M1BjMC1ZMG9aUDdXSWVLUUlqU0lJVXd3ZkxMVGp2TVZOVGlJb0lJalVTay1MMzFoNncwOGZMUFp4VzhCYVBhbVNJQ3FRTlJHdUg2dVk5SUFCV0dyTklKVE01Mjh6ZEJ0TFhfUm5yZ3Nfbmo4LXJzN1hRQmlmcS1xTEQxdl9NQ2RRYVdjb0Vab2ZlbFpPU2NkdG9VZW1mRXhBdUthazZ4NzNZbkNtRDk1Wkp2d2kycVF6Qm5NRUdv?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Shop Local in Kingston | Building Maintenance",
+        "summary": "",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T08:25:53+00:00",
+        "source": "Kingston Nub News",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ySnNCcnFsTmpUU1VULThZQnhIeVJjVnBQSnJoUW1lSXdGNy1CVkFCUGNsQlpoOS00VHlBSGpqNEViMW4xZUdtMUFicUw4WjVJT0N3RUhiM3ZQMVZjVHh0UW84ck5HZFVXcFE?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Kingston footpath to close for five months during construction work",
+        "summary": "",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T05:00:00+00:00",
+        "source": "Surrey Comet",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORDhLUGh0cDlRdXhPbXExcUpKMFFjN3pzWUpGZlRheDE1NUxyM2tVb1dRekotdmN4Vk1lN1ROU0pkQy1fY09ycklpLXJPbHVhUDdmcFF6Y2NMcUgweU1GUFRuOEFRWGhkVGhjNGl3RUZUSUdmMUhnX1lDUTk1YWNFQnM4MGxNU0V2dG1LUHFMY1pZdnNZOGFYZlVoMjNHOVU?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Teddington: free event offers expert advice to help cut home energy bills",
+        "summary": "",
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T16:13:27+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSTY0NEFsbzRDSGthaVNweFB1TjVkcTc1R3p4SUlLM0hyNUEwVnRKTVVJVldONnZHc3R0UWVjUmlnY0kzUnJ6M1RkVVdrMEp1ZDl6QXlieklVa05nZ2lDU21fRVlDcDVQWWZZQnRaSGJSRUg4VkcycU14S0pZSjBtLU52Y2FMN1lDYjBaa1ltWE55NXNibjRWM0RoMnFnZmNyUUExZEk2SmFmVG50M19uYkc3cDhlRDJWcHRZdmlVUHk?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "'Already too many HGVs': Esher residents push back at plans to increase lorry traffic at council depot",
+        "summary": "",
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T12:01:00+00:00",
+        "source": "Surrey Live",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZzRNamdKRUY0dC1TTFc1ZTgzRXFwR1pqWmFiUEFXVEhkRUE1WHVyVTRoQkd0Q1F2ZDAxYmNkZTJNSzVOckZ5ZW1jOThOTUJFaVhuazNfc1l1QnZ4dThTbW9zSTJrQ2hVYmthN2tJR2o5bU51NlRRdUdvYmRuZzVhZGxTRHAySWZFYVotd1BvZk3SAZYBQVVfeXFMTlVKMWZBeGJ2LTNoQmdWakJ4Mk1CWVE2V2llTjFHTjEwSnY1RGp0S3FXQVAxVEFHb2tkSW9WblVNOUVhVHp6dEJmT24wYVFVbWlTQk5Hb2N2UWhLN1BVY0duRXlhT3hWb24waFNacWw0dnpsazQ4ZWV0T1JyeF9Yb0NsLXZod0RRWnhqRktMNW5VYkh2dzRR?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "From Surbiton to the big stage – a new musical takes flight",
+        "summary": "",
+        "meta": "Wed 2 Dec",
+        "publishedAt": "2026-12-02T10:27:53+00:00",
+        "source": "Time & Leisure",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rREN6dnVwSjR0ZWN0ZHBkampoTnRncy1wbi04RzAweEh3UFBSSHZhWnd4WkFMSjcxMmQzUVREc2RQXzJfbjR5RHIzbWdRUDNtaC1nRUIyRzB2TnZQVnNoRE5rYlNlX3Z4MFByVlZNVjloOHZ2aHgxZDJSX09YUQ?oc=5",
+        "contentType": "article",
+        "localPublication": false,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Industrial unit in Sunbury-on-Thames let to new occupier following refurbishment",
+        "summary": "",
+        "meta": "Wed 2 Dec",
+        "publishedAt": "2026-12-02T06:03:44+00:00",
+        "source": "Insider Media Ltd",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWmdERllPbE5vemFaNHRLRGxrWmdYTjRRaVpUWEpBcGx6eGNORmtUTWlRTWNsc2N5NV9OR1I1eVk0SVlWZXpUZjQ2Wm05Z1EtX1hwQlU0MXJvSTNjRnYzdHh3c0FEMnhuN3NpMHc1SHhIWW5QMTVBdkhaU2huOUJnczJybzNXcjQwMVVVbUdzN213SjZYbmY2X3cybnJIZ0lZM25Ed2FNS2FKazYzWkZtRkFMUUctazVSdGpjelAwMFN6MEk?oc=5",
+        "contentType": "article",
+        "localPublication": false,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Empty building in Hampton Wick set to become new shop open until late",
+        "summary": "",
+        "meta": "Tue 1 Dec",
+        "publishedAt": "2026-12-01T17:31:34+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMENQUjQxSkxSWUVTbC0wVWEtaHg3MDZXMHV1N255LW5faFZkSHBxekRGRkp2TDFqXzZnbXZadHBVS1FwaklIVUhqMUpDZW15TWROX1BSOXowejhiLTlQMUhjVmJ1eU5rUldDNk5PNnIyWmZIUl9tSnVfQzREa0g2dDNhdnIzZ2FreGpjSm4teXhyNGZmTTVqNFBXc01QeWxGN0RYY0lrbENQUV84NkRmN0VJVVZIMEQ1a1hjMA?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Hassle-free Christmas tree doorstep collection service to return to Teddington",
+        "summary": "",
+        "meta": "Tue 1 Dec",
+        "publishedAt": "2026-12-01T13:04:42+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTXl1VEtvTzZLaHBlZWgzaVBFTjVDS2xXVjg3dC1uR0JTeHQ0UEdHaXVXZW5jd1NvQ0h2MENyQVJSUjJIVzJ0Z21kUXhEdHJEVmdMOWMyYlJTUHVMei13bTl6dUNqRXNHcFpnbnYtVFBUR1NqX2x1V0VXbjd1OEZoUlVEeXM3WjRUT3BhTDVWZWZjcENwcDFUWngtOGs1RWx6am0xR0x3VkRicXl3NHdCbFZUUzBXN0pmZVVmMFdoZlcwZzRvTlc3cw?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": true,
+        "homeArea": false
+      },
+      {
+        "title": "Volunteer elves to collect real Christmas trees from Kingston doorsteps for charity",
+        "summary": "",
+        "meta": "Tue 1 Dec",
+        "publishedAt": "2026-12-01T13:02:34+00:00",
+        "source": "Kingston Nub News",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVU04ZTRDRjB0T0JyT2VidVpWSVh3TzRPOFZUSHp0Q2VfYnZqbjJwVktqcFZScGtkb3lUbHlXLUhTX19zZTV2TWwwM2Rrc3ppOWhJQVA4bDhXWGYxZ2NQUFJQTnBUVUsxanlhV0Z6djZKY0FCdHo0Tm1CMEtJTWh0NV9sT1I2VnhNZzl3MU0yX2taYmZZUERYaVRXUVhrNllVLWZzU2Y3QV9QWXNGWHFPcjBzT3dTRndvdk9QT3pFZHYxOUVOazA5R2pNYVQ?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": true,
+        "homeArea": false
+      }
+    ],
+    "AI": [
+      {
+        "title": "I had Gemini and Claude build my family a bill-splitting app; we only kept one",
+        "summary": "",
+        "meta": "Sat 5 Dec",
+        "publishedAt": "2026-12-05T18:45:10+00:00",
+        "source": "Android Police",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdVVsYm1nMWppVURITXBKQ3huZkxpZXViRDZEQURzWktRaUFEWEhjMkFjbXJlSW1RY3B1YzlfZHVELTE5b3UzSjVfNHdiemd1SDU4a0tkZUNpSHRZVnlvZVVncVc3Y2pNd25FNWpQNENucFNmSE9fNFB1X0QwV0F0Mm9BT1V0SGY1aXBVM0pFMVVjQjZ6eDhZ?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Anthropic and OpenAI 'agressively' changing their systems to cope with AI advances",
+        "summary": "",
+        "meta": "Sat 5 Dec",
+        "publishedAt": "2026-12-05T18:01:50+00:00",
+        "source": "Sky News",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUlBTWmxkMy1rZURHc0gybk1uSl9DR0VzRHFDNERuaE1Wd29xN1ZBVm9SRG1VdHZvY3N3NnhCLWhCb205aUhkTlJrcTdkYVRYR1NxMnhFQVJ0WUxyQmY5ajRCVl9KTlVGUjRYNnVteThnUmJZaFh1WmhOc1N3eFBvU2paZFBxX3o1cUxpN0ljWWJRLUpXaU8wbHZ5NkdrUldnY1Fkbnh6bVNRdGV4cmJWRHVJbUFfRW8?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "SpaceX and Anthropic Were the 2 Biggest IPOs This Year. Here’s the One I’d Buy Today",
+        "summary": "",
+        "meta": "Sat 5 Dec",
+        "publishedAt": "2026-12-05T17:50:00+00:00",
+        "source": "Nasdaq",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ216VWNDVEJ2eHhWUmREdFJfQnl4dS1PX3lBbU9kaVRqSjJXNkZJaU1uN1lCYmFfc3hQV0thX20yMDBvdUVsYzNyUmN4enhDMlpVdGRqb0ZlSFkyY3VWR1pVdnp1Y29yMmx2WGVLX1h4N00ydDJqbU5hY21UMjBwcnJ0TkROQWZPM2IyeS05NkZXSnMxZkQ3OXdwcFduN19OX3c?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "summary": "",
+        "meta": "Sat 5 Dec",
+        "publishedAt": "2026-12-05T17:35:04+00:00",
+        "source": "OpenAI",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xSEIwcG4ycnFXZUJOQmVkYWxsX2lMbngyQ1FtbWo1VzFwRWczWWhVMHktaksyZXgxQTFBbXF4T1RyVkNETjJXYTZseHZlSUNmdEZVaTJSLTVkdXFiVTNFNTlIbFpfZ3FmcC1QdjF5NDVic2ZLdU45eGN3?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Introducing mid-conversation instructions in the Gemini API",
+        "summary": "Mid-conversation instruction and tool changes preview",
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T18:00:00+00:00",
+        "source": "Google",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+        "contentType": "article"
+      },
+      {
+        "title": "The latest AI news we announced in November 2026",
+        "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T17:00:00+00:00",
+        "source": "Google",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+        "contentType": "article"
+      },
+      {
+        "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+        "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+        "meta": "Sat 5 Dec",
+        "publishedAt": "2026-12-05T18:51:03+00:00",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+        "contentType": "article"
+      },
+      {
+        "title": "Qwen 4-35B-A3B vs Qwen 3.6 35B-A3B: Is It 6x Cheaper?",
+        "summary": "",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T14:58:28+00:00",
+        "source": "OrcaRouter",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA2M0hsLWdFSVYzanpKcEttbmJ2NnVJaUFGZl9HTG1JQ0doejAxalR4VC01LW1aRjZ2dDZDaVRpaGR1S1Q5YzdjSDhGbG8tYnJ6RTJ3TWNlTDlYQlhIcGYwZ1NTa1dkZm1ZckRMSFlOdDVjYW8?oc=5",
+        "contentType": "article",
+        "liveChineseLab": true
+      },
+      {
+        "title": "China: MiniMax Introduces 2.74tn Parameter Model M4",
+        "summary": "",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T14:21:07+00:00",
+        "source": "AI Magazine",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWFZ2TGFlc2xicnFVNDJuU24zOXRNbGhseDR1djlrY1NGN3JrWnh0R1BLdWoxNUZ6NnhUaGNDaDlhRnV5TnA3bV94MnVuTzUwWDM5TXNaVU9rOHJDQm41VmthNmlOYUZWeUJHSk56TS16OUlqV2pRVkdUX01HMmpiVVpkQVpoTFRCZ3AyZjBnMkdHT3FST1VkZ0pJLXBibjhORVNMMmh1alhxRG9w?oc=5",
+        "contentType": "article",
+        "liveChineseLab": true
+      },
+      {
+        "title": "DeepSeek and Moonshot AI Develop Robotics AI",
+        "summary": "",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T11:29:34+00:00",
+        "source": "ForkLog",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDMmJleF9Qc0Z1YUtPTVpJMjJqT3dRelFWNGtKZmxyMkItV1N4MHNvOGdJTElWbFFqX2FOTjhfWG1mTHk2Mm9JMlAwZnJMdGNOejFiRXpPa1k3MU9GZEJQN2J3aDJYRWpmRm0zakt3eGVDbTU3RzVz?oc=5",
+        "contentType": "article",
+        "liveChineseLab": true
+      }
+    ],
+    "Fun": []
+  },
   "refreshStatus": {
     "date": "2026-12-05",
     "degraded": false,
