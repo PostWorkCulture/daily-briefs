@@ -1,7 +1,11 @@
 {
   "date": "2026-12-06",
-  "degraded": false,
-  "carriedForward": {},
+  "degraded": true,
+  "carriedForward": {
+    "arsenal.lastResult": "latest result incomplete (summary)"
+  },
   "toppedUpSections": {},
-  "failedSteps": {}
+  "failedSteps": {
+    "finalize_arsenal.py": "finalize_arsenal.py exited 1:     main()\n  File \"/home/runner/work/daily-briefs/daily-briefs/scripts/finalize_arsenal.py\", line 1003, in main\n    apply_last_result_fallback(payload)\n  File \"/home/runner/work/daily-briefs/daily-briefs/scripts/finalize_arsenal.py\", line 911, in apply_last_result_fallback\n    raise RuntimeError(\nRuntimeError: Arsenal lastResult disagrees with trusted same-day result news"
+  }
 }
