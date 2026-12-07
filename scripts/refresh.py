@@ -279,8 +279,8 @@ FACT_IMAGE_CACHED_MIN = (1920, 900)
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
 # 7 Dec 2026: no fact picture since 5 Dec. All 15 candidates failed fast with
 # HTTPError (the size lookup evidently failed, leaving only the refused ?width=2400
-# link), and the text-only fallback (Noh) was refused although its 1,920 x 1,303
-# rendition downloaded, because its original was under 2,200 px. Now the standard
+# link); the text-only fallback (Noh) was rightly refused: its original is only
+# 1,500 px, so the 1,920 px copy was upscaled. Now the standard
 # 1,920 px Special:Redirect link is tried when the lookup fails, and the rule is
 # simply the published size: at least 1,920 x 900 (what validate_brief checks).
 _COMMONS_INFO: dict[str, dict | None] = {}
@@ -549,7 +549,7 @@ def cache_world_fact_image(fact: dict) -> None:
         if image is None:
             raise ValueError("no picture")
         need = fact_picture_minimum(fact)
-        if image.width < need[0] or image.height < need[1]:
+        if fact_picture_too_small(fact) or image.width < need[0] or image.height < need[1]:
             raise ValueError(f"picture is {image.width}x{image.height}, below {need[0]}x{need[1]}")
         image.save(output, "WEBP", quality=88, method=6)
     except Exception as exc:

@@ -8,10 +8,11 @@
 
 ## 7 December 2026: Fact of the day picture restored
 
-- **Found while checking the quiz**: no fact picture since 5 Dec (Gagaku 5 Dec, Kecak 6 Dec, Noh 7 Dec). The 7 Dec refresh log shows all 15 candidates failing fast with `HTTPError` (the Commons size lookup evidently failed, so only the refused `?width=2400` link was tried), and the text-only fallback (Noh) was refused although its 1,920 × 1,303 rendition downloaded, because its original was under 2,200 px.
+- **Found while checking the quiz**: no fact picture since 5 Dec (Gagaku 5 Dec, Kecak 6 Dec, Noh 7 Dec). The 7 Dec refresh log shows all 15 candidates failing fast with `HTTPError` (the Commons size lookup evidently failed, so only the refused `?width=2400` link was tried), The text-only fallback (Noh) was rightly refused: its original is only 1,500 px wide, so the 1,920 px copy was upscaled.
 - `scripts/refresh.py`: `standard_width_link()` tries the 1,920 px `Special:Redirect` link when the size lookup fails; the size rule is now the published size only (at least 1,920 × 900, as `validate_brief.py` already checks; originals of 1,920–2,199 px are no longer skipped); the warning names the HTTP status.
 - Tests: the standard-width link is tried first without a size lookup; a 2,000 px original is accepted, a 1,600 px one is not. 233 tests pass.
-- **Unverified** until the push-triggered refresh: the cause of the failed size lookups on the runner (the sandbox gets HTTP 429 from Wikimedia, so it cannot be reproduced here).
+- **Verified** by the push-triggered refresh (run 47849821366, 15:06 UTC): the size lookup worked, Noh was skipped for its 1,500 px original, and `georgia-polyphonic-singing-ensemble-basiani` was published with a cached 1,920 × 1,280 picture (today's fact therefore changed mid-day). The cause of the earlier failed lookups on the runner is unverified (the sandbox gets HTTP 429 from Wikimedia).
+- Follow-up: the cache step keeps the original-size check, so an upscaled copy of a small original is never published.
 
 ## 4 December 2026: TV Picks follow Pete's crime and police list (master brief v7.25)
 
