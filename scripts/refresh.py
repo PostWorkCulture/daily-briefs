@@ -277,6 +277,12 @@ _FACT_IMAGES: dict[str, "Image.Image"] = {}
 FACT_IMAGE_RENDITION = 1920
 FACT_IMAGE_CACHED_MIN = (1920, 900)
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
+# 7 Dec 2026: no fact picture since 5 Dec. All 15 candidates failed fast with
+# HTTPError (the size lookup evidently failed, leaving only the refused ?width=2400
+# link), and the text-only fallback (Noh) was refused although its 1,920 x 1,303
+# rendition downloaded, because its original was under 2,200 px. Now the standard
+# 1,920 px Special:Redirect link is tried when the lookup fails, and the rule is
+# simply the published size: at least 1,920 x 900 (what validate_brief checks).
 _COMMONS_INFO: dict[str, dict | None] = {}
 
 
@@ -348,13 +354,20 @@ def commons_rendition(url: str, width: int = FACT_IMAGE_RENDITION) -> str:
 def fact_picture_too_small(item: dict) -> bool:
     """True when the Commons API says the original is below the minimum."""
     info = commons_image_info(str(item.get("image") or ""))
-    return bool(info) and (info["width"] < FACT_IMAGE_MIN[0] or info["height"] < FACT_IMAGE_MIN[1])
+    return bool(info) and (info["width"] < FACT_IMAGE_CACHED_MIN[0] or info["height"] < FACT_IMAGE_CACHED_MIN[1])
 
 
 def fact_picture_minimum(item: dict) -> tuple[int, int]:
-    """Minimum size of the downloaded picture: the 1,920 px rendition of a checked
-    Commons original, or the full 2,200 x 1,000 for anything else."""
-    return FACT_IMAGE_CACHED_MIN if commons_image_info(str(item.get("image") or "")) else FACT_IMAGE_MIN
+    """Minimum size of the downloaded picture (the published 1,920 px rendition)."""
+    return FACT_IMAGE_CACHED_MIN
+
+
+def standard_width_link(src: str, width: int = FACT_IMAGE_RENDITION) -> str:
+    """The Special:Redirect/FilePath link at a standard thumbnail width ('' otherwise)."""
+    if not commons_title(src):
+        return ""
+    base = src.split("?", 1)[0]
+    return f"{base}?width={width}"
 
 
 def download_fact_image(item: dict):
@@ -362,7 +375,7 @@ def download_fact_image(item: dict):
     if not src.startswith("https://"):
         return None
     info = commons_image_info(src)
-    urls = [commons_rendition(info["url"]) if info else "", src]
+    urls = [commons_rendition(info["url"]) if info else "", standard_width_link(src), src]
     last_error: Exception | None = None
     for url in dict.fromkeys(u for u in urls if u):
         try:
@@ -381,12 +394,13 @@ def check_fact_image(item: dict) -> bool:
         return True
     if fact_picture_too_small(item):
         info = commons_image_info(str(item.get("image") or ""))
-        warn("World fact image", f"{fid}: original picture is {info['width']}x{info['height']}, below {FACT_IMAGE_MIN[0]}x{FACT_IMAGE_MIN[1]}; fact skipped")
+        warn("World fact image", f"{fid}: original picture is {info['width']}x{info['height']}, below {FACT_IMAGE_CACHED_MIN[0]}x{FACT_IMAGE_CACHED_MIN[1]}; fact skipped")
         return False
     try:
         image = download_fact_image(item)
     except Exception as exc:
-        warn("World fact image", f"{fid}: picture unavailable ({type(exc).__name__}); fact skipped")
+        status = getattr(getattr(exc, "response", None), "status_code", "")
+        warn("World fact image", f"{fid}: picture unavailable ({type(exc).__name__} {status}".rstrip() + "); fact skipped")
         return False
     need = fact_picture_minimum(item)
     if image is None or image.width < need[0] or image.height < need[1]:
@@ -535,7 +549,7 @@ def cache_world_fact_image(fact: dict) -> None:
         if image is None:
             raise ValueError("no picture")
         need = fact_picture_minimum(fact)
-        if fact_picture_too_small(fact) or image.width < need[0] or image.height < need[1]:
+        if image.width < need[0] or image.height < need[1]:
             raise ValueError(f"picture is {image.width}x{image.height}, below {need[0]}x{need[1]}")
         image.save(output, "WEBP", quality=88, method=6)
     except Exception as exc:

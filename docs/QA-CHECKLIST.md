@@ -48,6 +48,7 @@ After every material change, report: Missing; Unexpectedly changed; Newly added;
 ## Resilience
 
 - [ ] `data/refresh-status.json` and `refreshStatus` in both profiles list every carried-forward component, topped-up section and failed step for today; nothing carried is older than the previous edition.
+- [ ] Geography quiz (v7.26): questions are about population, wars, name changes, what countries are famous for and food; hardly any rivers, seas or lakes.
 - [ ] TV Picks (v7.25): every pick is a crime/murder/scandal documentary, a police series, a new Apple TV+ series or season, or a new season of a top show; no sci-fi, sport or generic thrillers.
 - [ ] A single failing component (Arsenal, TV Picks, weather, one news feed) does not stop publication; only the fact no-repeat rule or an unreadable previous edition may.
 

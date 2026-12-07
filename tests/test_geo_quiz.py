@@ -43,6 +43,14 @@ class GeoQuizCatalogueTests(unittest.TestCase):
         for d in days:
             self.assertEqual(len({q["answer"] for q in d}), 3)
 
+    def test_few_water_questions_from_7_december(self):
+        # Pete, 7 Dec 2026: too many river/sea questions; prefer population, wars,
+        # name changes, what countries are famous for and cuisine.
+        import re
+        water = re.compile(r"\b(?:rivers?|seas?|oceans?|lakes?|loch|straits?|gulf|bay|delta|fjords?|falls|canal|lagoon|flows?)\b", re.I)
+        upcoming = self.questions[24:]  # day 8 (7 Dec) onwards
+        self.assertLessEqual(sum(bool(water.search(q["question"])) for q in upcoming), 3)
+
 
 if __name__ == "__main__":
     unittest.main()

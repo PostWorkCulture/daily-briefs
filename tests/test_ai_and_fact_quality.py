@@ -133,6 +133,34 @@ class FactImageTests(unittest.TestCase):
         self.assertEqual((image.width, image.height), (2560, 1600))
         self.assertEqual(len(sleeps), 1)
 
+    def test_standard_width_link_used_when_size_lookup_fails(self):
+        # 7 Dec 2026: with no API size, the old ?width=2400 link was the only try (HTTP 400).
+        src = "https://commons.wikimedia.org/wiki/Special:Redirect/file/Murano_Glass_Beads.jpg?width=2400"
+        self.assertEqual(refresh.standard_width_link(src),
+                         "https://commons.wikimedia.org/wiki/Special:Redirect/file/Murano_Glass_Beads.jpg?width=1920")
+        buf = BytesIO(); Image.new("RGB", (1920, 1303)).save(buf, "JPEG")
+        class Refused:
+            status_code = 400; headers = {}
+            def raise_for_status(self): raise refresh.requests.HTTPError("400")
+        class Ok:
+            status_code = 200; headers = {}; content = buf.getvalue()
+            def raise_for_status(self): pass
+        asked = []
+        refresh._FACT_IMAGES.clear()
+        with patch.object(refresh.requests, "get", lambda url, **k: asked.append(url) or (Ok() if "width=1920" in url else Refused())), \
+                patch.object(refresh, "commons_image_info", lambda src: None), \
+                patch.object(refresh, "warn", lambda *a, **k: None):
+            self.assertTrue(refresh.check_fact_image({"id": "beads", "image": src}))
+        self.assertTrue(asked[0].endswith("?width=1920"))
+        refresh._FACT_IMAGES.clear()
+
+    def test_original_between_1920_and_2200_is_accepted(self):
+        # 7 Dec 2026: Noh (rendition 1,920 x 1,303) was refused for a sub-2,200 px original.
+        with patch.object(refresh, "commons_image_info", lambda src: {"width": 2000, "height": 1357, "url": "u"}):
+            self.assertFalse(refresh.fact_picture_too_small({"image": "x"}))
+        with patch.object(refresh, "commons_image_info", lambda src: {"width": 1600, "height": 1000, "url": "u"}):
+            self.assertTrue(refresh.fact_picture_too_small({"image": "x"}))
+
 
 if __name__ == "__main__":
     unittest.main()

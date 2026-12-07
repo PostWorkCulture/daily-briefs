@@ -1,10 +1,16 @@
 # MASTER BRIEF - CURRENT
 
-Version 7.25, 4 December 2026. Owner: Pete.
+Version 7.26, 7 December 2026. Owner: Pete.
 Repo: PostWorkCulture/daily-briefs
 Live: https://postworkculture.github.io/daily-briefs/
 
 This is the single source of truth. Preserve every requirement unless Pete explicitly supersedes it. Never change or remove an unrelated section, route, control, field, data source, link, colour treatment, or responsive behaviour. Flag conflicts before editing. Update this file and CHANGELOG.md after approved specification changes. Run QA-CHECKLIST.md after material work.
+
+## Geography quiz themes (v7.26, 7 December 2026)
+
+- Pete: "There's too many questions about rivers/seas in the quiz and not that interested in them. I want population, wars, changes of name, countries famous for, cuisine – interesting things."
+- From 7 December the quiz has almost no river, sea, lake, strait or ocean questions: 75 such questions (51 Europe, 24 world) were replaced in place by questions on population, wars, name changes, what countries are famous for and food. The daily pattern (mostly 2 Europe + 1 world) and the 267-question cycle are unchanged. New questions should follow these themes. Wikipedia source links are unverified from the sandbox.
+- Fact of the day picture (7 December 2026): the published picture must be at least 1,920 × 900 (the standard 1,920 px Wikimedia rendition); the original no longer has to be 2,200 px wide.
 
 ## TV Picks: crime, scandal, police and big new seasons (v7.25, 4 December 2026)
 

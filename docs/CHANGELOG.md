@@ -1,3 +1,18 @@
+## 7 December 2026: Geography quiz on population, wars, name changes, fame and food (master brief v7.26)
+
+- **Pete**: "There's too many questions about rivers/seas in the quiz and not that interested in them." Then: "I want population, wars, changes of name, countries famous for, cuisine – interesting things."
+- `data/geo-quiz.json`: from today's set (index 24, 7 Dec) onward, 75 water-themed questions (rivers, seas, lakes, straits, oceans, waterfalls, canals) were replaced in the same slots and regions (51 Europe, 24 world) by new questions: name changes (Leningrad, Stalingrad, Constantinople, Kristiania, Siam, Ceylon, Burma, Saigon, Bombay, Persia, Zaire…), wars (Waterloo, Winter War, Hastings, Westphalia, Falklands, Opium Wars, Korean armistice…), population (UK, Sweden, Iceland, Malta, Berlin, Vatican, USA, Indonesia), famous for (sauna, Lego, fado, flamenco, Rubik's Cube, tulip mania, Oktoberfest, ABBA, Bollywood, Sudan's pyramids…) and cuisine (paella, goulash, pierogi, moussaka, Sachertorte, haggis, borscht, kimchi, ceviche, pho, poutine, tacos al pastor…). Same-day answers stay distinct; the cycle stays 267 questions. Today's quiz changed mid-day, so answers already given today no longer show.
+- Already-played days (29 Nov–6 Dec) are unchanged. Three remaining questions only mention water in passing (Baku, the Caucasus, Finland's lakes).
+- `tests/test_geo_quiz.py`: at most 3 water-themed questions from 7 Dec onward.
+- **Unverified**: facts written from knowledge; Wikipedia links not opened from the sandbox.
+
+## 7 December 2026: Fact of the day picture restored
+
+- **Found while checking the quiz**: no fact picture since 5 Dec (Gagaku 5 Dec, Kecak 6 Dec, Noh 7 Dec). The 7 Dec refresh log shows all 15 candidates failing fast with `HTTPError` (the Commons size lookup evidently failed, so only the refused `?width=2400` link was tried), and the text-only fallback (Noh) was refused although its 1,920 × 1,303 rendition downloaded, because its original was under 2,200 px.
+- `scripts/refresh.py`: `standard_width_link()` tries the 1,920 px `Special:Redirect` link when the size lookup fails; the size rule is now the published size only (at least 1,920 × 900, as `validate_brief.py` already checks; originals of 1,920–2,199 px are no longer skipped); the warning names the HTTP status.
+- Tests: the standard-width link is tried first without a size lookup; a 2,000 px original is accepted, a 1,600 px one is not. 233 tests pass.
+- **Unverified** until the push-triggered refresh: the cause of the failed size lookups on the runner (the sandbox gets HTTP 429 from Wikimedia, so it cannot be reproduced here).
+
 ## 4 December 2026: TV Picks follow Pete's crime and police list (master brief v7.25)
 
 - **Pete**: "TV picks should be: Crime Documentaries / New Apple Series or new season of existing top 10 announced / Any crime or scandal docs / Murder docs / Police series like 24 hours in custody or similar etc."
