@@ -32,7 +32,7 @@
       {
         "date": "2026-12-07",
         "high": 8,
-        "low": 6,
+        "low": 5,
         "summary": "Overcast",
         "condition": "Overcast",
         "rainChance": 4,
@@ -62,31 +62,31 @@
         "low": 8,
         "summary": "Light rain",
         "condition": "Light rain",
-        "rainChance": 70,
+        "rainChance": 60,
         "source": "Met Office"
       },
       {
         "date": "2026-12-11",
         "high": 10,
-        "low": 5,
+        "low": 7,
         "summary": "Cloudy",
         "condition": "Cloudy",
-        "rainChance": 30,
+        "rainChance": 40,
         "source": "Met Office"
       },
       {
         "date": "2026-12-12",
         "high": 9,
         "low": 6,
-        "summary": "Overcast",
-        "condition": "Overcast",
+        "summary": "Mist",
+        "condition": "Mist",
         "rainChance": 50,
         "source": "Met Office"
       },
       {
         "date": "2026-12-13",
         "high": 10,
-        "low": 6,
+        "low": 5,
         "summary": "Cloudy",
         "condition": "Cloudy",
         "rainChance": 40,
@@ -105,31 +105,36 @@
         "time": "15:00",
         "temp": 8,
         "rainChance": 4,
-        "condition": "Overcast"
+        "condition": "Overcast",
+        "earlier": true
       },
       {
         "time": "16:00",
         "temp": 8,
         "rainChance": 4,
-        "condition": "Overcast"
+        "condition": "Overcast",
+        "earlier": true
       },
       {
         "time": "17:00",
         "temp": 8,
         "rainChance": 4,
-        "condition": "Overcast"
+        "condition": "Overcast",
+        "earlier": true
       },
       {
         "time": "18:00",
         "temp": 7,
         "rainChance": 4,
-        "condition": "Overcast"
+        "condition": "Overcast",
+        "earlier": true
       },
       {
         "time": "19:00",
         "temp": 7,
         "rainChance": 4,
-        "condition": "Overcast"
+        "condition": "Overcast",
+        "earlier": true
       },
       {
         "time": "20:00",
@@ -139,7 +144,7 @@
       },
       {
         "time": "21:00",
-        "temp": 7,
+        "temp": 8,
         "rainChance": 4,
         "condition": "Overcast"
       },
