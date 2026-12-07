@@ -1,5 +1,5 @@
 {
-  "updatedLabel": "Monday, 7 December 2026 · refreshed 3:06pm",
+  "updatedLabel": "Monday, 7 December 2026 · refreshed 3:12pm",
   "edition": {
     "date": "2026-12-07",
     "slot": "afternoon",
@@ -21,20 +21,18 @@
     "locationContext": "Tbilisi and Svaneti · Georgia, Caucasus",
     "date": "2026-12-07",
     "sequence": 99,
-    "localImage": "assets/scenery/world-fact.webp?v=0a93de97aeb4",
-    "imageWidth": 1920,
-    "imageHeight": 1280
+    "localImage": "assets/scenery/world-fact.webp?v=0a93de97aeb4"
   },
   "weather": {
     "temp": "8°",
-    "summary": "Mist",
-    "condition": "Mist",
+    "summary": "Overcast",
+    "condition": "Overcast",
     "currentRainChance": 4,
     "daily": [
       {
         "date": "2026-12-07",
         "high": 8,
-        "low": 5,
+        "low": 6,
         "summary": "Overcast",
         "condition": "Overcast",
         "rainChance": 4,
@@ -64,16 +62,16 @@
         "low": 8,
         "summary": "Light rain",
         "condition": "Light rain",
-        "rainChance": 60,
+        "rainChance": 70,
         "source": "Met Office"
       },
       {
         "date": "2026-12-11",
         "high": 10,
-        "low": 6,
+        "low": 5,
         "summary": "Cloudy",
         "condition": "Cloudy",
-        "rainChance": 40,
+        "rainChance": 30,
         "source": "Met Office"
       },
       {
@@ -82,7 +80,7 @@
         "low": 6,
         "summary": "Overcast",
         "condition": "Overcast",
-        "rainChance": 40,
+        "rainChance": 50,
         "source": "Met Office"
       },
       {
@@ -91,7 +89,7 @@
         "low": 6,
         "summary": "Cloudy",
         "condition": "Cloudy",
-        "rainChance": 30,
+        "rainChance": 40,
         "source": "Met Office"
       }
     ],
@@ -113,25 +111,25 @@
         "time": "16:00",
         "temp": 8,
         "rainChance": 4,
-        "condition": "Mist"
+        "condition": "Overcast"
       },
       {
         "time": "17:00",
         "temp": 8,
         "rainChance": 4,
-        "condition": "Mist"
+        "condition": "Overcast"
       },
       {
         "time": "18:00",
         "temp": 7,
         "rainChance": 4,
-        "condition": "Mist"
+        "condition": "Overcast"
       },
       {
         "time": "19:00",
         "temp": 7,
         "rainChance": 4,
-        "condition": "Mist"
+        "condition": "Overcast"
       },
       {
         "time": "20:00",
@@ -143,7 +141,7 @@
         "time": "21:00",
         "temp": 7,
         "rainChance": 4,
-        "condition": "Mist"
+        "condition": "Overcast"
       },
       {
         "time": "22:00",
@@ -403,21 +401,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "FULL DAYS",
-      "summary": "",
-      "url": "",
-      "start": "2026-12-21T00:00:00+00:00",
-      "end": "2027-01-01T00:00:00+00:00",
-      "date": "2026-12-21",
-      "time": "All day",
-      "allDay": true,
-      "color": "#7ae7bf",
-      "colorId": "2",
-      "googleEventId": "3v3g7b8i8ak713e7kb0udbupru",
-      "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
-    {
       "title": "Pete Office",
       "summary": "",
       "url": "",
@@ -445,6 +428,21 @@
       "colorId": null,
       "googleEventId": "6o0e4m1jmitqlmslvre7r3rbf6",
       "calendarColorSource": "calendar-default",
+      "feed": "4886e929"
+    },
+    {
+      "title": "FULL DAYS",
+      "summary": "",
+      "url": "",
+      "start": "2026-12-21T00:00:00+00:00",
+      "end": "2027-01-01T00:00:00+00:00",
+      "date": "2026-12-21",
+      "time": "All day",
+      "allDay": true,
+      "color": "#7ae7bf",
+      "colorId": "2",
+      "googleEventId": "3v3g7b8i8ak713e7kb0udbupru",
+      "calendarColorSource": "google",
       "feed": "4886e929"
     },
     {
@@ -1521,10 +1519,16 @@
     "date": "2026-12-07",
     "degraded": true,
     "carriedForward": {
+      "sections.AI": "refresh.py failed; previous edition's stories kept",
+      "sections.Arsenal news": "refresh.py failed; previous edition's stories kept",
+      "sections.Fun": "refresh.py failed; previous edition's stories kept",
+      "sections.Local news": "refresh.py failed; previous edition's stories kept",
+      "sections.Sweden": "refresh.py failed; previous edition's stories kept",
       "arsenal.lastResult": "latest result incomplete (summary, stadium)"
     },
     "toppedUpSections": {},
     "failedSteps": {
+      "refresh.py": "refresh.py timed out after 600s",
       "finalize_arsenal.py": "finalize_arsenal.py exited 1:     main()\n  File \"/home/runner/work/daily-briefs/daily-briefs/scripts/finalize_arsenal.py\", line 1003, in main\n    apply_last_result_fallback(payload)\n  File \"/home/runner/work/daily-briefs/daily-briefs/scripts/finalize_arsenal.py\", line 870, in apply_last_result_fallback\n    raise RuntimeError(\nRuntimeError: Arsenal lastResult is incomplete; refusing to publish without summary, stadium; parsed result={\"date\": \"2026-12-06T16:30:00+00:00\", \"dateLabel\": \"Sun 6 Dec\", \"opponent\": \"Tottenham Hotspur\", \"arsenalScore\": 1, \"opponentScore\": 1, \"result\": \"1–1\", \"source\": \"Arsenal.com\", \"url\": \"https://news.google.com/rss/articles/CBMihAFBVV95cUxOZm1lck9CUzU3WF9sOGN5UkFWZDc5ckhNa2k4NFBCa2E5ZlJUQTk0YjBfRXJnNDRQX2tNd3F3SlQzVHhEVlp4N1dwVUwzZTV4dWs1ZWRBcXJWLUhwbkZlbGRCbGdyZmhXSmlYeHBSWEFCMUlOVDFzd1Y4bzVfajl6aG9NV2Q?oc=5\"}"
     }
   }
