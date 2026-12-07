@@ -1,3 +1,7 @@
+## 7 December 2026: Header unchanged
+
+- **Pete**: "Top of the page fine." The header keeps the edition name and date; no build change.
+
 ## 7 December 2026: Geography quiz on population, wars, name changes, fame and food (master brief v7.26)
 
 - **Pete**: "There's too many questions about rivers/seas in the quiz and not that interested in them." Then: "I want population, wars, changes of name, countries famous for, cuisine – interesting things."
