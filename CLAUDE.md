@@ -75,7 +75,7 @@ Never record invented data, sources or test results. Mark anything unverified as
 
 ## 6. Decision log (Pete's decisions, newest first)
 
-- **7 Dec 2026**: Top of the page is fine as it is (edition name and date stay; only the footer refresh line went in v7.24).
+- **7 Dec 2026**: Top of the page is fine as it is (edition name and date stay; only the footer refresh line went in v7.24). Sofia's AI section now looks fine (closes the 4 Dec query; no build change, so likely a stale cached copy).
 - **7 Dec 2026 (v7.26)**: Too many river/sea quiz questions; wants population, wars, changes of name, what countries are famous for, cuisine – interesting things.
 - **4 Dec 2026 (v7.25)**: TV Picks should be crime documentaries, new Apple series or a new season of an existing top-10 show, any crime or scandal docs, murder docs, and police series like 24 Hours in Custody. ("Top 10" approximated by TVMaze popularity; sci-fi and sport dropped; 1–2 documentary rule kept.)
 - **4 Dec 2026 (v7.24)**: Remove the "refreshed 8:41pm" text from both briefs.

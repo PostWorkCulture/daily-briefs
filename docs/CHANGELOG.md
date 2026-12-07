@@ -1,6 +1,7 @@
-## 7 December 2026: Header unchanged
+## 7 December 2026: Header unchanged; Sofia's AI confirmed
 
 - **Pete**: "Top of the page fine." The header keeps the edition name and date; no build change.
+- **Pete**: "Sofia's also now looks fine." Closes the 4 Dec AI query with no build change (a stale cached copy remains the likely cause, unverified).
 
 ## 7 December 2026: Geography quiz on population, wars, name changes, fame and food (master brief v7.26)
 
