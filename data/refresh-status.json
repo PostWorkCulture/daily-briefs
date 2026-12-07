@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "degraded": true,
   "carriedForward": {
-    "arsenal.lastResult": "latest result incomplete (summary)"
+    "arsenal.lastResult": "latest result incomplete (summary, stadium)"
   },
   "toppedUpSections": {},
   "failedSteps": {
-    "finalize_arsenal.py": "finalize_arsenal.py exited 1:     main()\n  File \"/home/runner/work/daily-briefs/daily-briefs/scripts/finalize_arsenal.py\", line 1003, in main\n    apply_last_result_fallback(payload)\n  File \"/home/runner/work/daily-briefs/daily-briefs/scripts/finalize_arsenal.py\", line 911, in apply_last_result_fallback\n    raise RuntimeError(\nRuntimeError: Arsenal lastResult disagrees with trusted same-day result news"
+    "finalize_arsenal.py": "finalize_arsenal.py exited 1:     main()\n  File \"/home/runner/work/daily-briefs/daily-briefs/scripts/finalize_arsenal.py\", line 1003, in main\n    apply_last_result_fallback(payload)\n  File \"/home/runner/work/daily-briefs/daily-briefs/scripts/finalize_arsenal.py\", line 870, in apply_last_result_fallback\n    raise RuntimeError(\nRuntimeError: Arsenal lastResult is incomplete; refusing to publish without summary, stadium; parsed result={\"date\": \"2026-12-06T16:30:00+00:00\", \"dateLabel\": \"Sun 6 Dec\", \"opponent\": \"Tottenham Hotspur\", \"arsenalScore\": 1, \"opponentScore\": 1, \"result\": \"1–1\", \"source\": \"Arsenal.com\", \"url\": \"https://news.google.com/rss/articles/CBMihAFBVV95cUxOZm1lck9CUzU3WF9sOGN5UkFWZDc5ckhNa2k4NFBCa2E5ZlJUQTk0YjBfRXJnNDRQX2tNd3F3SlQzVHhEVlp4N1dwVUwzZTV4dWs1ZWRBcXJWLUhwbkZlbGRCbGdyZmhXSmlYeHBSWEFCMUlOVDFzd1Y4bzVfajl6aG9NV2Q?oc=5\"}"
   }
 }
