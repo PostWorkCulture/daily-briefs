@@ -1,10 +1,10 @@
 {
-  "updatedLabel": "Tuesday, 8 December 2026 · refreshed 3:18pm",
+  "updatedLabel": "Tuesday, 8 December 2026 · refreshed 10:32pm",
   "edition": {
     "date": "2026-12-08",
-    "slot": "afternoon",
-    "label": "Afternoon edition",
-    "publishedAt": "2026-12-08T15:18:11.235275+00:00"
+    "slot": "evening",
+    "label": "Evening edition",
+    "publishedAt": "2026-12-08T22:32:02.254475+00:00"
   },
   "worldFact": {
     "id": "naples-art-of-neapolitan-pizzaiuolo",
@@ -26,18 +26,18 @@
     "imageHeight": 912
   },
   "weather": {
-    "temp": "9°",
-    "summary": "Light rain",
-    "condition": "Light rain",
-    "currentRainChance": 50,
+    "temp": "10°",
+    "summary": "Cloudy",
+    "condition": "Cloudy",
+    "currentRainChance": 4,
     "daily": [
       {
         "date": "2026-12-08",
         "high": 9,
         "low": 9,
-        "summary": "Light rain",
-        "condition": "Light rain",
-        "rainChance": 90,
+        "summary": "Cloudy",
+        "condition": "Cloudy",
+        "rainChance": 4,
         "source": "Met Office"
       },
       {
@@ -46,48 +46,48 @@
         "low": 11,
         "summary": "Cloudy",
         "condition": "Cloudy",
-        "rainChance": 20,
+        "rainChance": 30,
         "source": "Met Office"
       },
       {
         "date": "2026-12-10",
         "high": 13,
         "low": 6,
-        "summary": "Light rain",
-        "condition": "Light rain",
-        "rainChance": 80,
+        "summary": "Cloudy",
+        "condition": "Cloudy",
+        "rainChance": 70,
         "source": "Met Office"
       },
       {
         "date": "2026-12-11",
         "high": 9,
-        "low": 0,
+        "low": 1,
         "summary": "Sunny",
         "condition": "Sunny",
-        "rainChance": 50,
+        "rainChance": 60,
         "source": "Met Office"
       },
       {
         "date": "2026-12-12",
         "high": 9,
-        "low": 5,
+        "low": 7,
         "summary": "Mist",
         "condition": "Mist",
-        "rainChance": 50,
+        "rainChance": 70,
         "source": "Met Office"
       },
       {
         "date": "2026-12-13",
-        "high": 9,
-        "low": 5,
+        "high": 10,
+        "low": 6,
         "summary": "Cloudy",
         "condition": "Cloudy",
-        "rainChance": 60,
+        "rainChance": 50,
         "source": "Met Office"
       },
       {
         "date": "2026-12-14",
-        "high": 8,
+        "high": 9,
         "low": 7,
         "summary": "Cloudy",
         "condition": "Cloudy",
@@ -128,37 +128,40 @@
         "time": "19:00",
         "temp": 9,
         "rainChance": 90,
-        "condition": "Light rain"
+        "condition": "Light rain",
+        "earlier": true
       },
       {
         "time": "20:00",
         "temp": 9,
         "rainChance": 50,
-        "condition": "Light rain"
+        "condition": "Light rain",
+        "earlier": true
       },
       {
         "time": "21:00",
         "temp": 9,
         "rainChance": 30,
-        "condition": "Overcast"
+        "condition": "Overcast",
+        "earlier": true
       },
       {
         "time": "22:00",
         "temp": 10,
-        "rainChance": 10,
+        "rainChance": 4,
         "condition": "Overcast"
       },
       {
         "time": "23:00",
         "temp": 10,
-        "rainChance": 10,
+        "rainChance": 4,
         "condition": "Cloudy"
       }
     ],
     "hourlyDate": "2026-12-08",
     "bestOutdoor": {
-      "label": "Check hourly Met Office forecast",
-      "detail": "Light rain expected · rain chance around 90%",
+      "label": "Good outdoor day",
+      "detail": "Cloudy · rain chance around 4%",
       "source": "Met Office"
     },
     "source": "Met Office",
@@ -325,21 +328,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "Playball - PU 3:45",
-      "summary": "",
-      "url": "",
-      "start": "2026-12-15T00:00:00+00:00",
-      "end": "2026-12-16T00:00:00+00:00",
-      "date": "2026-12-15",
-      "time": "All day",
-      "allDay": true,
-      "color": null,
-      "colorId": null,
-      "googleEventId": "6so36p9nckqjabb56gq36b9kc9gjab9p69j30b9i71i64o9kclj36dpgc4",
-      "calendarColorSource": "calendar-default",
-      "feed": "4886e929"
-    },
-    {
       "title": "Crafts - PU 4.15PM (reception)",
       "summary": "",
       "url": "",
@@ -351,36 +339,6 @@
       "color": "#ff887c",
       "colorId": "4",
       "googleEventId": "6srgpj2kr4spr4m95rlnc0hfaf_R20261202",
-      "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
-    {
-      "title": "Choir",
-      "summary": "",
-      "url": "",
-      "start": "2026-12-17T00:00:00+00:00",
-      "end": "2026-12-18T00:00:00+00:00",
-      "date": "2026-12-17",
-      "time": "All day",
-      "allDay": true,
-      "color": null,
-      "colorId": null,
-      "googleEventId": "6dgm4d1l6lj62b9p6hh38b9k75h66bb16gqm6b9h6comcdpoccrj4cpkcc",
-      "calendarColorSource": "calendar-default",
-      "feed": "4886e929"
-    },
-    {
-      "title": "Pete Office",
-      "summary": "",
-      "url": "",
-      "start": "2026-12-21T00:00:00+00:00",
-      "end": "2026-12-22T00:00:00+00:00",
-      "date": "2026-12-21",
-      "time": "All day",
-      "allDay": true,
-      "color": "#7ae7bf",
-      "colorId": "2",
-      "googleEventId": "2qhtko3pett9rat8mhqjbjl1vi",
       "calendarColorSource": "google",
       "feed": "4886e929"
     },
@@ -397,6 +355,21 @@
       "colorId": null,
       "googleEventId": "6o0e4m1jmitqlmslvre7r3rbf6",
       "calendarColorSource": "calendar-default",
+      "feed": "4886e929"
+    },
+    {
+      "title": "Pete Office",
+      "summary": "",
+      "url": "",
+      "start": "2026-12-21T00:00:00+00:00",
+      "end": "2026-12-22T00:00:00+00:00",
+      "date": "2026-12-21",
+      "time": "All day",
+      "allDay": true,
+      "color": "#7ae7bf",
+      "colorId": "2",
+      "googleEventId": "2qhtko3pett9rat8mhqjbjl1vi",
+      "calendarColorSource": "google",
       "feed": "4886e929"
     },
     {
@@ -520,21 +493,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "Clara's b-day party",
-      "summary": "",
-      "url": "",
-      "start": "2027-01-03T00:00:00+00:00",
-      "end": "2027-01-04T00:00:00+00:00",
-      "date": "2027-01-03",
-      "time": "All day",
-      "allDay": true,
-      "color": "#dbadff",
-      "colorId": "3",
-      "googleEventId": "ccrm6dr560oj0b9k70s30b9kccojibb164om8bb16krm6or3cpgjee35cg",
-      "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
-    {
       "title": "Football 10-11am",
       "summary": "",
       "url": "",
@@ -546,6 +504,21 @@
       "color": "#51b749",
       "colorId": "10",
       "googleEventId": "cks68cpgcdh36b9h6sqmab9k6ssjebb168om6b9h61gjaohmc4o3ee1pcg",
+      "calendarColorSource": "google",
+      "feed": "4886e929"
+    },
+    {
+      "title": "Clara's b-day party",
+      "summary": "",
+      "url": "",
+      "start": "2027-01-03T00:00:00+00:00",
+      "end": "2027-01-04T00:00:00+00:00",
+      "date": "2027-01-03",
+      "time": "All day",
+      "allDay": true,
+      "color": "#dbadff",
+      "colorId": "3",
+      "googleEventId": "ccrm6dr560oj0b9k70s30b9kccojibb164om8bb16krm6or3cpgjee35cg",
       "calendarColorSource": "google",
       "feed": "4886e929"
     },
@@ -945,45 +918,45 @@
         "title": "Declan Rice signs new long-term Arsenal contract",
         "summary": "",
         "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T14:03:45+00:00",
+        "publishedAt": "2026-12-08T14:07:48+00:00",
         "source": "Arsenal.com",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTWQ2QlVGMmVfZWZCYTZDTlI0a0Q4a195NUx5NC1kVml0Nk1rN2hnamd3UjE3eTMzUTlpanZfejlDVVhPTzYxSDFMd2ZQOXRCZnZOcWhkZG5GTlBrWUZ5MXNfSmRqTFh0R09oUTRLZkphdk03M1hKeWxhbjdhRU9KWThoMjVYMDdaWmhKM1Q5aFR0dWZ3?oc=5",
         "contentType": "article"
       },
       {
-        "title": "'You'd be more fearful of Man Utd's front three'",
+        "title": "Arsenal XI vs Real Madrid: Confirmed team news, predicted lineup and injury latest for Champions League",
         "summary": "",
         "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T08:04:22+00:00",
-        "source": "Sky Sports",
-        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQMy1yNnl4MjFOVVVmazFZZTR6Skxaa2hsQV94T1ZobTVfcU5PdTVBNFFDNlhxeWNsOFhKQ3dhZk85UWlJN256TnphOGhMM2x1ZXpmRGNKUXM1SS1oTy1fYTJJeTdkQUJSVks1U2dMY1pyTWlMMVBnMmhYT0JPelBaSG42Wkt3NVFzc2cwYXBIOVhMRWx3Y2hwQk5GbHNkT05nUEl5MlV5Q2VLU1JuQjRMTkZJVWJQeE44QXVvV3h1OENJenpVdVZSamFKTHVlZkhCNHdUNmZoTElwdUx4YVYyb1hVWTY5TkhRZzNLbkdYQTJNaElsRWNtd1VjaGM3UQ?oc=5",
+        "publishedAt": "2026-12-08T17:09:21+00:00",
+        "source": "London Evening Standard",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUmk3TjJXNUF0eG1NQW5tbGRjRDhFNXdFOF9ZRm4xeWFlc25YQ1gxNGk1QngxbmNHc1hueHFkSnFnbzVhSHZJTG12VTRFTjdhSDRpSkU0c3BfZWVfNVBRcFcwcGVaa3g1dTNhMTEtMThlWUxEdkdMNlBLMmthN3U0VHBMQkw0UWlJVDV5eWQxa0Q1MndHTW1DbGpjbWxmNlhDNWVLZG45V1VVRU91THlWLVU1cGtyRURRU25sRUVoOGFITUlWVzVTbUJPWDJwRlNjamtFTjJxYnJRajdkVW9YcS1Tel80U3c?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Final whistle scenes in the North London derby, Arsenal FC",
+        "title": "Watch Declan Rice's contract signing video!",
         "summary": "",
         "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T12:38:12+00:00",
-        "source": "Forza Football",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS3ZlcWprM2ZzZ1cxUTdSbUs4ZXRWdHk4RjJiMzJUbmRTeHFTQXpFbkY0RlkxMHdldDVhenl4UEw3RkszaWlxdHJGLS14X21ZQnloNHhwS0podnZFc2dPRXp6WXZPQld4c2QyOGsyYVhtazJDZmY3ZVhVZXVFRkF3czJuZHNSYTQxYUhId25rVXU?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Five things we spotted when Rice met Romesh",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T14:03:45+00:00",
+        "publishedAt": "2026-12-08T15:04:43+00:00",
         "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOU2lNaEpYcVotcHFwRXZHd01HdElxS1R5UEUwYk5TQTFiNWxHVEFSOXhfWERUQ2ExdmtYR2NJWjZhcU13bXBnbkd5bGRweHE5aTZxNkdfU0FydVhyaUJJRmczVG4yZ3VkX29OWGlMLTlHa2xDdEtmSVAtb0paeWFKLXJFV1M3cVBVaXF4eEVn?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY2htT3VZV3Z2QnBNeFp5enMwVlp4cmU4WjFRbV96VG15RHZ0Y190NG9ZdVBMV2ZFUUV4OEdwSXk3VzBUcGZsSjlFQW1IU2NNWWFkOEpWRG9aWWRsUEQ1d0dreG5zM1RCdEdIeVdrYWQ4WG9GRFhCQ2htdnhlX19kcTZkSlRCLWh0RTcw?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Watch our LIVE pre-Real Madrid presser",
+        "title": "Arsenal get key injury boost ahead of Real Madrid test",
         "summary": "",
         "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T14:17:25+00:00",
+        "publishedAt": "2026-12-08T14:52:07+00:00",
+        "source": "London Evening Standard",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSmNfLWoxaER0VkNnLVN5bTByb2xURmpTeU5TMUR2QW5LOE4tdlJETzljTEVuZEJWLUZQM2lhVDgwQzJUcXdEZDVIaXlNOWluSGxhcHktT1pLUFpHaEF5Q3NRZDNrVjBYaVVmZ0p5cE1WOHNiaFBSeE9mYVVUbWt0OEtUYVctd0huVnVDVS1YekozSE5nUVE?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Behind the scenes as Declan Rice signs new deal",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T17:06:14+00:00",
         "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYXQ5MFBMZVFuaXl2OTZoMFZlNXRhckI5anhxVVFlMmZKaW1iVlhfTW5JVDBtNzhTclE5bWM1M2NfYXM3U3ZOMmJRUnVxUHJLTnJqWmE0OG1DdDI3UkI0dWpDbmdIZGt3aVBXY0lZTzBBVVB5dzlrb3IyY29KS1BrZUM4UURTSTQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbVZvOHlRdms0ZG9jamxnelpPb3h5VmlQQVU2RVRIZDNDbHdmY0ZGX1B0SXFYNmFlNk5tcXAzNko3dlg1ZEFIRUx6MHlqQzNwZVdYenE5N1pwNkhBRFoycGNEUUZEeUpoSF81MjU4bkNwVktGSjJaRFBncy1ud2RfaVBSLTE5cExqdi15cF9saVRoZEk?oc=5",
         "contentType": "article"
       }
     ],
@@ -997,19 +970,29 @@
     "scope": "Arsenal men's first team · all competitions",
     "transfers": [
       {
-        "title": "Declan Rice signs new long-term Arsenal contract",
+        "title": "Declan Rice commits long-term future to Arsenal by signing contract to 2031",
         "summary": "",
         "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T14:03:45+00:00",
+        "publishedAt": "2026-12-08T20:31:00+00:00",
+        "source": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOVNYVEtBTmhtc3AxbjFIUVRRZHlwVDZ3NXk5ZmRiWXZ4aGhCSGFoMXkyaFg5OGpTQ3hsa3BIYlpuM1hTWE5mQ1luSFVQbW90NS1TcFMtWUtDQUxTVFZtNjRvaWJGMlUzRGRYS1dIUkRVc3FqbGFGaXFFNzV2RHVnd21RUGJ0a3VBSE9TTWRfRjlTMnY0RjZFZTFsUGlBeUZZVVE1OGduaWNidw?oc=5",
+        "contentType": "transfer-update",
+        "trust": "Trusted report"
+      },
+      {
+        "title": "Arteta \"delighted\" to see Rice sign new contract",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T14:51:41+00:00",
         "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTWQ2QlVGMmVfZWZCYTZDTlI0a0Q4a195NUx5NC1kVml0Nk1rN2hnamd3UjE3eTMzUTlpanZfejlDVVhPTzYxSDFMd2ZQOXRCZnZOcWhkZG5GTlBrWUZ5MXNfSmRqTFh0R09oUTRLZkphdk03M1hKeWxhbjdhRU9KWThoMjVYMDdaWmhKM1Q5aFR0dWZ3?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUkdCeEowWS1rbEFlU3hKZEhwSXZrRjRtbnZlZm1ST0NWWTVTV1p2NnNvQ2d5N2U3X1B6RHhFdXhYcHpMcVMxamkyNTJUVTBldkVmR0FmRFNUN3poclhnLXVHc04xa0k2TmdhZlFaREVxY1lfQXlDSjhRZTVOYndUaEpYSUVvRjRURDNlRDY5dG9KQQ?oc=5",
         "contentType": "transfer-update",
         "trust": "Official",
         "corroboratedBy": {
-          "title": "Declan Rice contract: Arsenal midfielder extends deal at Premier League champions until 2031 with option of further year",
+          "title": "Arsenal latest: Mikel Arteta delighted to confirm new contract for Declan Rice",
           "source": "Sky Sports",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQazNPRlgtVHhieEp3VTVHcUxUNDVES21NU1hzQ20ydllwb1poVnBpdEpkbk5BSXNMM3BSUTRPR2J4S05yZXNZcklSXzZWV3luUFREeWxJQ3VOdVc2LThCc0lHTGgyazlmTWcwZTFvS0pnakRtYVcwYW5MRENXd1UyMTItUHE2bVhOZzRzTGl2OVBCOENyVF9KMmxqZS0wMlVwRGZabGVPR1dIbENBbkl2Yl9ObHdsNWRPUXgwNzF1WHl3U280U0VrNGZXVklHQldTdWpLZVpkNGJmeXZfa0JBVVo0VGNLY2tWUjhZTzgyejJNLXA0MnU4Y1VwOXM?oc=5",
-          "publishedAt": "2026-12-08T10:01:51+00:00"
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbDBFZFo0NTdNRi1YNWpoTzIwSUpTLTdMRUhGX0NYRG1QTlJ4NmJKcHpSdnV5S1ZfVERRU2c3U2Q1QU1uczdpTWE2b2I5Qk85dmhZQk1BRFI4RHpUMlRTQm5kUFRmSk1GWHRybjN5eU41bWIzVkYyTkhoRFRlMTBmS0xSX3NTNWpXbWNyMm82bFdIYV9ySTJmaFlYQjVyYVhKRTlQZ1ZnUFZNY2N6d3NkcU0xQjJYTGpncjAtQ19nV1ZsaGJ4VGc?oc=5",
+          "publishedAt": "2026-12-08T14:02:35+00:00"
         }
       },
       {
@@ -1035,68 +1018,68 @@
     ],
     "transferRumours": [
       {
-        "title": "🚨 BREAKING: Declan Rice signs new contract to become highest-paid player at Arsenal. 27yo extends deal from June 2028 (+1) to summer 2031 on vastly improved terms. Includes #AFC-held option to prolong England international’s stay by 12mnths @TheA",
+        "title": "🤩🏟️ Mikel Arteta: “I’ve never experienced an atmosphere at Emirates Stadium like the one against Real Madrid”. “I remember Declan Rice’s second free-kick… …for the first time in my life, I felt like 60,000 people were grabbing the ball and putting it into the b",
         "summary": "",
         "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T10:02:43+00:00",
-        "source": "David Ornstein",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KOGRDTTZtYXZnNUxIWEF5UTlGNW1aRlQtdXFFaHUyNENzZG5xRUVfOHNZQ3pzMjE4eGRVN3gtSC1PSmkwU2I2RGF6NzVnQ1VoUmxoTF9SZlRSb1loUlVnN1RGOFVWdw?oc=5",
-        "contentType": "transfer-rumour",
-        "trust": "Unconfirmed",
-        "speculative": true,
-        "sourceType": "X",
-        "confidence": "Tier-one reporter",
-        "sourceUrl": "https://x.com/David_Ornstein"
-      },
-      {
-        "title": "Declan Rice has signed a new Arsenal contract until the summer of 2031. The club also have the option of a further year. Talks over Rice's new deal started towards the end of last season and then, after an agreed pause during the World Cup, they resumed an",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T10:01:13+00:00",
-        "source": "Charles Watts",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10aFo2aUZDSTZ1bjcwOW02dU1FRVFBeTZDUTB4bXh3LVA2dVpsMXZVT0pvT25EY09aVkw5NHJMVU91SnR6M05Xd25LNUlyQTBaS0pYcmRiVGtMVnpheC11eWtneVk?oc=5",
-        "contentType": "transfer-rumour",
-        "trust": "Unconfirmed",
-        "speculative": true,
-        "sourceType": "X",
-        "confidence": "Arsenal specialist",
-        "sourceUrl": "https://x.com/charles_watts"
-      },
-      {
-        "title": "Declan Rice has signed his new Arsenal contract, tying himself to the champions until 2031 with a club option to extend for a further year. Agreement reached in late September, formalised and announced on the eve of a landmark game for Rice.",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T10:00:01+00:00",
-        "source": "James Benge",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ibERabC1aRVB4bFBsM3pGTWpfSDdNUjJJZTFRQlZXWndtbEFrUldiZWE4a3M4UjhhRzRoSmxFMjJ0WVhIMEM3bEFqMm9hbVk0WXlUV3J6NHdNT3A4bTN0cA?oc=5",
-        "contentType": "transfer-rumour",
-        "trust": "Unconfirmed",
-        "speculative": true,
-        "sourceType": "X",
-        "confidence": "Arsenal specialist",
-        "sourceUrl": "https://x.com/jamesbenge"
-      },
-      {
-        "title": "Arsenal will travel to Bradford in the FA Cup third round.",
-        "summary": "",
-        "meta": "Mon 7 Dec",
-        "publishedAt": "2026-12-07T18:57:06+00:00",
-        "source": "Charles Watts",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0OGt0NXFHQlJGWEFHNzFsQ0ZjZVVFcVBDbGdia0N5WEg5WmpKX2VfQ3BvcHktb2cxd2k2bGJBTzJma2xBeGhWUGVSdW9LUFJMUEUzSHp2bFhoUW1uU0dSSlpxN0Y?oc=5",
-        "contentType": "transfer-rumour",
-        "trust": "Unconfirmed",
-        "speculative": true,
-        "sourceType": "X",
-        "confidence": "Arsenal specialist",
-        "sourceUrl": "https://x.com/charles_watts"
-      },
-      {
-        "title": "🚨❤️🤍 Antonio Nusa on Arsenal links: “The Premier League is the biggest league in the world, it's only natural that interest from there would be exciting”. “I see news on social media, but I focus on my work, I have people who can take care of everything else”, t",
-        "summary": "",
-        "meta": "Mon 7 Dec",
-        "publishedAt": "2026-12-07T12:10:41+00:00",
+        "publishedAt": "2026-12-08T14:05:45+00:00",
         "source": "Fabrizio Romano",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HYnJHNlg3T2lOZFFpUjNwcDYtc2NsaFEtWVFCTDd5RWlpaERjbnM0c0pmQ2xTSFV6eGtlMXhLc1V6RWNyZWFrZE8tRk91YmxvazZ2MWphSVRzOTd5RWhEMmxSUlNsZw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50YVAxWW5aWXBCYmlkNm5DUU5MQWVkRWRnVXJRUU15R2tpcXQxcUdYdEJtem5kU3Z4WDU0dlViQWFNYXlPOGY1dWJvUmVYN3BuTEwxUWVLbUxMR2o4dFcxLVh4a2FRUQ?oc=5",
+        "contentType": "transfer-rumour",
+        "trust": "Unconfirmed",
+        "speculative": true,
+        "sourceType": "X",
+        "confidence": "Established reporter",
+        "sourceUrl": "https://x.com/FabrizioRomano"
+      },
+      {
+        "title": "🔗🇵🇹 Mikel Arteta on José Mourinho: “I have known him since I was 15 years old, and I have always had a fantastic feeling about him”. “He is someone who connects with people in a really powerful way. Look at his career, he is one of the most fantastic manag",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T14:04:43+00:00",
+        "source": "Fabrizio Romano",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81Y3N4Y2ZPSTl5YVJFTGhQUkYtV1hDbFRMNkJ0Yk1hbmxTd05rNldaUHVtV1piMXNnQ1lVNGpjTlQ1VDJUY3RsOGJwc2k2Zk5Hd0NteGdIYnVpN0hMRG1MY0R0cS1Fdw?oc=5",
+        "contentType": "transfer-rumour",
+        "trust": "Unconfirmed",
+        "speculative": true,
+        "sourceType": "X",
+        "confidence": "Established reporter",
+        "sourceUrl": "https://x.com/FabrizioRomano"
+      },
+      {
+        "title": "❤️🤍 Mikel Arteta: “I am not being tough with Myles Lewis-Skelly”. When asked if he wants to see more from him to get a run in the team: “Yeah, and when I see it. I will communicate it directly with him”. “I am not being tough on him at all”, says via @iamAlexHo",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T14:03:27+00:00",
+        "source": "Fabrizio Romano",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oZ0NSZlRxY2FRVWZseXJOTGtVeFJYTGNTTy12Wm13N0s1dDFlQUpjcGNVMURGSjJ0MEhzcWlZTHkxOU5VMGlvaEhGZEJzRWRYRHRGZzNwWGNwTkdTRDhkRTMybUZuZw?oc=5",
+        "contentType": "transfer-rumour",
+        "trust": "Unconfirmed",
+        "speculative": true,
+        "sourceType": "X",
+        "confidence": "Established reporter",
+        "sourceUrl": "https://x.com/FabrizioRomano"
+      },
+      {
+        "title": "🚨⚪️ Kylian Mbappé and Ibrahima Konate have been included into Real Madrid squad to face Arsenal.",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T13:55:40+00:00",
+        "source": "Fabrizio Romano",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JYWJDZlNja1B1TnFPaF9TRU8wbE1OUHhUeEw5WURfNXJad2JCX3ZySFVnZlN0dEVPN0NNZUF3Q2dUblVMU1lsT25odWM4QmpBVTVJeDBBQVo1T2JoZUtZRDU1eGRVaDc5UEV0RE9xT3k?oc=5",
+        "contentType": "transfer-rumour",
+        "trust": "Unconfirmed",
+        "speculative": true,
+        "sourceType": "X",
+        "confidence": "Established reporter",
+        "sourceUrl": "https://x.com/FabrizioRomano"
+      },
+      {
+        "title": "❤️🤍🔐 Official: Declan Rice signs new Arsenal deal until June 2031, the highest paid player at the club. “I want to leave a legacy, I want to go down as a LEGEND at Arsenal. But that comes with winning trophies; after that Premier League last year, there's a fe",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T10:44:47+00:00",
+        "source": "Fabrizio Romano",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWZDR6OHZ4dXM3YkdVQUxvX1Z5RVdzWVBPVHN0cUYtbHlIXzd5ckRibl9qTVkyenpIV2FwSks4ZUl1SUNYbklZMkNncUNDNFNkbXFYdHdkQXVKMjBWVlhHekwweC1jdw?oc=5",
         "contentType": "transfer-rumour",
         "trust": "Unconfirmed",
         "speculative": true,
@@ -1107,22 +1090,22 @@
     ]
   },
   "lead": {
-    "title": "How can Anthropic solve its AI messaging problem? End disease, says American Center for Cures",
+    "title": "Anthropic bans Claude from work that could break encryption",
     "summary": "",
     "meta": "Tue 8 Dec",
-    "publishedAt": "2026-12-08T14:40:50+00:00",
-    "source": "Fierce Pharma",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU2tkZHlNQUV3QXFXVVNOTWUyVjdjUVl4VXZXNlRnMkl1XzRqWURuUm9FR3B6Mlk4WnZiaEI4VDZOT1hCQmdta1g5Y1dPMzlyLWxDaDBpMTVUVUhzbzQybFN3eXhmaFdsc1hwTmpMdUx6YkMxV0tGWHRqbUlyV1pac2s1QWZoSTZlaWpzaTdFaWR4SHo1ak56ajlKbjZyMlEwN3M2RWozTzFvUVdwMG1ad3dvOHlKYjBOa184Y0s0UE9tQmEy?oc=5",
+    "publishedAt": "2026-12-08T22:01:00+00:00",
+    "source": "Politico",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRURQQnZDWVZoVkZ2R1k5M2NHWmpkZWZITWRfVW5GZ01wTjd4dXFFUmZ1SUlBTWwzSVpCdWVLOFRyaEdYcUhDQ083cDlhcS1HYnhIdGlXMDBRc0JtRWxEdHFiX1R4SFFicXVfY0gxejZpd01VenBOc2lDcWhfb043Tmo5ei1zb3NQ?oc=5",
     "contentType": "article"
   },
   "interests": [
     {
-      "title": "How can Anthropic solve its AI messaging problem? End disease, says American Center for Cures",
+      "title": "Anthropic bans Claude from work that could break encryption",
       "summary": "",
       "meta": "Tue 8 Dec",
-      "publishedAt": "2026-12-08T14:40:50+00:00",
-      "source": "Fierce Pharma",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU2tkZHlNQUV3QXFXVVNOTWUyVjdjUVl4VXZXNlRnMkl1XzRqWURuUm9FR3B6Mlk4WnZiaEI4VDZOT1hCQmdta1g5Y1dPMzlyLWxDaDBpMTVUVUhzbzQybFN3eXhmaFdsc1hwTmpMdUx6YkMxV0tGWHRqbUlyV1pac2s1QWZoSTZlaWpzaTdFaWR4SHo1ak56ajlKbjZyMlEwN3M2RWozTzFvUVdwMG1ad3dvOHlKYjBOa184Y0s0UE9tQmEy?oc=5",
+      "publishedAt": "2026-12-08T22:01:00+00:00",
+      "source": "Politico",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRURQQnZDWVZoVkZ2R1k5M2NHWmpkZWZITWRfVW5GZ01wTjd4dXFFUmZ1SUlBTWwzSVpCdWVLOFRyaEdYcUhDQ083cDlhcS1HYnhIdGlXMDBRc0JtRWxEdHFiX1R4SFFicXVfY0gxejZpd01VenBOc2lDcWhfb043Tmo5ei1zb3NQ?oc=5",
       "contentType": "article",
       "section": "AI"
     },
@@ -1130,23 +1113,23 @@
       "title": "Declan Rice signs new long-term Arsenal contract",
       "summary": "",
       "meta": "Tue 8 Dec",
-      "publishedAt": "2026-12-08T14:03:45+00:00",
+      "publishedAt": "2026-12-08T14:07:48+00:00",
       "source": "Arsenal.com",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTWQ2QlVGMmVfZWZCYTZDTlI0a0Q4a195NUx5NC1kVml0Nk1rN2hnamd3UjE3eTMzUTlpanZfejlDVVhPTzYxSDFMd2ZQOXRCZnZOcWhkZG5GTlBrWUZ5MXNfSmRqTFh0R09oUTRLZkphdk03M1hKeWxhbjdhRU9KWThoMjVYMDdaWmhKM1Q5aFR0dWZ3?oc=5",
       "contentType": "article",
       "section": "Arsenal"
     },
     {
-      "title": "Festive holiday activities return to Teddington to keep children entertained",
+      "title": "The Waterboys Join Line-Up For London's Hampton Court Palace Festival",
       "summary": "",
       "meta": "Tue 8 Dec",
-      "publishedAt": "2026-12-08T14:50:46+00:00",
-      "source": "Teddington Nub News",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUXZROUhrLUVydTlkcGoxcHlOY3FWMUpEd2lGMUk2VW1Rb3l4MGllRm9VVDhqRkNBNDl5cUNzX2xFdFROc0Zja1FGeXg3TGsta1BWb0dmYVB1RnFDbkZWSXRWZWtsOFVMQ2NGWlEtVmozZFlDN2hibWU3anVJSDZKcWJuSU5RNjd1MU5CWmVvNTVNU3A5QkhRNW96LUN0S3hybEw0b2NPSGF4QVRQeTdvM19zMHJLR2dWdFBNRHdNUU42YTMwMGVReVM3dUc1ZHc?oc=5",
+      "publishedAt": "2026-12-08T17:20:54+00:00",
+      "source": "Stereoboard.com",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyNy12MzNnUzdCdnczX2dHSzJmNlZyR2U0aDRJZVB1WWREUnc1VEdkQ0NId2dLaU1JbENVN29WaXUyaFM2UjdyRVZ0Tko3eGxYRVB4SVBWa3RSelVZNWc?oc=5",
       "contentType": "article",
-      "localPublication": true,
+      "localPublication": false,
       "familyActivity": true,
-      "homeArea": false,
+      "homeArea": true,
       "section": "Local"
     }
   ],
@@ -1227,396 +1210,6 @@
       "preferenceScore": 458.0
     }
   ],
-  "sections": {
-    "AI": [
-      {
-        "title": "How can Anthropic solve its AI messaging problem? End disease, says American Center for Cures",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T14:40:50+00:00",
-        "source": "Fierce Pharma",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU2tkZHlNQUV3QXFXVVNOTWUyVjdjUVl4VXZXNlRnMkl1XzRqWURuUm9FR3B6Mlk4WnZiaEI4VDZOT1hCQmdta1g5Y1dPMzlyLWxDaDBpMTVUVUhzbzQybFN3eXhmaFdsc1hwTmpMdUx6YkMxV0tGWHRqbUlyV1pac2s1QWZoSTZlaWpzaTdFaWR4SHo1ak56ajlKbjZyMlEwN3M2RWozTzFvUVdwMG1ad3dvOHlKYjBOa184Y0s0UE9tQmEy?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T13:11:17+00:00",
-        "source": "The Decoder",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMjRNdENZaElvbVdHYkV0dGVvRGtFMHUteEVxM01JOURXWjhXcm1XU19rNFpqQ1lZSDNlMzRDVFVDN2paU0RqOWxWNEhvU3V4cUFCVWE3TDYzTHA1YmlRbXVYbXR5dmxpaXIwOEhkZG50Y1NOcGo1TEtYTy1ab0NlbmlpUFRxZ0luT2ttZ2Q5R3B2OGQ3amRlVkVEVjlxU2l6eTR2V2JIRVoxZzU2X29rbHh6Y3FWUQ?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Anthropic vs US States: Officials urge Nasdaq, FTSE Russell to delay index inclusion",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T12:48:53+00:00",
-        "source": "https://internationalfinance.com/",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQX2oxNFNZM1BwWTRyMjh4dTdhTndLTE9MOU9YZXRPYUk5NkdxREtFOG52d0F0bnVFZlRqWE10WmV1UGw0Zm0tLWR2aHdzX3I1cUxzNkQ0X0Y0YTU4TGkxWG9hdUxBaFhrY3VlNjdQTF84WGNhU0JkUnU5bl9CZi1JRFUySnhNTHVUU1VfVk9hLW1DX1NhWjFTYzFKUFlJQVZEWXlOd1IxNlE5d1pLcmFWdHg4ekNvUmtTaFV6RUdyMVdVUQ?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "I switched on Claude Code's hidden experimental mode, and my usage limit lasts 1.4x longer",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T11:00:21+00:00",
-        "source": "XDA",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMDhkNmEtZ1BERkRVU1h5VDBGNDItNHpTd0F1Yld4YUplcHVSVTBKNjBsX1c1ZXMtX2xnaXZDWlMzNnMxeFdVWmJ6TXNkQVRzSlRZOFc3RTY3MkZmRFNpbGJYNTQ2dmphYUVFYXJ5YmoyajBua1hqWlhHWU9aMkFWc0sxbXRFTkE1ZVB1R2pPQ0NWeU1NOVRIVFkwV0hxRXRsdE5WNTNfcm0yN2hYc292Qkw0ZnhRX3NVYXhEYg?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Can OpenAI and Anthropic agree on when to slow down AI?",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T10:01:49+00:00",
-        "source": "Euronews.com",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOS25HMlpuTnk4b1ZtX2oydHJVMzlTSGhObWJrejVobkdXU2JXZGp6X2VYclR0eWtVRHhIM1d0YzRjajFSak9ESVFMejBkZHhOMmVvdWw2eU9icXN5dnhpdVJvWnJUQ1FsQWtDWkh5NjVMREhKdEJfR1FWdW1pWVIzMnUyVEVXQzdYWU1oNUhkbE9nYzhMNTlMNWVVTEZJRTdtNllYM0pvaXNjMEI4aEt6WkVFNkg4WDAtVHRrQjNDZlZ1V00y?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "OpenAI and Anthropic unveil AI speedometers but no brakes",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T10:00:02+00:00",
-        "source": "Tech Xplore",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeU9xMFl5OWtUNVcyS0VUWFNycm5iTXZnUExPUFYxMGtuWFRsV3BiZzlDT3RJWlRkM2tBRFF4WVloZm9SbXZadmxxdGtkLWF5ZE9qbFpQRXVGdTZLYUhqUHN3UHNheENReGdvYldHYkFSQ3ZNUVVNUVhWcFVvVzdqLVVxMjhYWnc?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Harry Potter publisher gets initial £7.2m payout from Anthropic",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T09:43:00+00:00",
-        "source": "The Independent",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaUZ2ZmFpZ21oTXpCMnYwdW5ULWpna0pyeEZKaFN4UWNlWGdqSXF1UUM4SlU1YzFzYTYyYkE4QWxzamo1ZF9pLXRfOXZabDc2MFEwdjVQZTNZZFRPRFNWNUhCWUZ0MEJQVm5pOU15VVkxaURaSzlMcG9GZllkLWdveVBCZU13alNEZUdjRnZ4cXItbUczU3AxVmRJNzRocU1tUVlfYw?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "MiniMax M4 Review: 47 for $1.74 a Task, With Caveats",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T06:05:28+00:00",
-        "source": "OrcaRouter",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zMHhyMm5UVXJwLUlHTmR1cWpQSEVRT1pFLVVYbWE2VDFFQ3VkSVdrTlppQzRhQk1yejUxMk5jMVJHeHF2UFFRS09VLV83dF9aN2FYVzBZNGVna0tG?oc=5",
-        "contentType": "article",
-        "liveChineseLab": true
-      },
-      {
-        "title": "DeepSeek and Moonshot AI Develop Robotics AI",
-        "summary": "",
-        "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T11:29:34+00:00",
-        "source": "ForkLog",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDMmJleF9Qc0Z1YUtPTVpJMjJqT3dRelFWNGtKZmxyMkItV1N4MHNvOGdJTElWbFFqX2FOTjhfWG1mTHk2Mm9JMlAwZnJMdGNOejFiRXpPa1k3MU9GZEJQN2J3aDJYRWpmRm0zakt3eGVDbTU3RzVz?oc=5",
-        "contentType": "article",
-        "liveChineseLab": true
-      },
-      {
-        "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
-        "summary": "",
-        "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T10:17:36+00:00",
-        "source": "The Decoder",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTnpNN1BSaURjdEU0ZzJGbWUyemE2dDQySVRiZzdZMFdtWUF5Ny02TGNXRUpXbXZuenJTODFwVFdDbExLTGs5VWxzaGNnMDQtWnJpMzNIVWJsS1RmWjhwYzM1TVptWGxxY2ZpYUVSX1QxSkJFOFpuRVZTOTVQNU1zWVZ3SDdBbDZkUmg2UDRWbDNRUDJCVDlWWTlWaWtNbFJwaElxOHhBVVZXQnAxdHdxTk9XYw?oc=5",
-        "contentType": "article",
-        "liveChineseLab": true
-      }
-    ],
-    "Arsenal news": [
-      {
-        "title": "Declan Rice signs new long-term Arsenal contract",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T14:03:45+00:00",
-        "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTWQ2QlVGMmVfZWZCYTZDTlI0a0Q4a195NUx5NC1kVml0Nk1rN2hnamd3UjE3eTMzUTlpanZfejlDVVhPTzYxSDFMd2ZQOXRCZnZOcWhkZG5GTlBrWUZ5MXNfSmRqTFh0R09oUTRLZkphdk03M1hKeWxhbjdhRU9KWThoMjVYMDdaWmhKM1Q5aFR0dWZ3?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "'You'd be more fearful of Man Utd's front three'",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T08:04:22+00:00",
-        "source": "Sky Sports",
-        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQMy1yNnl4MjFOVVVmazFZZTR6Skxaa2hsQV94T1ZobTVfcU5PdTVBNFFDNlhxeWNsOFhKQ3dhZk85UWlJN256TnphOGhMM2x1ZXpmRGNKUXM1SS1oTy1fYTJJeTdkQUJSVks1U2dMY1pyTWlMMVBnMmhYT0JPelBaSG42Wkt3NVFzc2cwYXBIOVhMRWx3Y2hwQk5GbHNkT05nUEl5MlV5Q2VLU1JuQjRMTkZJVWJQeE44QXVvV3h1OENJenpVdVZSamFKTHVlZkhCNHdUNmZoTElwdUx4YVYyb1hVWTY5TkhRZzNLbkdYQTJNaElsRWNtd1VjaGM3UQ?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Final whistle scenes in the North London derby, Arsenal FC",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T12:38:12+00:00",
-        "source": "Forza Football",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS3ZlcWprM2ZzZ1cxUTdSbUs4ZXRWdHk4RjJiMzJUbmRTeHFTQXpFbkY0RlkxMHdldDVhenl4UEw3RkszaWlxdHJGLS14X21ZQnloNHhwS0podnZFc2dPRXp6WXZPQld4c2QyOGsyYVhtazJDZmY3ZVhVZXVFRkF3czJuZHNSYTQxYUhId25rVXU?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Five things we spotted when Rice met Romesh",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T14:03:45+00:00",
-        "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOU2lNaEpYcVotcHFwRXZHd01HdElxS1R5UEUwYk5TQTFiNWxHVEFSOXhfWERUQ2ExdmtYR2NJWjZhcU13bXBnbkd5bGRweHE5aTZxNkdfU0FydVhyaUJJRmczVG4yZ3VkX29OWGlMLTlHa2xDdEtmSVAtb0paeWFKLXJFV1M3cVBVaXF4eEVn?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Watch our LIVE pre-Real Madrid presser",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T14:17:25+00:00",
-        "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYXQ5MFBMZVFuaXl2OTZoMFZlNXRhckI5anhxVVFlMmZKaW1iVlhfTW5JVDBtNzhTclE5bWM1M2NfYXM3U3ZOMmJRUnVxUHJLTnJqWmE0OG1DdDI3UkI0dWpDbmdIZGt3aVBXY0lZTzBBVVB5dzlrb3IyY29KS1BrZUM4UURTSTQ?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "FA Cup third round draw in full as Arsenal get Bradford, Chelsea to face Man Utd",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T11:24:38+00:00",
-        "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcTBHNkhVVGRwbXFNbktOVVlfbDJIdlQ4djJpY1NSZ2t1enJ1ZTJrMlNjMVlZU1lEMU9UMmpBYTZBZ0hYUFY2by1jNzNraGItM2NLamstMlQ2V0JMLXg5Qko4Tmd5UHdPR0dqNGc0dUlLYUhkeWNnSjhxN0Y2Wk1NOFIzUU1Ma0pRaC1VVVlWcHl0UkxFR1ppZkk2ZE9sY2lOcFlGYnZrTl9MUQ?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "the best decision LEAH WILLIAMSON EVER made",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T08:33:52+00:00",
-        "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRGxNcDhWeEE1akZ4Zl9yakJfM3lYYjB3czlxZHVrVzRmMEJmZ3l1ZF9mLUpFR2JsSHhfeFFoUkQ3b1lSVnlJMU9HZHNhMHh4dHBCRl9wTl9qVDJlUEFKeGVwYTRPM0lxMUNMdnBySVB4b2JuaVJiVF91TnA5R0N5Y0VjUWJ5ZWNQdHY1eEFsQThDcWNa?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Declan Rice: A legacy still being written",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T13:10:18+00:00",
-        "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX3haUGU2TDNOZ3lNRGJUYmpFUnVHU1N4WFNkSHRzV015Vk5LU0prMFcwSUFUOVl1aVZERjduaEhnS0ROUGxKTDQxWmlrbmxuay1XdmVDVTVwbkQxTTJ2TURVTk9tU0plcXhLQzJhVThhUVdTQ3JzTmFndHhiSzhGQWhPM2Z2SGxUWmJ5Nm5sRDg?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Arsenal fan explains importance of Declan Rice to the Gunners",
-        "summary": "Arsenal fan MK is pleased to see Declan Rice commit his future to the Gunners",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T13:46:54+00:00",
-        "source": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/videos/c6p9dpn9k9n2o?at_medium=RSS&at_campaign=rss",
-        "contentType": "article"
-      },
-      {
-        "title": "Rice signs new long-term contract with Arsenal",
-        "summary": "Arsenal midfielder Declan Rice has signed a new long-term contract which is understood to commit him to the club until 2031.",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T10:37:14+00:00",
-        "source": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/videos/cjx2r1755ne3o?at_medium=RSS&at_campaign=rss",
-        "contentType": "article"
-      },
-      {
-        "title": "Arsenal midfielder Rice commits to new long-term contract",
-        "summary": "Arsenal midfielder Declan Rice signs a new long-term contract which commits him to the club until 2031.",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T08:11:06+00:00",
-        "source": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cmd71jwdjrnro?at_medium=RSS&at_campaign=rss",
-        "contentType": "article"
-      },
-      {
-        "title": "De Zerbi apologises to Arteta for goal celebration",
-        "summary": "Tottenham head coach Roberto De Zerbi apologises to Arsenal manager Mikel Arteta for his goal celebration after his side took the lead in Sunday's north London derby, which ended in a 1-1 draw.",
-        "meta": "Mon 7 Dec",
-        "publishedAt": "2026-12-07T14:08:35+00:00",
-        "source": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/videos/cqwy4dgml18mo?at_medium=RSS&at_campaign=rss",
-        "contentType": "article"
-      },
-      {
-        "title": "Extraordinary era is over - but Arsenal set pace in throwback season",
-        "summary": "An element of normality is returning to the Premier League after an extraordinary era of entertainment - but Arsenal's draw at Tottenham proves the Gunners remain the team to beat.",
-        "meta": "Sun 6 Dec",
-        "publishedAt": "2026-12-06T21:31:26+00:00",
-        "source": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o?at_medium=RSS&at_campaign=rss",
-        "contentType": "article"
-      },
-      {
-        "title": "'I'm getting really bored of watching Arsenal'",
-        "summary": "Arsenal fan MK was left disappointed with his side's attacking play in their north London derby draw.",
-        "meta": "Sun 6 Dec",
-        "publishedAt": "2026-12-06T20:58:24+00:00",
-        "source": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/videos/c6e3d5l2e4qno?at_medium=RSS&at_campaign=rss",
-        "contentType": "article"
-      },
-      {
-        "title": "Tonali's all-action display but no Havertz threat - Tottenham v Arsenal ratings",
-        "summary": "How Tottenham and Arsenal's players rated in their 1-1 Premier League draw.",
-        "meta": "Sun 6 Dec",
-        "publishedAt": "2026-12-06T18:29:57+00:00",
-        "source": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c893reykwez5o?at_medium=RSS&at_campaign=rss",
-        "contentType": "article"
-      },
-      {
-        "title": "The lowest-quality title race in years? Man City and Co stumble again",
-        "summary": "Brentford 1-1 Man City: Premier League title chasing pack continue to falter",
-        "meta": "Sat 5 Dec",
-        "publishedAt": "2026-12-05T23:50:16+00:00",
-        "source": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro?at_medium=RSS&at_campaign=rss",
-        "contentType": "article"
-      }
-    ],
-    "Local news": [
-      {
-        "title": "Festive holiday activities return to Teddington to keep children entertained",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T14:50:46+00:00",
-        "source": "Teddington Nub News",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUXZROUhrLUVydTlkcGoxcHlOY3FWMUpEd2lGMUk2VW1Rb3l4MGllRm9VVDhqRkNBNDl5cUNzX2xFdFROc0Zja1FGeXg3TGsta1BWb0dmYVB1RnFDbkZWSXRWZWtsOFVMQ2NGWlEtVmozZFlDN2hibWU3anVJSDZKcWJuSU5RNjd1MU5CWmVvNTVNU3A5QkhRNW96LUN0S3hybEw0b2NPSGF4QVRQeTdvM19zMHJLR2dWdFBNRHdNUU42YTMwMGVReVM3dUc1ZHc?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": true,
-        "homeArea": false
-      },
-      {
-        "title": "Two Kingston grammar schools rank among the ten best in the country",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T13:05:50+00:00",
-        "source": "Kingston Nub News",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcjN5UFoxSEx6Z3UxdDBmaTVPVElnUkFVcC0zYVJYV091Z0NYSGhzd0VpMXVEX3c4M0RCemdrWEhEUHpYUGZSSjA1TGlCY090S19NT2VJMzhWeHRCUE1va3F1a0JBRk5NMkRMQ1hUVFItamh0VURDdHN2NXROTDNkMm5HQmVzS2luWk5JNGFreWFTWjZyMkNCdTM2UnItaWEwLUpYRmxyT2tIczY2V3BrMktQUWlncHM?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "The Waterboys Join Line-Up For London's Hampton Court Palace Festival",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T12:49:06+00:00",
-        "source": "Stereoboard.com",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyNy12MzNnUzdCdnczX2dHSzJmNlZyR2U0aDRJZVB1WWREUnc1VEdkQ0NId2dLaU1JbENVN29WaXUyaFM2UjdyRVZ0Tko3eGxYRVB4SVBWa3RSelVZNWc?oc=5",
-        "contentType": "article",
-        "localPublication": false,
-        "familyActivity": true,
-        "homeArea": true
-      },
-      {
-        "title": "Households in temporary accommodation double",
-        "summary": "Molesey Night Shelter volunteers say many cases of homelessness remain hidden from official counts.",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T11:08:51+00:00",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/crgj3pv3x3w0o?at_medium=RSS&at_campaign=rss",
-        "contentType": "article",
-        "localPublication": false,
-        "familyActivity": false,
-        "homeArea": true
-      },
-      {
-        "title": "Hampton gets extra Sunday train in 'big step forward' for residents",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T10:18:45+00:00",
-        "source": "Teddington Nub News",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTmNjcTdVNFJ3R01hLUNxcng3dnpIUnVzTXF2X0wxaHA0ekszODhJUXQ5a0ZNSzU4V04tamRIalNhR1N1Z2VNd0d2MHcyR2VIT0JwUlV3OVRkNERyWFcwWnRMQVFoY1JyRlh1UFFGSlJOeVBka1hXV1k1SUtNTWJLR2kwbjVybHVKREJuYnJBNVA5cFo5bl9PMWdONjNxTmJvYzI5NmNUa203czBZeXYyMmw1RURLLXc?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Surbiton travel agent details luxury flying safari package supporting African community projects",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T09:46:20+00:00",
-        "source": "Kingston Nub News",
-        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVWhEbFlKekRncGJuanc3ZkVQSmJNRzFZdE81Q0xOVkM4M1hMZFV4ZmhzeURST3ZEaGpKanJ2eEhwc3hwaTM5SFA2ZkdDb1k0d2JxRmt3eS1PdTktbVFVUXpFMUVnbktyY3hlaEIxd2pLWVpMM0tBanczQ2g3MlBkQjI3N1g1Uk82UmRueXFxeVRKN1ctYktySXhKX2ZFaHp5dHczelhqTHR0ZnV3bkZnbExITHJHVXMxOUtzRF9XQklfV3lyZnUyMlhQSWlkRUJPbDBLN0xERzI2M19qQVF6b194Vy13OTJqSnAwU0x2VE1DeW16anpYXw?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "How giving 10% of your estate to charity can cut tax for Teddington residents",
-        "summary": "",
-        "meta": "Mon 7 Dec",
-        "publishedAt": "2026-12-07T15:06:21+00:00",
-        "source": "Teddington Nub News",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOd2FxNFlQb0FSMDZQUVlSRXFGRlllelJiMUxnVEpUcDVvYUVYb0JIYjlwMzI2T0ZiNjAzYzJISTJsLUFpbUZJWmg5MmVIRmJjZC0walJ3c0g1NVNKemVsZWlxNV9wQTlrUmF2c2hlb2E0MU9EYzdNRGhmQ3B1c0NDcTBGc0owa2UtWThadVA0SnpKR1hfcTB3bGJQS3lfU2FYaVp0bFAzbDg1QmVyQzFxRmdXMDVPdmNJYU5abEJVZVFNZERWVEljd3ZwY2FYa0xLVTYzbDZwRXU2MERUY3dvMw?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Making the Most of Christmas Shopping in Kingston",
-        "summary": "",
-        "meta": "Mon 7 Dec",
-        "publishedAt": "2026-12-07T14:08:17+00:00",
-        "source": "Kingston Nub News",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX2tNaklGS2VtVEFVc01OZ3dRTHBxR0JoWmYxbTBBS3J1Wk01M2JGMU9MRUR1MGJ3aFhOazhqa0VPRGNQN0wwQ2VmakxwODgtNkx0dzd1bmw5S0F3YTIzRFpxZk5oTlFiSUlGa25fYS1QRmtVbVRXbXBWNDV3WDBIWWhRd1dLZk16anBpTG1abFN4UVM4TXRvc0VucV9HdXZpdGVfNXlWYnh2dVFT?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": true,
-        "homeArea": false
-      },
-      {
-        "title": "Bulls deliver \"performance of the season\" against Walton & Hersham",
-        "summary": "",
-        "meta": "Mon 7 Dec",
-        "publishedAt": "2026-12-07T12:48:50+00:00",
-        "source": "Jersey Evening Post",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeThKaHR5NmFwTTFMTTUtQ1duWm83a0YzMTdWOXJQTjlHUFJ6ZHFzVTRSWjR6ajNzaEN1U2tkSXJxUzBzTlBLMXhSTkx4RkVleWxmZGlNSlpVbVRsZHlLZ19DRjh2YlNGTTlzeVlSM09fdXZnOUVvUTE4TEVLTWpRSEtHWHI3VTJfN0NVNGp4SEJJTTBCTnd6bGpRa1lqWW9GSTZhb0dhTldKeE1vTU9r?oc=5",
-        "contentType": "article",
-        "localPublication": false,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Student artwork transforms Kingston underpass into riverside history trail",
-        "summary": "",
-        "meta": "Mon 7 Dec",
-        "publishedAt": "2026-12-07T11:19:39+00:00",
-        "source": "Kingston Nub News",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMHFVZUNKcGw4WFdnanhjMmVmeE9GT1pkUHF0UE9HUGQ1SzdaYm1ldlRxQW51TEtPbXJub00taGxveEhNcnNQZk0tMndmcmc3SFIzOTBSQUpscW1YaFFqalNBTmotVHlYb3lCMm52UE1wQ3RNRXQ2N1FvY2JEcU16T2pzaHRCUlN4SlFwZHBTcEF3YUdaWjFYM0pGNWY4ZXozMi1kWm5mMXlYaGk4LV9kSndZcjhYVG1GQ3NONU5oamw?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": true,
-        "homeArea": false
-      },
-      {
-        "title": "A lost JMW Turner watercolour of Hampton Court in Herefordshire, found in the attic at Kinsham Court among hunting prints, carried a £30,000 to £50,000 estimate and the hammer fell at £96,000 at Minster Auctions in Leominster in March 2024",
-        "summary": "",
-        "meta": "Mon 7 Dec",
-        "publishedAt": "2026-12-07T11:00:00+00:00",
-        "source": "British Heritage Travel",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSWNVNTdPM1ZmUVVsMG9rdWU4cVJxOHgyMTZWVmxCUGRWa0tPem8zNzlUbW01UGhxZWhHU05maldaZjBLYXZTbkxrMGtCR3UyVmJUV3hiY05jVzQ0Mk1FRzhzOHdDQUdFbzVvY1d4dDVidFRBem9fX3FRTGVzbDB2Zw?oc=5",
-        "contentType": "article",
-        "localPublication": false,
-        "familyActivity": false,
-        "homeArea": true
-      },
-      {
-        "title": "'Already too many HGVs': Esher residents push back at plans to increase lorry traffic at council depot",
-        "summary": "",
-        "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T12:01:00+00:00",
-        "source": "Surrey Live",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZzRNamdKRUY0dC1TTFc1ZTgzRXFwR1pqWmFiUEFXVEhkRUE1WHVyVTRoQkd0Q1F2ZDAxYmNkZTJNSzVOckZ5ZW1jOThOTUJFaVhuazNfc1l1QnZ4dThTbW9zSTJrQ2hVYmthN2tJR2o5bU51NlRRdUdvYmRuZzVhZGxTRHAySWZFYVotd1BvZk3SAZYBQVVfeXFMTlVKMWZBeGJ2LTNoQmdWakJ4Mk1CWVE2V2llTjFHTjEwSnY1RGp0S3FXQVAxVEFHb2tkSW9WblVNOUVhVHp6dEJmT24wYVFVbWlTQk5Hb2N2UWhLN1BVY0duRXlhT3hWb24waFNacWw0dnpsazQ4ZWV0T1JyeF9Yb0NsLXZod0RRWnhqRktMNW5VYkh2dzRR?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      }
-    ],
-    "Fun": []
-  },
   "watchAlternatives": [
     {
       "title": "Murder: Suspect No 1",
@@ -1761,6 +1354,396 @@
       "preferenceScore": 420.9
     }
   ],
+  "sections": {
+    "AI": [
+      {
+        "title": "Anthropic bans Claude from work that could break encryption",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T22:01:00+00:00",
+        "source": "Politico",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRURQQnZDWVZoVkZ2R1k5M2NHWmpkZWZITWRfVW5GZ01wTjd4dXFFUmZ1SUlBTWwzSVpCdWVLOFRyaEdYcUhDQ083cDlhcS1HYnhIdGlXMDBRc0JtRWxEdHFiX1R4SFFicXVfY0gxejZpd01VenBOc2lDcWhfb043Tmo5ei1zb3NQ?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+        "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent adva",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T21:31:00+00:00",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+        "contentType": "article"
+      },
+      {
+        "title": "Using Claude to find a new dwarf planet candidate in public telescope data",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T21:20:34+00:00",
+        "source": "Anthropic",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00T3NmSHpsdzdIQzRzQWF5eml0bDAtdU1ETzI2YWluM0thcWE2QWFyUE01cmZablJLQkR0cE5BRmJ1SkFVSjRuMDlsVnhIQXVMZ0gxbkJqOXVpeHZtZno5R2hoZWFGRVJuRnFhRkN2XzMtczZNMXhSU0VtYl80UQ?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "My new video editor is Claude Code, and I barely touch the timeline",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T20:00:17+00:00",
+        "source": "MakeUseOf",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWmg0NFBmSE1EeUFnWnBGQjZhWUs3SERnOGxJQzc1T3ZJa3pOLTlsbDdRTFBTR1NaZEZ5MklhLXNpbFpOX1ZQR2xmLW5FblFnQ3pPRnNMelRCYTR3bkZicjZUYlh0bFo5azBqU20xdmRkNHFlWGs2TG51aVZ3bF9IMlFxRU11NC1YeHVCYTY0T0JNbzBXRFZQSQ?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Anthropic bans Claude usage for cracking 'widely used cryptography'",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T19:03:56+00:00",
+        "source": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa2hiWmVHWER4cXlRWUdVcmVlWjM2eGV4Z1ItLVZzU3lkYTV1RWdFUzF4NWNwWEtsX3ljRjdRcVFkN05WMzJ5NGNucFlGSlJWaktCbFUzdndSTl9ZNS05WENwS3lzZ3FuWkRjOHlGWHlJSnRRMWFaazk4WVR0ZElCcl9hdE5NaGFkT2pPMG9ySTIya0hHRVhOWDBzUHJIdk9OYzlRY2RLQnplM09CWEpaU0tWT1NsN2VvXzlDN1BvT3BTOW8?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Anthropic bars use of Claude to develop encryption-breaking methods",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T18:50:21+00:00",
+        "source": "Anadolu Ajansı",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ1RNeXRkUF9xZmpuUm1mOVRubzU4WnFGVVFfb3oxYVhHNkxuc0Nob1BVLU5yN0k5T2pHcG5jelJ1Q1JaRVNDU25ENlRBVFRWekJOUTN1d0MtQjhnT3M0bE9OaWpOR2Qtcm15ODFDeGpXOFpZS0dxc3ctY3ZvNUJXX3hPUlN3Ukw5MEVrVmIzVEhDNk1tUUUwNzlwOExGdUEyMFNMSGNCZzROcVNYakt5UnZKb1dUclZuaFRv?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Anthropic Locks Down Claude to Block AI-Assisted Codebreaking",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T18:35:00+00:00",
+        "source": "BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BY0ZDQ2VVLXRZZThLNG1MVWx1RHkzc3NDYlVjRHA5bG9jQkxCZHM3MktFUjF3TkdJRWZBNGdGSjhwVnl0c3RNd2E5SlVTMkRWUzlFY0JIdWxESHR5QXN6R20zeFRITHJBSGN3Z0l4Z2NCbVhzaHc?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Kimi K3.1 Pro Rivals Claude Mythos 5 in UK Cyber Tests",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T17:13:59+00:00",
+        "source": "The Defiant",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOHJ5V3AyUUNZbHlYV3NyT3k0OERZLXdvZlkzLVBIQTZnRS1UYUZMWVZhM0Z0N2JBY0V3VTd4UGdfR1NMaVFUamNXMThzaktodFAxaklZY0lqZWFqclJ3WkN2WDZrdnl4OVJOTXVzX3RFQXZCelJsaFk0NjliLVZuZ3g2bWRHZnctNDBENzE3QXQzUQ?oc=5",
+        "contentType": "article",
+        "liveChineseLab": true
+      },
+      {
+        "title": "China's Homegrown LLM Landscape Shifts in 2026: Zhipu and MiniMax Lead Post-IPO, Flash Lightweight Models Become New Compute Battleground",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T11:35:00+00:00",
+        "source": "BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QcktPcmFvclpST0ExY08yNURGcGx4NDQyR3pWMnVRTG5UQ2VhQVFqbC02MTBJcTFqb21Sc1dPRlZqaF9sNWtGNGtaVDRGM2YydXFySkNEN2Rad0xQd2xsNmlaSW4zWi0xd1Fsa3NyWWU2cWphWFE?oc=5",
+        "contentType": "article",
+        "liveChineseLab": true
+      },
+      {
+        "title": "MiniMax open-sources MFlashKV, shifting AI inference cache from HBM to SSDs",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T06:15:48+00:00",
+        "source": "TechNode",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMWktZTMyWUE4MjJQX05VdEh4ZGxMVjl4bmN0WlRGWUd5TGFkWUJvbkg3QXpHeGpyWXN0Q2tLTDRKVE1jRndiczNGQWxDUl9SNzhBRUtvS2c4N2xZV2h0QUtORm12OW92ZkRoeVJmUUp5SWlaY29hQXFmeGstUW1neUVtbWV2cVR1cnV3Z0NoaUFVaTkwSHRmb3Q3c0g3M0JZNmwtelhFRU5oLTA?oc=5",
+        "contentType": "article",
+        "liveChineseLab": true
+      }
+    ],
+    "Arsenal news": [
+      {
+        "title": "Declan Rice signs new long-term Arsenal contract",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T14:07:48+00:00",
+        "source": "Arsenal.com",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTWQ2QlVGMmVfZWZCYTZDTlI0a0Q4a195NUx5NC1kVml0Nk1rN2hnamd3UjE3eTMzUTlpanZfejlDVVhPTzYxSDFMd2ZQOXRCZnZOcWhkZG5GTlBrWUZ5MXNfSmRqTFh0R09oUTRLZkphdk03M1hKeWxhbjdhRU9KWThoMjVYMDdaWmhKM1Q5aFR0dWZ3?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Arsenal XI vs Real Madrid: Confirmed team news, predicted lineup and injury latest for Champions League",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T17:09:21+00:00",
+        "source": "London Evening Standard",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUmk3TjJXNUF0eG1NQW5tbGRjRDhFNXdFOF9ZRm4xeWFlc25YQ1gxNGk1QngxbmNHc1hueHFkSnFnbzVhSHZJTG12VTRFTjdhSDRpSkU0c3BfZWVfNVBRcFcwcGVaa3g1dTNhMTEtMThlWUxEdkdMNlBLMmthN3U0VHBMQkw0UWlJVDV5eWQxa0Q1MndHTW1DbGpjbWxmNlhDNWVLZG45V1VVRU91THlWLVU1cGtyRURRU25sRUVoOGFITUlWVzVTbUJPWDJwRlNjamtFTjJxYnJRajdkVW9YcS1Tel80U3c?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Watch Declan Rice's contract signing video!",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T15:04:43+00:00",
+        "source": "Arsenal.com",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY2htT3VZV3Z2QnBNeFp5enMwVlp4cmU4WjFRbV96VG15RHZ0Y190NG9ZdVBMV2ZFUUV4OEdwSXk3VzBUcGZsSjlFQW1IU2NNWWFkOEpWRG9aWWRsUEQ1d0dreG5zM1RCdEdIeVdrYWQ4WG9GRFhCQ2htdnhlX19kcTZkSlRCLWh0RTcw?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Arsenal get key injury boost ahead of Real Madrid test",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T14:52:07+00:00",
+        "source": "London Evening Standard",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSmNfLWoxaER0VkNnLVN5bTByb2xURmpTeU5TMUR2QW5LOE4tdlJETzljTEVuZEJWLUZQM2lhVDgwQzJUcXdEZDVIaXlNOWluSGxhcHktT1pLUFpHaEF5Q3NRZDNrVjBYaVVmZ0p5cE1WOHNiaFBSeE9mYVVUbWt0OEtUYVctd0huVnVDVS1YekozSE5nUVE?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Behind the scenes as Declan Rice signs new deal",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T17:06:14+00:00",
+        "source": "Arsenal.com",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbVZvOHlRdms0ZG9jamxnelpPb3h5VmlQQVU2RVRIZDNDbHdmY0ZGX1B0SXFYNmFlNk5tcXAzNko3dlg1ZEFIRUx6MHlqQzNwZVdYenE5N1pwNkhBRFoycGNEUUZEeUpoSF81MjU4bkNwVktGSjJaRFBncy1ud2RfaVBSLTE5cExqdi15cF9saVRoZEk?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "the best decision LEAH WILLIAMSON EVER made",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T15:19:08+00:00",
+        "source": "Arsenal.com",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRGxNcDhWeEE1akZ4Zl9yakJfM3lYYjB3czlxZHVrVzRmMEJmZ3l1ZF9mLUpFR2JsSHhfeFFoUkQ3b1lSVnlJMU9HZHNhMHh4dHBCRl9wTl9qVDJlUEFKeGVwYTRPM0lxMUNMdnBySVB4b2JuaVJiVF91TnA5R0N5Y0VjUWJ5ZWNQdHY1eEFsQThDcWNa?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Real Madrid XI vs Arsenal: Confirmed team news, predicted lineup and injury latest for Champions League",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T16:22:09+00:00",
+        "source": "London Evening Standard",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTkVxdTBuNjZDSXl5R0FGVE94SUxHTDRoRFpvUDNjSktSYXhSaWhKWEM5NTkwZC1rWENVS2ZGRF9kakF6cVlzUzVqa2hJWlFIbVUzUkdoS0JXNW1ab2JkYTI4VnNrVUFVYVJPOGxGSUNPbDNpMHR4WFpJbFNPalBGcVFpUnY5OGwxMkVCYU5MRlROUzBCTFV1M0dIaWZtOTUycy1YV2FDTXA0MV9FZDhhci1JMjNfeFQzbFl4QWJJMEJNUXQ1X0o4ZTNDWVZOdi02X2NLMlRKaHNUUjQwMmJHcklHaw?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "The best training images ahead of Real Madrid showdown",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T16:14:26+00:00",
+        "source": "Arsenal.com",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN3NPVmVzcHotWjF1eHlXM0k1S0E0X21kTHAwLXhKQ0hRb0hEend4VEhvODVSWWlzc0NxU2FwSlItV2QybkNZZi1nMWo3NEJqV3IxUVBtSzJvTnl0a0hqMVZKMHlsTWNGejBRa0lENnRnZGliOTNYVURrbE0tR1dKODdOejdlX2g2ekRrTUFUZ2FFU19HVThHSEFXM2M?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Arsenal fan explains importance of Rice to the Gunners",
+        "summary": "Arsenal fan MK is pleased to see Declan Rice commit his future to the Gunners",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T13:46:54+00:00",
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/videos/c6p9dpn9k9n2o?at_medium=RSS&at_campaign=rss",
+        "contentType": "article"
+      },
+      {
+        "title": "Rice signs new long-term contract with Arsenal",
+        "summary": "Arsenal midfielder Declan Rice has signed a new long-term contract which is understood to commit him to the club until 2031.",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T10:37:14+00:00",
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cjx2r1755ne3o?at_medium=RSS&at_campaign=rss",
+        "contentType": "article"
+      },
+      {
+        "title": "Arsenal midfielder Rice commits to new long-term contract",
+        "summary": "Arsenal midfielder Declan Rice signs a new long-term contract which commits him to the club until 2031.",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T08:11:06+00:00",
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cmd71jwdjrnro?at_medium=RSS&at_campaign=rss",
+        "contentType": "article"
+      },
+      {
+        "title": "De Zerbi apologises to Arteta for goal celebration",
+        "summary": "Tottenham head coach Roberto De Zerbi apologises to Arsenal manager Mikel Arteta for his goal celebration after his side took the lead in Sunday's north London derby, which ended in a 1-1 draw.",
+        "meta": "Mon 7 Dec",
+        "publishedAt": "2026-12-07T14:08:35+00:00",
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cqwy4dgml18mo?at_medium=RSS&at_campaign=rss",
+        "contentType": "article"
+      },
+      {
+        "title": "Extraordinary era is over - but Arsenal set pace in throwback season",
+        "summary": "An element of normality is returning to the Premier League after an extraordinary era of entertainment - but Arsenal's draw at Tottenham proves the Gunners remain the team to beat.",
+        "meta": "Sun 6 Dec",
+        "publishedAt": "2026-12-06T21:31:26+00:00",
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o?at_medium=RSS&at_campaign=rss",
+        "contentType": "article"
+      },
+      {
+        "title": "'I'm getting really bored of watching Arsenal'",
+        "summary": "Arsenal fan MK was left disappointed with his side's attacking play in their north London derby draw.",
+        "meta": "Sun 6 Dec",
+        "publishedAt": "2026-12-06T20:58:24+00:00",
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/videos/c6e3d5l2e4qno?at_medium=RSS&at_campaign=rss",
+        "contentType": "article"
+      },
+      {
+        "title": "Tonali's all-action display but no Havertz threat - Tottenham v Arsenal ratings",
+        "summary": "How Tottenham and Arsenal's players rated in their 1-1 Premier League draw.",
+        "meta": "Sun 6 Dec",
+        "publishedAt": "2026-12-06T18:29:57+00:00",
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c893reykwez5o?at_medium=RSS&at_campaign=rss",
+        "contentType": "article"
+      },
+      {
+        "title": "The lowest-quality title race in years? Man City and Co stumble again",
+        "summary": "Brentford 1-1 Man City: Premier League title chasing pack continue to falter",
+        "meta": "Sat 5 Dec",
+        "publishedAt": "2026-12-05T23:50:16+00:00",
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro?at_medium=RSS&at_campaign=rss",
+        "contentType": "article"
+      }
+    ],
+    "Local news": [
+      {
+        "title": "The Waterboys Join Line-Up For London's Hampton Court Palace Festival",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T17:20:54+00:00",
+        "source": "Stereoboard.com",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyNy12MzNnUzdCdnczX2dHSzJmNlZyR2U0aDRJZVB1WWREUnc1VEdkQ0NId2dLaU1JbENVN29WaXUyaFM2UjdyRVZ0Tko3eGxYRVB4SVBWa3RSelVZNWc?oc=5",
+        "contentType": "article",
+        "localPublication": false,
+        "familyActivity": true,
+        "homeArea": true
+      },
+      {
+        "title": "Hampton gets extra Sunday train in 'big step forward' for residents",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T17:15:56+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTmNjcTdVNFJ3R01hLUNxcng3dnpIUnVzTXF2X0wxaHA0ekszODhJUXQ5a0ZNSzU4V04tamRIalNhR1N1Z2VNd0d2MHcyR2VIT0JwUlV3OVRkNERyWFcwWnRMQVFoY1JyRlh1UFFGSlJOeVBka1hXV1k1SUtNTWJLR2kwbjVybHVKREJuYnJBNVA5cFo5bl9PMWdONjNxTmJvYzI5NmNUa203czBZeXYyMmw1RURLLXc?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Festive holiday activities return to Teddington to keep children entertained",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T17:10:50+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUXZROUhrLUVydTlkcGoxcHlOY3FWMUpEd2lGMUk2VW1Rb3l4MGllRm9VVDhqRkNBNDl5cUNzX2xFdFROc0Zja1FGeXg3TGsta1BWb0dmYVB1RnFDbkZWSXRWZWtsOFVMQ2NGWlEtVmozZFlDN2hibWU3anVJSDZKcWJuSU5RNjd1MU5CWmVvNTVNU3A5QkhRNW96LUN0S3hybEw0b2NPSGF4QVRQeTdvM19zMHJLR2dWdFBNRHdNUU42YTMwMGVReVM3dUc1ZHc?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": true,
+        "homeArea": false
+      },
+      {
+        "title": "Santa swaps sleigh for Harley-Davidson to surprise sick children in Teddington",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T17:01:49+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRS1RTXlvTHJsYW1MU0duU0kzMUY5R3g0Yjg2RkpZQU8zY1FHb0F0Yk92YW53SVE5NUctZmJvNW5GX1MweHE1Y1cxMU53OFJqa2FpX1BodkEyS25mSG5zeW1uU01uZzdpclA2UHJ2MFpKTmhPZ3hPNEZXeHlPOVlHTWk5S0ladHNsdUdCV0g3cVh4YUY4LU1kR1pGQ255Sm50QTRlR2huMjBrejZqV2M4N0JEdGVJVzJ6MERpSGV5dERHaUlJTEtKcg?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": true,
+        "homeArea": false
+      },
+      {
+        "title": "Santa rides classic sports car to bring Christmas cheer to ill Kingston children",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T17:00:52+00:00",
+        "source": "Kingston Nub News",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObDY3YzFhYWIyZmRsckJ3enFpZUFURUthbWxRRmV3ZjNiVkNKcjdaT014bGMwRE5Gck9RMzlTYUwxMFY3QUI2VEtKYldUMjhic0cwOFFKY0pMXzBnV0x3S0pUemtfa3RlMXg4ajVlNFZHQklpWXN6MXVCQjVfd3dMT3o1NW9lal93WlVudi1WZ2RUVkZoSVFuWllLZnYwUnM3R09HWUpmYTVHRDBuaXNJcC16Z0dRRUprR29TLTY3NG5wYzA0aWVKeg?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": true,
+        "homeArea": false
+      },
+      {
+        "title": "Households in temporary accommodation double",
+        "summary": "Molesey Night Shelter volunteers say many cases of homelessness remain hidden from official counts.",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T11:08:51+00:00",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/crgj3pv3x3w0o?at_medium=RSS&at_campaign=rss",
+        "contentType": "article",
+        "localPublication": false,
+        "familyActivity": false,
+        "homeArea": true
+      },
+      {
+        "title": "Surbiton travel agent details luxury flying safari package supporting African community projects",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T09:45:49+00:00",
+        "source": "Kingston Nub News",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVWhEbFlKekRncGJuanc3ZkVQSmJNRzFZdE81Q0xOVkM4M1hMZFV4ZmhzeURST3ZEaGpKanJ2eEhwc3hwaTM5SFA2ZkdDb1k0d2JxRmt3eS1PdTktbVFVUXpFMUVnbktyY3hlaEIxd2pLWVpMM0tBanczQ2g3MlBkQjI3N1g1Uk82UmRueXFxeVRKN1ctYktySXhKX2ZFaHp5dHczelhqTHR0ZnV3bkZnbExITHJHVXMxOUtzRF9XQklfV3lyZnUyMlhQSWlkRUJPbDBLN0xERzI2M19qQVF6b194Vy13OTJqSnAwU0x2VE1DeW16anpYXw?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Making the Most of Christmas Shopping in Kingston",
+        "summary": "",
+        "meta": "Mon 7 Dec",
+        "publishedAt": "2026-12-07T14:08:17+00:00",
+        "source": "Kingston Nub News",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX2tNaklGS2VtVEFVc01OZ3dRTHBxR0JoWmYxbTBBS3J1Wk01M2JGMU9MRUR1MGJ3aFhOazhqa0VPRGNQN0wwQ2VmakxwODgtNkx0dzd1bmw5S0F3YTIzRFpxZk5oTlFiSUlGa25fYS1QRmtVbVRXbXBWNDV3WDBIWWhRd1dLZk16anBpTG1abFN4UVM4TXRvc0VucV9HdXZpdGVfNXlWYnh2dVFT?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": true,
+        "homeArea": false
+      },
+      {
+        "title": "Bulls deliver \"performance of the season\" against Walton & Hersham",
+        "summary": "",
+        "meta": "Mon 7 Dec",
+        "publishedAt": "2026-12-07T12:48:50+00:00",
+        "source": "Jersey Evening Post",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeThKaHR5NmFwTTFMTTUtQ1duWm83a0YzMTdWOXJQTjlHUFJ6ZHFzVTRSWjR6ajNzaEN1U2tkSXJxUzBzTlBLMXhSTkx4RkVleWxmZGlNSlpVbVRsZHlLZ19DRjh2YlNGTTlzeVlSM09fdXZnOUVvUTE4TEVLTWpRSEtHWHI3VTJfN0NVNGp4SEJJTTBCTnd6bGpRa1lqWW9GSTZhb0dhTldKeE1vTU9r?oc=5",
+        "contentType": "article",
+        "localPublication": false,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Student artwork transforms Kingston underpass into riverside history trail",
+        "summary": "",
+        "meta": "Mon 7 Dec",
+        "publishedAt": "2026-12-07T11:19:39+00:00",
+        "source": "Kingston Nub News",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMHFVZUNKcGw4WFdnanhjMmVmeE9GT1pkUHF0UE9HUGQ1SzdaYm1ldlRxQW51TEtPbXJub00taGxveEhNcnNQZk0tMndmcmc3SFIzOTBSQUpscW1YaFFqalNBTmotVHlYb3lCMm52UE1wQ3RNRXQ2N1FvY2JEcU16T2pzaHRCUlN4SlFwZHBTcEF3YUdaWjFYM0pGNWY4ZXozMi1kWm5mMXlYaGk4LV9kSndZcjhYVG1GQ3NONU5oamw?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": true,
+        "homeArea": false
+      },
+      {
+        "title": "A lost JMW Turner watercolour of Hampton Court in Herefordshire, found in the attic at Kinsham Court among hunting prints, carried a £30,000 to £50,000 estimate and the hammer fell at £96,000 at Minster Auctions in Leominster in March 2024",
+        "summary": "",
+        "meta": "Mon 7 Dec",
+        "publishedAt": "2026-12-07T11:00:00+00:00",
+        "source": "British Heritage Travel",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSWNVNTdPM1ZmUVVsMG9rdWU4cVJxOHgyMTZWVmxCUGRWa0tPem8zNzlUbW01UGhxZWhHU05maldaZjBLYXZTbkxrMGtCR3UyVmJUV3hiY05jVzQ0Mk1FRzhzOHdDQUdFbzVvY1d4dDVidFRBem9fX3FRTGVzbDB2Zw?oc=5",
+        "contentType": "article",
+        "localPublication": false,
+        "familyActivity": false,
+        "homeArea": true
+      },
+      {
+        "title": "'Already too many HGVs': Esher residents push back at plans to increase lorry traffic at council depot",
+        "summary": "",
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T12:01:00+00:00",
+        "source": "Surrey Live",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZzRNamdKRUY0dC1TTFc1ZTgzRXFwR1pqWmFiUEFXVEhkRUE1WHVyVTRoQkd0Q1F2ZDAxYmNkZTJNSzVOckZ5ZW1jOThOTUJFaVhuazNfc1l1QnZ4dThTbW9zSTJrQ2hVYmthN2tJR2o5bU51NlRRdUdvYmRuZzVhZGxTRHAySWZFYVotd1BvZk3SAZYBQVVfeXFMTlVKMWZBeGJ2LTNoQmdWakJ4Mk1CWVE2V2llTjFHTjEwSnY1RGp0S3FXQVAxVEFHb2tkSW9WblVNOUVhVHp6dEJmT24wYVFVbWlTQk5Hb2N2UWhLN1BVY0duRXlhT3hWb24waFNacWw0dnpsazQ4ZWV0T1JyeF9Yb0NsLXZod0RRWnhqRktMNW5VYkh2dzRR?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      }
+    ],
+    "Fun": []
+  },
   "refreshStatus": {
     "date": "2026-12-08",
     "degraded": true,
