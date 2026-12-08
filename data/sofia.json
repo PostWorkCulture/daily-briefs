@@ -1,83 +1,76 @@
 {
-  "updatedLabel": "Monday, 7 December 2026 · refreshed 3:12pm",
+  "updatedLabel": "Tuesday, 8 December 2026 · refreshed 3:18pm",
   "edition": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "slot": "afternoon",
     "label": "Afternoon edition",
-    "publishedAt": "2026-12-07T15:06:17.773696+00:00"
+    "publishedAt": "2026-12-08T15:18:11.235275+00:00"
   },
   "worldFact": {
-    "id": "georgia-polyphonic-singing-ensemble-basiani",
+    "id": "naples-art-of-neapolitan-pizzaiuolo",
     "editorialPriority": "human-first",
-    "category": "Ancient choral tradition",
-    "country": "Georgia",
-    "place": "Georgian polyphonic singing",
+    "category": "Living culinary craft tradition",
+    "country": "Italy",
+    "place": "Art of the Neapolitan Pizzaiuolo",
     "source": "UNESCO Intangible Cultural Heritage",
-    "sourceUrl": "https://ich.unesco.org/en/RL/georgian-polyphonic-singing-00008",
-    "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ensemble_Basiani.jpg?width=2400",
-    "imagePage": "https://commons.wikimedia.org/wiki/File:Ensemble_Basiani.jpg",
-    "photoCredit": "Basiani · CC BY-SA 4.0",
-    "fact": "Georgian polyphony is an ancient secular and sacred singing tradition featuring complex three-part vocal harmonies and unique scales that predated Western European notation.",
-    "locationContext": "Tbilisi and Svaneti · Georgia, Caucasus",
-    "date": "2026-12-07",
-    "sequence": 99,
-    "localImage": "assets/scenery/world-fact.webp?v=0a93de97aeb4"
+    "sourceUrl": "https://ich.unesco.org/en/RL/art-of-the-neapolitan-pizzaiuolo-00722",
+    "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Davide_Civitiello_Pizzaiolo.jpg?width=2400",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Davide_Civitiello_Pizzaiolo.jpg",
+    "photoCredit": "MisterGulp · CC BY-SA 3.0",
+    "fact": "The art of the Neapolitan pizzaiuolo involves a four-stage process including the spinning rotatorio movement of the dough and rapid baking in a wood-fired oven at nearly 485 degrees Celsius.",
+    "locationContext": "Naples, Campania · southern Italy",
+    "date": "2026-12-08",
+    "sequence": 100,
+    "localImage": "assets/scenery/world-fact.webp?v=aee8ccf59472",
+    "imageWidth": 1920,
+    "imageHeight": 912
   },
   "weather": {
-    "temp": "8°",
-    "summary": "Overcast",
-    "condition": "Overcast",
-    "currentRainChance": 4,
+    "temp": "9°",
+    "summary": "Cloudy",
+    "condition": "Cloudy",
+    "currentRainChance": 20,
     "daily": [
-      {
-        "date": "2026-12-07",
-        "high": 8,
-        "low": 5,
-        "summary": "Overcast",
-        "condition": "Overcast",
-        "rainChance": 4,
-        "source": "Met Office"
-      },
       {
         "date": "2026-12-08",
         "high": 9,
         "low": 9,
-        "summary": "Overcast",
-        "condition": "Overcast",
+        "summary": "Light rain",
+        "condition": "Light rain",
         "rainChance": 80,
         "source": "Met Office"
       },
       {
         "date": "2026-12-09",
-        "high": 13,
+        "high": 12,
         "low": 11,
-        "summary": "Cloudy",
-        "condition": "Cloudy",
-        "rainChance": 30,
-        "source": "Met Office"
-      },
-      {
-        "date": "2026-12-10",
-        "high": 13,
-        "low": 8,
-        "summary": "Light rain",
-        "condition": "Light rain",
-        "rainChance": 60,
-        "source": "Met Office"
-      },
-      {
-        "date": "2026-12-11",
-        "high": 10,
-        "low": 7,
         "summary": "Cloudy",
         "condition": "Cloudy",
         "rainChance": 40,
         "source": "Met Office"
       },
       {
+        "date": "2026-12-10",
+        "high": 13,
+        "low": 7,
+        "summary": "Light rain",
+        "condition": "Light rain",
+        "rainChance": 80,
+        "source": "Met Office"
+      },
+      {
+        "date": "2026-12-11",
+        "high": 10,
+        "low": 1,
+        "summary": "Sunny intervals",
+        "condition": "Sunny intervals",
+        "rainChance": 50,
+        "source": "Met Office"
+      },
+      {
         "date": "2026-12-12",
         "high": 9,
-        "low": 6,
+        "low": 5,
         "summary": "Mist",
         "condition": "Mist",
         "rainChance": 50,
@@ -89,82 +82,79 @@
         "low": 5,
         "summary": "Cloudy",
         "condition": "Cloudy",
+        "rainChance": 60,
+        "source": "Met Office"
+      },
+      {
+        "date": "2026-12-14",
+        "high": 8,
+        "low": 7,
+        "summary": "Cloudy",
+        "condition": "Cloudy",
         "rainChance": 40,
         "source": "Met Office"
       }
     ],
     "hourly": [
       {
-        "time": "14:00",
-        "temp": 8,
-        "rainChance": 4,
-        "condition": "Overcast",
-        "earlier": true
-      },
-      {
         "time": "15:00",
-        "temp": 8,
+        "temp": 9,
         "rainChance": 4,
-        "condition": "Overcast",
-        "earlier": true
+        "condition": "Sunny intervals"
       },
       {
         "time": "16:00",
-        "temp": 8,
-        "rainChance": 4,
-        "condition": "Overcast",
-        "earlier": true
+        "temp": 9,
+        "rainChance": 20,
+        "condition": "Cloudy"
       },
       {
         "time": "17:00",
-        "temp": 8,
-        "rainChance": 4,
-        "condition": "Overcast",
-        "earlier": true
+        "temp": 9,
+        "rainChance": 10,
+        "condition": "Overcast"
       },
       {
         "time": "18:00",
-        "temp": 7,
-        "rainChance": 4,
-        "condition": "Overcast",
-        "earlier": true
+        "temp": 9,
+        "rainChance": 70,
+        "condition": "Light rain"
       },
       {
         "time": "19:00",
-        "temp": 7,
-        "rainChance": 4,
-        "condition": "Overcast",
-        "earlier": true
+        "temp": 9,
+        "rainChance": 80,
+        "condition": "Light rain"
       },
       {
         "time": "20:00",
-        "temp": 7,
-        "rainChance": 4,
-        "condition": "Overcast"
+        "temp": 9,
+        "rainChance": 70,
+        "condition": "Light rain"
       },
       {
         "time": "21:00",
-        "temp": 8,
-        "rainChance": 4,
-        "condition": "Overcast"
+        "temp": 9,
+        "rainChance": 70,
+        "condition": "Light rain"
       },
       {
         "time": "22:00",
-        "temp": 7,
-        "rainChance": 4,
+        "temp": 10,
+        "rainChance": 20,
         "condition": "Overcast"
       },
       {
         "time": "23:00",
-        "temp": 7,
-        "rainChance": 4,
+        "temp": 10,
+        "rainChance": 10,
         "condition": "Overcast"
       }
     ],
-    "hourlyDate": "2026-12-07",
+    "hourlyDate": "2026-12-08",
     "bestOutdoor": {
-      "label": "Good outdoor day",
-      "detail": "Overcast · rain chance around 4%",
+      "label": "Check hourly Met Office forecast",
+      "detail": "Light rain expected · rain chance around 80%",
       "source": "Met Office"
     },
     "source": "Met Office",
@@ -211,36 +201,6 @@
   },
   "calendar": [
     {
-      "title": "See Kate and Family",
-      "summary": "",
-      "url": "",
-      "start": "2026-12-06T00:00:00+00:00",
-      "end": "2026-12-07T00:00:00+00:00",
-      "date": "2026-12-06",
-      "time": "All day",
-      "allDay": true,
-      "color": "#ff887c",
-      "colorId": "4",
-      "googleEventId": "chgj4dr468sjabb56go38b9k60o38b9o6lijib9jc9j3gc326cpj8dr6ck",
-      "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
-    {
-      "title": "Football 10-11am",
-      "summary": "",
-      "url": "",
-      "start": "2026-12-06T00:00:00+00:00",
-      "end": "2026-12-07T00:00:00+00:00",
-      "date": "2026-12-06",
-      "time": "All day",
-      "allDay": true,
-      "color": "#51b749",
-      "colorId": "10",
-      "googleEventId": "6os6cc9lcdij6b9gc4qj0b9k6lh34b9p6sojeb9j6go3cp1i6or66d1k6c",
-      "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
-    {
       "title": "Footy - PU 4.15pm (main playground)",
       "summary": "",
       "url": "",
@@ -286,6 +246,21 @@
       "feed": "4886e929"
     },
     {
+      "title": "See Nonna",
+      "summary": "",
+      "url": "",
+      "start": "2026-12-10T00:00:00+00:00",
+      "end": "2026-12-11T00:00:00+00:00",
+      "date": "2026-12-10",
+      "time": "All day",
+      "allDay": true,
+      "color": "#ff887c",
+      "colorId": "4",
+      "googleEventId": "61h66ob46goj4b9h6gr30b9k68s30b9p60p30b9g68sj2p9l68s3ap9l60",
+      "calendarColorSource": "google",
+      "feed": "4886e929"
+    },
+    {
       "title": "Choir - PU 4pm (reception)",
       "summary": "",
       "url": "",
@@ -327,21 +302,6 @@
       "color": "#51b749",
       "colorId": "10",
       "googleEventId": "6li62dhgcgsjebb2ckp38b9k61hj8bb26gom6b9g60p64cr670o38cb4co",
-      "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
-    {
-      "title": "See Nonna",
-      "summary": "",
-      "url": "",
-      "start": "2026-12-14T00:00:00+00:00",
-      "end": "2026-12-15T00:00:00+00:00",
-      "date": "2026-12-14",
-      "time": "All day",
-      "allDay": true,
-      "color": "#ff887c",
-      "colorId": "4",
-      "googleEventId": "61h66ob46goj4b9h6gr30b9k68s30b9p60p30b9g68sj2p9l68s3ap9l60",
       "calendarColorSource": "google",
       "feed": "4886e929"
     },
@@ -556,21 +516,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "Football 10-11am",
-      "summary": "",
-      "url": "",
-      "start": "2027-01-03T00:00:00+00:00",
-      "end": "2027-01-04T00:00:00+00:00",
-      "date": "2027-01-03",
-      "time": "All day",
-      "allDay": true,
-      "color": "#51b749",
-      "colorId": "10",
-      "googleEventId": "cks68cpgcdh36b9h6sqmab9k6ssjebb168om6b9h61gjaohmc4o3ee1pcg",
-      "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
-    {
       "title": "Clara's b-day party",
       "summary": "",
       "url": "",
@@ -582,6 +527,21 @@
       "color": "#dbadff",
       "colorId": "3",
       "googleEventId": "ccrm6dr560oj0b9k70s30b9kccojibb164om8bb16krm6or3cpgjee35cg",
+      "calendarColorSource": "google",
+      "feed": "4886e929"
+    },
+    {
+      "title": "Football 10-11am",
+      "summary": "",
+      "url": "",
+      "start": "2027-01-03T00:00:00+00:00",
+      "end": "2027-01-04T00:00:00+00:00",
+      "date": "2027-01-03",
+      "time": "All day",
+      "allDay": true,
+      "color": "#51b749",
+      "colorId": "10",
+      "googleEventId": "cks68cpgcdh36b9h6sqmab9k6ssjebb168om6b9h61gjaohmc4o3ee1pcg",
       "calendarColorSource": "google",
       "feed": "4886e929"
     },
@@ -733,21 +693,6 @@
       "colorId": "4",
       "googleEventId": "3run6j31214s7kppppc402okok_R20261203",
       "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
-    {
-      "title": "ENT Appointment @3pm",
-      "summary": "",
-      "url": "",
-      "start": "2027-01-15T00:00:00+00:00",
-      "end": "2027-01-16T00:00:00+00:00",
-      "date": "2027-01-15",
-      "time": "All day",
-      "allDay": true,
-      "color": null,
-      "colorId": null,
-      "googleEventId": "2i41s7pqeakesg5b1ov79ltd73",
-      "calendarColorSource": "calendar-default",
       "feed": "4886e929"
     },
     {
@@ -932,60 +877,47 @@
     }
   ],
   "lead": {
-    "title": "Sweden to test SE-Alert phone warning system nationwide",
+    "title": "How Princess Lilian went from 'Swansea slum' to Stockholm Palace",
     "summary": "",
-    "meta": "Mon 7 Dec",
-    "publishedAt": "2026-12-07T13:33:48+00:00",
-    "source": "Nordic Defence Sector",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQc3FxeU1Xd3dDR2ZqVGR4ZTlaSUpodFBJRDNYTUFMbHZ0VWZlNUhtZkF5Z0J1d0VHdGV2X01EZ0JSUE5MV2htOHN5U0oyN1V3aXVvdFZwOXdTdHlETER6WFA5SjVpdklDNU4tcUpmLVpYS21WbHpINlM3eVZYaGR4cDd3RXFqdmpJcHNzNXhObE9XRTVKY01uaWMwUDl2cHM?oc=5",
+    "meta": "Tue 8 Dec",
+    "publishedAt": "2026-12-08T06:07:50+00:00",
+    "source": "BBC",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBISndFZnNFSFRVZ3NaTFg0ZDJLNWtrQk0wVnU5Zm1RWjlGelhHVnU3UkZDcTBibFBOYTdwRG1xQU5GUU9XblBsZFVuQVA3cjhBa3YzNFg2R0t3bDA?oc=5",
     "contentType": "article"
   },
   "interests": [
     {
-      "title": "Sweden to test SE-Alert phone warning system nationwide",
+      "title": "How Princess Lilian went from 'Swansea slum' to Stockholm Palace",
       "summary": "",
-      "meta": "Mon 7 Dec",
-      "publishedAt": "2026-12-07T13:33:48+00:00",
-      "source": "Nordic Defence Sector",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQc3FxeU1Xd3dDR2ZqVGR4ZTlaSUpodFBJRDNYTUFMbHZ0VWZlNUhtZkF5Z0J1d0VHdGV2X01EZ0JSUE5MV2htOHN5U0oyN1V3aXVvdFZwOXdTdHlETER6WFA5SjVpdklDNU4tcUpmLVpYS21WbHpINlM3eVZYaGR4cDd3RXFqdmpJcHNzNXhObE9XRTVKY01uaWMwUDl2cHM?oc=5",
+      "meta": "Tue 8 Dec",
+      "publishedAt": "2026-12-08T06:07:50+00:00",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBISndFZnNFSFRVZ3NaTFg0ZDJLNWtrQk0wVnU5Zm1RWjlGelhHVnU3UkZDcTBibFBOYTdwRG1xQU5GUU9XblBsZFVuQVA3cjhBa3YzNFg2R0t3bDA?oc=5",
       "contentType": "article",
       "section": "Sweden"
     },
     {
-      "title": "Bulls deliver \"performance of the season\" against Walton & Hersham",
+      "title": "Festive holiday activities return to Teddington to keep children entertained",
       "summary": "",
-      "meta": "Mon 7 Dec",
-      "publishedAt": "2026-12-07T12:48:50+00:00",
-      "source": "Jersey Evening Post",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeThKaHR5NmFwTTFMTTUtQ1duWm83a0YzMTdWOXJQTjlHUFJ6ZHFzVTRSWjR6ajNzaEN1U2tkSXJxUzBzTlBLMXhSTkx4RkVleWxmZGlNSlpVbVRsZHlLZ19DRjh2YlNGTTlzeVlSM09fdXZnOUVvUTE4TEVLTWpRSEtHWHI3VTJfN0NVNGp4SEJJTTBCTnd6bGpRa1lqWW9GSTZhb0dhTldKeE1vTU9r?oc=5",
+      "meta": "Tue 8 Dec",
+      "publishedAt": "2026-12-08T14:50:46+00:00",
+      "source": "Teddington Nub News",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUXZROUhrLUVydTlkcGoxcHlOY3FWMUpEd2lGMUk2VW1Rb3l4MGllRm9VVDhqRkNBNDl5cUNzX2xFdFROc0Zja1FGeXg3TGsta1BWb0dmYVB1RnFDbkZWSXRWZWtsOFVMQ2NGWlEtVmozZFlDN2hibWU3anVJSDZKcWJuSU5RNjd1MU5CWmVvNTVNU3A5QkhRNW96LUN0S3hybEw0b2NPSGF4QVRQeTdvM19zMHJLR2dWdFBNRHdNUU42YTMwMGVReVM3dUc1ZHc?oc=5",
       "contentType": "article",
-      "localPublication": false,
-      "familyActivity": false,
+      "localPublication": true,
+      "familyActivity": true,
       "homeArea": false,
       "section": "Local"
     },
     {
-      "title": "Global Eye",
-      "summary": "Award-winning investigations - revealing secrets, rooting out injustice, and exposing crime, corruption, and abuse. The biggest stories from BBC correspondents all over the world.",
-      "meta": "BBC Two · Today, 7pm",
-      "source": "BBC Two",
-      "channel": "BBC Two",
-      "releaseDate": "2026-12-07",
-      "releaseDateLabel": "Today, 7pm",
-      "url": "https://www.bbc.co.uk/programmes/m002j92n",
-      "badge": "Documentary",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/587/1467592.jpg",
-      "artworkAlt": "Global Eye programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-07",
-      "showId": 87011,
-      "episodeId": 3829211,
-      "contentType": "tv-pick",
-      "programmeType": "Documentary",
-      "genres": [],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-07",
-      "preferenceScore": 636.3,
+      "title": "'Severance' & 'Silo' Are Great, But Apple's Biggest Series Ever Is a 1,000-Day Streaming Smash",
+      "summary": "",
+      "meta": "Fri 4 Dec",
+      "publishedAt": "2026-12-04T11:01:18+00:00",
+      "source": "MovieWeb",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6QmcteUE0My1RNjB3ajdCT2ZRYklkdjM0MlNjMDFKUlZVT29pSG1fWUlxaUR0Vm1HVHoxbzBQRkswWGI0LXI0Z1BWc2ZHN1lHbDJVRUNyTk9PblVuMGtpVDZPMGcwQ2drZUp4OWpDX3d1ek9laHlTRA?oc=5",
+      "contentType": "article",
+      "preferenceScore": 130,
       "section": "Watch"
     }
   ],
@@ -993,11 +925,11 @@
     {
       "title": "Global Eye",
       "summary": "Award-winning investigations - revealing secrets, rooting out injustice, and exposing crime, corruption, and abuse. The biggest stories from BBC correspondents all over the world.",
-      "meta": "BBC Two · Today, 7pm",
+      "meta": "BBC Two · Available since yesterday",
       "source": "BBC Two",
       "channel": "BBC Two",
       "releaseDate": "2026-12-07",
-      "releaseDateLabel": "Today, 7pm",
+      "releaseDateLabel": "Available since yesterday",
       "url": "https://www.bbc.co.uk/programmes/m002j92n",
       "badge": "Documentary",
       "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/587/1467592.jpg",
@@ -1010,8 +942,8 @@
       "programmeType": "Documentary",
       "genres": [],
       "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-07",
-      "preferenceScore": 636.3
+      "generatedDate": "2026-12-08",
+      "preferenceScore": 624.2
     },
     {
       "title": "Forensics: Catching the Killer",
@@ -1035,17 +967,17 @@
         "Crime"
       ],
       "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-07",
-      "preferenceScore": 495.3
+      "generatedDate": "2026-12-08",
+      "preferenceScore": 503.3
     },
     {
       "title": "Strike",
       "summary": "A retired civil servant seeks the agency's help in extracting his son from the Universal Humanitarian Church, an alleged cult. Despite a disturbing personal connection, Strike takes the…",
-      "meta": "BBC iPlayer · Available since yesterday",
+      "meta": "BBC iPlayer · Available since Sun 6 Dec",
       "source": "BBC iPlayer",
       "channel": "BBC iPlayer",
       "releaseDate": "2026-12-06",
-      "releaseDateLabel": "Available since yesterday",
+      "releaseDateLabel": "Available since Sun 6 Dec",
       "url": "http://www.bbc.co.uk/programmes/b093ypxy",
       "badge": "Crime",
       "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635656.jpg",
@@ -1062,45 +994,328 @@
         "Mystery"
       ],
       "interestLane": "top-season",
-      "generatedDate": "2026-12-07",
-      "preferenceScore": 466.0
+      "generatedDate": "2026-12-08",
+      "preferenceScore": 458.0
     }
   ],
+  "sections": {
+    "Sweden": [
+      {
+        "title": "How Princess Lilian went from 'Swansea slum' to Stockholm Palace",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T06:07:50+00:00",
+        "source": "BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBISndFZnNFSFRVZ3NaTFg0ZDJLNWtrQk0wVnU5Zm1RWjlGelhHVnU3UkZDcTBibFBOYTdwRG1xQU5GUU9XblBsZFVuQVA3cjhBa3YzNFg2R0t3bDA?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "PDC Darts | Darts Live Scores, Darts Results & Darts Tickets",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T09:47:59+00:00",
+        "source": "PDC TV",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSE9EbkU4WVdXVXpWMksyTHFUa1FDS3BwZ09PaXpvU0pNNmJjMjZnUjdTRnFscmNGNnplUWNjMTdWODk5bTBVdVNUMmp6Xy1GVU1tVGtQOXIzVjdSRGJjVDlYVWFsOVpobVh3bjc1cTlvNXUzT1BzdUdHT3d4UjVRWmN1R3ZYMTRyY1BHZjRib2d4LTJscUZmNkZfOW1ET1pzUmpKak0xc2tibDQ5UFJiM3JPNmRiODAwRTU4bE9TUHlwdWE4dU9zdGFtSHpZSjE0RFZmNQ?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Once-top Swedish property fund sheds billions in capital",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T12:48:05+00:00",
+        "source": "AMWatch",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1STVpEc3RaYUJubk9Hd0hGLUlyRnhwMXpRRHRVaVZ6c1JrcDF6NldJRGZVcHFodFhRdnhQMzlfbTZTaGh3cXNpS2Myak9nZF9MVkpSdTk3WldNTVpZRG4zWXl1dkw5cExVYTI4cDYxbw?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "SCENES FROM SWEDEN: FELIX'S TRIP HOME",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T05:01:38+00:00",
+        "source": "McLaren",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUzNqYkpxX0tlODlUYkZZdjRhaDRJbnFmbTBkRnA4Y0pud29DZjVTckZrTnhXSl95ZS1ta3hpYUdySVFmVHAyelE4aDVqNHZsSTB2aHVxVXhMb0NxOGp2NDk5ZVk2VU81ZW9GOVFESWlDZm9QaVYxN0NmMUlhRXRpY1RzdzVwdjA?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Swedish Home Guard launches new application form to reduce drop-outs",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T13:35:06+00:00",
+        "source": "Nordic Defence Sector",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUHFaemg0SkV0ak5wblh4R05TeS13dm5NUXI2aTMtWVUycDBrNmxuanJxVENzSVV3MFZLN0ZMcW9uakdxSmpaXy12OUI0UjlIRkRUWF9GWEJIQy1xY212YkppQkRyenJyQlo3am1MMFY0WGdwRUxLMkY0S21qUjJwalpvR3RmTktEWU9ETXV5c3pEcVpXQjNNN29lbUpHbng1bDBVZUxzNzFTaVJ5ZlVHWA?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Sweden’s prime minister: 'The government will never accept that Swedish Jews feel unsafe in their own country'",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T06:32:17+00:00",
+        "source": "EU Reporter",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQmxOSVNwNXBJTEp1Wm9pdGlTRHp2TmNzMEJXc0tsV2NmeEEwYWNjQmxZaWlYc05pNkxvVW92SXFUMnZTa0Fkc05DMm90cGp3RjFvcEY0ZmZBOGozZGw0Zk8zZThxYzlseVd1c2UtOEFma2xrRmdEaEJnaXJ3ZmlzTDBGOW1qMXJzN0Q1dUVXNm1iRVR0MzducWI2SkFvTEttN19ib2tjX0xPRndYRngzS2lrLTdoVFZRbll6RmRsaldhWktGSFBhdVRsMG96c0stOU1fTEdqaUdXbXUybmlmTGpIMTQ0bHZjTXp4cDV3?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Country Profile – Sweden 2026",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T13:00:00+00:00",
+        "source": "Music Ally",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OWWRBWTFxOEhhVkhtdG1qSzBZOG92Y2dQNjJSMDlmQ09XRTMwdUlMX0JySEJSaWtGZll5ekdyaHhwa1B2YnRvelBEZ1FkT2FROTBqeDFUaDJPVGxJSDlONDNoVDBaZnZtMmF5VjZR?oc=5",
+        "contentType": "article"
+      }
+    ],
+    "Local news": [
+      {
+        "title": "Festive holiday activities return to Teddington to keep children entertained",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T14:50:46+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUXZROUhrLUVydTlkcGoxcHlOY3FWMUpEd2lGMUk2VW1Rb3l4MGllRm9VVDhqRkNBNDl5cUNzX2xFdFROc0Zja1FGeXg3TGsta1BWb0dmYVB1RnFDbkZWSXRWZWtsOFVMQ2NGWlEtVmozZFlDN2hibWU3anVJSDZKcWJuSU5RNjd1MU5CWmVvNTVNU3A5QkhRNW96LUN0S3hybEw0b2NPSGF4QVRQeTdvM19zMHJLR2dWdFBNRHdNUU42YTMwMGVReVM3dUc1ZHc?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": true,
+        "homeArea": false
+      },
+      {
+        "title": "Two Kingston grammar schools rank among the ten best in the country",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T13:05:50+00:00",
+        "source": "Kingston Nub News",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcjN5UFoxSEx6Z3UxdDBmaTVPVElnUkFVcC0zYVJYV091Z0NYSGhzd0VpMXVEX3c4M0RCemdrWEhEUHpYUGZSSjA1TGlCY090S19NT2VJMzhWeHRCUE1va3F1a0JBRk5NMkRMQ1hUVFItamh0VURDdHN2NXROTDNkMm5HQmVzS2luWk5JNGFreWFTWjZyMkNCdTM2UnItaWEwLUpYRmxyT2tIczY2V3BrMktQUWlncHM?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "The Waterboys Join Line-Up For London's Hampton Court Palace Festival",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T12:49:06+00:00",
+        "source": "Stereoboard.com",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyNy12MzNnUzdCdnczX2dHSzJmNlZyR2U0aDRJZVB1WWREUnc1VEdkQ0NId2dLaU1JbENVN29WaXUyaFM2UjdyRVZ0Tko3eGxYRVB4SVBWa3RSelVZNWc?oc=5",
+        "contentType": "article",
+        "localPublication": false,
+        "familyActivity": true,
+        "homeArea": true
+      },
+      {
+        "title": "Households in temporary accommodation double",
+        "summary": "Molesey Night Shelter volunteers say many cases of homelessness remain hidden from official counts.",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T11:08:51+00:00",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/crgj3pv3x3w0o?at_medium=RSS&at_campaign=rss",
+        "contentType": "article",
+        "localPublication": false,
+        "familyActivity": false,
+        "homeArea": true
+      },
+      {
+        "title": "Hampton gets extra Sunday train in 'big step forward' for residents",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T10:18:45+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTmNjcTdVNFJ3R01hLUNxcng3dnpIUnVzTXF2X0wxaHA0ekszODhJUXQ5a0ZNSzU4V04tamRIalNhR1N1Z2VNd0d2MHcyR2VIT0JwUlV3OVRkNERyWFcwWnRMQVFoY1JyRlh1UFFGSlJOeVBka1hXV1k1SUtNTWJLR2kwbjVybHVKREJuYnJBNVA5cFo5bl9PMWdONjNxTmJvYzI5NmNUa203czBZeXYyMmw1RURLLXc?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Surbiton travel agent details luxury flying safari package supporting African community projects",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T09:46:20+00:00",
+        "source": "Kingston Nub News",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVWhEbFlKekRncGJuanc3ZkVQSmJNRzFZdE81Q0xOVkM4M1hMZFV4ZmhzeURST3ZEaGpKanJ2eEhwc3hwaTM5SFA2ZkdDb1k0d2JxRmt3eS1PdTktbVFVUXpFMUVnbktyY3hlaEIxd2pLWVpMM0tBanczQ2g3MlBkQjI3N1g1Uk82UmRueXFxeVRKN1ctYktySXhKX2ZFaHp5dHczelhqTHR0ZnV3bkZnbExITHJHVXMxOUtzRF9XQklfV3lyZnUyMlhQSWlkRUJPbDBLN0xERzI2M19qQVF6b194Vy13OTJqSnAwU0x2VE1DeW16anpYXw?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "How giving 10% of your estate to charity can cut tax for Teddington residents",
+        "summary": "",
+        "meta": "Mon 7 Dec",
+        "publishedAt": "2026-12-07T15:06:21+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOd2FxNFlQb0FSMDZQUVlSRXFGRlllelJiMUxnVEpUcDVvYUVYb0JIYjlwMzI2T0ZiNjAzYzJISTJsLUFpbUZJWmg5MmVIRmJjZC0walJ3c0g1NVNKemVsZWlxNV9wQTlrUmF2c2hlb2E0MU9EYzdNRGhmQ3B1c0NDcTBGc0owa2UtWThadVA0SnpKR1hfcTB3bGJQS3lfU2FYaVp0bFAzbDg1QmVyQzFxRmdXMDVPdmNJYU5abEJVZVFNZERWVEljd3ZwY2FYa0xLVTYzbDZwRXU2MERUY3dvMw?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Making the Most of Christmas Shopping in Kingston",
+        "summary": "",
+        "meta": "Mon 7 Dec",
+        "publishedAt": "2026-12-07T14:08:17+00:00",
+        "source": "Kingston Nub News",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX2tNaklGS2VtVEFVc01OZ3dRTHBxR0JoWmYxbTBBS3J1Wk01M2JGMU9MRUR1MGJ3aFhOazhqa0VPRGNQN0wwQ2VmakxwODgtNkx0dzd1bmw5S0F3YTIzRFpxZk5oTlFiSUlGa25fYS1QRmtVbVRXbXBWNDV3WDBIWWhRd1dLZk16anBpTG1abFN4UVM4TXRvc0VucV9HdXZpdGVfNXlWYnh2dVFT?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": true,
+        "homeArea": false
+      },
+      {
+        "title": "Bulls deliver \"performance of the season\" against Walton & Hersham",
+        "summary": "",
+        "meta": "Mon 7 Dec",
+        "publishedAt": "2026-12-07T12:48:50+00:00",
+        "source": "Jersey Evening Post",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeThKaHR5NmFwTTFMTTUtQ1duWm83a0YzMTdWOXJQTjlHUFJ6ZHFzVTRSWjR6ajNzaEN1U2tkSXJxUzBzTlBLMXhSTkx4RkVleWxmZGlNSlpVbVRsZHlLZ19DRjh2YlNGTTlzeVlSM09fdXZnOUVvUTE4TEVLTWpRSEtHWHI3VTJfN0NVNGp4SEJJTTBCTnd6bGpRa1lqWW9GSTZhb0dhTldKeE1vTU9r?oc=5",
+        "contentType": "article",
+        "localPublication": false,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Student artwork transforms Kingston underpass into riverside history trail",
+        "summary": "",
+        "meta": "Mon 7 Dec",
+        "publishedAt": "2026-12-07T11:19:39+00:00",
+        "source": "Kingston Nub News",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMHFVZUNKcGw4WFdnanhjMmVmeE9GT1pkUHF0UE9HUGQ1SzdaYm1ldlRxQW51TEtPbXJub00taGxveEhNcnNQZk0tMndmcmc3SFIzOTBSQUpscW1YaFFqalNBTmotVHlYb3lCMm52UE1wQ3RNRXQ2N1FvY2JEcU16T2pzaHRCUlN4SlFwZHBTcEF3YUdaWjFYM0pGNWY4ZXozMi1kWm5mMXlYaGk4LV9kSndZcjhYVG1GQ3NONU5oamw?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": true,
+        "homeArea": false
+      },
+      {
+        "title": "A lost JMW Turner watercolour of Hampton Court in Herefordshire, found in the attic at Kinsham Court among hunting prints, carried a £30,000 to £50,000 estimate and the hammer fell at £96,000 at Minster Auctions in Leominster in March 2024",
+        "summary": "",
+        "meta": "Mon 7 Dec",
+        "publishedAt": "2026-12-07T11:00:00+00:00",
+        "source": "British Heritage Travel",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSWNVNTdPM1ZmUVVsMG9rdWU4cVJxOHgyMTZWVmxCUGRWa0tPem8zNzlUbW01UGhxZWhHU05maldaZjBLYXZTbkxrMGtCR3UyVmJUV3hiY05jVzQ0Mk1FRzhzOHdDQUdFbzVvY1d4dDVidFRBem9fX3FRTGVzbDB2Zw?oc=5",
+        "contentType": "article",
+        "localPublication": false,
+        "familyActivity": false,
+        "homeArea": true
+      },
+      {
+        "title": "'Already too many HGVs': Esher residents push back at plans to increase lorry traffic at council depot",
+        "summary": "",
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T12:01:00+00:00",
+        "source": "Surrey Live",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZzRNamdKRUY0dC1TTFc1ZTgzRXFwR1pqWmFiUEFXVEhkRUE1WHVyVTRoQkd0Q1F2ZDAxYmNkZTJNSzVOckZ5ZW1jOThOTUJFaVhuazNfc1l1QnZ4dThTbW9zSTJrQ2hVYmthN2tJR2o5bU51NlRRdUdvYmRuZzVhZGxTRHAySWZFYVotd1BvZk3SAZYBQVVfeXFMTlVKMWZBeGJ2LTNoQmdWakJ4Mk1CWVE2V2llTjFHTjEwSnY1RGp0S3FXQVAxVEFHb2tkSW9WblVNOUVhVHp6dEJmT24wYVFVbWlTQk5Hb2N2UWhLN1BVY0duRXlhT3hWb24waFNacWw0dnpsazQ4ZWV0T1JyeF9Yb0NsLXZod0RRWnhqRktMNW5VYkh2dzRR?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      }
+    ],
+    "AI": [
+      {
+        "title": "How can Anthropic solve its AI messaging problem? End disease, says American Center for Cures",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T14:40:50+00:00",
+        "source": "Fierce Pharma",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU2tkZHlNQUV3QXFXVVNOTWUyVjdjUVl4VXZXNlRnMkl1XzRqWURuUm9FR3B6Mlk4WnZiaEI4VDZOT1hCQmdta1g5Y1dPMzlyLWxDaDBpMTVUVUhzbzQybFN3eXhmaFdsc1hwTmpMdUx6YkMxV0tGWHRqbUlyV1pac2s1QWZoSTZlaWpzaTdFaWR4SHo1ak56ajlKbjZyMlEwN3M2RWozTzFvUVdwMG1ad3dvOHlKYjBOa184Y0s0UE9tQmEy?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T13:11:17+00:00",
+        "source": "The Decoder",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMjRNdENZaElvbVdHYkV0dGVvRGtFMHUteEVxM01JOURXWjhXcm1XU19rNFpqQ1lZSDNlMzRDVFVDN2paU0RqOWxWNEhvU3V4cUFCVWE3TDYzTHA1YmlRbXVYbXR5dmxpaXIwOEhkZG50Y1NOcGo1TEtYTy1ab0NlbmlpUFRxZ0luT2ttZ2Q5R3B2OGQ3amRlVkVEVjlxU2l6eTR2V2JIRVoxZzU2X29rbHh6Y3FWUQ?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Anthropic vs US States: Officials urge Nasdaq, FTSE Russell to delay index inclusion",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T12:48:53+00:00",
+        "source": "https://internationalfinance.com/",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQX2oxNFNZM1BwWTRyMjh4dTdhTndLTE9MOU9YZXRPYUk5NkdxREtFOG52d0F0bnVFZlRqWE10WmV1UGw0Zm0tLWR2aHdzX3I1cUxzNkQ0X0Y0YTU4TGkxWG9hdUxBaFhrY3VlNjdQTF84WGNhU0JkUnU5bl9CZi1JRFUySnhNTHVUU1VfVk9hLW1DX1NhWjFTYzFKUFlJQVZEWXlOd1IxNlE5d1pLcmFWdHg4ekNvUmtTaFV6RUdyMVdVUQ?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "I switched on Claude Code's hidden experimental mode, and my usage limit lasts 1.4x longer",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T11:00:21+00:00",
+        "source": "XDA",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMDhkNmEtZ1BERkRVU1h5VDBGNDItNHpTd0F1Yld4YUplcHVSVTBKNjBsX1c1ZXMtX2xnaXZDWlMzNnMxeFdVWmJ6TXNkQVRzSlRZOFc3RTY3MkZmRFNpbGJYNTQ2dmphYUVFYXJ5YmoyajBua1hqWlhHWU9aMkFWc0sxbXRFTkE1ZVB1R2pPQ0NWeU1NOVRIVFkwV0hxRXRsdE5WNTNfcm0yN2hYc292Qkw0ZnhRX3NVYXhEYg?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Can OpenAI and Anthropic agree on when to slow down AI?",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T10:01:49+00:00",
+        "source": "Euronews.com",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOS25HMlpuTnk4b1ZtX2oydHJVMzlTSGhObWJrejVobkdXU2JXZGp6X2VYclR0eWtVRHhIM1d0YzRjajFSak9ESVFMejBkZHhOMmVvdWw2eU9icXN5dnhpdVJvWnJUQ1FsQWtDWkh5NjVMREhKdEJfR1FWdW1pWVIzMnUyVEVXQzdYWU1oNUhkbE9nYzhMNTlMNWVVTEZJRTdtNllYM0pvaXNjMEI4aEt6WkVFNkg4WDAtVHRrQjNDZlZ1V00y?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "OpenAI and Anthropic unveil AI speedometers but no brakes",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T10:00:02+00:00",
+        "source": "Tech Xplore",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeU9xMFl5OWtUNVcyS0VUWFNycm5iTXZnUExPUFYxMGtuWFRsV3BiZzlDT3RJWlRkM2tBRFF4WVloZm9SbXZadmxxdGtkLWF5ZE9qbFpQRXVGdTZLYUhqUHN3UHNheENReGdvYldHYkFSQ3ZNUVVNUVhWcFVvVzdqLVVxMjhYWnc?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Harry Potter publisher gets initial £7.2m payout from Anthropic",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T09:43:00+00:00",
+        "source": "The Independent",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaUZ2ZmFpZ21oTXpCMnYwdW5ULWpna0pyeEZKaFN4UWNlWGdqSXF1UUM4SlU1YzFzYTYyYkE4QWxzamo1ZF9pLXRfOXZabDc2MFEwdjVQZTNZZFRPRFNWNUhCWUZ0MEJQVm5pOU15VVkxaURaSzlMcG9GZllkLWdveVBCZU13alNEZUdjRnZ4cXItbUczU3AxVmRJNzRocU1tUVlfYw?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "MiniMax M4 Review: 47 for $1.74 a Task, With Caveats",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T06:05:28+00:00",
+        "source": "OrcaRouter",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zMHhyMm5UVXJwLUlHTmR1cWpQSEVRT1pFLVVYbWE2VDFFQ3VkSVdrTlppQzRhQk1yejUxMk5jMVJHeHF2UFFRS09VLV83dF9aN2FYVzBZNGVna0tG?oc=5",
+        "contentType": "article",
+        "liveChineseLab": true
+      },
+      {
+        "title": "DeepSeek and Moonshot AI Develop Robotics AI",
+        "summary": "",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T11:29:34+00:00",
+        "source": "ForkLog",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDMmJleF9Qc0Z1YUtPTVpJMjJqT3dRelFWNGtKZmxyMkItV1N4MHNvOGdJTElWbFFqX2FOTjhfWG1mTHk2Mm9JMlAwZnJMdGNOejFiRXpPa1k3MU9GZEJQN2J3aDJYRWpmRm0zakt3eGVDbTU3RzVz?oc=5",
+        "contentType": "article",
+        "liveChineseLab": true
+      },
+      {
+        "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
+        "summary": "",
+        "meta": "Fri 4 Dec",
+        "publishedAt": "2026-12-04T10:17:36+00:00",
+        "source": "The Decoder",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTnpNN1BSaURjdEU0ZzJGbWUyemE2dDQySVRiZzdZMFdtWUF5Ny02TGNXRUpXbXZuenJTODFwVFdDbExLTGs5VWxzaGNnMDQtWnJpMzNIVWJsS1RmWjhwYzM1TVptWGxxY2ZpYUVSX1QxSkJFOFpuRVZTOTVQNU1zWVZ3SDdBbDZkUmg2UDRWbDNRUDJCVDlWWTlWaWtNbFJwaElxOHhBVVZXQnAxdHdxTk9XYw?oc=5",
+        "contentType": "article",
+        "liveChineseLab": true
+      }
+    ],
+    "Fun": []
+  },
   "watchAlternatives": [
-    {
-      "title": "Love Cheats",
-      "summary": "A former Jehovah's Witness meets a charismatic lay preacher in a quiet Somerset village, and believes that she's found a partner for life. But instead, she finds that he has defrauded her…",
-      "meta": "Channel 4 · Available since Mon 30 Nov",
-      "source": "Channel 4",
-      "channel": "Channel 4",
-      "releaseDate": "2026-11-30",
-      "releaseDateLabel": "Available since Mon 30 Nov",
-      "url": "https://www.channel4.com/programmes/love-cheats",
-      "badge": "Documentary",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/539/1349374.jpg",
-      "artworkAlt": "Love Cheats programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-11-30",
-      "showId": 80197,
-      "episodeId": 3823989,
-      "contentType": "tv-pick",
-      "programmeType": "Documentary",
-      "genres": [
-        "Crime",
-        "Romance"
-      ],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-07",
-      "preferenceScore": 496.3
-    },
     {
       "title": "Murder: Suspect No 1",
       "summary": "In this new heart-stopping police series, we follow one of Britain's top homicide teams as a series of horrific and violent murder investigations unfold. With extraordinary access…",
-      "meta": "Channel 5 · Today, 9pm",
+      "meta": "Channel 5 · Available since yesterday",
       "source": "Channel 5",
       "channel": "Channel 5",
       "releaseDate": "2026-12-07",
-      "releaseDateLabel": "Today, 9pm",
+      "releaseDateLabel": "Available since yesterday",
       "url": "https://www.channel5.com/show/murder-suspect-no-1-7bfd33e6-d467-461b-a92c-131d18a9ecc2/#state=5",
       "badge": "True crime",
       "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/557/1393442.jpg",
@@ -1113,17 +1328,17 @@
       "programmeType": "Documentary",
       "genres": [],
       "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-07",
-      "preferenceScore": 481.3
+      "generatedDate": "2026-12-08",
+      "preferenceScore": 469.3
     },
     {
       "title": "Britain's Most Evil Killers",
       "summary": "Examining the most dangerous and prolific murderers in the UK, uncovering what drove them to commit such heinous crimes.",
-      "meta": "Sky Crime · Today, 9pm",
+      "meta": "Sky Crime · Available since yesterday",
       "source": "Sky Crime",
       "channel": "Sky Crime",
       "releaseDate": "2026-12-07",
-      "releaseDateLabel": "Today, 9pm",
+      "releaseDateLabel": "Available since yesterday",
       "url": "https://www.sky.com/watch/title/series/0dd46b52-965b-4cb6-9b8d-9ddaa1bdddb3",
       "badge": "Documentary",
       "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635817.jpg",
@@ -1138,17 +1353,17 @@
         "Crime"
       ],
       "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-07",
-      "preferenceScore": 457.5
+      "generatedDate": "2026-12-08",
+      "preferenceScore": 445.6
     },
     {
       "title": "Dispatches",
       "summary": "Tir Dhondy reveals the secret Facebook groups and WhatsApp links where shoppers are placing requests with shoplifters stealing on demand. Tir goes inside the criminal underworld, gaining…",
-      "meta": "Channel 4 · Today, 8pm",
+      "meta": "Channel 4 · Available since yesterday",
       "source": "Channel 4",
       "channel": "Channel 4",
       "releaseDate": "2026-12-07",
-      "releaseDateLabel": "Today, 8pm",
+      "releaseDateLabel": "Available since yesterday",
       "url": "https://www.channel4.com/collection/dispatches",
       "badge": "Documentary",
       "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/222/556979.jpg",
@@ -1161,17 +1376,17 @@
       "programmeType": "Documentary",
       "genres": [],
       "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-07",
-      "preferenceScore": 457.3
+      "generatedDate": "2026-12-08",
+      "preferenceScore": 445.3
     },
     {
       "title": "Panorama",
       "summary": "Millions of families face steep rises in energy bills this January when the price cap is predicted to go up. Zoe Conway investigates why Britain's energy bills are some of the highest in…",
-      "meta": "BBC One · Today, 8pm",
+      "meta": "BBC One · Available since yesterday",
       "source": "BBC One",
       "channel": "BBC One",
       "releaseDate": "2026-12-07",
-      "releaseDateLabel": "Today, 8pm",
+      "releaseDateLabel": "Available since yesterday",
       "url": "http://www.bbc.co.uk/programmes/b006t14n",
       "badge": "Documentary",
       "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/219/549380.jpg",
@@ -1184,8 +1399,33 @@
       "programmeType": "Documentary",
       "genres": [],
       "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-07",
-      "preferenceScore": 452.6
+      "generatedDate": "2026-12-08",
+      "preferenceScore": 440.7
+    },
+    {
+      "title": "Killer in My Village",
+      "summary": "Documentary series shedding light on shocking crimes that have taken place in small towns and villages across Britain, from execution murders by complete strangers to crimes of passion.",
+      "meta": "Sky Crime · Tomorrow, 9pm",
+      "source": "Sky Crime",
+      "channel": "Sky Crime",
+      "releaseDate": "2026-12-09",
+      "releaseDateLabel": "Tomorrow, 9pm",
+      "url": "https://www.sky.com/watch/title/series/45fde57c-d297-48b6-bc28-e4e13ae80f1c/killer-in-my-village-pick",
+      "badge": "Documentary",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/482/1206185.jpg",
+      "artworkAlt": "Killer in My Village programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-09",
+      "showId": 14517,
+      "episodeId": 3825257,
+      "contentType": "tv-pick",
+      "programmeType": "Documentary",
+      "genres": [
+        "Crime"
+      ],
+      "interestLane": "dark-documentary",
+      "generatedDate": "2026-12-08",
+      "preferenceScore": 421.3
     },
     {
       "title": "Unreported World",
@@ -1207,334 +1447,20 @@
       "programmeType": "Documentary",
       "genres": [],
       "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-07",
-      "preferenceScore": 428.9
+      "generatedDate": "2026-12-08",
+      "preferenceScore": 420.9
     }
   ],
-  "sections": {
-    "Sweden": [
-      {
-        "title": "Sweden to test SE-Alert phone warning system nationwide",
-        "summary": "",
-        "meta": "Mon 7 Dec",
-        "publishedAt": "2026-12-07T13:33:48+00:00",
-        "source": "Nordic Defence Sector",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQc3FxeU1Xd3dDR2ZqVGR4ZTlaSUpodFBJRDNYTUFMbHZ0VWZlNUhtZkF5Z0J1d0VHdGV2X01EZ0JSUE5MV2htOHN5U0oyN1V3aXVvdFZwOXdTdHlETER6WFA5SjVpdklDNU4tcUpmLVpYS21WbHpINlM3eVZYaGR4cDd3RXFqdmpJcHNzNXhObE9XRTVKY01uaWMwUDl2cHM?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Swedish Football Club Unveils Unique Jersey for Every Home Game of the Season — LBB - LBB",
-        "summary": "",
-        "meta": "Mon 7 Dec",
-        "publishedAt": "2026-12-07T14:31:23+00:00",
-        "source": "Little Black Book",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIZ01GSFVHQW16VjNud1NEMHJTY0JCRFNJVU54NlZPSXFKb1I2WXhJMGs2WXNMM01HUjZpOFNIY20yb0Y3czNuSENEWmZRVEY5eTNDVHoxTWNnV21tMEJyZk9rNlZTN093Uk56ejU2SQ?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Euro 2028 qualifying: England to face Sweden, Romania and Belarus if they beat Norway in Nations League",
-        "summary": "",
-        "meta": "Sun 6 Dec",
-        "publishedAt": "2026-12-06T18:56:29+00:00",
-        "source": "BBC",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82NkZKUE9vU2NFT3M5RGR3aDdfZWp2dGxGRU5KaXNtNXFfOE9kLVpuVFBoNWljbHBlaS10My16VDlXN1M3Yy0xZU14SkFEN1lUbU5tbU9MZWlHYVF0eUp0c1IyMjM1VHkw?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Sustainability milestone for Sweden’s airports",
-        "summary": "",
-        "meta": "Mon 7 Dec",
-        "publishedAt": "2026-12-07T08:26:30+00:00",
-        "source": "Airport World",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9WTUludjU3MzlIZWFJVFJhZGJrc29GTWtFUC1VVTVVN1NIRnFaQks5MF94LV94eFpCNkFuajl1YmhrS3RKSmIzRVc1aVg3eldWNXZkN3g3MmlLNW1JVUE1eHZTRHJwYmVWU2JEYmZYM0VhalNJd2lHVEVmZ3o?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Who is Ebba Busch, Sweden’s new pro-Israel foreign minister?",
-        "summary": "",
-        "meta": "Sun 6 Dec",
-        "publishedAt": "2026-12-06T11:35:53+00:00",
-        "source": "Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUk9ZVVBRX0JWbXNuRVNVOEdpc1FLMW9GQjVmeVZXSXBmNWVna3BZMVZ5UkozcnA2WUFWWWVxYUpBQXRFUmwtaGl0bEhHWlZxT0lDNWltNUdfSHY5ck1EdXQ4RGpMLUNfUnNGQWxsU2JJWU51UktrTnRnX24yS3JOUHl6bmJVV0ZIYndrWWhkazQtN3cxVHVNR2lVdFV3eWfSAaQBQVVfeXFMUEE4Y3J4d2NDbGdubjlfM2tPNmp1ZERmME9aRmR5bVo5NmlBdVk3SWd2eVNrY2ZodDhKbTVuQ2I3ODAwbzVVbU9Hd0Q2d1pBZ1dERzZfNmhwbXlmY2hkWU15V05ORzJ2VDFHaGUxOGpfbDVReC11cjdGcDJPYktFbGRPQncwRTEtNGNQbUFCTHZyWW1qMUdiTk1uOEF4cEhoY3pjbmg?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Reaction: Potter on Sweden hopes",
-        "summary": "",
-        "meta": "Mon 7 Dec",
-        "publishedAt": "2026-12-07T03:16:52+00:00",
-        "source": "UEFA.com",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR01DUDgyLXBiZnVPc0E4dFhvay1wQ3d5S3RfWHluaFlhQjVVbGp1YUJEdmZwWUltbnFxWGZXVjFEaUMwemNMOHVHVzBlTkJvYzg0YmlPNE5Db3dpVEhqUWZJSHB5MlNfeHdtdmVSeGFoV0hOMzRkM0tYX2V6VGNlREdxR2Z1clA1Z1J1UWlOVjR2UGZRaUVjMUg3TnVfOTRMVFkxdzJmTFpYZk0?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Swedish arrivals in Vietnam more than double in November",
-        "summary": "",
-        "meta": "Mon 7 Dec",
-        "publishedAt": "2026-12-07T08:54:48+00:00",
-        "source": "Scandasia",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMmlKSDZJaHNZMEFiTkJDYkNOTUk2d2I5Mk5tQjBwaWFvZHJJdFNQTm12Q280NTlWM0NwUlZ5VEpKN1o3dWNxZUtZblF5dFFQNFZCY0FWT0x1Q1BhLXBLaU8tVkhsbW9ZSzJOdVFVbzlXSmxXeHJBWVJGckd1VU1CTlJuRTVxdw?oc=5",
-        "contentType": "article"
-      }
-    ],
-    "Local news": [
-      {
-        "title": "Bulls deliver \"performance of the season\" against Walton & Hersham",
-        "summary": "",
-        "meta": "Mon 7 Dec",
-        "publishedAt": "2026-12-07T12:48:50+00:00",
-        "source": "Jersey Evening Post",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeThKaHR5NmFwTTFMTTUtQ1duWm83a0YzMTdWOXJQTjlHUFJ6ZHFzVTRSWjR6ajNzaEN1U2tkSXJxUzBzTlBLMXhSTkx4RkVleWxmZGlNSlpVbVRsZHlLZ19DRjh2YlNGTTlzeVlSM09fdXZnOUVvUTE4TEVLTWpRSEtHWHI3VTJfN0NVNGp4SEJJTTBCTnd6bGpRa1lqWW9GSTZhb0dhTldKeE1vTU9r?oc=5",
-        "contentType": "article",
-        "localPublication": false,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Young dancers brave freezing weather for first performance in Teddington",
-        "summary": "",
-        "meta": "Mon 7 Dec",
-        "publishedAt": "2026-12-07T11:41:14+00:00",
-        "source": "Teddington Nub News",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRXFoeHZQb2YzLS1CcFB2b0dNejZ4M2RVOS0wcG8xaVZ3REEwbk44WkRJOU52eVFZOFQzV0xpLW9lNzlPNWN0WGcta2lzUXVHX2ZfR1JJNE9LM0g1YVNEdi1rMk10TXFHTS1vT3B5NUdJX05kcktpMDVJdTJmXzRPZzdiNHdabUpad0hYMGxpMEJ1dXdDeUpXV19lYXo4U1VORmgyTmRuZjFPd2pNZV9CdnlmWGRGS1E0Yzl0eENtaFJTeXQ5bDkzQTJxWQ?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Teacher 'incredibly proud' as young children perform for first time in Hampton Hill",
-        "summary": "",
-        "meta": "Mon 7 Dec",
-        "publishedAt": "2026-12-07T11:40:45+00:00",
-        "source": "Richmond Nub News",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUnJ3bkVxRWxvV0xSMXJGSUdvTERnRWhEWER0cmtMc3NvaEhOTEFHUDkzbzZUbmU1ZFF1eUlfM0xyWnoweGhyMGdxam1sQ1dacXkwbGppa2JDUEFveDJ2LTZDNUFxTER1UlA2eDdJRFhkSEc2RnhPSXJuQjF2ZlJhVUN2NTZURWRfYXdIT1VaQkJWWXNfeFl6bS1sUFFTY0VEQWdXMXVJVXc2UTdRQVZyVTByTUFQaWE2UnEtVjh6UFI4SngyYjFfTkNiVGVwUU5xX05jaQ?oc=5",
-        "contentType": "article",
-        "localPublication": false,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Making the Most of Christmas Shopping in Kingston",
-        "summary": "",
-        "meta": "Mon 7 Dec",
-        "publishedAt": "2026-12-07T11:21:16+00:00",
-        "source": "Kingston Nub News",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX2tNaklGS2VtVEFVc01OZ3dRTHBxR0JoWmYxbTBBS3J1Wk01M2JGMU9MRUR1MGJ3aFhOazhqa0VPRGNQN0wwQ2VmakxwODgtNkx0dzd1bmw5S0F3YTIzRFpxZk5oTlFiSUlGa25fYS1QRmtVbVRXbXBWNDV3WDBIWWhRd1dLZk16anBpTG1abFN4UVM4TXRvc0VucV9HdXZpdGVfNXlWYnh2dVFT?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": true,
-        "homeArea": false
-      },
-      {
-        "title": "Student artwork transforms Kingston underpass into riverside history trail",
-        "summary": "",
-        "meta": "Mon 7 Dec",
-        "publishedAt": "2026-12-07T11:01:19+00:00",
-        "source": "Kingston Nub News",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMHFVZUNKcGw4WFdnanhjMmVmeE9GT1pkUHF0UE9HUGQ1SzdaYm1ldlRxQW51TEtPbXJub00taGxveEhNcnNQZk0tMndmcmc3SFIzOTBSQUpscW1YaFFqalNBTmotVHlYb3lCMm52UE1wQ3RNRXQ2N1FvY2JEcU16T2pzaHRCUlN4SlFwZHBTcEF3YUdaWjFYM0pGNWY4ZXozMi1kWm5mMXlYaGk4LV9kSndZcjhYVG1GQ3NONU5oamw?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": true,
-        "homeArea": false
-      },
-      {
-        "title": "A lost JMW Turner watercolour of Hampton Court in Herefordshire, found in the attic at Kinsham Court among hunting prints, carried a £30,000 to £50,000 estimate and the hammer fell at £96,000 at Minster Auctions in Leominster in March 2024",
-        "summary": "",
-        "meta": "Mon 7 Dec",
-        "publishedAt": "2026-12-07T11:00:00+00:00",
-        "source": "British Heritage Travel",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSWNVNTdPM1ZmUVVsMG9rdWU4cVJxOHgyMTZWVmxCUGRWa0tPem8zNzlUbW01UGhxZWhHU05maldaZjBLYXZTbkxrMGtCR3UyVmJUV3hiY05jVzQ0Mk1FRzhzOHdDQUdFbzVvY1d4dDVidFRBem9fX3FRTGVzbDB2Zw?oc=5",
-        "contentType": "article",
-        "localPublication": false,
-        "familyActivity": false,
-        "homeArea": true
-      },
-      {
-        "title": "Surbiton flags risk of lost franking credits if Gold Fields, Northern Star deal realises",
-        "summary": "",
-        "meta": "Mon 7 Dec",
-        "publishedAt": "2026-12-07T07:39:00+00:00",
-        "source": "Mining Weekly",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQM0hEZXF5c3h5Vk9pODgyem94VFlaeEMyckEwWlFmTUs5VFpfVUM0dENpMjFYUTdSNE1aUlkyVXNJWU1RcGotNDVQWV9fVGNEa2JidzdVcXY2VkI1RFZJbjduazhoNEhndklneGQyanRPZ1B2Wjk0OUNRRnRNanZwMmxUTnpMYmxrRHVjYW5DSngyX2xDc05IOExCUmlINVNHLVR3RVVxc1h2OVhzUXRHTUdRLXM0YllnNXFxZ01IWTBVNGkzM2g0MFN2N3ZjbEtr?oc=5",
-        "contentType": "article",
-        "localPublication": false,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Tickets Alert: Half-price tickets to visit Hampton Court Palace",
-        "summary": "",
-        "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T22:17:51+00:00",
-        "source": "ianVisits",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb2FrTnh5MU5ZTGtRdVBHWVNPMXVYWmJpTHlmUXhkWEl1eE1iZEE0dGtEaEZ5eGtvUzFUcnlhY1BDU2l5dmZwZEJ0UXVoU1JPLWI5SlhTR3hKM3g3anJWUWhSZGZfcUNxa1JrTjhPeEFrMHhGbFQ4bGZ2TmtERGoyejJXTm91NF9mRFdraUJXdEY1M3dGLTRDMHlULVJvc2NLQVR4QnB4bjdodw?oc=5",
-        "contentType": "article",
-        "localPublication": false,
-        "familyActivity": false,
-        "homeArea": true
-      },
-      {
-        "title": "'Already too many HGVs': Esher residents push back at plans to increase lorry traffic at council depot",
-        "summary": "",
-        "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T12:01:00+00:00",
-        "source": "Surrey Live",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZzRNamdKRUY0dC1TTFc1ZTgzRXFwR1pqWmFiUEFXVEhkRUE1WHVyVTRoQkd0Q1F2ZDAxYmNkZTJNSzVOckZ5ZW1jOThOTUJFaVhuazNfc1l1QnZ4dThTbW9zSTJrQ2hVYmthN2tJR2o5bU51NlRRdUdvYmRuZzVhZGxTRHAySWZFYVotd1BvZk3SAZYBQVVfeXFMTlVKMWZBeGJ2LTNoQmdWakJ4Mk1CWVE2V2llTjFHTjEwSnY1RGp0S3FXQVAxVEFHb2tkSW9WblVNOUVhVHp6dEJmT24wYVFVbWlTQk5Hb2N2UWhLN1BVY0duRXlhT3hWb24waFNacWw0dnpsazQ4ZWV0T1JyeF9Yb0NsLXZod0RRWnhqRktMNW5VYkh2dzRR?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Hassle-free Christmas tree doorstep collection service to return to Teddington",
-        "summary": "",
-        "meta": "Tue 1 Dec",
-        "publishedAt": "2026-12-01T13:04:42+00:00",
-        "source": "Teddington Nub News",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTXl1VEtvTzZLaHBlZWgzaVBFTjVDS2xXVjg3dC1uR0JTeHQ0UEdHaXVXZW5jd1NvQ0h2MENyQVJSUjJIVzJ0Z21kUXhEdHJEVmdMOWMyYlJTUHVMei13bTl6dUNqRXNHcFpnbnYtVFBUR1NqX2x1V0VXbjd1OEZoUlVEeXM3WjRUT3BhTDVWZWZjcENwcDFUWngtOGs1RWx6am0xR0x3VkRicXl3NHdCbFZUUzBXN0pmZVVmMFdoZlcwZzRvTlc3cw?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": true,
-        "homeArea": false
-      },
-      {
-        "title": "Volunteer elves to collect real Christmas trees from Kingston doorsteps for charity",
-        "summary": "",
-        "meta": "Tue 1 Dec",
-        "publishedAt": "2026-12-01T13:02:34+00:00",
-        "source": "Kingston Nub News",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVU04ZTRDRjB0T0JyT2VidVpWSVh3TzRPOFZUSHp0Q2VfYnZqbjJwVktqcFZScGtkb3lUbHlXLUhTX19zZTV2TWwwM2Rrc3ppOWhJQVA4bDhXWGYxZ2NQUFJQTnBUVUsxanlhV0Z6djZKY0FCdHo0Tm1CMEtJTWh0NV9sT1I2VnhNZzl3MU0yX2taYmZZUERYaVRXUVhrNllVLWZzU2Y3QV9QWXNGWHFPcjBzT3dTRndvdk9QT3pFZHYxOUVOazA5R2pNYVQ?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": true,
-        "homeArea": false
-      },
-      {
-        "title": "Tritax Big Box inks new lease at refurbished Sunbury-on-Thames asset",
-        "summary": "",
-        "meta": "Tue 1 Dec",
-        "publishedAt": "2026-12-01T09:07:00+00:00",
-        "source": "London South East",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZV9GaFNPLUxJc0d1TEJfbEUtZ2NleE1wdU1HZG1iM01aTnBUcFFVanBwY0RTRmwzRzVGV2M1WTZLQW5WWjlkY3RKRHV5X251OUVXUlJ2dUN6elBuc3h2RmNNekt4Zi1JaUJkbHlSM2t5WldoaENUNm1mLWJlVDk4TWgtQ0VnNmd6T1lDRjRHUVJSbk9laE9Gc0xfVFAwUGpRQm8wdjlURWFtNjN1alM2ZFVibGpMQ1U?oc=5",
-        "contentType": "article",
-        "localPublication": false,
-        "familyActivity": false,
-        "homeArea": false
-      }
-    ],
-    "AI": [
-      {
-        "title": "Bloomsbury receives £7.2m in first Anthropic settlement",
-        "summary": "",
-        "meta": "Mon 7 Dec",
-        "publishedAt": "2026-12-07T12:25:35+00:00",
-        "source": "The Bookseller",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcTA0NnhYOVNaWXE2SU56MWRnUDZyUVpZYWtJT1JFeWFuN1RLeFFYNmpFRVBXcmtJdHdpNXkyaGRFZFVzWXZ2NVA0NWZncUhGMXhja3BIX3JyOEU0ajFGUm1rNXpWT2R4bS02eVNYSy1NVHFtaFV6ejZRUWdXV3JVQktEalczQUduWFBzYU11RnlHUQ?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Anthropic tests digital tripwires for AI agents escaping their sandboxes",
-        "summary": "",
-        "meta": "Mon 7 Dec",
-        "publishedAt": "2026-12-07T11:55:53+00:00",
-        "source": "Help Net Security",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNY01YUl85bkxWMDBjN1lpeHhPS1JncFFaQXhrbDV6MXdjeWFNT3lfOWIzWldWU3RPM21YSE5vbkxYVjB6TGFDaXd5ZnBMSHNHX2ttaWJ1WlpweGgyX1hDbzJybmV2eEY0WlhzblJ1Z01GMmtvalY4RjVJOUhiX3J3SHNWN25tSy14dFpPZ3I2cw?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "How OpenAI & Anthropic AI Models Exposed Encryption Flaws",
-        "summary": "",
-        "meta": "Mon 7 Dec",
-        "publishedAt": "2026-12-07T11:17:29+00:00",
-        "source": "AI Magazine",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPXzR6TnBfT25YM1dXRjdJTlVGdGlJYlZ5YU41eEJFVWJBTXhPVFpjYkFyQ2lFZ1lNRGJVUjJfUEZrLVdCQmJGdkRvVkVqT3l3ajA4RTM0U3I4c0pSNTl6WnpLcV9YVzUwcmc2cVRCb3FhbEFtaFBkTlpIRjRHWGV3dW5fODJkdm1abUh3YnFIaEtTNkVpSXpVeHZPdEE5NUw0Sll0Mlk0QXJBNDBBVnRuRl9XQkw?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "AWS and Anthropic Bring Claude AI Models to Customers’ On-Premises Data Centres",
-        "summary": "",
-        "meta": "Mon 7 Dec",
-        "publishedAt": "2026-12-07T11:15:56+00:00",
-        "source": "TechAfrica News",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMEtvcm9fMUt5Y3hVdmtGV3RTaUlNbVFZTXBXbmN0SmFBY0otUDhWbmpCUGxQSEI4ZTVZYnNteUdscUphbzRlS3VkTksxUmh3aFY3dTJTWFRCb0U3UzI1M1J5OFFaeGZoeHdjcmE1akpObnNjME1qdTFjaGJPU1pRZkpseU9mQWZlSkpmSEhMVzc5X1FVazZ5b2J3?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Anthropic and OpenAI advance post-quantum cryptography plans",
-        "summary": "",
-        "meta": "Mon 7 Dec",
-        "publishedAt": "2026-12-07T11:03:05+00:00",
-        "source": "Verdict",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMU8tX0NWYXVwUHVfVVpDN2NZTkJId3l4b2dlTGxiTWRHMjMtZ1dwaWs0YjAyVzZ2cjBwR0V5N0JreFNXa2VWRmk4RkJUYV9BRUNWclhuOW5pRnpFNEt3dmJUMG4wUkpMR20weVRRMVRhcWpzY0gzdWgwM09oU1NsMQ?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Introducing mid-conversation instructions in the Gemini API",
-        "summary": "Mid-conversation instruction and tool changes preview",
-        "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T18:00:00+00:00",
-        "source": "Google",
-        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-        "contentType": "article"
-      },
-      {
-        "title": "The latest AI news we announced in November 2026",
-        "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
-        "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T17:00:00+00:00",
-        "source": "Google",
-        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-        "contentType": "article"
-      },
-      {
-        "title": "DeepSeek may stop releasing its most powerful AI models as open weights",
-        "summary": "",
-        "meta": "Sun 6 Dec",
-        "publishedAt": "2026-12-06T16:01:21+00:00",
-        "source": "The Next Web",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRU1OcUx3VzdGVVMxeldHb1lsX28tS3F4bEh1ZEp1b1dYNU1xMlBOSWF5Uk1rR0tDdElLTlYwUVFIU2NjdEJKc0tKT0dXX3V2WV9qTWJUQ1pfd1doR25ueUxZV1JiblJSQ2dUdEtBUFNnYVh2dmJCVjRzLWhFWDVFZ3lRN29PUQ?oc=5",
-        "contentType": "article",
-        "liveChineseLab": true
-      },
-      {
-        "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
-        "summary": "",
-        "meta": "Sat 5 Dec",
-        "publishedAt": "2026-12-05T13:10:04+00:00",
-        "source": "The Decoder",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSWI5cllJbmtULWg0dUxNQzdFTENTOUJja0tmUlIxdUFLOVNaa2NiNnRJWlgzbk5kVUVBY2dpQUw4cGk4aDNySjZzQjRCTDBsYTJEOU5fd0twanpKZjBqRDVfS21USFNzNmhPV3BPNFJuZVJiLUdjTVB3OHYtRWFqcFN4SVd6UUdCem91VU9nWlFMWV9qcE1KS3N6ZEZYY25faE9zemc5Mk94bi16dVN4SldTTy1hbHZUcFR6VEltNTdJY3FlR3duR29n?oc=5",
-        "contentType": "article",
-        "liveChineseLab": true
-      },
-      {
-        "title": "Qwen 4-35B-A3B vs Qwen 3.6 35B-A3B: Is It 6x Cheaper?",
-        "summary": "",
-        "meta": "Fri 4 Dec",
-        "publishedAt": "2026-12-04T14:58:28+00:00",
-        "source": "OrcaRouter",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA2M0hsLWdFSVYzanpKcEttbmJ2NnVJaUFGZl9HTG1JQ0doejAxalR4VC01LW1aRjZ2dDZDaVRpaGR1S1Q5YzdjSDhGbG8tYnJ6RTJ3TWNlTDlYQlhIcGYwZ1NTa1dkZm1ZckRMSFlOdDVjYW8?oc=5",
-        "contentType": "article",
-        "liveChineseLab": true
-      }
-    ],
-    "Fun": []
-  },
   "refreshStatus": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "degraded": true,
     "carriedForward": {
-      "sections.AI": "refresh.py failed; previous edition's stories kept",
-      "sections.Arsenal news": "refresh.py failed; previous edition's stories kept",
-      "sections.Fun": "refresh.py failed; previous edition's stories kept",
-      "sections.Local news": "refresh.py failed; previous edition's stories kept",
-      "sections.Sweden": "refresh.py failed; previous edition's stories kept",
+      "weather": "Met Office data incomplete (No verified landmark, civic, town-centre or exact-place photo found for Chillingham, Northumberland)",
       "arsenal.lastResult": "latest result incomplete (summary, stadium)"
     },
     "toppedUpSections": {},
     "failedSteps": {
-      "refresh.py": "refresh.py timed out after 600s",
-      "finalize_arsenal.py": "finalize_arsenal.py exited 1:     main()\n  File \"/home/runner/work/daily-briefs/daily-briefs/scripts/finalize_arsenal.py\", line 1003, in main\n    apply_last_result_fallback(payload)\n  File \"/home/runner/work/daily-briefs/daily-briefs/scripts/finalize_arsenal.py\", line 870, in apply_last_result_fallback\n    raise RuntimeError(\nRuntimeError: Arsenal lastResult is incomplete; refusing to publish without summary, stadium; parsed result={\"date\": \"2026-12-06T16:30:00+00:00\", \"dateLabel\": \"Sun 6 Dec\", \"opponent\": \"Tottenham Hotspur\", \"arsenalScore\": 1, \"opponentScore\": 1, \"result\": \"1–1\", \"source\": \"Arsenal.com\", \"url\": \"https://news.google.com/rss/articles/CBMihAFBVV95cUxOZm1lck9CUzU3WF9sOGN5UkFWZDc5ckhNa2k4NFBCa2E5ZlJUQTk0YjBfRXJnNDRQX2tNd3F3SlQzVHhEVlp4N1dwVUwzZTV4dWs1ZWRBcXJWLUhwbkZlbGRCbGdyZmhXSmlYeHBSWEFCMUlOVDFzd1Y4bzVfajl6aG9NV2Q?oc=5\"}"
+      "finalize_arsenal.py": "finalize_arsenal.py exited 1:     main()\n  File \"/home/runner/work/daily-briefs/daily-briefs/scripts/finalize_arsenal.py\", line 1003, in main\n    apply_last_result_fallback(payload)\n  File \"/home/runner/work/daily-briefs/daily-briefs/scripts/finalize_arsenal.py\", line 870, in apply_last_result_fallback\n    raise RuntimeError(\nRuntimeError: Arsenal lastResult is incomplete; refusing to publish without summary, stadium; parsed result={\"date\": \"2026-12-06T16:30:00+00:00\", \"dateLabel\": \"Sun 6 Dec\", \"opponent\": \"Tottenham Hotspur\", \"arsenalScore\": 1, \"opponentScore\": 1, \"result\": \"1–1\", \"source\": \"Sky Sports\", \"url\": \"https://www.skysports.com/football/tottenham-hotspur-vs-arsenal/7511431378848325232\"}"
     }
   }
 }
