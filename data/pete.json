@@ -1,52 +1,44 @@
 {
-  "updatedLabel": "Tuesday, 8 December 2026 · refreshed 10:32pm",
+  "updatedLabel": "Wednesday, 9 December 2026 · refreshed 12:43pm",
   "edition": {
-    "date": "2026-12-08",
-    "slot": "evening",
-    "label": "Evening edition",
-    "publishedAt": "2026-12-08T22:32:02.254475+00:00"
+    "date": "2026-12-09",
+    "slot": "afternoon",
+    "label": "Afternoon edition",
+    "publishedAt": "2026-12-09T12:43:38.301976+00:00"
   },
   "worldFact": {
-    "id": "naples-art-of-neapolitan-pizzaiuolo",
+    "id": "mali-djenne-largest-mud-building",
     "editorialPriority": "human-first",
-    "category": "Living culinary craft tradition",
-    "country": "Italy",
-    "place": "Art of the Neapolitan Pizzaiuolo",
-    "source": "UNESCO Intangible Cultural Heritage",
-    "sourceUrl": "https://ich.unesco.org/en/RL/art-of-the-neapolitan-pizzaiuolo-00722",
-    "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Davide_Civitiello_Pizzaiolo.jpg?width=2400",
-    "imagePage": "https://commons.wikimedia.org/wiki/File:Davide_Civitiello_Pizzaiolo.jpg",
-    "photoCredit": "MisterGulp · CC BY-SA 3.0",
-    "fact": "The art of the Neapolitan pizzaiuolo involves a four-stage process including the spinning rotatorio movement of the dough and rapid baking in a wood-fired oven at nearly 485 degrees Celsius.",
-    "locationContext": "Naples, Campania · southern Italy",
-    "date": "2026-12-08",
-    "sequence": 100,
-    "localImage": "assets/scenery/world-fact.webp?v=aee8ccf59472",
+    "category": "Community-rebuilt record",
+    "country": "Mali",
+    "place": "Great Mosque of Djenné",
+    "source": "Guinness World Records",
+    "sourceUrl": "https://www.guinnessworldrecords.com/world-records/largest-mud-building",
+    "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Annual_repair_of_the_world%27s_largest_mud_brick_building_the_Great_Mosque_of_Djenn%C3%A9_in_Mali._(32088227574).jpg?width=2400",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Annual_repair_of_the_world%27s_largest_mud_brick_building_the_Great_Mosque_of_Djenn%C3%A9_in_Mali._(32088227574).jpg",
+    "photoCredit": "Ralf Steinberger · CC BY 2.0",
+    "fact": "The Great Mosque of Djenné in Mali is the largest mud building in the world, 100 m long and 40 m wide, and because rain wears it away it has to be re-rendered every single year.",
+    "locationContext": "Djenné, Mopti Region · Mali",
+    "editorialBoost": "wild",
+    "date": "2026-12-09",
+    "sequence": 101,
+    "localImage": "assets/scenery/world-fact.webp?v=91d2373b7155",
     "imageWidth": 1920,
-    "imageHeight": 912
+    "imageHeight": 1277
   },
   "weather": {
-    "temp": "10°",
-    "summary": "Cloudy",
-    "condition": "Cloudy",
-    "currentRainChance": 4,
+    "temp": "12°",
+    "summary": "Overcast",
+    "condition": "Overcast",
+    "currentRainChance": 50,
     "daily": [
-      {
-        "date": "2026-12-08",
-        "high": 9,
-        "low": 9,
-        "summary": "Cloudy",
-        "condition": "Cloudy",
-        "rainChance": 4,
-        "source": "Met Office"
-      },
       {
         "date": "2026-12-09",
         "high": 12,
         "low": 11,
-        "summary": "Cloudy",
-        "condition": "Cloudy",
-        "rainChance": 30,
+        "summary": "Overcast",
+        "condition": "Overcast",
+        "rainChance": 50,
         "source": "Met Office"
       },
       {
@@ -55,25 +47,25 @@
         "low": 6,
         "summary": "Cloudy",
         "condition": "Cloudy",
-        "rainChance": 70,
+        "rainChance": 80,
         "source": "Met Office"
       },
       {
         "date": "2026-12-11",
-        "high": 9,
-        "low": 1,
+        "high": 8,
+        "low": 0,
         "summary": "Sunny",
         "condition": "Sunny",
-        "rainChance": 60,
+        "rainChance": 70,
         "source": "Met Office"
       },
       {
         "date": "2026-12-12",
         "high": 9,
-        "low": 7,
-        "summary": "Mist",
-        "condition": "Mist",
-        "rainChance": 70,
+        "low": 8,
+        "summary": "Light rain",
+        "condition": "Light rain",
+        "rainChance": 80,
         "source": "Met Office"
       },
       {
@@ -82,86 +74,106 @@
         "low": 6,
         "summary": "Cloudy",
         "condition": "Cloudy",
-        "rainChance": 50,
+        "rainChance": 60,
         "source": "Met Office"
       },
       {
         "date": "2026-12-14",
-        "high": 9,
-        "low": 7,
-        "summary": "Cloudy",
-        "condition": "Cloudy",
+        "high": 11,
+        "low": 10,
+        "summary": "Light rain",
+        "condition": "Light rain",
+        "rainChance": 60,
+        "source": "Met Office"
+      },
+      {
+        "date": "2026-12-15",
+        "high": 13,
+        "low": 12,
+        "summary": "Overcast",
+        "condition": "Overcast",
         "rainChance": 40,
         "source": "Met Office"
       }
     ],
     "hourly": [
       {
+        "time": "12:00",
+        "temp": 12,
+        "rainChance": 20,
+        "condition": "Overcast"
+      },
+      {
+        "time": "13:00",
+        "temp": 12,
+        "rainChance": 50,
+        "condition": "Overcast"
+      },
+      {
+        "time": "14:00",
+        "temp": 12,
+        "rainChance": 10,
+        "condition": "Overcast"
+      },
+      {
         "time": "15:00",
-        "temp": 9,
-        "rainChance": 4,
-        "condition": "Sunny intervals",
-        "earlier": true
+        "temp": 12,
+        "rainChance": 10,
+        "condition": "Overcast"
       },
       {
         "time": "16:00",
-        "temp": 9,
-        "rainChance": 20,
-        "condition": "Cloudy",
-        "earlier": true
+        "temp": 12,
+        "rainChance": 10,
+        "condition": "Overcast"
       },
       {
         "time": "17:00",
-        "temp": 9,
+        "temp": 12,
         "rainChance": 10,
-        "condition": "Overcast",
-        "earlier": true
+        "condition": "Overcast"
       },
       {
         "time": "18:00",
-        "temp": 9,
-        "rainChance": 70,
-        "condition": "Light rain",
-        "earlier": true
+        "temp": 12,
+        "rainChance": 10,
+        "condition": "Overcast"
       },
       {
         "time": "19:00",
-        "temp": 9,
-        "rainChance": 90,
-        "condition": "Light rain",
-        "earlier": true
+        "temp": 11,
+        "rainChance": 20,
+        "condition": "Overcast"
       },
       {
         "time": "20:00",
-        "temp": 9,
-        "rainChance": 50,
-        "condition": "Light rain",
-        "earlier": true
+        "temp": 11,
+        "rainChance": 10,
+        "condition": "Overcast"
       },
       {
         "time": "21:00",
-        "temp": 9,
-        "rainChance": 30,
-        "condition": "Overcast",
-        "earlier": true
+        "temp": 11,
+        "rainChance": 4,
+        "condition": "Overcast"
       },
       {
         "time": "22:00",
-        "temp": 10,
+        "temp": 11,
         "rainChance": 4,
         "condition": "Overcast"
       },
       {
         "time": "23:00",
-        "temp": 10,
+        "temp": 11,
         "rainChance": 4,
-        "condition": "Cloudy"
+        "condition": "Overcast"
       }
     ],
-    "hourlyDate": "2026-12-08",
+    "hourlyDate": "2026-12-09",
     "bestOutdoor": {
-      "label": "Good outdoor day",
-      "detail": "Cloudy · rain chance around 4%",
+      "label": "Drier spells likely best",
+      "detail": "Overcast · peak rain chance around 50%",
       "source": "Met Office"
     },
     "source": "Met Office",
@@ -207,21 +219,6 @@
     }
   },
   "calendar": [
-    {
-      "title": "Footy - PU 4.15pm (main playground)",
-      "summary": "",
-      "url": "",
-      "start": "2026-12-07T00:00:00+00:00",
-      "end": "2026-12-08T00:00:00+00:00",
-      "date": "2026-12-07",
-      "time": "All day",
-      "allDay": true,
-      "color": "#ff887c",
-      "colorId": "4",
-      "googleEventId": "1nnb47dr2n0np88mfiugnjidfp_R20261130",
-      "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
     {
       "title": "Playball - PU 3.45PM (main playground)",
       "summary": "",
@@ -343,21 +340,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "XMAS BREAK",
-      "summary": "",
-      "url": "",
-      "start": "2026-12-21T00:00:00+00:00",
-      "end": "2027-01-01T00:00:00+00:00",
-      "date": "2026-12-21",
-      "time": "All day",
-      "allDay": true,
-      "color": null,
-      "colorId": null,
-      "googleEventId": "6o0e4m1jmitqlmslvre7r3rbf6",
-      "calendarColorSource": "calendar-default",
-      "feed": "4886e929"
-    },
-    {
       "title": "Pete Office",
       "summary": "",
       "url": "",
@@ -385,6 +367,21 @@
       "colorId": "2",
       "googleEventId": "3v3g7b8i8ak713e7kb0udbupru",
       "calendarColorSource": "google",
+      "feed": "4886e929"
+    },
+    {
+      "title": "XMAS BREAK",
+      "summary": "",
+      "url": "",
+      "start": "2026-12-21T00:00:00+00:00",
+      "end": "2027-01-01T00:00:00+00:00",
+      "date": "2026-12-21",
+      "time": "All day",
+      "allDay": true,
+      "color": null,
+      "colorId": null,
+      "googleEventId": "6o0e4m1jmitqlmslvre7r3rbf6",
+      "calendarColorSource": "calendar-default",
       "feed": "4886e929"
     },
     {
@@ -493,21 +490,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "Football 10-11am",
-      "summary": "",
-      "url": "",
-      "start": "2027-01-03T00:00:00+00:00",
-      "end": "2027-01-04T00:00:00+00:00",
-      "date": "2027-01-03",
-      "time": "All day",
-      "allDay": true,
-      "color": "#51b749",
-      "colorId": "10",
-      "googleEventId": "cks68cpgcdh36b9h6sqmab9k6ssjebb168om6b9h61gjaohmc4o3ee1pcg",
-      "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
-    {
       "title": "Clara's b-day party",
       "summary": "",
       "url": "",
@@ -519,6 +501,21 @@
       "color": "#dbadff",
       "colorId": "3",
       "googleEventId": "ccrm6dr560oj0b9k70s30b9kccojibb164om8bb16krm6or3cpgjee35cg",
+      "calendarColorSource": "google",
+      "feed": "4886e929"
+    },
+    {
+      "title": "Football 10-11am",
+      "summary": "",
+      "url": "",
+      "start": "2027-01-03T00:00:00+00:00",
+      "end": "2027-01-04T00:00:00+00:00",
+      "date": "2027-01-03",
+      "time": "All day",
+      "allDay": true,
+      "color": "#51b749",
+      "colorId": "10",
+      "googleEventId": "cks68cpgcdh36b9h6sqmab9k6ssjebb168om6b9h61gjaohmc4o3ee1pcg",
       "calendarColorSource": "google",
       "feed": "4886e929"
     },
@@ -855,38 +852,38 @@
   ],
   "arsenal": {
     "lastResult": {
-      "date": "2026-12-02T20:15:00+00:00",
-      "dateLabel": "Wed 2 Dec",
-      "kickoff": "8:15pm",
-      "opponent": "Brentford",
+      "date": "2026-12-06T16:30:00+00:00",
+      "dateLabel": "Sun 6 Dec",
+      "kickoff": "4:30pm",
+      "opponent": "Tottenham Hotspur",
       "competition": "Premier League",
       "homeAway": "away",
       "completed": true,
       "arsenalScore": 1,
       "opponentScore": 1,
       "result": "1–1",
-      "url": "https://www.skysports.com/football/brentford-vs-arsenal/7625378939100304232",
+      "url": "https://www.skysports.com/football/tottenham-hotspur-vs-arsenal/7511431378848325232",
       "source": "Sky Sports",
       "tvChannel": "TBC",
-      "stadium": "Gtech Community Stadium",
+      "stadium": "Tottenham Hotspur Stadium",
       "scorers": [
         {
-          "name": "D. Ouattara",
-          "team": "Brentford",
-          "minute": "88'",
+          "name": "M. Kudus",
+          "team": "Tottenham Hotspur",
+          "minute": "37'",
           "penalty": false,
           "ownGoal": false
         },
         {
-          "name": "E. Eze",
+          "name": "Gabriel Magalhães",
           "team": "Arsenal",
-          "minute": "29'",
+          "minute": "74'",
           "penalty": false,
           "ownGoal": false
         }
       ],
-      "scorersLabel": "Brentford: D. Ouattara 88' · Arsenal: E. Eze 29'",
-      "summary": "E. Eze scored as Arsenal drew 1–1 with Brentford at Gtech Community Stadium in the Premier League."
+      "scorersLabel": "Tottenham Hotspur: M. Kudus 37' · Arsenal: Gabriel Magalhães 74'",
+      "summary": "Gabriel Magalhães scored as Arsenal drew 1–1 with Tottenham Hotspur at Tottenham Hotspur Stadium in the Premier League."
     },
     "nextFixture": {
       "date": "2026-12-09T20:00:00+00:00",
@@ -915,48 +912,48 @@
     "played": 14,
     "news": [
       {
-        "title": "Declan Rice signs new long-term Arsenal contract",
+        "title": "Preview: Arsenal v Real Madrid",
         "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T14:07:48+00:00",
+        "meta": "Wed 9 Dec",
+        "publishedAt": "2026-12-09T08:28:29+00:00",
         "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTWQ2QlVGMmVfZWZCYTZDTlI0a0Q4a195NUx5NC1kVml0Nk1rN2hnamd3UjE3eTMzUTlpanZfejlDVVhPTzYxSDFMd2ZQOXRCZnZOcWhkZG5GTlBrWUZ5MXNfSmRqTFh0R09oUTRLZkphdk03M1hKeWxhbjdhRU9KWThoMjVYMDdaWmhKM1Q5aFR0dWZ3?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5pVHNudkJBZEMzRG90N25wdHhJaEVrbWIwbXNLYlZJLXdTQ0ltOW5LZTRwVnJDMXJYZWVsUmU4LU05RkJMTUNuck45dFR3aVg3Z2Yxa0lGYWgzQS0zTERWTjlCSFpfZHhtTGxGN0xuSXFUaVpwM1FTajRhMA?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Arsenal XI vs Real Madrid: Confirmed team news, predicted lineup and injury latest for Champions League",
+        "title": "'You'd be more fearful of Man Utd's front three'",
         "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T17:09:21+00:00",
+        "meta": "Wed 9 Dec",
+        "publishedAt": "2026-12-09T11:59:52+00:00",
+        "source": "Sky Sports",
+        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQMy1yNnl4MjFOVVVmazFZZTR6Skxaa2hsQV94T1ZobTVfcU5PdTVBNFFDNlhxeWNsOFhKQ3dhZk85UWlJN256TnphOGhMM2x1ZXpmRGNKUXM1SS1oTy1fYTJJeTdkQUJSVks1U2dMY1pyTWlMMVBnMmhYT0JPelBaSG42Wkt3NVFzc2cwYXBIOVhMRWx3Y2hwQk5GbHNkT05nUEl5MlV5Q2VLU1JuQjRMTkZJVWJQeE44QXVvV3h1OENJenpVdVZSamFKTHVlZkhCNHdUNmZoTElwdUx4YVYyb1hVWTY5TkhRZzNLbkdYQTJNaElsRWNtd1VjaGM3UQ?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Arsenal XI vs Real Madrid: Predicted lineup and confirmed team news",
+        "summary": "",
+        "meta": "Wed 9 Dec",
+        "publishedAt": "2026-12-09T09:58:29+00:00",
         "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUmk3TjJXNUF0eG1NQW5tbGRjRDhFNXdFOF9ZRm4xeWFlc25YQ1gxNGk1QngxbmNHc1hueHFkSnFnbzVhSHZJTG12VTRFTjdhSDRpSkU0c3BfZWVfNVBRcFcwcGVaa3g1dTNhMTEtMThlWUxEdkdMNlBLMmthN3U0VHBMQkw0UWlJVDV5eWQxa0Q1MndHTW1DbGpjbWxmNlhDNWVLZG45V1VVRU91THlWLVU1cGtyRURRU25sRUVoOGFITUlWVzVTbUJPWDJwRlNjamtFTjJxYnJRajdkVW9YcS1Tel80U3c?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdzNxcVRnZW9VWHFtYzNqZnhVd1J3NkIwTGttMkRMcDhYWFRlWDdQanZWdVdDS3VUZzBNUlF1VnBsczRmblZpZUNlcExDT2FkRzVWUzNYaTRTaXFmcXFBX0lXNFo0VXluOHEzamQ1OU1SeUNmaUh6anlWc2Z3MGJWSjFrRm1UT3dKUnhLeTBUam9NemRIcFhzZXF0NDB6Z2t2TE0tOWczZVY3THdrdFRRcGVfX2dmVkVqTjEtbGprSGk5ek5FQUVOMzQzc0J3ZVh1RWJvOVNFMUxXaUNqMlotVVJ6cEJGTWFYV3pCRUNvQnZZcG9XWkE?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Watch Declan Rice's contract signing video!",
+        "title": "Odegaard reflects on being a teen star at Real Madrid",
         "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T15:04:43+00:00",
+        "meta": "Wed 9 Dec",
+        "publishedAt": "2026-12-09T11:45:19+00:00",
         "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY2htT3VZV3Z2QnBNeFp5enMwVlp4cmU4WjFRbV96VG15RHZ0Y190NG9ZdVBMV2ZFUUV4OEdwSXk3VzBUcGZsSjlFQW1IU2NNWWFkOEpWRG9aWWRsUEQ1d0dreG5zM1RCdEdIeVdrYWQ4WG9GRFhCQ2htdnhlX19kcTZkSlRCLWh0RTcw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVlRRTjR0bTQzNXd1NnBuQTVST2o2UU55Wk05ZHNrRVdVYno0QnVSNVJvdUFzVTh4d2VCWFg4M2JHTmY4MHpNVjQ1N29LNS0zWmNvWWJIMWRiQnhfZmtLY0RqTVlocEU2YktUamliWHRHTFNUVlVNNzYyRXhsN1JMdDQ4czdGYXVfRVkzQWhkdFhGMmxXZW1UMjF1NA?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Arsenal get key injury boost ahead of Real Madrid test",
+        "title": "‘Get it done’: Wright names £85m star Arsenal must sign to fix problem",
         "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T14:52:07+00:00",
+        "meta": "Wed 9 Dec",
+        "publishedAt": "2026-12-09T09:46:06+00:00",
         "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSmNfLWoxaER0VkNnLVN5bTByb2xURmpTeU5TMUR2QW5LOE4tdlJETzljTEVuZEJWLUZQM2lhVDgwQzJUcXdEZDVIaXlNOWluSGxhcHktT1pLUFpHaEF5Q3NRZDNrVjBYaVVmZ0p5cE1WOHNiaFBSeE9mYVVUbWt0OEtUYVctd0huVnVDVS1YekozSE5nUVE?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Behind the scenes as Declan Rice signs new deal",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T17:06:14+00:00",
-        "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbVZvOHlRdms0ZG9jamxnelpPb3h5VmlQQVU2RVRIZDNDbHdmY0ZGX1B0SXFYNmFlNk5tcXAzNko3dlg1ZEFIRUx6MHlqQzNwZVdYenE5N1pwNkhBRFoycGNEUUZEeUpoSF81MjU4bkNwVktGSjJaRFBncy1ud2RfaVBSLTE5cExqdi15cF9saVRoZEk?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY0YtSi1fbkZUdjZZSElhVUplc3ZRQXRQU0s5cXcyZ3djYU1GeTkwMG94ZjhUWWU4aWFYYTNDNnA3TUh2LVBfdlNaejR0OTc2RWlzNUVWVzM1ZHd4X19keHVrdzVnaWl5TGN0OXJNanZLYTNvS0MwM3Y2dXdncURUSFlyNFJObVdWbWlSeEZRazhNWHFYbjh2ZA?oc=5",
         "contentType": "article"
       }
     ],
@@ -970,14 +967,20 @@
     "scope": "Arsenal men's first team · all competitions",
     "transfers": [
       {
-        "title": "Declan Rice commits long-term future to Arsenal by signing contract to 2031",
+        "title": "Behind the scenes as Declan Rice signs new deal",
         "summary": "",
         "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T20:31:00+00:00",
-        "source": "The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOVNYVEtBTmhtc3AxbjFIUVRRZHlwVDZ3NXk5ZmRiWXZ4aGhCSGFoMXkyaFg5OGpTQ3hsa3BIYlpuM1hTWE5mQ1luSFVQbW90NS1TcFMtWUtDQUxTVFZtNjRvaWJGMlUzRGRYS1dIUkRVc3FqbGFGaXFFNzV2RHVnd21RUGJ0a3VBSE9TTWRfRjlTMnY0RjZFZTFsUGlBeUZZVVE1OGduaWNidw?oc=5",
+        "publishedAt": "2026-12-08T17:06:14+00:00",
+        "source": "Arsenal.com",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbVZvOHlRdms0ZG9jamxnelpPb3h5VmlQQVU2RVRIZDNDbHdmY0ZGX1B0SXFYNmFlNk5tcXAzNko3dlg1ZEFIRUx6MHlqQzNwZVdYenE5N1pwNkhBRFoycGNEUUZEeUpoSF81MjU4bkNwVktGSjJaRFBncy1ud2RfaVBSLTE5cExqdi15cF9saVRoZEk?oc=5",
         "contentType": "transfer-update",
-        "trust": "Trusted report"
+        "trust": "Official",
+        "corroboratedBy": {
+          "title": "Declan Rice contract: Arsenal midfielder extends deal at Premier League champions until 2031 with option of further year",
+          "source": "Sky Sports",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQazNPRlgtVHhieEp3VTVHcUxUNDVES21NU1hzQ20ydllwb1poVnBpdEpkbk5BSXNMM3BSUTRPR2J4S05yZXNZcklSXzZWV3luUFREeWxJQ3VOdVc2LThCc0lHTGgyazlmTWcwZTFvS0pnakRtYVcwYW5MRENXd1UyMTItUHE2bVhOZzRzTGl2OVBCOENyVF9KMmxqZS0wMlVwRGZabGVPR1dIbENBbkl2Yl9ObHdsNWRPUXgwNzF1WHl3U280U0VrNGZXVklHQldTdWpLZVpkNGJmeXZfa0JBVVo0VGNLY2tWUjhZTzgyejJNLXA0MnU4Y1VwOXM?oc=5",
+          "publishedAt": "2026-12-08T10:01:51+00:00"
+        }
       },
       {
         "title": "Arteta \"delighted\" to see Rice sign new contract",
@@ -992,7 +995,7 @@
           "title": "Arsenal latest: Mikel Arteta delighted to confirm new contract for Declan Rice",
           "source": "Sky Sports",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbDBFZFo0NTdNRi1YNWpoTzIwSUpTLTdMRUhGX0NYRG1QTlJ4NmJKcHpSdnV5S1ZfVERRU2c3U2Q1QU1uczdpTWE2b2I5Qk85dmhZQk1BRFI4RHpUMlRTQm5kUFRmSk1GWHRybjN5eU41bWIzVkYyTkhoRFRlMTBmS0xSX3NTNWpXbWNyMm82bFdIYV9ySTJmaFlYQjVyYVhKRTlQZ1ZnUFZNY2N6d3NkcU0xQjJYTGpncjAtQ19nV1ZsaGJ4VGc?oc=5",
-          "publishedAt": "2026-12-08T14:02:35+00:00"
+          "publishedAt": "2026-12-08T14:02:42+00:00"
         }
       },
       {
@@ -1018,7 +1021,35 @@
     ],
     "transferRumours": [
       {
-        "title": "🤩🏟️ Mikel Arteta: “I’ve never experienced an atmosphere at Emirates Stadium like the one against Real Madrid”. “I remember Declan Rice’s second free-kick… …for the first time in my life, I felt like 60,000 people were grabbing the ball and putting it into the b",
+        "title": "Enzo Maresca: “We are very close to the top teams”. “We played PSG and Arsenal and they played in the final last season and we competed very well against them. Hopefully we can be more clinical and win games”.",
+        "summary": "",
+        "meta": "Wed 9 Dec",
+        "publishedAt": "2026-12-09T04:37:00+00:00",
+        "source": "Fabrizio Romano",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE84V2htOUV0RXEwUk9zY29DMUFGZzJnM2xxLUQ5bkV6bW9HajZ6NEFUSm1xdHlucmpSemdqeVZYQjgzcE1BOXRDUm9ncHVtaUlrdFVod01HZEJMNjNLU2dXVFNoQUR1QQ?oc=5",
+        "contentType": "transfer-rumour",
+        "trust": "Unconfirmed",
+        "speculative": true,
+        "sourceType": "X",
+        "confidence": "Established reporter",
+        "sourceUrl": "https://x.com/FabrizioRomano"
+      },
+      {
+        "title": "José Mourinho: \"Arsenal are on a 20-game unbeaten streak in the UCL”. “That says everything on how tough tomorrow's game will be”.",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T18:45:28+00:00",
+        "source": "Fabrizio Romano",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kNFpxb1JrN1lPMmVpMnpNRTVIckJMVHJvbVlUZTh0bFRyYk94TTN5cGtiaHpybTczX01CY2JZMHRGQkhlRFRGcUNtSGU1c2N4UThVSE9hOE9jSHROSHJrcUZzcHdHdw?oc=5",
+        "contentType": "transfer-rumour",
+        "trust": "Unconfirmed",
+        "speculative": true,
+        "sourceType": "X",
+        "confidence": "Established reporter",
+        "sourceUrl": "https://x.com/FabrizioRomano"
+      },
+      {
+        "title": "Mikel Arteta: “I’ve never experienced an atmosphere at Emirates Stadium like the one against Real Madrid”. “I remember Declan Rice’s second free-kick… …for the first time in my life, I felt like 60,000 people were grabbing the ball and putting it into the b",
         "summary": "",
         "meta": "Tue 8 Dec",
         "publishedAt": "2026-12-08T14:05:45+00:00",
@@ -1032,7 +1063,21 @@
         "sourceUrl": "https://x.com/FabrizioRomano"
       },
       {
-        "title": "🔗🇵🇹 Mikel Arteta on José Mourinho: “I have known him since I was 15 years old, and I have always had a fantastic feeling about him”. “He is someone who connects with people in a really powerful way. Look at his career, he is one of the most fantastic manag",
+        "title": "Mikel Arteta: “Beating José Mourinho is not my motivation”. “It's about beating Real Madrid, not their coach”.",
+        "summary": "",
+        "meta": "Tue 8 Dec",
+        "publishedAt": "2026-12-08T14:05:00+00:00",
+        "source": "Fabrizio Romano",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNM2tIZjN6WDQyRk5HVDNfMFZKUmxObC1nOWF2RFFNU3NGT29uM3duYlNISUc1bHUwZnJMYXVwVWd1QnVOa2JIdlBKWmdidVZTSXI4VFNvbWlsbWkwZF9vekhOcUxRUQ?oc=5",
+        "contentType": "transfer-rumour",
+        "trust": "Unconfirmed",
+        "speculative": true,
+        "sourceType": "X",
+        "confidence": "Established reporter",
+        "sourceUrl": "https://x.com/FabrizioRomano"
+      },
+      {
+        "title": "Mikel Arteta on José Mourinho: “I have known him since I was 15 years old, and I have always had a fantastic feeling about him”. “He is someone who connects with people in a really powerful way. Look at his career, he is one of the most fantastic manag",
         "summary": "",
         "meta": "Tue 8 Dec",
         "publishedAt": "2026-12-08T14:04:43+00:00",
@@ -1044,78 +1089,36 @@
         "sourceType": "X",
         "confidence": "Established reporter",
         "sourceUrl": "https://x.com/FabrizioRomano"
-      },
-      {
-        "title": "❤️🤍 Mikel Arteta: “I am not being tough with Myles Lewis-Skelly”. When asked if he wants to see more from him to get a run in the team: “Yeah, and when I see it. I will communicate it directly with him”. “I am not being tough on him at all”, says via @iamAlexHo",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T14:03:27+00:00",
-        "source": "Fabrizio Romano",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oZ0NSZlRxY2FRVWZseXJOTGtVeFJYTGNTTy12Wm13N0s1dDFlQUpjcGNVMURGSjJ0MEhzcWlZTHkxOU5VMGlvaEhGZEJzRWRYRHRGZzNwWGNwTkdTRDhkRTMybUZuZw?oc=5",
-        "contentType": "transfer-rumour",
-        "trust": "Unconfirmed",
-        "speculative": true,
-        "sourceType": "X",
-        "confidence": "Established reporter",
-        "sourceUrl": "https://x.com/FabrizioRomano"
-      },
-      {
-        "title": "🚨⚪️ Kylian Mbappé and Ibrahima Konate have been included into Real Madrid squad to face Arsenal.",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T13:55:40+00:00",
-        "source": "Fabrizio Romano",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JYWJDZlNja1B1TnFPaF9TRU8wbE1OUHhUeEw5WURfNXJad2JCX3ZySFVnZlN0dEVPN0NNZUF3Q2dUblVMU1lsT25odWM4QmpBVTVJeDBBQVo1T2JoZUtZRDU1eGRVaDc5UEV0RE9xT3k?oc=5",
-        "contentType": "transfer-rumour",
-        "trust": "Unconfirmed",
-        "speculative": true,
-        "sourceType": "X",
-        "confidence": "Established reporter",
-        "sourceUrl": "https://x.com/FabrizioRomano"
-      },
-      {
-        "title": "❤️🤍🔐 Official: Declan Rice signs new Arsenal deal until June 2031, the highest paid player at the club. “I want to leave a legacy, I want to go down as a LEGEND at Arsenal. But that comes with winning trophies; after that Premier League last year, there's a fe",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T10:44:47+00:00",
-        "source": "Fabrizio Romano",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWZDR6OHZ4dXM3YkdVQUxvX1Z5RVdzWVBPVHN0cUYtbHlIXzd5ckRibl9qTVkyenpIV2FwSks4ZUl1SUNYbklZMkNncUNDNFNkbXFYdHdkQXVKMjBWVlhHekwweC1jdw?oc=5",
-        "contentType": "transfer-rumour",
-        "trust": "Unconfirmed",
-        "speculative": true,
-        "sourceType": "X",
-        "confidence": "Established reporter",
-        "sourceUrl": "https://x.com/FabrizioRomano"
       }
     ]
   },
   "lead": {
-    "title": "Anthropic bans Claude from work that could break encryption",
+    "title": "Claude AI helps researcher identify dwarf planet candidate",
     "summary": "",
-    "meta": "Tue 8 Dec",
-    "publishedAt": "2026-12-08T22:01:00+00:00",
-    "source": "Politico",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRURQQnZDWVZoVkZ2R1k5M2NHWmpkZWZITWRfVW5GZ01wTjd4dXFFUmZ1SUlBTWwzSVpCdWVLOFRyaEdYcUhDQ083cDlhcS1HYnhIdGlXMDBRc0JtRWxEdHFiX1R4SFFicXVfY0gxejZpd01VenBOc2lDcWhfb043Tmo5ei1zb3NQ?oc=5",
+    "meta": "Wed 9 Dec",
+    "publishedAt": "2026-12-09T12:06:32+00:00",
+    "source": "A News",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcXlxNVFxQ08teFloVDJ3MjlPdi00WXNOMmVHcWpTR0VtUzV6aHpMaUJlc3JQLUpZdFJWMlJyZUZReGczN1NsU21YY0dCUlNMWmJyR1c2b2d2VThLbVNqN2gyQzBmYlNLSTFhVHdRQTU2enFJRXVucFpFOHc5dHN3UkpTelVoaFdQS1pTVVZqOEpjTnc4Z2M0dkllYVE3Q2JH?oc=5",
     "contentType": "article"
   },
   "interests": [
     {
-      "title": "Anthropic bans Claude from work that could break encryption",
+      "title": "Claude AI helps researcher identify dwarf planet candidate",
       "summary": "",
-      "meta": "Tue 8 Dec",
-      "publishedAt": "2026-12-08T22:01:00+00:00",
-      "source": "Politico",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRURQQnZDWVZoVkZ2R1k5M2NHWmpkZWZITWRfVW5GZ01wTjd4dXFFUmZ1SUlBTWwzSVpCdWVLOFRyaEdYcUhDQ083cDlhcS1HYnhIdGlXMDBRc0JtRWxEdHFiX1R4SFFicXVfY0gxejZpd01VenBOc2lDcWhfb043Tmo5ei1zb3NQ?oc=5",
+      "meta": "Wed 9 Dec",
+      "publishedAt": "2026-12-09T12:06:32+00:00",
+      "source": "A News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcXlxNVFxQ08teFloVDJ3MjlPdi00WXNOMmVHcWpTR0VtUzV6aHpMaUJlc3JQLUpZdFJWMlJyZUZReGczN1NsU21YY0dCUlNMWmJyR1c2b2d2VThLbVNqN2gyQzBmYlNLSTFhVHdRQTU2enFJRXVucFpFOHc5dHN3UkpTelVoaFdQS1pTVVZqOEpjTnc4Z2M0dkllYVE3Q2JH?oc=5",
       "contentType": "article",
       "section": "AI"
     },
     {
-      "title": "Declan Rice signs new long-term Arsenal contract",
+      "title": "Preview: Arsenal v Real Madrid",
       "summary": "",
-      "meta": "Tue 8 Dec",
-      "publishedAt": "2026-12-08T14:07:48+00:00",
+      "meta": "Wed 9 Dec",
+      "publishedAt": "2026-12-09T08:28:29+00:00",
       "source": "Arsenal.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTWQ2QlVGMmVfZWZCYTZDTlI0a0Q4a195NUx5NC1kVml0Nk1rN2hnamd3UjE3eTMzUTlpanZfejlDVVhPTzYxSDFMd2ZQOXRCZnZOcWhkZG5GTlBrWUZ5MXNfSmRqTFh0R09oUTRLZkphdk03M1hKeWxhbjdhRU9KWThoMjVYMDdaWmhKM1Q5aFR0dWZ3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5pVHNudkJBZEMzRG90N25wdHhJaEVrbWIwbXNLYlZJLXdTQ0ltOW5LZTRwVnJDMXJYZWVsUmU4LU05RkJMTUNuck45dFR3aVg3Z2Yxa0lGYWgzQS0zTERWTjlCSFpfZHhtTGxGN0xuSXFUaVpwM1FTajRhMA?oc=5",
       "contentType": "article",
       "section": "Arsenal"
     },
@@ -1137,11 +1140,11 @@
     {
       "title": "Global Eye",
       "summary": "Award-winning investigations - revealing secrets, rooting out injustice, and exposing crime, corruption, and abuse. The biggest stories from BBC correspondents all over the world.",
-      "meta": "BBC Two · Available since yesterday",
+      "meta": "BBC Two · Available since Mon 7 Dec",
       "source": "BBC Two",
       "channel": "BBC Two",
       "releaseDate": "2026-12-07",
-      "releaseDateLabel": "Available since yesterday",
+      "releaseDateLabel": "Available since Mon 7 Dec",
       "url": "https://www.bbc.co.uk/programmes/m002j92n",
       "badge": "Documentary",
       "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/587/1467592.jpg",
@@ -1154,17 +1157,43 @@
       "programmeType": "Documentary",
       "genres": [],
       "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-08",
-      "preferenceScore": 624.2
+      "generatedDate": "2026-12-09",
+      "preferenceScore": 616.3
+    },
+    {
+      "title": "The Murder of JonBenét Ramsey",
+      "summary": "The Murder of JonBenét Ramsey explores the tragic unsolved murder of six-year-old beauty queen JonBenét Ramsey. It follows the Ramsey family, before and after the tragedy as they go…",
+      "meta": "Netflix · New tomorrow",
+      "source": "Netflix",
+      "channel": "Netflix",
+      "releaseDate": "2026-12-10",
+      "releaseDateLabel": "New tomorrow",
+      "url": "https://www.netflix.com/",
+      "badge": "Crime",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/656/1641915.jpg",
+      "artworkAlt": "The Murder of JonBenét Ramsey programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-10",
+      "showId": 79407,
+      "episodeId": 3765169,
+      "contentType": "tv-pick",
+      "programmeType": "Scripted",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "interestLane": "top-season",
+      "generatedDate": "2026-12-09",
+      "preferenceScore": 503.7
     },
     {
       "title": "Forensics: Catching the Killer",
       "summary": "True crime series exploring horrific murders and the part forensic science played in finding the killers.",
-      "meta": "Sky Crime · Thu 10 Dec, 9pm",
+      "meta": "Sky Crime · Tomorrow, 9pm",
       "source": "Sky Crime",
       "channel": "Sky Crime",
       "releaseDate": "2026-12-10",
-      "releaseDateLabel": "Thu 10 Dec, 9pm",
+      "releaseDateLabel": "Tomorrow, 9pm",
       "url": "https://www.nowtv.com/watch/forensics-catching-the-killer/iYEQYZaTURDhxqFbdBt679",
       "badge": "True crime",
       "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/483/1207937.jpg",
@@ -1179,245 +1208,84 @@
         "Crime"
       ],
       "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-08",
-      "preferenceScore": 503.3
-    },
-    {
-      "title": "Strike",
-      "summary": "A retired civil servant seeks the agency's help in extracting his son from the Universal Humanitarian Church, an alleged cult. Despite a disturbing personal connection, Strike takes the…",
-      "meta": "BBC iPlayer · Available since Sun 6 Dec",
-      "source": "BBC iPlayer",
-      "channel": "BBC iPlayer",
-      "releaseDate": "2026-12-06",
-      "releaseDateLabel": "Available since Sun 6 Dec",
-      "url": "http://www.bbc.co.uk/programmes/b093ypxy",
-      "badge": "Crime",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635656.jpg",
-      "artworkAlt": "Strike programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-06",
-      "showId": 22390,
-      "episodeId": 3823981,
-      "contentType": "tv-pick",
-      "programmeType": "Scripted",
-      "genres": [
-        "Drama",
-        "Crime",
-        "Mystery"
-      ],
-      "interestLane": "top-season",
-      "generatedDate": "2026-12-08",
-      "preferenceScore": 458.0
-    }
-  ],
-  "watchAlternatives": [
-    {
-      "title": "Murder: Suspect No 1",
-      "summary": "In this new heart-stopping police series, we follow one of Britain's top homicide teams as a series of horrific and violent murder investigations unfold. With extraordinary access…",
-      "meta": "Channel 5 · Available since yesterday",
-      "source": "Channel 5",
-      "channel": "Channel 5",
-      "releaseDate": "2026-12-07",
-      "releaseDateLabel": "Available since yesterday",
-      "url": "https://www.channel5.com/show/murder-suspect-no-1-7bfd33e6-d467-461b-a92c-131d18a9ecc2/#state=5",
-      "badge": "True crime",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/557/1393442.jpg",
-      "artworkAlt": "Murder: Suspect No 1 programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-07",
-      "showId": 82256,
-      "episodeId": 3839671,
-      "contentType": "tv-pick",
-      "programmeType": "Documentary",
-      "genres": [],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-08",
-      "preferenceScore": 469.3
-    },
-    {
-      "title": "Britain's Most Evil Killers",
-      "summary": "Examining the most dangerous and prolific murderers in the UK, uncovering what drove them to commit such heinous crimes.",
-      "meta": "Sky Crime · Available since yesterday",
-      "source": "Sky Crime",
-      "channel": "Sky Crime",
-      "releaseDate": "2026-12-07",
-      "releaseDateLabel": "Available since yesterday",
-      "url": "https://www.sky.com/watch/title/series/0dd46b52-965b-4cb6-9b8d-9ddaa1bdddb3",
-      "badge": "Documentary",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635817.jpg",
-      "artworkAlt": "Britain's Most Evil Killers programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-07",
-      "showId": 34781,
-      "episodeId": 3842331,
-      "contentType": "tv-pick",
-      "programmeType": "Documentary",
-      "genres": [
-        "Crime"
-      ],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-08",
-      "preferenceScore": 445.6
-    },
-    {
-      "title": "Dispatches",
-      "summary": "Tir Dhondy reveals the secret Facebook groups and WhatsApp links where shoppers are placing requests with shoplifters stealing on demand. Tir goes inside the criminal underworld, gaining…",
-      "meta": "Channel 4 · Available since yesterday",
-      "source": "Channel 4",
-      "channel": "Channel 4",
-      "releaseDate": "2026-12-07",
-      "releaseDateLabel": "Available since yesterday",
-      "url": "https://www.channel4.com/collection/dispatches",
-      "badge": "Documentary",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/222/556979.jpg",
-      "artworkAlt": "Dispatches programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-07",
-      "showId": 8541,
-      "episodeId": 3842308,
-      "contentType": "tv-pick",
-      "programmeType": "Documentary",
-      "genres": [],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-08",
-      "preferenceScore": 445.3
-    },
-    {
-      "title": "Panorama",
-      "summary": "Millions of families face steep rises in energy bills this January when the price cap is predicted to go up. Zoe Conway investigates why Britain's energy bills are some of the highest in…",
-      "meta": "BBC One · Available since yesterday",
-      "source": "BBC One",
-      "channel": "BBC One",
-      "releaseDate": "2026-12-07",
-      "releaseDateLabel": "Available since yesterday",
-      "url": "http://www.bbc.co.uk/programmes/b006t14n",
-      "badge": "Documentary",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/219/549380.jpg",
-      "artworkAlt": "Panorama programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-07",
-      "showId": 8534,
-      "episodeId": 3842296,
-      "contentType": "tv-pick",
-      "programmeType": "Documentary",
-      "genres": [],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-08",
-      "preferenceScore": 440.7
-    },
-    {
-      "title": "Killer in My Village",
-      "summary": "Documentary series shedding light on shocking crimes that have taken place in small towns and villages across Britain, from execution murders by complete strangers to crimes of passion.",
-      "meta": "Sky Crime · Tomorrow, 9pm",
-      "source": "Sky Crime",
-      "channel": "Sky Crime",
-      "releaseDate": "2026-12-09",
-      "releaseDateLabel": "Tomorrow, 9pm",
-      "url": "https://www.sky.com/watch/title/series/45fde57c-d297-48b6-bc28-e4e13ae80f1c/killer-in-my-village-pick",
-      "badge": "Documentary",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/482/1206185.jpg",
-      "artworkAlt": "Killer in My Village programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-09",
-      "showId": 14517,
-      "episodeId": 3825257,
-      "contentType": "tv-pick",
-      "programmeType": "Documentary",
-      "genres": [
-        "Crime"
-      ],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-08",
-      "preferenceScore": 421.3
-    },
-    {
-      "title": "Unreported World",
-      "summary": "In southern Thailand, Anja Popp investigates the use of endangered monkeys to harvest coconuts, despite years of international pressure to end the practice. She also joins conservationist…",
-      "meta": "Channel 4 · Available since Fri 4 Dec",
-      "source": "Channel 4",
-      "channel": "Channel 4",
-      "releaseDate": "2026-12-04",
-      "releaseDateLabel": "Available since Fri 4 Dec",
-      "url": "http://www.channel4.com/programmes/unreported-world/",
-      "badge": "Documentary",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/223/557889.jpg",
-      "artworkAlt": "Unreported World programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-04",
-      "showId": 8065,
-      "episodeId": 3825264,
-      "contentType": "tv-pick",
-      "programmeType": "Documentary",
-      "genres": [],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-08",
-      "preferenceScore": 420.9
+      "generatedDate": "2026-12-09",
+      "preferenceScore": 511.3
     }
   ],
   "sections": {
     "AI": [
       {
-        "title": "Anthropic bans Claude from work that could break encryption",
+        "title": "Claude AI helps researcher identify dwarf planet candidate",
         "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T22:01:00+00:00",
-        "source": "Politico",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRURQQnZDWVZoVkZ2R1k5M2NHWmpkZWZITWRfVW5GZ01wTjd4dXFFUmZ1SUlBTWwzSVpCdWVLOFRyaEdYcUhDQ083cDlhcS1HYnhIdGlXMDBRc0JtRWxEdHFiX1R4SFFicXVfY0gxejZpd01VenBOc2lDcWhfb043Tmo5ei1zb3NQ?oc=5",
+        "meta": "Wed 9 Dec",
+        "publishedAt": "2026-12-09T12:06:32+00:00",
+        "source": "A News",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcXlxNVFxQ08teFloVDJ3MjlPdi00WXNOMmVHcWpTR0VtUzV6aHpMaUJlc3JQLUpZdFJWMlJyZUZReGczN1NsU21YY0dCUlNMWmJyR1c2b2d2VThLbVNqN2gyQzBmYlNLSTFhVHdRQTU2enFJRXVucFpFOHc5dHN3UkpTelVoaFdQS1pTVVZqOEpjTnc4Z2M0dkllYVE3Q2JH?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-        "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent adva",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T21:31:00+00:00",
-        "source": "The Verge",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+        "title": "Anthropic clamps down on Claude over AI encryption fears",
+        "summary": "",
+        "meta": "Wed 9 Dec",
+        "publishedAt": "2026-12-09T11:45:18+00:00",
+        "source": "City AM",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbVItVHJYdGpsbWRSRklHYWoxUFIzQnhsVHVDd0J0VTdyRlo2ZUR2QzlzZks1NFBqUkY5WmZXem1UMEdHQmtxdjRsU1p2R0xrLVVZeXhRQlRzVkhCbm53cnp6S2pNXy1pUVZCNlozMVFJazlTUjZOaU5fVXFoVTBsUkdSQUIwUTA?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Using Claude to find a new dwarf planet candidate in public telescope data",
+        "title": "Claude AI blocked from breaking cyber security",
         "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T21:20:34+00:00",
-        "source": "Anthropic",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00T3NmSHpsdzdIQzRzQWF5eml0bDAtdU1ETzI2YWluM0thcWE2QWFyUE01cmZablJLQkR0cE5BRmJ1SkFVSjRuMDlsVnhIQXVMZ0gxbkJqOXVpeHZtZno5R2hoZWFGRVJuRnFhRkN2XzMtczZNMXhSU0VtYl80UQ?oc=5",
+        "meta": "Wed 9 Dec",
+        "publishedAt": "2026-12-09T11:16:19+00:00",
+        "source": "Christian Action Research and Education",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUHc4alJvNWxnQkw3SGtSVGhuZkFqTmkwdFRmYzdYNHQzNy1KVzFXLVdZMkZOZDFlLU9uN01DcXBGdzRJSmRXWVlubktRWXFQUFNicE5uRkRJLXVIRjFTOEwtLTVwSzdVcFVpV3NfY3oxZ3FTXzI2UkdYQk41bFcwT3VzWUlyUQ?oc=5",
         "contentType": "article"
       },
       {
-        "title": "My new video editor is Claude Code, and I barely touch the timeline",
+        "title": "RawTrail: Open-source tool records what Claude Code does on a Mac",
         "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T20:00:17+00:00",
-        "source": "MakeUseOf",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWmg0NFBmSE1EeUFnWnBGQjZhWUs3SERnOGxJQzc1T3ZJa3pOLTlsbDdRTFBTR1NaZEZ5MklhLXNpbFpOX1ZQR2xmLW5FblFnQ3pPRnNMelRCYTR3bkZicjZUYlh0bFo5azBqU20xdmRkNHFlWGs2TG51aVZ3bF9IMlFxRU11NC1YeHVCYTY0T0JNbzBXRFZQSQ?oc=5",
+        "meta": "Wed 9 Dec",
+        "publishedAt": "2026-12-09T07:00:50+00:00",
+        "source": "Help Net Security",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNV0duYmpYTHFDQlZFWUVOTWkwUmRQcnZ5bEJUTUZmZUFJdEdpejZnR1JZTDZZOFItOWJsX3hYVUFtM3ZVanNZZGhkWHlhNHNZdjl1TkZudXFfdGIzX0VVRjBfUkJKM21qTDB1UGFjTl80T2YxWGkwVE5PUEwyNm8wV25xNA?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Anthropic bans Claude usage for cracking 'widely used cryptography'",
+        "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
         "summary": "",
         "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T19:03:56+00:00",
-        "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa2hiWmVHWER4cXlRWUdVcmVlWjM2eGV4Z1ItLVZzU3lkYTV1RWdFUzF4NWNwWEtsX3ljRjdRcVFkN05WMzJ5NGNucFlGSlJWaktCbFUzdndSTl9ZNS05WENwS3lzZ3FuWkRjOHlGWHlJSnRRMWFaazk4WVR0ZElCcl9hdE5NaGFkT2pPMG9ySTIya0hHRVhOWDBzUHJIdk9OYzlRY2RLQnplM09CWEpaU0tWT1NsN2VvXzlDN1BvT3BTOW8?oc=5",
+        "publishedAt": "2026-12-08T19:45:07+00:00",
+        "source": "TechCrunch",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQnVLc3BkcDR2dFhseVlYcjlqdzhuS0FyWGhpWkVkQU9oNW44eWZ1czl4R3BGTlBvdjc4Q01Ga21FdDAwMERrdlFORGY4T0hBalo4bG5RSEJad3J0OW9KcTJiSTdVdmxZemJEdFhvdHlTUmF1bXpFQlQyVFA4WEw3QkducFBIcU9OQkFzLTN3WkpLOEliRTBQSHJJR0o2bm9XbDBQcGc1QkNHVTJhd2EwZTlsY1FYMFly?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Anthropic bars use of Claude to develop encryption-breaking methods",
+        "title": "Introducing Nano Banana 3: Precision and control over every image, at enterprise scale",
         "summary": "",
         "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T18:50:21+00:00",
-        "source": "Anadolu Ajansı",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ1RNeXRkUF9xZmpuUm1mOVRubzU4WnFGVVFfb3oxYVhHNkxuc0Nob1BVLU5yN0k5T2pHcG5jelJ1Q1JaRVNDU25ENlRBVFRWekJOUTN1d0MtQjhnT3M0bE9OaWpOR2Qtcm15ODFDeGpXOFpZS0dxc3ctY3ZvNUJXX3hPUlN3Ukw5MEVrVmIzVEhDNk1tUUUwNzlwOExGdUEyMFNMSGNCZzROcVNYakt5UnZKb1dUclZuaFRv?oc=5",
+        "publishedAt": "2026-12-08T17:04:25+00:00",
+        "source": "Google Cloud",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZWZObHR5WlUtZnVCUmRkQkRVay1ONFRpSVNUTHpQZ3Q0WkFfNnNFZzF6OFh1ZnRPMHlINktvZVBsSHU2dEVJSWNtdUxUX2x4UmJqU3RicTF0RGxsbVFDS2syeHRXejhGMTlPT09SMUdoQ2c5OFNUSEFrTjYyN01XR2FtTFg2czlHUmx3?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Anthropic Locks Down Claude to Block AI-Assisted Codebreaking",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T18:35:00+00:00",
-        "source": "BigGo Finance",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BY0ZDQ2VVLXRZZThLNG1MVWx1RHkzc3NDYlVjRHA5bG9jQkxCZHM3MktFUjF3TkdJRWZBNGdGSjhwVnl0c3RNd2E5SlVTMkRWUzlFY0JIdWxESHR5QXN6R20zeFRITHJBSGN3Z0l4Z2NCbVhzaHc?oc=5",
+        "title": "Introducing mid-conversation instructions in the Gemini API",
+        "summary": "Mid-conversation instruction and tool changes preview",
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T18:00:00+00:00",
+        "source": "Google",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
         "contentType": "article"
+      },
+      {
+        "title": "China’s DeepSeek Steps Up Embodied AI Push With New Investment, Recruitment",
+        "summary": "",
+        "meta": "Wed 9 Dec",
+        "publishedAt": "2026-12-09T04:16:48+00:00",
+        "source": "Yicai Global",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc3NUVjRmdENrLWRtZFQ3NnlPX2paRFVHbHdOMWdaVVVWQlg1VUgzUHp3czNSenRTN3dnWTlqX2JCdDlXdWhZZzdaNVlabWswSUhjTDI1Umh1dUNWb0NkanJLQ2Z0UVBpQUNqQnRqWHk5dy1rSHJzcnBBNkhFTDlCanNIanh0bXA0Y3pvbktrMWVNT3R2aW9uS0tKSG9OeHMtMWd4aHhoZFljdw?oc=5",
+        "contentType": "article",
+        "liveChineseLab": true
       },
       {
         "title": "Kimi K3.1 Pro Rivals Claude Mythos 5 in UK Cyber Tests",
@@ -1438,89 +1306,88 @@
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QcktPcmFvclpST0ExY08yNURGcGx4NDQyR3pWMnVRTG5UQ2VhQVFqbC02MTBJcTFqb21Sc1dPRlZqaF9sNWtGNGtaVDRGM2YydXFySkNEN2Rad0xQd2xsNmlaSW4zWi0xd1Fsa3NyWWU2cWphWFE?oc=5",
         "contentType": "article",
         "liveChineseLab": true
-      },
-      {
-        "title": "MiniMax open-sources MFlashKV, shifting AI inference cache from HBM to SSDs",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T06:15:48+00:00",
-        "source": "TechNode",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMWktZTMyWUE4MjJQX05VdEh4ZGxMVjl4bmN0WlRGWUd5TGFkWUJvbkg3QXpHeGpyWXN0Q2tLTDRKVE1jRndiczNGQWxDUl9SNzhBRUtvS2c4N2xZV2h0QUtORm12OW92ZkRoeVJmUUp5SWlaY29hQXFmeGstUW1neUVtbWV2cVR1cnV3Z0NoaUFVaTkwSHRmb3Q3c0g3M0JZNmwtelhFRU5oLTA?oc=5",
-        "contentType": "article",
-        "liveChineseLab": true
       }
     ],
     "Arsenal news": [
       {
-        "title": "Declan Rice signs new long-term Arsenal contract",
+        "title": "Preview: Arsenal v Real Madrid",
         "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T14:07:48+00:00",
+        "meta": "Wed 9 Dec",
+        "publishedAt": "2026-12-09T08:28:29+00:00",
         "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTWQ2QlVGMmVfZWZCYTZDTlI0a0Q4a195NUx5NC1kVml0Nk1rN2hnamd3UjE3eTMzUTlpanZfejlDVVhPTzYxSDFMd2ZQOXRCZnZOcWhkZG5GTlBrWUZ5MXNfSmRqTFh0R09oUTRLZkphdk03M1hKeWxhbjdhRU9KWThoMjVYMDdaWmhKM1Q5aFR0dWZ3?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5pVHNudkJBZEMzRG90N25wdHhJaEVrbWIwbXNLYlZJLXdTQ0ltOW5LZTRwVnJDMXJYZWVsUmU4LU05RkJMTUNuck45dFR3aVg3Z2Yxa0lGYWgzQS0zTERWTjlCSFpfZHhtTGxGN0xuSXFUaVpwM1FTajRhMA?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Arsenal XI vs Real Madrid: Confirmed team news, predicted lineup and injury latest for Champions League",
+        "title": "'You'd be more fearful of Man Utd's front three'",
         "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T17:09:21+00:00",
+        "meta": "Wed 9 Dec",
+        "publishedAt": "2026-12-09T11:59:52+00:00",
+        "source": "Sky Sports",
+        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQMy1yNnl4MjFOVVVmazFZZTR6Skxaa2hsQV94T1ZobTVfcU5PdTVBNFFDNlhxeWNsOFhKQ3dhZk85UWlJN256TnphOGhMM2x1ZXpmRGNKUXM1SS1oTy1fYTJJeTdkQUJSVks1U2dMY1pyTWlMMVBnMmhYT0JPelBaSG42Wkt3NVFzc2cwYXBIOVhMRWx3Y2hwQk5GbHNkT05nUEl5MlV5Q2VLU1JuQjRMTkZJVWJQeE44QXVvV3h1OENJenpVdVZSamFKTHVlZkhCNHdUNmZoTElwdUx4YVYyb1hVWTY5TkhRZzNLbkdYQTJNaElsRWNtd1VjaGM3UQ?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Arsenal XI vs Real Madrid: Predicted lineup and confirmed team news",
+        "summary": "",
+        "meta": "Wed 9 Dec",
+        "publishedAt": "2026-12-09T09:58:29+00:00",
         "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUmk3TjJXNUF0eG1NQW5tbGRjRDhFNXdFOF9ZRm4xeWFlc25YQ1gxNGk1QngxbmNHc1hueHFkSnFnbzVhSHZJTG12VTRFTjdhSDRpSkU0c3BfZWVfNVBRcFcwcGVaa3g1dTNhMTEtMThlWUxEdkdMNlBLMmthN3U0VHBMQkw0UWlJVDV5eWQxa0Q1MndHTW1DbGpjbWxmNlhDNWVLZG45V1VVRU91THlWLVU1cGtyRURRU25sRUVoOGFITUlWVzVTbUJPWDJwRlNjamtFTjJxYnJRajdkVW9YcS1Tel80U3c?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdzNxcVRnZW9VWHFtYzNqZnhVd1J3NkIwTGttMkRMcDhYWFRlWDdQanZWdVdDS3VUZzBNUlF1VnBsczRmblZpZUNlcExDT2FkRzVWUzNYaTRTaXFmcXFBX0lXNFo0VXluOHEzamQ1OU1SeUNmaUh6anlWc2Z3MGJWSjFrRm1UT3dKUnhLeTBUam9NemRIcFhzZXF0NDB6Z2t2TE0tOWczZVY3THdrdFRRcGVfX2dmVkVqTjEtbGprSGk5ek5FQUVOMzQzc0J3ZVh1RWJvOVNFMUxXaUNqMlotVVJ6cEJGTWFYV3pCRUNvQnZZcG9XWkE?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Watch Declan Rice's contract signing video!",
+        "title": "Odegaard reflects on being a teen star at Real Madrid",
         "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T15:04:43+00:00",
+        "meta": "Wed 9 Dec",
+        "publishedAt": "2026-12-09T11:45:19+00:00",
         "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY2htT3VZV3Z2QnBNeFp5enMwVlp4cmU4WjFRbV96VG15RHZ0Y190NG9ZdVBMV2ZFUUV4OEdwSXk3VzBUcGZsSjlFQW1IU2NNWWFkOEpWRG9aWWRsUEQ1d0dreG5zM1RCdEdIeVdrYWQ4WG9GRFhCQ2htdnhlX19kcTZkSlRCLWh0RTcw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVlRRTjR0bTQzNXd1NnBuQTVST2o2UU55Wk05ZHNrRVdVYno0QnVSNVJvdUFzVTh4d2VCWFg4M2JHTmY4MHpNVjQ1N29LNS0zWmNvWWJIMWRiQnhfZmtLY0RqTVlocEU2YktUamliWHRHTFNUVlVNNzYyRXhsN1JMdDQ4czdGYXVfRVkzQWhkdFhGMmxXZW1UMjF1NA?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Arsenal get key injury boost ahead of Real Madrid test",
+        "title": "‘Get it done’: Wright names £85m star Arsenal must sign to fix problem",
         "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T14:52:07+00:00",
+        "meta": "Wed 9 Dec",
+        "publishedAt": "2026-12-09T09:46:06+00:00",
         "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSmNfLWoxaER0VkNnLVN5bTByb2xURmpTeU5TMUR2QW5LOE4tdlJETzljTEVuZEJWLUZQM2lhVDgwQzJUcXdEZDVIaXlNOWluSGxhcHktT1pLUFpHaEF5Q3NRZDNrVjBYaVVmZ0p5cE1WOHNiaFBSeE9mYVVUbWt0OEtUYVctd0huVnVDVS1YekozSE5nUVE?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY0YtSi1fbkZUdjZZSElhVUplc3ZRQXRQU0s5cXcyZ3djYU1GeTkwMG94ZjhUWWU4aWFYYTNDNnA3TUh2LVBfdlNaejR0OTc2RWlzNUVWVzM1ZHd4X19keHVrdzVnaWl5TGN0OXJNanZLYTNvS0MwM3Y2dXdncURUSFlyNFJObVdWbWlSeEZRazhNWHFYbjh2ZA?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Behind the scenes as Declan Rice signs new deal",
+        "title": "Arsenal vs Real Madrid: Mikel Arteta meets Jose Mourinho with similar coaching philosophies clashing in the Champions League",
         "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T17:06:14+00:00",
-        "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbVZvOHlRdms0ZG9jamxnelpPb3h5VmlQQVU2RVRIZDNDbHdmY0ZGX1B0SXFYNmFlNk5tcXAzNko3dlg1ZEFIRUx6MHlqQzNwZVdYenE5N1pwNkhBRFoycGNEUUZEeUpoSF81MjU4bkNwVktGSjJaRFBncy1ud2RfaVBSLTE5cExqdi15cF9saVRoZEk?oc=5",
+        "meta": "Wed 9 Dec",
+        "publishedAt": "2026-12-09T08:05:12+00:00",
+        "source": "Sky Sports",
+        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOUlluUmNDM1pGcjVkeXlaVEhjMTQzZ1Q0Y1BiYzdNcGQzNzF6MDh3ZFVpb3ROWEFJcVBqSUpuS3ljcDc2YjhXb1NKdzlUN2J3dEFSeU9wbk5QSjlkNEJFQURRU0EtQk12UGgzWmJTdkdXNVhxdEVlNlpDZ3I0Y2tXaDVYSnF2bFpRVXZuT1YwQWF4djAtUjEweUJ6RVJvN1ZyMHZqVXZkMWVfZjhXMFdQdnQ4cGNWNHV6bm9wc01MR2ZRXzZZWUxOcW1idHg3Ulk3T2xPVlBub2o4dEFnVjYwWUpVMUNZMU9Id1FoaFZRUVBhU3NNX3FwTk5icnNUaXVGdkE?oc=5",
         "contentType": "article"
       },
       {
         "title": "the best decision LEAH WILLIAMSON EVER made",
         "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T15:19:08+00:00",
+        "meta": "Wed 9 Dec",
+        "publishedAt": "2026-12-09T05:31:35+00:00",
         "source": "Arsenal.com",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRGxNcDhWeEE1akZ4Zl9yakJfM3lYYjB3czlxZHVrVzRmMEJmZ3l1ZF9mLUpFR2JsSHhfeFFoUkQ3b1lSVnlJMU9HZHNhMHh4dHBCRl9wTl9qVDJlUEFKeGVwYTRPM0lxMUNMdnBySVB4b2JuaVJiVF91TnA5R0N5Y0VjUWJ5ZWNQdHY1eEFsQThDcWNa?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Real Madrid XI vs Arsenal: Confirmed team news, predicted lineup and injury latest for Champions League",
+        "title": "Arsenal injury update: Odegaard, Saka, Zubimendi latest return dates",
         "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T16:22:09+00:00",
+        "meta": "Wed 9 Dec",
+        "publishedAt": "2026-12-09T09:47:29+00:00",
         "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTkVxdTBuNjZDSXl5R0FGVE94SUxHTDRoRFpvUDNjSktSYXhSaWhKWEM5NTkwZC1rWENVS2ZGRF9kakF6cVlzUzVqa2hJWlFIbVUzUkdoS0JXNW1ab2JkYTI4VnNrVUFVYVJPOGxGSUNPbDNpMHR4WFpJbFNPalBGcVFpUnY5OGwxMkVCYU5MRlROUzBCTFV1M0dIaWZtOTUycy1YV2FDTXA0MV9FZDhhci1JMjNfeFQzbFl4QWJJMEJNUXQ1X0o4ZTNDWVZOdi02X2NLMlRKaHNUUjQwMmJHcklHaw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONTZ4MEtpNkZURXhYMjAxbW94anotOWliQzRrN3hYM000S282RGJGS0hRNVk3Q1NDalBST25nUUVfdzN4UlhoV3VRN25rSElTeUNrTlEyRlByNDYwMERNWVZZTG9KbFpaaUxfZEZpZExoYUhaUm1KOXZ2Z3hlcWg0MkJwNGNqR3o2UzRSOFRoSU5CalZ4VWRTOEJadmVIUkF1MjRjT1c1Zlh0R0x2LWhrMmhaZVVHVzJaVHA0YlZ0ZXhaYk56cGN3NA?oc=5",
         "contentType": "article"
       },
       {
-        "title": "The best training images ahead of Real Madrid showdown",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T16:14:26+00:00",
-        "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN3NPVmVzcHotWjF1eHlXM0k1S0E0X21kTHAwLXhKQ0hRb0hEend4VEhvODVSWWlzc0NxU2FwSlItV2QybkNZZi1nMWo3NEJqV3IxUVBtSzJvTnl0a0hqMVZKMHlsTWNGejBRa0lENnRnZGliOTNYVURrbE0tR1dKODdOejdlX2g2ekRrTUFUZ2FFU19HVThHSEFXM2M?oc=5",
+        "title": "Arsenal equaliser v Man City among VAR errors - panel",
+        "summary": "Arsenal's late equaliser at home to Manchester City should have been ruled out for a foul on Gianluigi Donnarumma, the KMI Panel has ruled.",
+        "meta": "Wed 9 Dec",
+        "publishedAt": "2026-12-09T10:22:54+00:00",
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o?at_medium=RSS&at_campaign=rss",
         "contentType": "article"
       },
       {
@@ -1584,15 +1451,6 @@
         "publishedAt": "2026-12-06T18:29:57+00:00",
         "source": "BBC Sport",
         "url": "https://www.bbc.co.uk/sport/football/articles/c893reykwez5o?at_medium=RSS&at_campaign=rss",
-        "contentType": "article"
-      },
-      {
-        "title": "The lowest-quality title race in years? Man City and Co stumble again",
-        "summary": "Brentford 1-1 Man City: Premier League title chasing pack continue to falter",
-        "meta": "Sat 5 Dec",
-        "publishedAt": "2026-12-05T23:50:16+00:00",
-        "source": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro?at_medium=RSS&at_campaign=rss",
         "contentType": "article"
       }
     ],
@@ -1742,18 +1600,431 @@
         "homeArea": false
       }
     ],
-    "Fun": []
+    "Fun": [
+      {
+        "id": "chessington-christmas-2026",
+        "title": "Christmas at Chessington",
+        "location": "Chessington World of Adventures · Chessington",
+        "summary": "Visit Father Christmas in his grotto through the Christmas Village, then catch the festive panto on the Mane Stage, the carollers and selected rides.",
+        "when": "Selected dates until 24 December",
+        "startDate": "2026-11-21",
+        "endDate": "2026-12-24",
+        "ages": "Christmas day out for all ages",
+        "cost": "From £32pp; book ahead for selected dates",
+        "tags": [
+          "Events",
+          "Christmas",
+          "Theme Park",
+          "Family"
+        ],
+        "source": "Chessington World of Adventures",
+        "url": "https://www.chessington.com/explore/events/christmas/",
+        "venue": "chessington",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-09"
+      },
+      {
+        "id": "bentall-santas-grotto-2026",
+        "title": "Santa’s Grotto at The Bentall Centre",
+        "location": "The Bentall Centre · Kingston upon Thames",
+        "summary": "Meet Santa and his elves and share your Christmas wishes in the centre’s grotto. Book a slot before visiting.",
+        "when": "Selected dates 1–20 December, then 21–23 December · 11am–5pm",
+        "startDate": "2026-12-01",
+        "endDate": "2026-12-23",
+        "ages": "Families; see booking page",
+        "cost": "Booking required; see booking page for details",
+        "tags": [
+          "Events",
+          "Christmas",
+          "Indoors"
+        ],
+        "source": "The Bentall Centre",
+        "url": "https://www.bentallcentre.co.uk/whats-on/",
+        "venue": "bentalls-kingston",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-09"
+      },
+      {
+        "id": "orleans-play-explore-draw-2026",
+        "title": "Play Explore Draw: Family Activity",
+        "location": "Orleans House Gallery · Twickenham",
+        "summary": "Borrow a game pack from the Front Desk and play an outdoor board game by artist Sarina Mantle, with drawing, looking and listening challenges around the gallery grounds.",
+        "when": "5 December 2026 – 31 March 2027 · 10am–5pm; gallery closed Mondays",
+        "startDate": "2026-12-05",
+        "endDate": "2027-03-31",
+        "ages": "Suitable for children aged 8+ and their families",
+        "cost": "Free to borrow",
+        "tags": [
+          "Events",
+          "Creative",
+          "Outdoors"
+        ],
+        "source": "Orleans House Gallery",
+        "url": "https://www.orleanshousegallery.org/events/play-explore-draw-family-activity/",
+        "venue": "orleans",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-09"
+      },
+      {
+        "id": "richmond-park-carriage-rides-2026",
+        "title": "Winter Carriage Rides in Richmond Park",
+        "location": "Holly Lodge, Richmond Park · Richmond",
+        "summary": "A 75-minute festive experience: an hour-long ride through the park in a six-person carriage drawn by Shire horses, with seasonal refreshments and a visit to the working stables.",
+        "when": "Selected dates, 5 December 2026 – 1 January 2027",
+        "startDate": "2026-12-05",
+        "endDate": "2027-01-01",
+        "ages": "Children are welcome; carriages cannot take wheelchair users",
+        "cost": "Paid; one ticket (plus booking fee) seats six in an exclusive carriage",
+        "tags": [
+          "Events",
+          "Christmas",
+          "Outdoors"
+        ],
+        "source": "The Royal Parks",
+        "url": "https://www.royalparks.org.uk/whats-on/winter-carriage-rides-richmond-park-2026",
+        "venue": "richmond-park",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-09"
+      },
+      {
+        "id": "bushy-park-carols-2026",
+        "title": "Carol singing at the Pheasantry Café",
+        "location": "Pheasantry Café · Bushy Park",
+        "summary": "Live Christmas carol performances at the Bushy Park café, part of The Royal Parks’ December carol programme.",
+        "when": "Saturday 12 December · 12pm, 1pm, 2pm & 3pm",
+        "startDate": "2026-12-12",
+        "endDate": "2026-12-12",
+        "ages": "Check The Royal Parks event guidance",
+        "cost": "Free",
+        "tags": [
+          "Events",
+          "Christmas",
+          "Outdoors"
+        ],
+        "source": "The Royal Parks",
+        "url": "https://www.royalparks.org.uk/whats-on/carol-singing-performances",
+        "venue": "bushy-park",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-09"
+      },
+      {
+        "id": "orleans-kids-aloud-2026",
+        "title": "Kids Aloud",
+        "location": "Orleans House Gallery · Twickenham",
+        "summary": "A drop-in session dedicated to noise and creativity: hands-on art activities, family trails and interactive stations exploring the Ronald Moody: Sculpting Life exhibition.",
+        "when": "Thursday 17 December · 2pm–4pm",
+        "startDate": "2026-12-17",
+        "endDate": "2026-12-17",
+        "ages": "Kids and families",
+        "cost": "Free drop-in",
+        "tags": [
+          "Events",
+          "Creative",
+          "Indoors"
+        ],
+        "source": "Orleans House Gallery",
+        "url": "https://www.orleanshousegallery.org/events/kids-aloud/",
+        "venue": "orleans",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-09"
+      },
+      {
+        "id": "brooklands-christmas-holidays-2026",
+        "title": "Christmas Holidays at Brooklands Museum",
+        "location": "Brooklands Museum · Weybridge",
+        "summary": "Follow the Grand Prix-themed scavenger hunt trail and design your own Christmas wreath in the Sunbeam Café. Vintage bus rides and short Concorde family tours cost extra. The museum is closed 24–26 December.",
+        "when": "19 December – 3 January · wreath-making 10am–3.30pm",
+        "startDate": "2026-12-19",
+        "endDate": "2027-01-03",
+        "ages": "Families; children under 4 go free",
+        "cost": "Museum admission; kids entry from £10.15; bus rides and Concorde tours extra",
+        "tags": [
+          "Events",
+          "Christmas",
+          "Indoors",
+          "Outdoors"
+        ],
+        "source": "Brooklands Museum",
+        "url": "https://www.brooklandsmuseum.com/whats-on/christmas-holidays/",
+        "venue": "brooklands",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-09"
+      },
+      {
+        "id": "stwc-christmas-grotto-2026",
+        "title": "STWC Christmas Grotto",
+        "location": "STWC charity warehouse, 18 Southsea Road · Kingston upon Thames",
+        "summary": "Visit Santa’s grotto and share your wishes ahead of Christmas at a charity warehouse full of sustainable gift items.",
+        "when": "Saturday 19 December · 2pm–6pm",
+        "startDate": "2026-12-19",
+        "endDate": "2026-12-19",
+        "ages": "Santa has gifts for children of primary school age and under",
+        "cost": "See organiser for event admission",
+        "tags": [
+          "Events",
+          "Christmas",
+          "Indoors"
+        ],
+        "source": "Kingston Council",
+        "url": "https://www.kingston.gov.uk/events/stwc-christmas-grotto-2026",
+        "venue": "stwc-kingston",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-09"
+      },
+      {
+        "id": "kempton-new-year-steam-2026",
+        "title": "Kempton Steam Museum New Year’s Steam Up",
+        "location": "Kempton Steam Museum · Hanworth",
+        "summary": "See the mighty triple-expansion engine steam back to life to end the year. An optional joint ticket adds the London Museum of Water & Steam and a Routemaster bus shuttle between the two.",
+        "when": "29–31 December · 10.30am–4pm",
+        "startDate": "2026-12-29",
+        "endDate": "2026-12-31",
+        "ages": "Family outing; the heritage bus has no step-free access",
+        "cost": "Paid admission; see booking page for ticket options",
+        "tags": [
+          "Events",
+          "Open-days",
+          "Indoors"
+        ],
+        "source": "Kempton Steam Museum",
+        "url": "https://kemptonsteam.merlintickets.co.uk/product/EVNT00010",
+        "venue": "kempton-steam",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-09"
+      },
+      {
+        "id": "brooklands-new-years-day-2027",
+        "title": "New Year's Day Classic Gathering",
+        "location": "Brooklands Museum · Weybridge",
+        "summary": "Brooklands’ largest annual event fills the site with classic vehicles, plus live music, a winter BBQ and breakfast and lunch stalls. Pre-booking is recommended.",
+        "when": "Friday 1 January 2027 · 9am–4pm",
+        "startDate": "2027-01-01",
+        "endDate": "2027-01-01",
+        "ages": "Family event; check the museum’s visitor information",
+        "cost": "Included in museum admission; tickets also available on the door",
+        "tags": [
+          "Events",
+          "Festivals",
+          "Outdoors"
+        ],
+        "source": "Brooklands Museum",
+        "url": "https://www.brooklandsmuseum.com/whats-on/calendar/new-years-day-classic-gathering/",
+        "venue": "brooklands",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-09"
+      },
+      {
+        "id": "landmark-rapunzel-2027",
+        "title": "Rapunzel",
+        "location": "Landmark Arts Centre · Teddington",
+        "summary": "Nix Theatre Company presents Tom Whalley’s Rapunzel with the full pantomime treatment: comedy, heroes and villains, and plenty of audience participation. About 2 hours including interval.",
+        "when": "Friday 15 – Saturday 16 January 2027; see booking page for times",
+        "startDate": "2027-01-15",
+        "endDate": "2027-01-16",
+        "ages": "Family pantomime; check the booking page for guidance",
+        "cost": "See booking page for ticket prices",
+        "tags": [
+          "Events",
+          "Panto",
+          "Indoors"
+        ],
+        "source": "Landmark Arts Centre",
+        "url": "https://www.landmarkartscentre.org/shows/rapunzel/",
+        "venue": "landmark",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-09"
+      },
+      {
+        "id": "chessington-february-half-term-2027",
+        "title": "February Half-Term at Chessington",
+        "location": "Chessington World of Adventures · Chessington",
+        "summary": "Selected family rides plus Chessington Zoo and SEA LIFE Aquarium, animal talks with zookeepers and giraffe sneak peeks.",
+        "when": "12–21 February",
+        "startDate": "2027-02-12",
+        "endDate": "2027-02-21",
+        "ages": "Whole family; under 90cm visit free",
+        "cost": "Day tickets online from £24pp",
+        "tags": [
+          "Events",
+          "Half-term",
+          "Theme Park",
+          "Family"
+        ],
+        "source": "Chessington World of Adventures",
+        "url": "https://www.chessington.com/explore/events/february-half-term/",
+        "venue": "chessington",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
   },
+  "watchAlternatives": [
+    {
+      "title": "Murder: Suspect No 1",
+      "summary": "In this new heart-stopping police series, we follow one of Britain's top homicide teams as a series of horrific and violent murder investigations unfold. With extraordinary access…",
+      "meta": "Channel 5 · Available since Mon 7 Dec",
+      "source": "Channel 5",
+      "channel": "Channel 5",
+      "releaseDate": "2026-12-07",
+      "releaseDateLabel": "Available since Mon 7 Dec",
+      "url": "https://www.channel5.com/show/murder-suspect-no-1-7bfd33e6-d467-461b-a92c-131d18a9ecc2/#state=5",
+      "badge": "True crime",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/557/1393442.jpg",
+      "artworkAlt": "Murder: Suspect No 1 programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-07",
+      "showId": 82256,
+      "episodeId": 3839671,
+      "contentType": "tv-pick",
+      "programmeType": "Documentary",
+      "genres": [],
+      "interestLane": "dark-documentary",
+      "generatedDate": "2026-12-09",
+      "preferenceScore": 461.4
+    },
+    {
+      "title": "Strike",
+      "summary": "A retired civil servant seeks the agency's help in extracting his son from the Universal Humanitarian Church, an alleged cult. Despite a disturbing personal connection, Strike takes the…",
+      "meta": "BBC iPlayer · Available since Sun 6 Dec",
+      "source": "BBC iPlayer",
+      "channel": "BBC iPlayer",
+      "releaseDate": "2026-12-06",
+      "releaseDateLabel": "Available since Sun 6 Dec",
+      "url": "http://www.bbc.co.uk/programmes/b093ypxy",
+      "badge": "Crime",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635656.jpg",
+      "artworkAlt": "Strike programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-06",
+      "showId": 22390,
+      "episodeId": 3823981,
+      "contentType": "tv-pick",
+      "programmeType": "Scripted",
+      "genres": [
+        "Drama",
+        "Crime",
+        "Mystery"
+      ],
+      "interestLane": "top-season",
+      "generatedDate": "2026-12-09",
+      "preferenceScore": 450.0
+    },
+    {
+      "title": "Dispatches",
+      "summary": "Fraser Nelson investigates Andy Burnham's high-profile promise to provide all rough sleepers a bed for Christmas. As winter takes hold, Fraser meets people sleeping rough and the teams…",
+      "meta": "Channel 4 · Tomorrow, 10pm",
+      "source": "Channel 4",
+      "channel": "Channel 4",
+      "releaseDate": "2026-12-10",
+      "releaseDateLabel": "Tomorrow, 10pm",
+      "url": "https://www.channel4.com/collection/dispatches",
+      "badge": "Documentary",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/222/556979.jpg",
+      "artworkAlt": "Dispatches programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-10",
+      "showId": 8541,
+      "episodeId": 3843115,
+      "contentType": "tv-pick",
+      "programmeType": "Documentary",
+      "genres": [],
+      "interestLane": "dark-documentary",
+      "generatedDate": "2026-12-09",
+      "preferenceScore": 449.3
+    },
+    {
+      "title": "Britain's Most Evil Killers",
+      "summary": "Examining the most dangerous and prolific murderers in the UK, uncovering what drove them to commit such heinous crimes.",
+      "meta": "Sky Crime · Available since Mon 7 Dec",
+      "source": "Sky Crime",
+      "channel": "Sky Crime",
+      "releaseDate": "2026-12-07",
+      "releaseDateLabel": "Available since Mon 7 Dec",
+      "url": "https://www.sky.com/watch/title/series/0dd46b52-965b-4cb6-9b8d-9ddaa1bdddb3",
+      "badge": "Documentary",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635817.jpg",
+      "artworkAlt": "Britain's Most Evil Killers programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-07",
+      "showId": 34781,
+      "episodeId": 3842331,
+      "contentType": "tv-pick",
+      "programmeType": "Documentary",
+      "genres": [
+        "Crime"
+      ],
+      "interestLane": "dark-documentary",
+      "generatedDate": "2026-12-09",
+      "preferenceScore": 437.5
+    },
+    {
+      "title": "Panorama",
+      "summary": "Millions of families face steep rises in energy bills this January when the price cap is predicted to go up. Zoe Conway investigates why Britain's energy bills are some of the highest in…",
+      "meta": "BBC One · Available since Mon 7 Dec",
+      "source": "BBC One",
+      "channel": "BBC One",
+      "releaseDate": "2026-12-07",
+      "releaseDateLabel": "Available since Mon 7 Dec",
+      "url": "http://www.bbc.co.uk/programmes/b006t14n",
+      "badge": "Documentary",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/219/549380.jpg",
+      "artworkAlt": "Panorama programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-07",
+      "showId": 8534,
+      "episodeId": 3842296,
+      "contentType": "tv-pick",
+      "programmeType": "Documentary",
+      "genres": [],
+      "interestLane": "dark-documentary",
+      "generatedDate": "2026-12-09",
+      "preferenceScore": 432.7
+    },
+    {
+      "title": "Killer in My Village",
+      "summary": "Documentary series shedding light on shocking crimes that have taken place in small towns and villages across Britain, from execution murders by complete strangers to crimes of passion.",
+      "meta": "Sky Crime · Today, 9pm",
+      "source": "Sky Crime",
+      "channel": "Sky Crime",
+      "releaseDate": "2026-12-09",
+      "releaseDateLabel": "Today, 9pm",
+      "url": "https://www.sky.com/watch/title/series/45fde57c-d297-48b6-bc28-e4e13ae80f1c/killer-in-my-village-pick",
+      "badge": "Documentary",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/482/1206185.jpg",
+      "artworkAlt": "Killer in My Village programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-09",
+      "showId": 14517,
+      "episodeId": 3825257,
+      "contentType": "tv-pick",
+      "programmeType": "Documentary",
+      "genres": [
+        "Crime"
+      ],
+      "interestLane": "dark-documentary",
+      "generatedDate": "2026-12-09",
+      "preferenceScore": 429.3
+    }
+  ],
   "refreshStatus": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "degraded": true,
     "carriedForward": {
-      "weather": "Met Office data incomplete (No verified landmark, civic, town-centre or exact-place photo found for Chillingham, Northumberland)",
-      "arsenal.lastResult": "latest result incomplete (summary, stadium)"
+      "weather": "Met Office data incomplete (England town/county could not be verified for Scilly: St Marys Airport)"
     },
     "toppedUpSections": {},
-    "failedSteps": {
-      "finalize_arsenal.py": "finalize_arsenal.py exited 1:     main()\n  File \"/home/runner/work/daily-briefs/daily-briefs/scripts/finalize_arsenal.py\", line 1003, in main\n    apply_last_result_fallback(payload)\n  File \"/home/runner/work/daily-briefs/daily-briefs/scripts/finalize_arsenal.py\", line 870, in apply_last_result_fallback\n    raise RuntimeError(\nRuntimeError: Arsenal lastResult is incomplete; refusing to publish without summary, stadium; parsed result={\"date\": \"2026-12-06T16:30:00+00:00\", \"dateLabel\": \"Sun 6 Dec\", \"opponent\": \"Tottenham Hotspur\", \"arsenalScore\": 1, \"opponentScore\": 1, \"result\": \"1–1\", \"source\": \"Sky Sports\", \"url\": \"https://www.skysports.com/football/tottenham-hotspur-vs-arsenal/7511431378848325232\"}"
-    }
+    "failedSteps": {}
   }
 }

@@ -1,52 +1,44 @@
 {
-  "updatedLabel": "Tuesday, 8 December 2026 · refreshed 10:32pm",
+  "updatedLabel": "Wednesday, 9 December 2026 · refreshed 12:43pm",
   "edition": {
-    "date": "2026-12-08",
-    "slot": "evening",
-    "label": "Evening edition",
-    "publishedAt": "2026-12-08T22:32:02.254475+00:00"
+    "date": "2026-12-09",
+    "slot": "afternoon",
+    "label": "Afternoon edition",
+    "publishedAt": "2026-12-09T12:43:38.301976+00:00"
   },
   "worldFact": {
-    "id": "naples-art-of-neapolitan-pizzaiuolo",
+    "id": "mali-djenne-largest-mud-building",
     "editorialPriority": "human-first",
-    "category": "Living culinary craft tradition",
-    "country": "Italy",
-    "place": "Art of the Neapolitan Pizzaiuolo",
-    "source": "UNESCO Intangible Cultural Heritage",
-    "sourceUrl": "https://ich.unesco.org/en/RL/art-of-the-neapolitan-pizzaiuolo-00722",
-    "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Davide_Civitiello_Pizzaiolo.jpg?width=2400",
-    "imagePage": "https://commons.wikimedia.org/wiki/File:Davide_Civitiello_Pizzaiolo.jpg",
-    "photoCredit": "MisterGulp · CC BY-SA 3.0",
-    "fact": "The art of the Neapolitan pizzaiuolo involves a four-stage process including the spinning rotatorio movement of the dough and rapid baking in a wood-fired oven at nearly 485 degrees Celsius.",
-    "locationContext": "Naples, Campania · southern Italy",
-    "date": "2026-12-08",
-    "sequence": 100,
-    "localImage": "assets/scenery/world-fact.webp?v=aee8ccf59472",
+    "category": "Community-rebuilt record",
+    "country": "Mali",
+    "place": "Great Mosque of Djenné",
+    "source": "Guinness World Records",
+    "sourceUrl": "https://www.guinnessworldrecords.com/world-records/largest-mud-building",
+    "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Annual_repair_of_the_world%27s_largest_mud_brick_building_the_Great_Mosque_of_Djenn%C3%A9_in_Mali._(32088227574).jpg?width=2400",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Annual_repair_of_the_world%27s_largest_mud_brick_building_the_Great_Mosque_of_Djenn%C3%A9_in_Mali._(32088227574).jpg",
+    "photoCredit": "Ralf Steinberger · CC BY 2.0",
+    "fact": "The Great Mosque of Djenné in Mali is the largest mud building in the world, 100 m long and 40 m wide, and because rain wears it away it has to be re-rendered every single year.",
+    "locationContext": "Djenné, Mopti Region · Mali",
+    "editorialBoost": "wild",
+    "date": "2026-12-09",
+    "sequence": 101,
+    "localImage": "assets/scenery/world-fact.webp?v=91d2373b7155",
     "imageWidth": 1920,
-    "imageHeight": 912
+    "imageHeight": 1277
   },
   "weather": {
-    "temp": "10°",
-    "summary": "Cloudy",
-    "condition": "Cloudy",
-    "currentRainChance": 4,
+    "temp": "12°",
+    "summary": "Overcast",
+    "condition": "Overcast",
+    "currentRainChance": 50,
     "daily": [
-      {
-        "date": "2026-12-08",
-        "high": 9,
-        "low": 9,
-        "summary": "Cloudy",
-        "condition": "Cloudy",
-        "rainChance": 4,
-        "source": "Met Office"
-      },
       {
         "date": "2026-12-09",
         "high": 12,
         "low": 11,
-        "summary": "Cloudy",
-        "condition": "Cloudy",
-        "rainChance": 30,
+        "summary": "Overcast",
+        "condition": "Overcast",
+        "rainChance": 50,
         "source": "Met Office"
       },
       {
@@ -55,25 +47,25 @@
         "low": 6,
         "summary": "Cloudy",
         "condition": "Cloudy",
-        "rainChance": 70,
+        "rainChance": 80,
         "source": "Met Office"
       },
       {
         "date": "2026-12-11",
-        "high": 9,
-        "low": 1,
+        "high": 8,
+        "low": 0,
         "summary": "Sunny",
         "condition": "Sunny",
-        "rainChance": 60,
+        "rainChance": 70,
         "source": "Met Office"
       },
       {
         "date": "2026-12-12",
         "high": 9,
-        "low": 7,
-        "summary": "Mist",
-        "condition": "Mist",
-        "rainChance": 70,
+        "low": 8,
+        "summary": "Light rain",
+        "condition": "Light rain",
+        "rainChance": 80,
         "source": "Met Office"
       },
       {
@@ -82,86 +74,106 @@
         "low": 6,
         "summary": "Cloudy",
         "condition": "Cloudy",
-        "rainChance": 50,
+        "rainChance": 60,
         "source": "Met Office"
       },
       {
         "date": "2026-12-14",
-        "high": 9,
-        "low": 7,
-        "summary": "Cloudy",
-        "condition": "Cloudy",
+        "high": 11,
+        "low": 10,
+        "summary": "Light rain",
+        "condition": "Light rain",
+        "rainChance": 60,
+        "source": "Met Office"
+      },
+      {
+        "date": "2026-12-15",
+        "high": 13,
+        "low": 12,
+        "summary": "Overcast",
+        "condition": "Overcast",
         "rainChance": 40,
         "source": "Met Office"
       }
     ],
     "hourly": [
       {
+        "time": "12:00",
+        "temp": 12,
+        "rainChance": 20,
+        "condition": "Overcast"
+      },
+      {
+        "time": "13:00",
+        "temp": 12,
+        "rainChance": 50,
+        "condition": "Overcast"
+      },
+      {
+        "time": "14:00",
+        "temp": 12,
+        "rainChance": 10,
+        "condition": "Overcast"
+      },
+      {
         "time": "15:00",
-        "temp": 9,
-        "rainChance": 4,
-        "condition": "Sunny intervals",
-        "earlier": true
+        "temp": 12,
+        "rainChance": 10,
+        "condition": "Overcast"
       },
       {
         "time": "16:00",
-        "temp": 9,
-        "rainChance": 20,
-        "condition": "Cloudy",
-        "earlier": true
+        "temp": 12,
+        "rainChance": 10,
+        "condition": "Overcast"
       },
       {
         "time": "17:00",
-        "temp": 9,
+        "temp": 12,
         "rainChance": 10,
-        "condition": "Overcast",
-        "earlier": true
+        "condition": "Overcast"
       },
       {
         "time": "18:00",
-        "temp": 9,
-        "rainChance": 70,
-        "condition": "Light rain",
-        "earlier": true
+        "temp": 12,
+        "rainChance": 10,
+        "condition": "Overcast"
       },
       {
         "time": "19:00",
-        "temp": 9,
-        "rainChance": 90,
-        "condition": "Light rain",
-        "earlier": true
+        "temp": 11,
+        "rainChance": 20,
+        "condition": "Overcast"
       },
       {
         "time": "20:00",
-        "temp": 9,
-        "rainChance": 50,
-        "condition": "Light rain",
-        "earlier": true
+        "temp": 11,
+        "rainChance": 10,
+        "condition": "Overcast"
       },
       {
         "time": "21:00",
-        "temp": 9,
-        "rainChance": 30,
-        "condition": "Overcast",
-        "earlier": true
+        "temp": 11,
+        "rainChance": 4,
+        "condition": "Overcast"
       },
       {
         "time": "22:00",
-        "temp": 10,
+        "temp": 11,
         "rainChance": 4,
         "condition": "Overcast"
       },
       {
         "time": "23:00",
-        "temp": 10,
+        "temp": 11,
         "rainChance": 4,
-        "condition": "Cloudy"
+        "condition": "Overcast"
       }
     ],
-    "hourlyDate": "2026-12-08",
+    "hourlyDate": "2026-12-09",
     "bestOutdoor": {
-      "label": "Good outdoor day",
-      "detail": "Cloudy · rain chance around 4%",
+      "label": "Drier spells likely best",
+      "detail": "Overcast · peak rain chance around 50%",
       "source": "Met Office"
     },
     "source": "Met Office",
@@ -207,21 +219,6 @@
     }
   },
   "calendar": [
-    {
-      "title": "Footy - PU 4.15pm (main playground)",
-      "summary": "",
-      "url": "",
-      "start": "2026-12-07T00:00:00+00:00",
-      "end": "2026-12-08T00:00:00+00:00",
-      "date": "2026-12-07",
-      "time": "All day",
-      "allDay": true,
-      "color": "#ff887c",
-      "colorId": "4",
-      "googleEventId": "1nnb47dr2n0np88mfiugnjidfp_R20261130",
-      "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
     {
       "title": "Playball - PU 3.45PM (main playground)",
       "summary": "",
@@ -343,21 +340,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "XMAS BREAK",
-      "summary": "",
-      "url": "",
-      "start": "2026-12-21T00:00:00+00:00",
-      "end": "2027-01-01T00:00:00+00:00",
-      "date": "2026-12-21",
-      "time": "All day",
-      "allDay": true,
-      "color": null,
-      "colorId": null,
-      "googleEventId": "6o0e4m1jmitqlmslvre7r3rbf6",
-      "calendarColorSource": "calendar-default",
-      "feed": "4886e929"
-    },
-    {
       "title": "Pete Office",
       "summary": "",
       "url": "",
@@ -385,6 +367,21 @@
       "colorId": "2",
       "googleEventId": "3v3g7b8i8ak713e7kb0udbupru",
       "calendarColorSource": "google",
+      "feed": "4886e929"
+    },
+    {
+      "title": "XMAS BREAK",
+      "summary": "",
+      "url": "",
+      "start": "2026-12-21T00:00:00+00:00",
+      "end": "2027-01-01T00:00:00+00:00",
+      "date": "2026-12-21",
+      "time": "All day",
+      "allDay": true,
+      "color": null,
+      "colorId": null,
+      "googleEventId": "6o0e4m1jmitqlmslvre7r3rbf6",
+      "calendarColorSource": "calendar-default",
       "feed": "4886e929"
     },
     {
@@ -493,21 +490,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "Football 10-11am",
-      "summary": "",
-      "url": "",
-      "start": "2027-01-03T00:00:00+00:00",
-      "end": "2027-01-04T00:00:00+00:00",
-      "date": "2027-01-03",
-      "time": "All day",
-      "allDay": true,
-      "color": "#51b749",
-      "colorId": "10",
-      "googleEventId": "cks68cpgcdh36b9h6sqmab9k6ssjebb168om6b9h61gjaohmc4o3ee1pcg",
-      "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
-    {
       "title": "Clara's b-day party",
       "summary": "",
       "url": "",
@@ -519,6 +501,21 @@
       "color": "#dbadff",
       "colorId": "3",
       "googleEventId": "ccrm6dr560oj0b9k70s30b9kccojibb164om8bb16krm6or3cpgjee35cg",
+      "calendarColorSource": "google",
+      "feed": "4886e929"
+    },
+    {
+      "title": "Football 10-11am",
+      "summary": "",
+      "url": "",
+      "start": "2027-01-03T00:00:00+00:00",
+      "end": "2027-01-04T00:00:00+00:00",
+      "date": "2027-01-03",
+      "time": "All day",
+      "allDay": true,
+      "color": "#51b749",
+      "colorId": "10",
+      "googleEventId": "cks68cpgcdh36b9h6sqmab9k6ssjebb168om6b9h61gjaohmc4o3ee1pcg",
       "calendarColorSource": "google",
       "feed": "4886e929"
     },
@@ -854,22 +851,22 @@
     }
   ],
   "lead": {
-    "title": "How Princess Lilian went from 'Swansea slum' to Stockholm Palace",
+    "title": "Strandmollen to buy 10 GWh annually from new Swedish solar farm",
     "summary": "",
-    "meta": "Tue 8 Dec",
-    "publishedAt": "2026-12-08T06:07:50+00:00",
-    "source": "BBC",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBISndFZnNFSFRVZ3NaTFg0ZDJLNWtrQk0wVnU5Zm1RWjlGelhHVnU3UkZDcTBibFBOYTdwRG1xQU5GUU9XblBsZFVuQVA3cjhBa3YzNFg2R0t3bDA?oc=5",
+    "meta": "Wed 9 Dec",
+    "publishedAt": "2026-12-09T12:20:37+00:00",
+    "source": "Renewables Now",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVEFrR3lfeldBVlVEcHYzdFB6eFNNODNlSGtTbXlkMGxHWG9pdFlmdzVDVnF3Qi0xWGFqSWZGa0U5c1VFYmJSQ1h3M3J3aWpVcnE0X3M4alYycjk5QzBNU1VoWHk0bU16OTlJXzlvVkZzY2FuZTBremx5ZGhZS3JwWTNWY1VFZXRIc0tiSEJ1SkI1TTdwNTByZjhKWDNjQkVESXR3Ykxn?oc=5",
     "contentType": "article"
   },
   "interests": [
     {
-      "title": "How Princess Lilian went from 'Swansea slum' to Stockholm Palace",
+      "title": "Strandmollen to buy 10 GWh annually from new Swedish solar farm",
       "summary": "",
-      "meta": "Tue 8 Dec",
-      "publishedAt": "2026-12-08T06:07:50+00:00",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBISndFZnNFSFRVZ3NaTFg0ZDJLNWtrQk0wVnU5Zm1RWjlGelhHVnU3UkZDcTBibFBOYTdwRG1xQU5GUU9XblBsZFVuQVA3cjhBa3YzNFg2R0t3bDA?oc=5",
+      "meta": "Wed 9 Dec",
+      "publishedAt": "2026-12-09T12:20:37+00:00",
+      "source": "Renewables Now",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVEFrR3lfeldBVlVEcHYzdFB6eFNNODNlSGtTbXlkMGxHWG9pdFlmdzVDVnF3Qi0xWGFqSWZGa0U5c1VFYmJSQ1h3M3J3aWpVcnE0X3M4alYycjk5QzBNU1VoWHk0bU16OTlJXzlvVkZzY2FuZTBremx5ZGhZS3JwWTNWY1VFZXRIc0tiSEJ1SkI1TTdwNTByZjhKWDNjQkVESXR3Ykxn?oc=5",
       "contentType": "article",
       "section": "Sweden"
     },
@@ -887,27 +884,14 @@
       "section": "Local"
     },
     {
-      "title": "Global Eye",
-      "summary": "Award-winning investigations - revealing secrets, rooting out injustice, and exposing crime, corruption, and abuse. The biggest stories from BBC correspondents all over the world.",
-      "meta": "BBC Two · Available since yesterday",
-      "source": "BBC Two",
-      "channel": "BBC Two",
-      "releaseDate": "2026-12-07",
-      "releaseDateLabel": "Available since yesterday",
-      "url": "https://www.bbc.co.uk/programmes/m002j92n",
-      "badge": "Documentary",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/587/1467592.jpg",
-      "artworkAlt": "Global Eye programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-07",
-      "showId": 87011,
-      "episodeId": 3829211,
-      "contentType": "tv-pick",
-      "programmeType": "Documentary",
-      "genres": [],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-08",
-      "preferenceScore": 624.2,
+      "title": "'Severance' & 'Silo' Are Great, But Apple's Biggest Series Ever Is a 1,000-Day Streaming Smash",
+      "summary": "",
+      "meta": "Fri 4 Dec",
+      "publishedAt": "2026-12-04T11:01:18+00:00",
+      "source": "MovieWeb",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6QmcteUE0My1RNjB3ajdCT2ZRYklkdjM0MlNjMDFKUlZVT29pSG1fWUlxaUR0Vm1HVHoxbzBQRkswWGI0LXI0Z1BWc2ZHN1lHbDJVRUNyTk9PblVuMGtpVDZPMGcwQ2drZUp4OWpDX3d1ek9laHlTRA?oc=5",
+      "contentType": "article",
+      "preferenceScore": 130,
       "section": "Watch"
     }
   ],
@@ -915,11 +899,11 @@
     {
       "title": "Global Eye",
       "summary": "Award-winning investigations - revealing secrets, rooting out injustice, and exposing crime, corruption, and abuse. The biggest stories from BBC correspondents all over the world.",
-      "meta": "BBC Two · Available since yesterday",
+      "meta": "BBC Two · Available since Mon 7 Dec",
       "source": "BBC Two",
       "channel": "BBC Two",
       "releaseDate": "2026-12-07",
-      "releaseDateLabel": "Available since yesterday",
+      "releaseDateLabel": "Available since Mon 7 Dec",
       "url": "https://www.bbc.co.uk/programmes/m002j92n",
       "badge": "Documentary",
       "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/587/1467592.jpg",
@@ -932,17 +916,43 @@
       "programmeType": "Documentary",
       "genres": [],
       "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-08",
-      "preferenceScore": 624.2
+      "generatedDate": "2026-12-09",
+      "preferenceScore": 616.3
+    },
+    {
+      "title": "The Murder of JonBenét Ramsey",
+      "summary": "The Murder of JonBenét Ramsey explores the tragic unsolved murder of six-year-old beauty queen JonBenét Ramsey. It follows the Ramsey family, before and after the tragedy as they go…",
+      "meta": "Netflix · New tomorrow",
+      "source": "Netflix",
+      "channel": "Netflix",
+      "releaseDate": "2026-12-10",
+      "releaseDateLabel": "New tomorrow",
+      "url": "https://www.netflix.com/",
+      "badge": "Crime",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/656/1641915.jpg",
+      "artworkAlt": "The Murder of JonBenét Ramsey programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-10",
+      "showId": 79407,
+      "episodeId": 3765169,
+      "contentType": "tv-pick",
+      "programmeType": "Scripted",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "interestLane": "top-season",
+      "generatedDate": "2026-12-09",
+      "preferenceScore": 503.7
     },
     {
       "title": "Forensics: Catching the Killer",
       "summary": "True crime series exploring horrific murders and the part forensic science played in finding the killers.",
-      "meta": "Sky Crime · Thu 10 Dec, 9pm",
+      "meta": "Sky Crime · Tomorrow, 9pm",
       "source": "Sky Crime",
       "channel": "Sky Crime",
       "releaseDate": "2026-12-10",
-      "releaseDateLabel": "Thu 10 Dec, 9pm",
+      "releaseDateLabel": "Tomorrow, 9pm",
       "url": "https://www.nowtv.com/watch/forensics-catching-the-killer/iYEQYZaTURDhxqFbdBt679",
       "badge": "True crime",
       "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/483/1207937.jpg",
@@ -957,183 +967,21 @@
         "Crime"
       ],
       "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-08",
-      "preferenceScore": 503.3
-    },
-    {
-      "title": "Strike",
-      "summary": "A retired civil servant seeks the agency's help in extracting his son from the Universal Humanitarian Church, an alleged cult. Despite a disturbing personal connection, Strike takes the…",
-      "meta": "BBC iPlayer · Available since Sun 6 Dec",
-      "source": "BBC iPlayer",
-      "channel": "BBC iPlayer",
-      "releaseDate": "2026-12-06",
-      "releaseDateLabel": "Available since Sun 6 Dec",
-      "url": "http://www.bbc.co.uk/programmes/b093ypxy",
-      "badge": "Crime",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635656.jpg",
-      "artworkAlt": "Strike programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-06",
-      "showId": 22390,
-      "episodeId": 3823981,
-      "contentType": "tv-pick",
-      "programmeType": "Scripted",
-      "genres": [
-        "Drama",
-        "Crime",
-        "Mystery"
-      ],
-      "interestLane": "top-season",
-      "generatedDate": "2026-12-08",
-      "preferenceScore": 458.0
-    }
-  ],
-  "watchAlternatives": [
-    {
-      "title": "Murder: Suspect No 1",
-      "summary": "In this new heart-stopping police series, we follow one of Britain's top homicide teams as a series of horrific and violent murder investigations unfold. With extraordinary access…",
-      "meta": "Channel 5 · Available since yesterday",
-      "source": "Channel 5",
-      "channel": "Channel 5",
-      "releaseDate": "2026-12-07",
-      "releaseDateLabel": "Available since yesterday",
-      "url": "https://www.channel5.com/show/murder-suspect-no-1-7bfd33e6-d467-461b-a92c-131d18a9ecc2/#state=5",
-      "badge": "True crime",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/557/1393442.jpg",
-      "artworkAlt": "Murder: Suspect No 1 programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-07",
-      "showId": 82256,
-      "episodeId": 3839671,
-      "contentType": "tv-pick",
-      "programmeType": "Documentary",
-      "genres": [],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-08",
-      "preferenceScore": 469.3
-    },
-    {
-      "title": "Britain's Most Evil Killers",
-      "summary": "Examining the most dangerous and prolific murderers in the UK, uncovering what drove them to commit such heinous crimes.",
-      "meta": "Sky Crime · Available since yesterday",
-      "source": "Sky Crime",
-      "channel": "Sky Crime",
-      "releaseDate": "2026-12-07",
-      "releaseDateLabel": "Available since yesterday",
-      "url": "https://www.sky.com/watch/title/series/0dd46b52-965b-4cb6-9b8d-9ddaa1bdddb3",
-      "badge": "Documentary",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635817.jpg",
-      "artworkAlt": "Britain's Most Evil Killers programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-07",
-      "showId": 34781,
-      "episodeId": 3842331,
-      "contentType": "tv-pick",
-      "programmeType": "Documentary",
-      "genres": [
-        "Crime"
-      ],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-08",
-      "preferenceScore": 445.6
-    },
-    {
-      "title": "Dispatches",
-      "summary": "Tir Dhondy reveals the secret Facebook groups and WhatsApp links where shoppers are placing requests with shoplifters stealing on demand. Tir goes inside the criminal underworld, gaining…",
-      "meta": "Channel 4 · Available since yesterday",
-      "source": "Channel 4",
-      "channel": "Channel 4",
-      "releaseDate": "2026-12-07",
-      "releaseDateLabel": "Available since yesterday",
-      "url": "https://www.channel4.com/collection/dispatches",
-      "badge": "Documentary",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/222/556979.jpg",
-      "artworkAlt": "Dispatches programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-07",
-      "showId": 8541,
-      "episodeId": 3842308,
-      "contentType": "tv-pick",
-      "programmeType": "Documentary",
-      "genres": [],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-08",
-      "preferenceScore": 445.3
-    },
-    {
-      "title": "Panorama",
-      "summary": "Millions of families face steep rises in energy bills this January when the price cap is predicted to go up. Zoe Conway investigates why Britain's energy bills are some of the highest in…",
-      "meta": "BBC One · Available since yesterday",
-      "source": "BBC One",
-      "channel": "BBC One",
-      "releaseDate": "2026-12-07",
-      "releaseDateLabel": "Available since yesterday",
-      "url": "http://www.bbc.co.uk/programmes/b006t14n",
-      "badge": "Documentary",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/219/549380.jpg",
-      "artworkAlt": "Panorama programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-07",
-      "showId": 8534,
-      "episodeId": 3842296,
-      "contentType": "tv-pick",
-      "programmeType": "Documentary",
-      "genres": [],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-08",
-      "preferenceScore": 440.7
-    },
-    {
-      "title": "Killer in My Village",
-      "summary": "Documentary series shedding light on shocking crimes that have taken place in small towns and villages across Britain, from execution murders by complete strangers to crimes of passion.",
-      "meta": "Sky Crime · Tomorrow, 9pm",
-      "source": "Sky Crime",
-      "channel": "Sky Crime",
-      "releaseDate": "2026-12-09",
-      "releaseDateLabel": "Tomorrow, 9pm",
-      "url": "https://www.sky.com/watch/title/series/45fde57c-d297-48b6-bc28-e4e13ae80f1c/killer-in-my-village-pick",
-      "badge": "Documentary",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/482/1206185.jpg",
-      "artworkAlt": "Killer in My Village programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-09",
-      "showId": 14517,
-      "episodeId": 3825257,
-      "contentType": "tv-pick",
-      "programmeType": "Documentary",
-      "genres": [
-        "Crime"
-      ],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-08",
-      "preferenceScore": 421.3
-    },
-    {
-      "title": "Unreported World",
-      "summary": "In southern Thailand, Anja Popp investigates the use of endangered monkeys to harvest coconuts, despite years of international pressure to end the practice. She also joins conservationist…",
-      "meta": "Channel 4 · Available since Fri 4 Dec",
-      "source": "Channel 4",
-      "channel": "Channel 4",
-      "releaseDate": "2026-12-04",
-      "releaseDateLabel": "Available since Fri 4 Dec",
-      "url": "http://www.channel4.com/programmes/unreported-world/",
-      "badge": "Documentary",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/223/557889.jpg",
-      "artworkAlt": "Unreported World programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-04",
-      "showId": 8065,
-      "episodeId": 3825264,
-      "contentType": "tv-pick",
-      "programmeType": "Documentary",
-      "genres": [],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-08",
-      "preferenceScore": 420.9
+      "generatedDate": "2026-12-09",
+      "preferenceScore": 511.3
     }
   ],
   "sections": {
     "Sweden": [
+      {
+        "title": "Strandmollen to buy 10 GWh annually from new Swedish solar farm",
+        "summary": "",
+        "meta": "Wed 9 Dec",
+        "publishedAt": "2026-12-09T12:20:37+00:00",
+        "source": "Renewables Now",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVEFrR3lfeldBVlVEcHYzdFB6eFNNODNlSGtTbXlkMGxHWG9pdFlmdzVDVnF3Qi0xWGFqSWZGa0U5c1VFYmJSQ1h3M3J3aWpVcnE0X3M4alYycjk5QzBNU1VoWHk0bU16OTlJXzlvVkZzY2FuZTBremx5ZGhZS3JwWTNWY1VFZXRIc0tiSEJ1SkI1TTdwNTByZjhKWDNjQkVESXR3Ykxn?oc=5",
+        "contentType": "article"
+      },
       {
         "title": "How Princess Lilian went from 'Swansea slum' to Stockholm Palace",
         "summary": "",
@@ -1144,21 +992,39 @@
         "contentType": "article"
       },
       {
-        "title": "PDC Darts | Darts Live Scores, Darts Results & Darts Tickets",
+        "title": "Swedish Parliament’s “For a Democratic Belarus” Cross-Party Group to resume its work: Sviatlana Tsikhanouskaya met with MPs",
         "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T09:47:59+00:00",
-        "source": "PDC TV",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSE9EbkU4WVdXVXpWMksyTHFUa1FDS3BwZ09PaXpvU0pNNmJjMjZnUjdTRnFscmNGNnplUWNjMTdWODk5bTBVdVNUMmp6Xy1GVU1tVGtQOXIzVjdSRGJjVDlYVWFsOVpobVh3bjc1cTlvNXUzT1BzdUdHT3d4UjVRWmN1R3ZYMTRyY1BHZjRib2d4LTJscUZmNkZfOW1ET1pzUmpKak0xc2tibDQ5UFJiM3JPNmRiODAwRTU4bE9TUHlwdWE4dU9zdGFtSHpZSjE0RFZmNQ?oc=5",
+        "meta": "Wed 9 Dec",
+        "publishedAt": "2026-12-09T10:14:47+00:00",
+        "source": "Святлана Ціханоўская",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNelQyVl9CSDRmLUcwSjd3R3NfOUtYbnVmSmpHM25RWnR2Zl9lZ05ReGhXUVlBbTZRb0NLSG5kcDNGZmdzMXZCMTh1VUY3OEx3eTczcV9pSVoxRW5ZMDRaVEJERUJGQ0FFallsRTA1LWNZNUV1SVdXV1RwM09JbVJZR0RYZTdHYjl0RW5GOXBXYkdKVnZkb3o5ME5mZlRjSEtoUGVqNUt2TC13emxhWnhrcmpWUXRTNWl3bWVndW9Sc0ZYZThkdmxIbFB5bm1jc3RhZ2RuRi01Vms0T0JjVENKalA2bGNTdnNnamswbTJHNmE?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Once-top Swedish property fund sheds billions in capital",
+        "title": "The Swedish Club upgraded to A- by S&P Global Ratings — SMI DIGITAL",
         "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T12:48:05+00:00",
-        "source": "AMWatch",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1STVpEc3RaYUJubk9Hd0hGLUlyRnhwMXpRRHRVaVZ6c1JrcDF6NldJRGZVcHFodFhRdnhQMzlfbTZTaGh3cXNpS2Myak9nZF9MVkpSdTk3WldNTVpZRG4zWXl1dkw5cExVYTI4cDYxbw?oc=5",
+        "meta": "Wed 9 Dec",
+        "publishedAt": "2026-12-09T11:01:58+00:00",
+        "source": "www.shipmanagementinternational.com",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNREhQLTJDMzdZVXYyWnJFOEFzTkcyN3ZVVy1NREF4QVRTZ0hTSWVqUm43al9KTl9LZ3N4TDBfcldlOTA4VmJueDBXc2ZYdndtQmJfelM4d0tPUTdUd1hXWkNNWERicVRVUDlaV0tnUjJMVUYtV0duMzlOSU1HUlF6Y1R3TVlBOGoyY3hNWVN2YUxzSjd4V1R3NmM4N3hObWZfdlpSaVBB?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Stirling Square buys control of Swedish supply chain firm IMI",
+        "summary": "",
+        "meta": "Wed 9 Dec",
+        "publishedAt": "2026-12-09T10:00:21+00:00",
+        "source": "Dealroom",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNk5CNm5mc29IeFRoVUVFbUpWUU1ZMVluRVdYOFVsTHpfdjhsR2hzN0dIX0hPeFZYajdMclc5eV9xamFleEtQZHVvS2VjOS1CWTAtUk42QUtfbE1ab2VHVnJib29tUjZNNkdDTW5odVdqYmg2TWlvV1lFZWJmeVJpVXJaWW5GUk5GTFoxWUV3X0ZXWEw0ZDJaVF85MA?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Swedish Orient Line buys entire Swedish Bulk fleet to expand into coasters",
+        "summary": "",
+        "meta": "Wed 9 Dec",
+        "publishedAt": "2026-12-09T08:23:57+00:00",
+        "source": "TradeWinds News",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNak00bTNRMGJON3Z2aWF0Y0p6ZGlpb1FRalRNWDUtUDNQMzZUVURBZUNWWWFxWnpzTE5aMDU3MFNWQlRrUW4tbUxaSDF1eVJyb1JjUUhhcnVKM0dHakFuaThQWHlTd05UOTRpTVh4SkxabEFKNm9DcExDRm5maG9keDh6bzhPNU9hY2FoZkpzVE1nTEwzWHZVQ091Skl5Wl9xTUpTTDUzZl9qSzE3Sm5BeHFUbWNlaUNVLVVrZmw5YUxuT2M?oc=5",
         "contentType": "article"
       },
       {
@@ -1168,33 +1034,6 @@
         "publishedAt": "2026-12-08T17:47:36+00:00",
         "source": "Ocean News & Technology",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU2pfRjBMM2hwQ0pCWG5UM2ZLUWlCOXBvbDV6YnBTUlNwQWhrNUx4ZjR6QWVRZ25fWFhHSFBPSWRlZU9kTHlzSmZ6UFNxV1ZLQy1nSmMtLWlPcTBNRUVKZURCYktCcVNZMG02ZE1YU3gzclZ5Uk5ZeXBfNlJxZ0xYdU5rWHNWLWc3NU9XRlo3Qmk0S2lBYU5uc19PajBqTWItQkliVGtVTjJ5QQ?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Sweden seal main round ticket with clear victory",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T21:13:19+00:00",
-        "source": "EHF EURO",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeDNuTEZ1TC1abGJhSnFpNlRPOWpUZFYtZ1ZnM3ljY1R1X1RhWEh2eGY2cTZUeEk5cTh6TTlYMXJfVmM1LVV4RTJYTzVTdVhOcUxUcUNQMnJtMjVuVENwdGw0SHRhaW5EdzhVNnpSNGJwZzBpYnhSc3dEQkh1WVpxT0dLQm5yZ1RteUxEN0YyNFNneHpk?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Logicor recruits senior asset manager for Sweden",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T15:23:55+00:00",
-        "source": "Green Street News",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSE9XejFCZ1NyeDRnM2hHSF9mWHlWLTVmWFNCUTY1bndDVkFGbGZSM0tPZ3JUdnkzdkZPRFAyQndYMFFfWFpaOUc2MEYzYkFiTzJNRVRiYVBfSnliZ19QVWlVU2x4U21fMkRmTHNmbFUzYlNpMEVDajExdk9aSFJvazZyUWpDcVc0N09aMldR?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Sviatlana Tsikhanouskaya met with Sweden’s new Foreign Minister Ebba Busch",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T18:14:45+00:00",
-        "source": "Святлана Ціханоўская",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRF9JN1FONE5xekVWYVdGTEZWdEVzWm45OV9UU3BMUXUwYWpRQmdETVYxVGNMYUFWZFZBM3V5VEEtWnR5eFhONW1YdGFHZ3RiVnVLOHhOd0dGUjZDMHM3WHlJRVkwNTRJcHdGOGVIM1FmbnRLcVRvUnd1SDJ2VEd0U1BkSEg2amtxWDBWWDVmZFgySzktakFGaEJRWGxxWmdKdUtkQ2Y1TktqTkdyRHRsQjk3NA?oc=5",
         "contentType": "article"
       }
     ],
@@ -1346,67 +1185,77 @@
     ],
     "AI": [
       {
-        "title": "Anthropic bans Claude from work that could break encryption",
+        "title": "Claude AI helps researcher identify dwarf planet candidate",
         "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T22:01:00+00:00",
-        "source": "Politico",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRURQQnZDWVZoVkZ2R1k5M2NHWmpkZWZITWRfVW5GZ01wTjd4dXFFUmZ1SUlBTWwzSVpCdWVLOFRyaEdYcUhDQ083cDlhcS1HYnhIdGlXMDBRc0JtRWxEdHFiX1R4SFFicXVfY0gxejZpd01VenBOc2lDcWhfb043Tmo5ei1zb3NQ?oc=5",
+        "meta": "Wed 9 Dec",
+        "publishedAt": "2026-12-09T12:06:32+00:00",
+        "source": "A News",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcXlxNVFxQ08teFloVDJ3MjlPdi00WXNOMmVHcWpTR0VtUzV6aHpMaUJlc3JQLUpZdFJWMlJyZUZReGczN1NsU21YY0dCUlNMWmJyR1c2b2d2VThLbVNqN2gyQzBmYlNLSTFhVHdRQTU2enFJRXVucFpFOHc5dHN3UkpTelVoaFdQS1pTVVZqOEpjTnc4Z2M0dkllYVE3Q2JH?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-        "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent adva",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T21:31:00+00:00",
-        "source": "The Verge",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+        "title": "Anthropic clamps down on Claude over AI encryption fears",
+        "summary": "",
+        "meta": "Wed 9 Dec",
+        "publishedAt": "2026-12-09T11:45:18+00:00",
+        "source": "City AM",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbVItVHJYdGpsbWRSRklHYWoxUFIzQnhsVHVDd0J0VTdyRlo2ZUR2QzlzZks1NFBqUkY5WmZXem1UMEdHQmtxdjRsU1p2R0xrLVVZeXhRQlRzVkhCbm53cnp6S2pNXy1pUVZCNlozMVFJazlTUjZOaU5fVXFoVTBsUkdSQUIwUTA?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Using Claude to find a new dwarf planet candidate in public telescope data",
+        "title": "Claude AI blocked from breaking cyber security",
         "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T21:20:34+00:00",
-        "source": "Anthropic",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00T3NmSHpsdzdIQzRzQWF5eml0bDAtdU1ETzI2YWluM0thcWE2QWFyUE01cmZablJLQkR0cE5BRmJ1SkFVSjRuMDlsVnhIQXVMZ0gxbkJqOXVpeHZtZno5R2hoZWFGRVJuRnFhRkN2XzMtczZNMXhSU0VtYl80UQ?oc=5",
+        "meta": "Wed 9 Dec",
+        "publishedAt": "2026-12-09T11:16:19+00:00",
+        "source": "Christian Action Research and Education",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUHc4alJvNWxnQkw3SGtSVGhuZkFqTmkwdFRmYzdYNHQzNy1KVzFXLVdZMkZOZDFlLU9uN01DcXBGdzRJSmRXWVlubktRWXFQUFNicE5uRkRJLXVIRjFTOEwtLTVwSzdVcFVpV3NfY3oxZ3FTXzI2UkdYQk41bFcwT3VzWUlyUQ?oc=5",
         "contentType": "article"
       },
       {
-        "title": "My new video editor is Claude Code, and I barely touch the timeline",
+        "title": "RawTrail: Open-source tool records what Claude Code does on a Mac",
         "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T20:00:17+00:00",
-        "source": "MakeUseOf",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWmg0NFBmSE1EeUFnWnBGQjZhWUs3SERnOGxJQzc1T3ZJa3pOLTlsbDdRTFBTR1NaZEZ5MklhLXNpbFpOX1ZQR2xmLW5FblFnQ3pPRnNMelRCYTR3bkZicjZUYlh0bFo5azBqU20xdmRkNHFlWGs2TG51aVZ3bF9IMlFxRU11NC1YeHVCYTY0T0JNbzBXRFZQSQ?oc=5",
+        "meta": "Wed 9 Dec",
+        "publishedAt": "2026-12-09T07:00:50+00:00",
+        "source": "Help Net Security",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNV0duYmpYTHFDQlZFWUVOTWkwUmRQcnZ5bEJUTUZmZUFJdEdpejZnR1JZTDZZOFItOWJsX3hYVUFtM3ZVanNZZGhkWHlhNHNZdjl1TkZudXFfdGIzX0VVRjBfUkJKM21qTDB1UGFjTl80T2YxWGkwVE5PUEwyNm8wV25xNA?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Anthropic bans Claude usage for cracking 'widely used cryptography'",
+        "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
         "summary": "",
         "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T19:03:56+00:00",
-        "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa2hiWmVHWER4cXlRWUdVcmVlWjM2eGV4Z1ItLVZzU3lkYTV1RWdFUzF4NWNwWEtsX3ljRjdRcVFkN05WMzJ5NGNucFlGSlJWaktCbFUzdndSTl9ZNS05WENwS3lzZ3FuWkRjOHlGWHlJSnRRMWFaazk4WVR0ZElCcl9hdE5NaGFkT2pPMG9ySTIya0hHRVhOWDBzUHJIdk9OYzlRY2RLQnplM09CWEpaU0tWT1NsN2VvXzlDN1BvT3BTOW8?oc=5",
+        "publishedAt": "2026-12-08T19:45:07+00:00",
+        "source": "TechCrunch",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQnVLc3BkcDR2dFhseVlYcjlqdzhuS0FyWGhpWkVkQU9oNW44eWZ1czl4R3BGTlBvdjc4Q01Ga21FdDAwMERrdlFORGY4T0hBalo4bG5RSEJad3J0OW9KcTJiSTdVdmxZemJEdFhvdHlTUmF1bXpFQlQyVFA4WEw3QkducFBIcU9OQkFzLTN3WkpLOEliRTBQSHJJR0o2bm9XbDBQcGc1QkNHVTJhd2EwZTlsY1FYMFly?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Anthropic bars use of Claude to develop encryption-breaking methods",
+        "title": "Introducing Nano Banana 3: Precision and control over every image, at enterprise scale",
         "summary": "",
         "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T18:50:21+00:00",
-        "source": "Anadolu Ajansı",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ1RNeXRkUF9xZmpuUm1mOVRubzU4WnFGVVFfb3oxYVhHNkxuc0Nob1BVLU5yN0k5T2pHcG5jelJ1Q1JaRVNDU25ENlRBVFRWekJOUTN1d0MtQjhnT3M0bE9OaWpOR2Qtcm15ODFDeGpXOFpZS0dxc3ctY3ZvNUJXX3hPUlN3Ukw5MEVrVmIzVEhDNk1tUUUwNzlwOExGdUEyMFNMSGNCZzROcVNYakt5UnZKb1dUclZuaFRv?oc=5",
+        "publishedAt": "2026-12-08T17:04:25+00:00",
+        "source": "Google Cloud",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZWZObHR5WlUtZnVCUmRkQkRVay1ONFRpSVNUTHpQZ3Q0WkFfNnNFZzF6OFh1ZnRPMHlINktvZVBsSHU2dEVJSWNtdUxUX2x4UmJqU3RicTF0RGxsbVFDS2syeHRXejhGMTlPT09SMUdoQ2c5OFNUSEFrTjYyN01XR2FtTFg2czlHUmx3?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Anthropic Locks Down Claude to Block AI-Assisted Codebreaking",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T18:35:00+00:00",
-        "source": "BigGo Finance",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BY0ZDQ2VVLXRZZThLNG1MVWx1RHkzc3NDYlVjRHA5bG9jQkxCZHM3MktFUjF3TkdJRWZBNGdGSjhwVnl0c3RNd2E5SlVTMkRWUzlFY0JIdWxESHR5QXN6R20zeFRITHJBSGN3Z0l4Z2NCbVhzaHc?oc=5",
+        "title": "Introducing mid-conversation instructions in the Gemini API",
+        "summary": "Mid-conversation instruction and tool changes preview",
+        "meta": "Thu 3 Dec",
+        "publishedAt": "2026-12-03T18:00:00+00:00",
+        "source": "Google",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
         "contentType": "article"
+      },
+      {
+        "title": "China’s DeepSeek Steps Up Embodied AI Push With New Investment, Recruitment",
+        "summary": "",
+        "meta": "Wed 9 Dec",
+        "publishedAt": "2026-12-09T04:16:48+00:00",
+        "source": "Yicai Global",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc3NUVjRmdENrLWRtZFQ3NnlPX2paRFVHbHdOMWdaVVVWQlg1VUgzUHp3czNSenRTN3dnWTlqX2JCdDlXdWhZZzdaNVlabWswSUhjTDI1Umh1dUNWb0NkanJLQ2Z0UVBpQUNqQnRqWHk5dy1rSHJzcnBBNkhFTDlCanNIanh0bXA0Y3pvbktrMWVNT3R2aW9uS0tKSG9OeHMtMWd4aHhoZFljdw?oc=5",
+        "contentType": "article",
+        "liveChineseLab": true
       },
       {
         "title": "Kimi K3.1 Pro Rivals Claude Mythos 5 in UK Cyber Tests",
@@ -1427,30 +1276,433 @@
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QcktPcmFvclpST0ExY08yNURGcGx4NDQyR3pWMnVRTG5UQ2VhQVFqbC02MTBJcTFqb21Sc1dPRlZqaF9sNWtGNGtaVDRGM2YydXFySkNEN2Rad0xQd2xsNmlaSW4zWi0xd1Fsa3NyWWU2cWphWFE?oc=5",
         "contentType": "article",
         "liveChineseLab": true
-      },
-      {
-        "title": "MiniMax open-sources MFlashKV, shifting AI inference cache from HBM to SSDs",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T06:15:48+00:00",
-        "source": "TechNode",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMWktZTMyWUE4MjJQX05VdEh4ZGxMVjl4bmN0WlRGWUd5TGFkWUJvbkg3QXpHeGpyWXN0Q2tLTDRKVE1jRndiczNGQWxDUl9SNzhBRUtvS2c4N2xZV2h0QUtORm12OW92ZkRoeVJmUUp5SWlaY29hQXFmeGstUW1neUVtbWV2cVR1cnV3Z0NoaUFVaTkwSHRmb3Q3c0g3M0JZNmwtelhFRU5oLTA?oc=5",
-        "contentType": "article",
-        "liveChineseLab": true
       }
     ],
-    "Fun": []
+    "Fun": [
+      {
+        "id": "chessington-christmas-2026",
+        "title": "Christmas at Chessington",
+        "location": "Chessington World of Adventures · Chessington",
+        "summary": "Visit Father Christmas in his grotto through the Christmas Village, then catch the festive panto on the Mane Stage, the carollers and selected rides.",
+        "when": "Selected dates until 24 December",
+        "startDate": "2026-11-21",
+        "endDate": "2026-12-24",
+        "ages": "Christmas day out for all ages",
+        "cost": "From £32pp; book ahead for selected dates",
+        "tags": [
+          "Events",
+          "Christmas",
+          "Theme Park",
+          "Family"
+        ],
+        "source": "Chessington World of Adventures",
+        "url": "https://www.chessington.com/explore/events/christmas/",
+        "venue": "chessington",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-09"
+      },
+      {
+        "id": "bentall-santas-grotto-2026",
+        "title": "Santa’s Grotto at The Bentall Centre",
+        "location": "The Bentall Centre · Kingston upon Thames",
+        "summary": "Meet Santa and his elves and share your Christmas wishes in the centre’s grotto. Book a slot before visiting.",
+        "when": "Selected dates 1–20 December, then 21–23 December · 11am–5pm",
+        "startDate": "2026-12-01",
+        "endDate": "2026-12-23",
+        "ages": "Families; see booking page",
+        "cost": "Booking required; see booking page for details",
+        "tags": [
+          "Events",
+          "Christmas",
+          "Indoors"
+        ],
+        "source": "The Bentall Centre",
+        "url": "https://www.bentallcentre.co.uk/whats-on/",
+        "venue": "bentalls-kingston",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-09"
+      },
+      {
+        "id": "orleans-play-explore-draw-2026",
+        "title": "Play Explore Draw: Family Activity",
+        "location": "Orleans House Gallery · Twickenham",
+        "summary": "Borrow a game pack from the Front Desk and play an outdoor board game by artist Sarina Mantle, with drawing, looking and listening challenges around the gallery grounds.",
+        "when": "5 December 2026 – 31 March 2027 · 10am–5pm; gallery closed Mondays",
+        "startDate": "2026-12-05",
+        "endDate": "2027-03-31",
+        "ages": "Suitable for children aged 8+ and their families",
+        "cost": "Free to borrow",
+        "tags": [
+          "Events",
+          "Creative",
+          "Outdoors"
+        ],
+        "source": "Orleans House Gallery",
+        "url": "https://www.orleanshousegallery.org/events/play-explore-draw-family-activity/",
+        "venue": "orleans",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-09"
+      },
+      {
+        "id": "richmond-park-carriage-rides-2026",
+        "title": "Winter Carriage Rides in Richmond Park",
+        "location": "Holly Lodge, Richmond Park · Richmond",
+        "summary": "A 75-minute festive experience: an hour-long ride through the park in a six-person carriage drawn by Shire horses, with seasonal refreshments and a visit to the working stables.",
+        "when": "Selected dates, 5 December 2026 – 1 January 2027",
+        "startDate": "2026-12-05",
+        "endDate": "2027-01-01",
+        "ages": "Children are welcome; carriages cannot take wheelchair users",
+        "cost": "Paid; one ticket (plus booking fee) seats six in an exclusive carriage",
+        "tags": [
+          "Events",
+          "Christmas",
+          "Outdoors"
+        ],
+        "source": "The Royal Parks",
+        "url": "https://www.royalparks.org.uk/whats-on/winter-carriage-rides-richmond-park-2026",
+        "venue": "richmond-park",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-09"
+      },
+      {
+        "id": "bushy-park-carols-2026",
+        "title": "Carol singing at the Pheasantry Café",
+        "location": "Pheasantry Café · Bushy Park",
+        "summary": "Live Christmas carol performances at the Bushy Park café, part of The Royal Parks’ December carol programme.",
+        "when": "Saturday 12 December · 12pm, 1pm, 2pm & 3pm",
+        "startDate": "2026-12-12",
+        "endDate": "2026-12-12",
+        "ages": "Check The Royal Parks event guidance",
+        "cost": "Free",
+        "tags": [
+          "Events",
+          "Christmas",
+          "Outdoors"
+        ],
+        "source": "The Royal Parks",
+        "url": "https://www.royalparks.org.uk/whats-on/carol-singing-performances",
+        "venue": "bushy-park",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-09"
+      },
+      {
+        "id": "orleans-kids-aloud-2026",
+        "title": "Kids Aloud",
+        "location": "Orleans House Gallery · Twickenham",
+        "summary": "A drop-in session dedicated to noise and creativity: hands-on art activities, family trails and interactive stations exploring the Ronald Moody: Sculpting Life exhibition.",
+        "when": "Thursday 17 December · 2pm–4pm",
+        "startDate": "2026-12-17",
+        "endDate": "2026-12-17",
+        "ages": "Kids and families",
+        "cost": "Free drop-in",
+        "tags": [
+          "Events",
+          "Creative",
+          "Indoors"
+        ],
+        "source": "Orleans House Gallery",
+        "url": "https://www.orleanshousegallery.org/events/kids-aloud/",
+        "venue": "orleans",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-09"
+      },
+      {
+        "id": "brooklands-christmas-holidays-2026",
+        "title": "Christmas Holidays at Brooklands Museum",
+        "location": "Brooklands Museum · Weybridge",
+        "summary": "Follow the Grand Prix-themed scavenger hunt trail and design your own Christmas wreath in the Sunbeam Café. Vintage bus rides and short Concorde family tours cost extra. The museum is closed 24–26 December.",
+        "when": "19 December – 3 January · wreath-making 10am–3.30pm",
+        "startDate": "2026-12-19",
+        "endDate": "2027-01-03",
+        "ages": "Families; children under 4 go free",
+        "cost": "Museum admission; kids entry from £10.15; bus rides and Concorde tours extra",
+        "tags": [
+          "Events",
+          "Christmas",
+          "Indoors",
+          "Outdoors"
+        ],
+        "source": "Brooklands Museum",
+        "url": "https://www.brooklandsmuseum.com/whats-on/christmas-holidays/",
+        "venue": "brooklands",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-09"
+      },
+      {
+        "id": "stwc-christmas-grotto-2026",
+        "title": "STWC Christmas Grotto",
+        "location": "STWC charity warehouse, 18 Southsea Road · Kingston upon Thames",
+        "summary": "Visit Santa’s grotto and share your wishes ahead of Christmas at a charity warehouse full of sustainable gift items.",
+        "when": "Saturday 19 December · 2pm–6pm",
+        "startDate": "2026-12-19",
+        "endDate": "2026-12-19",
+        "ages": "Santa has gifts for children of primary school age and under",
+        "cost": "See organiser for event admission",
+        "tags": [
+          "Events",
+          "Christmas",
+          "Indoors"
+        ],
+        "source": "Kingston Council",
+        "url": "https://www.kingston.gov.uk/events/stwc-christmas-grotto-2026",
+        "venue": "stwc-kingston",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-09"
+      },
+      {
+        "id": "kempton-new-year-steam-2026",
+        "title": "Kempton Steam Museum New Year’s Steam Up",
+        "location": "Kempton Steam Museum · Hanworth",
+        "summary": "See the mighty triple-expansion engine steam back to life to end the year. An optional joint ticket adds the London Museum of Water & Steam and a Routemaster bus shuttle between the two.",
+        "when": "29–31 December · 10.30am–4pm",
+        "startDate": "2026-12-29",
+        "endDate": "2026-12-31",
+        "ages": "Family outing; the heritage bus has no step-free access",
+        "cost": "Paid admission; see booking page for ticket options",
+        "tags": [
+          "Events",
+          "Open-days",
+          "Indoors"
+        ],
+        "source": "Kempton Steam Museum",
+        "url": "https://kemptonsteam.merlintickets.co.uk/product/EVNT00010",
+        "venue": "kempton-steam",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-09"
+      },
+      {
+        "id": "brooklands-new-years-day-2027",
+        "title": "New Year's Day Classic Gathering",
+        "location": "Brooklands Museum · Weybridge",
+        "summary": "Brooklands’ largest annual event fills the site with classic vehicles, plus live music, a winter BBQ and breakfast and lunch stalls. Pre-booking is recommended.",
+        "when": "Friday 1 January 2027 · 9am–4pm",
+        "startDate": "2027-01-01",
+        "endDate": "2027-01-01",
+        "ages": "Family event; check the museum’s visitor information",
+        "cost": "Included in museum admission; tickets also available on the door",
+        "tags": [
+          "Events",
+          "Festivals",
+          "Outdoors"
+        ],
+        "source": "Brooklands Museum",
+        "url": "https://www.brooklandsmuseum.com/whats-on/calendar/new-years-day-classic-gathering/",
+        "venue": "brooklands",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-09"
+      },
+      {
+        "id": "landmark-rapunzel-2027",
+        "title": "Rapunzel",
+        "location": "Landmark Arts Centre · Teddington",
+        "summary": "Nix Theatre Company presents Tom Whalley’s Rapunzel with the full pantomime treatment: comedy, heroes and villains, and plenty of audience participation. About 2 hours including interval.",
+        "when": "Friday 15 – Saturday 16 January 2027; see booking page for times",
+        "startDate": "2027-01-15",
+        "endDate": "2027-01-16",
+        "ages": "Family pantomime; check the booking page for guidance",
+        "cost": "See booking page for ticket prices",
+        "tags": [
+          "Events",
+          "Panto",
+          "Indoors"
+        ],
+        "source": "Landmark Arts Centre",
+        "url": "https://www.landmarkartscentre.org/shows/rapunzel/",
+        "venue": "landmark",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-09"
+      },
+      {
+        "id": "chessington-february-half-term-2027",
+        "title": "February Half-Term at Chessington",
+        "location": "Chessington World of Adventures · Chessington",
+        "summary": "Selected family rides plus Chessington Zoo and SEA LIFE Aquarium, animal talks with zookeepers and giraffe sneak peeks.",
+        "when": "12–21 February",
+        "startDate": "2027-02-12",
+        "endDate": "2027-02-21",
+        "ages": "Whole family; under 90cm visit free",
+        "cost": "Day tickets online from £24pp",
+        "tags": [
+          "Events",
+          "Half-term",
+          "Theme Park",
+          "Family"
+        ],
+        "source": "Chessington World of Adventures",
+        "url": "https://www.chessington.com/explore/events/february-half-term/",
+        "venue": "chessington",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
   },
+  "watchAlternatives": [
+    {
+      "title": "Murder: Suspect No 1",
+      "summary": "In this new heart-stopping police series, we follow one of Britain's top homicide teams as a series of horrific and violent murder investigations unfold. With extraordinary access…",
+      "meta": "Channel 5 · Available since Mon 7 Dec",
+      "source": "Channel 5",
+      "channel": "Channel 5",
+      "releaseDate": "2026-12-07",
+      "releaseDateLabel": "Available since Mon 7 Dec",
+      "url": "https://www.channel5.com/show/murder-suspect-no-1-7bfd33e6-d467-461b-a92c-131d18a9ecc2/#state=5",
+      "badge": "True crime",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/557/1393442.jpg",
+      "artworkAlt": "Murder: Suspect No 1 programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-07",
+      "showId": 82256,
+      "episodeId": 3839671,
+      "contentType": "tv-pick",
+      "programmeType": "Documentary",
+      "genres": [],
+      "interestLane": "dark-documentary",
+      "generatedDate": "2026-12-09",
+      "preferenceScore": 461.4
+    },
+    {
+      "title": "Strike",
+      "summary": "A retired civil servant seeks the agency's help in extracting his son from the Universal Humanitarian Church, an alleged cult. Despite a disturbing personal connection, Strike takes the…",
+      "meta": "BBC iPlayer · Available since Sun 6 Dec",
+      "source": "BBC iPlayer",
+      "channel": "BBC iPlayer",
+      "releaseDate": "2026-12-06",
+      "releaseDateLabel": "Available since Sun 6 Dec",
+      "url": "http://www.bbc.co.uk/programmes/b093ypxy",
+      "badge": "Crime",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635656.jpg",
+      "artworkAlt": "Strike programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-06",
+      "showId": 22390,
+      "episodeId": 3823981,
+      "contentType": "tv-pick",
+      "programmeType": "Scripted",
+      "genres": [
+        "Drama",
+        "Crime",
+        "Mystery"
+      ],
+      "interestLane": "top-season",
+      "generatedDate": "2026-12-09",
+      "preferenceScore": 450.0
+    },
+    {
+      "title": "Dispatches",
+      "summary": "Fraser Nelson investigates Andy Burnham's high-profile promise to provide all rough sleepers a bed for Christmas. As winter takes hold, Fraser meets people sleeping rough and the teams…",
+      "meta": "Channel 4 · Tomorrow, 10pm",
+      "source": "Channel 4",
+      "channel": "Channel 4",
+      "releaseDate": "2026-12-10",
+      "releaseDateLabel": "Tomorrow, 10pm",
+      "url": "https://www.channel4.com/collection/dispatches",
+      "badge": "Documentary",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/222/556979.jpg",
+      "artworkAlt": "Dispatches programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-10",
+      "showId": 8541,
+      "episodeId": 3843115,
+      "contentType": "tv-pick",
+      "programmeType": "Documentary",
+      "genres": [],
+      "interestLane": "dark-documentary",
+      "generatedDate": "2026-12-09",
+      "preferenceScore": 449.3
+    },
+    {
+      "title": "Britain's Most Evil Killers",
+      "summary": "Examining the most dangerous and prolific murderers in the UK, uncovering what drove them to commit such heinous crimes.",
+      "meta": "Sky Crime · Available since Mon 7 Dec",
+      "source": "Sky Crime",
+      "channel": "Sky Crime",
+      "releaseDate": "2026-12-07",
+      "releaseDateLabel": "Available since Mon 7 Dec",
+      "url": "https://www.sky.com/watch/title/series/0dd46b52-965b-4cb6-9b8d-9ddaa1bdddb3",
+      "badge": "Documentary",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635817.jpg",
+      "artworkAlt": "Britain's Most Evil Killers programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-07",
+      "showId": 34781,
+      "episodeId": 3842331,
+      "contentType": "tv-pick",
+      "programmeType": "Documentary",
+      "genres": [
+        "Crime"
+      ],
+      "interestLane": "dark-documentary",
+      "generatedDate": "2026-12-09",
+      "preferenceScore": 437.5
+    },
+    {
+      "title": "Panorama",
+      "summary": "Millions of families face steep rises in energy bills this January when the price cap is predicted to go up. Zoe Conway investigates why Britain's energy bills are some of the highest in…",
+      "meta": "BBC One · Available since Mon 7 Dec",
+      "source": "BBC One",
+      "channel": "BBC One",
+      "releaseDate": "2026-12-07",
+      "releaseDateLabel": "Available since Mon 7 Dec",
+      "url": "http://www.bbc.co.uk/programmes/b006t14n",
+      "badge": "Documentary",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/219/549380.jpg",
+      "artworkAlt": "Panorama programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-07",
+      "showId": 8534,
+      "episodeId": 3842296,
+      "contentType": "tv-pick",
+      "programmeType": "Documentary",
+      "genres": [],
+      "interestLane": "dark-documentary",
+      "generatedDate": "2026-12-09",
+      "preferenceScore": 432.7
+    },
+    {
+      "title": "Killer in My Village",
+      "summary": "Documentary series shedding light on shocking crimes that have taken place in small towns and villages across Britain, from execution murders by complete strangers to crimes of passion.",
+      "meta": "Sky Crime · Today, 9pm",
+      "source": "Sky Crime",
+      "channel": "Sky Crime",
+      "releaseDate": "2026-12-09",
+      "releaseDateLabel": "Today, 9pm",
+      "url": "https://www.sky.com/watch/title/series/45fde57c-d297-48b6-bc28-e4e13ae80f1c/killer-in-my-village-pick",
+      "badge": "Documentary",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/482/1206185.jpg",
+      "artworkAlt": "Killer in My Village programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-09",
+      "showId": 14517,
+      "episodeId": 3825257,
+      "contentType": "tv-pick",
+      "programmeType": "Documentary",
+      "genres": [
+        "Crime"
+      ],
+      "interestLane": "dark-documentary",
+      "generatedDate": "2026-12-09",
+      "preferenceScore": 429.3
+    }
+  ],
   "refreshStatus": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "degraded": true,
     "carriedForward": {
-      "weather": "Met Office data incomplete (No verified landmark, civic, town-centre or exact-place photo found for Chillingham, Northumberland)",
-      "arsenal.lastResult": "latest result incomplete (summary, stadium)"
+      "weather": "Met Office data incomplete (England town/county could not be verified for Scilly: St Marys Airport)"
     },
     "toppedUpSections": {},
-    "failedSteps": {
-      "finalize_arsenal.py": "finalize_arsenal.py exited 1:     main()\n  File \"/home/runner/work/daily-briefs/daily-briefs/scripts/finalize_arsenal.py\", line 1003, in main\n    apply_last_result_fallback(payload)\n  File \"/home/runner/work/daily-briefs/daily-briefs/scripts/finalize_arsenal.py\", line 870, in apply_last_result_fallback\n    raise RuntimeError(\nRuntimeError: Arsenal lastResult is incomplete; refusing to publish without summary, stadium; parsed result={\"date\": \"2026-12-06T16:30:00+00:00\", \"dateLabel\": \"Sun 6 Dec\", \"opponent\": \"Tottenham Hotspur\", \"arsenalScore\": 1, \"opponentScore\": 1, \"result\": \"1–1\", \"source\": \"Sky Sports\", \"url\": \"https://www.skysports.com/football/tottenham-hotspur-vs-arsenal/7511431378848325232\"}"
-    }
+    "failedSteps": {}
   }
 }

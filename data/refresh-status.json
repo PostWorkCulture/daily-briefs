@@ -1,12 +1,9 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "degraded": true,
   "carriedForward": {
-    "weather": "Met Office data incomplete (No verified landmark, civic, town-centre or exact-place photo found for Chillingham, Northumberland)",
-    "arsenal.lastResult": "latest result incomplete (summary, stadium)"
+    "weather": "Met Office data incomplete (England town/county could not be verified for Scilly: St Marys Airport)"
   },
   "toppedUpSections": {},
-  "failedSteps": {
-    "finalize_arsenal.py": "finalize_arsenal.py exited 1:     main()\n  File \"/home/runner/work/daily-briefs/daily-briefs/scripts/finalize_arsenal.py\", line 1003, in main\n    apply_last_result_fallback(payload)\n  File \"/home/runner/work/daily-briefs/daily-briefs/scripts/finalize_arsenal.py\", line 870, in apply_last_result_fallback\n    raise RuntimeError(\nRuntimeError: Arsenal lastResult is incomplete; refusing to publish without summary, stadium; parsed result={\"date\": \"2026-12-06T16:30:00+00:00\", \"dateLabel\": \"Sun 6 Dec\", \"opponent\": \"Tottenham Hotspur\", \"arsenalScore\": 1, \"opponentScore\": 1, \"result\": \"1–1\", \"source\": \"Sky Sports\", \"url\": \"https://www.skysports.com/football/tottenham-hotspur-vs-arsenal/7511431378848325232\"}"
-  }
+  "failedSteps": {}
 }
