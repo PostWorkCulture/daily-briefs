@@ -212,6 +212,34 @@ class BbcResultTests(unittest.TestCase):
         final = finalize_arsenal.with_factual_summary(last)
         self.assertEqual(final["summary"], "B. Saka scored as Arsenal beat Liverpool 2–1 at Anfield in the Premier League.")
 
+    def test_stadium_from_ground_table_after_next_fixture_rolled_on(self) -> None:
+        # 6 Dec 2026: the previous edition's next fixture had already moved on to
+        # the following match, so its stadium could not be reused.
+        sky_completed = {
+            "date": "2026-11-01T16:30:00+00:00", "dateLabel": "Sun 1 Nov", "kickoff": "4:30pm",
+            "opponent": "Liverpool", "competition": "Premier League", "homeAway": "away",
+            "completed": True, "arsenalScore": 2, "opponentScore": 1, "result": "2–1",
+            "source": "Sky Sports", "url": "https://www.skysports.com/football/liverpool-vs-arsenal/1",
+        }
+        existing = {"nextFixture": {"date": "2026-11-04T20:00:00+00:00", "opponent": "Slavia Prague", "stadium": "Fortuna Arena"}}
+        bbc = enrich_arsenal.parse_bbc_results(bbc_page([BBC_EVENT]), "https://www.bbc.co.uk/sport")
+        with patch.object(enrich_arsenal, "espn_snapshot", return_value=([], 1, 20, 10)), \
+             patch.object(enrich_arsenal, "all_sky_matches", return_value=[sky_completed]), \
+             patch.object(enrich_arsenal, "all_bbc_matches", return_value=[]), \
+             patch.object(enrich_arsenal, "bbc_results", return_value=bbc), \
+             patch.object(enrich_arsenal, "official_pl_next_fixture", return_value=None), \
+             patch.object(enrich_arsenal, "NOW", enrich_arsenal.NOW.replace(year=2026, month=11, day=2, hour=5, minute=0)):
+            last = enrich_arsenal.snapshot([], existing_arsenal=existing)["lastResult"]
+        self.assertEqual(last["stadium"], "Anfield")
+
+    def test_ground_table_is_not_used_for_finals_or_unknown_venue_side(self) -> None:
+        self.assertEqual(enrich_arsenal.home_away_stadium({"homeAway": "home", "opponent": "Chelsea"}), "Emirates Stadium")
+        self.assertEqual(enrich_arsenal.home_away_stadium({"opponent": "Liverpool"}), "")
+        self.assertEqual(
+            enrich_arsenal.home_away_stadium({"homeAway": "home", "opponent": "Chelsea", "competition": "Carabao Cup Final"}), ""
+        )
+        self.assertEqual(enrich_arsenal.home_away_stadium({"homeAway": "away", "opponent": "Unknown Town"}), "")
+
 
 class NextFixtureAfterResultTests(unittest.TestCase):
     def test_played_match_is_not_kept_as_next_fixture(self) -> None:

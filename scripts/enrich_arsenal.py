@@ -35,6 +35,25 @@ def published_arsenal(profile: str = "pete") -> dict:
     except Exception:
         return {}
 
+
+def home_away_stadium(result: dict) -> str:
+    """Ground for a completed match from the verified next-fixture ground table.
+
+    Only when the feed says whether Arsenal were home or away, and never for a
+    final or the Community Shield, which can be played at a neutral ground.
+    Returns "" when the ground is not in the table.
+    """
+    if result.get("homeAway") not in {"home", "away"}:
+        return ""
+    if re.search(r"\b(final|shield)\b", str(result.get("competition") or ""), re.I):
+        return ""
+    try:
+        from scripts.enrich_next_fixture import stadium_for
+    except ImportError:
+        from enrich_next_fixture import stadium_for
+    ground = stadium_for({"homeAway": result["homeAway"]}, str(result.get("opponent") or ""))
+    return "" if ground.strip().upper() in {"", "TBC"} else ground.strip()
+
 TZ = ZoneInfo("Europe/London")
 NOW = datetime.now(TZ)
 UA = {"User-Agent": "Mozilla/5.0 DailyBriefs/3.2"}
@@ -945,6 +964,15 @@ def snapshot(existing_news: list[dict], existing_arsenal: dict | None = None) ->
         ):
             last_result = dict(last_result)
             last_result["stadium"] = prior_next["stadium"]
+        # Once a later edition has rolled the next-fixture card on, the reuse
+        # above can no longer apply, so a result without ESPN venue data stayed
+        # incomplete for good (Tottenham 1-1 Arsenal, 6 Dec 2026). Use the same
+        # verified ground table as the next-fixture card when home/away is known.
+        if not last_result.get("stadium"):
+            ground = home_away_stadium(last_result)
+            if ground:
+                last_result = dict(last_result)
+                last_result["stadium"] = ground
         existing_last = existing_arsenal.get("lastResult") or {}
         if existing_last:
             try:

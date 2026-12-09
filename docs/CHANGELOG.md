@@ -1,3 +1,11 @@
+## 9 December 2026: Arsenal latest result stuck on Brentford (2 Dec); unpushed 13 Nov work landed
+
+- **Problem (found in a full review)**: since 6 December every edition carried `arsenal.lastResult` forward, so Pete's brief still showed Brentford 1–1 (2 Dec) instead of Tottenham Hotspur 1–1 Arsenal (6 Dec). ESPN returned no completed matches, so the stadium could only come from the previous edition's next-fixture card; the 6 Dec evening run already had a next fixture of Real Madrid, so that reuse never matched again and the result stayed incomplete (no stadium, so no summary) for good.
+- **`scripts/enrich_arsenal.py`**: new `home_away_stadium()`. When the stadium is still missing and the feed says whether Arsenal were home or away, the ground comes from the same verified table the next-fixture card uses (`enrich_next_fixture.stadium_for()`: Emirates Stadium at home, `STADIUMS` away). Never for a final or the Community Shield (possible neutral ground) or a ground not in the table; the fail-closed rule for any other missing field is unchanged.
+- **Checked live (9 Dec, local run, data restored afterwards)**: `Sun 6 Dec · Tottenham Hotspur 1–1 · Tottenham Hotspur Stadium · Premier League · 4:30pm`, scorers from BBC Sport (Kudus 37'; Gabriel Magalhães 74'), summary composed by `with_factual_summary()`.
+- **Tests**: two new tests in `tests/test_result_autofill.py`.
+- **Also landed**: the 13 November commit (Bridgefoot, Cumbria weather extreme and 5 wild facts) had been made on the local clone but never pushed; it is rebased onto v7.26 and pushed with this change.
+
 ## 7 December 2026: Header unchanged; Sofia's AI confirmed
 
 - **Pete**: "Top of the page fine." The header keeps the edition name and date; no build change.
