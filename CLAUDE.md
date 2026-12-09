@@ -78,7 +78,7 @@ Never record invented data, sources or test results. Mark anything unverified as
   - 5–7 Dec fact pictures missing (the Commons size lookup failed on the runner, leaving only the refused `?width=2400` link): fixed 7 Dec with the 1,920 px `Special:Redirect` fallback and a 1,920 × 900 rule; **verified** by run 47849821366 (Georgian polyphony, 1,920 × 1,280). Why the lookup failed is unverified.
   - 4 Dec fact picture: fixed in v7.21 and **verified** by the push-triggered refresh (run 47352561800, 14:18 UTC): Gagaku replaced by `italy-pantelleria-bush-vines` with a cached 1,920 × 1,280 picture. Many catalogue facts have small Commons originals (12 of the 15 checked on 4 Dec): the usable reserve is smaller than `fact_reserve.py` reports.
   - Fun: 12 verified December–February events added 9 Dec (shown after the next refresh); add more before the end of February.
-  - Fact catalogue: 74 unused entries point at missing Commons files and 11+ are undersized (12 Nov audit); the picture check now skips them, but the reserve of usable facts is smaller than the 90 "unused" reported. Pete to decide on replenishment.
+  - Fact catalogue: 9 Dec repair gave 56 unused facts valid ≥2,200 × 1,000 Commons pictures; 61 of the 85 unused facts in selection order (57 on-theme) now have usable pictures. 25 still lack one (mostly African, Asian and Pacific traditions); `fact_reserve.py` does not check pictures, so it overstates the reserve. Five weaker picture matches are listed in the 9 Dec changelog for Pete's eye.
 
 ## 6. Decision log (Pete's decisions, newest first)
 
