@@ -6,10 +6,10 @@
   const agenda=document.getElementById('calendarDayAgenda');
   if(!grid||!monthTitle||!dayTitle||!agenda)return;
 
-  const today=new Date();
-  today.setHours(12,0,0,0);
-  let visibleMonth=new Date(today.getFullYear(),today.getMonth(),1,12);
-  let selectedKey=dateKey(today);
+  // "Today" is read fresh each time, so a page left open overnight moves on.
+  const currentDay=()=>{const d=new Date();d.setHours(12,0,0,0);return d;};
+  let visibleMonth=new Date(currentDay().getFullYear(),currentDay().getMonth(),1,12);
+  let selectedKey=dateKey(currentDay());
   let calendarItems=[];
 
   function dateKey(date){
@@ -111,7 +111,7 @@
       button.setAttribute('aria-selected',String(key===selectedKey));
       button.setAttribute('aria-label',`${date.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}. ${items.length} ${items.length===1?'event':'events'}.`);
       if(date.getMonth()!==visibleMonth.getMonth())button.classList.add('outside-month');
-      if(key===dateKey(today))button.classList.add('today');
+      if(key===dateKey(currentDay()))button.classList.add('today');
       if(key===selectedKey)button.classList.add('selected');
       const number=document.createElement('span');
       number.className='calendar-month-number';
@@ -149,6 +149,7 @@
   document.querySelectorAll('[data-calendar-month]').forEach(button=>button.addEventListener('click',()=>{
     const action=button.dataset.calendarMonth;
     if(action==='today'){
+      const today=currentDay();
       visibleMonth=new Date(today.getFullYear(),today.getMonth(),1,12);
       selectedKey=dateKey(today);
     }else{

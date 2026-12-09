@@ -8,7 +8,8 @@
   if(locked&&profileSwitch)profileSwitch.hidden=true;
 
   const baseRender=render;
-  render=function(data){baseRender(data);renderProfileViews(data,state.profile)};
+  // loadProfile renders the views itself straight after render(); skip them here then.
+  render=function(data){baseRender(data);if(!state.viewsPending)renderProfileViews(data,state.profile)};
 
   function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
   function aiCompany(item={}){
@@ -191,8 +192,13 @@
     const isAnthropic=x=>/\b(?:anthropic|claude)\b|(?:^|[/.])anthropic\.com/i.test(text(x));
     const isGoogle=x=>!isAnthropic(x)&&/\b(?:google|deepmind|gemini|gemma)\b|(?:^|[/.])(?:google|deepmind)\.[a-z.]+/i.test(text(x));
     const isChinese=x=>/\b(?:deepseek|qwen|alibaba|moonshot|kimi|baidu|ernie|zhipu|minimax|01\.ai)\b/i.test(text(x));
-    const tier=x=>isAnthropic(x)?0:(isGoogle(x)?1:(isChinese(x)?3:2));
-    const sorted=[...(items||[])].sort((a,b)=>{
+    // 9 Dec 2026: same rules as the Home AI tile (v7.3/v7.8): non-article pages hidden,
+    // stock-market items last within the Claude group, then one copy of each story.
+    const finance=x=>/\bstocks?\b|\bshares?\b|\bIPO\b|\brall(y|ied|ies)\b|\$\d|\bvaluation\b/i.test(x.title||'');
+    const article=x=>(String(x?.title||'').match(/[A-Za-z0-9’']+/g)||[]).length>=3&&!(/^https?:\/\/(www\.)?anthropic\.com\//i.test(x.url||'')&&!/anthropic\.com\/(news|research|engineering)\//i.test(x.url||''))
+      &&!/stock price,? news,? (&|and )?quote|\(\d{3,5}\.(HK|SS|SZ|T|KS)\)|co-?founders? (&|and) executives/i.test(`${x.title} ${x.source||''}`);
+    const tier=x=>isAnthropic(x)?(finance(x)?0.5:0):(isGoogle(x)?1:(isChinese(x)?3:2));
+    const sorted=[...(items||[])].filter(article).sort((a,b)=>{
       const diff=tier(a)-tier(b);
       if(diff!==0)return diff;
       return (Date.parse(b.publishedAt||'')||0)-(Date.parse(a.publishedAt||'')||0);
@@ -201,6 +207,10 @@
   }
   const AI_STOP=new Set(`a an the and or but of in on at to for with by from as into over under about after before amid via vs is are was were be been being has have had do does did will would could should may might can its it this that these those new says said report reports reported according source sources exclusive live update first more most than just now how why what who when where which here there not no up down out off anthropic anthropics claude openai openais chatgpt google googles deepmind gemini meta microsoft nvidia apple amazon deepseek qwen alibaba moonshot kimi baidu ernie zhipu minimax xai grok mistral ai artificial intelligence model models company companies firm startup lab labs tech technology`.split(' '));
   const AI_SYN={subpoenaed:'subpoena',subpoenas:'subpoena',valuation:'value',valued:'value',valuations:'value',lawsuit:'sue',sues:'sue',sued:'sue',launches:'launch',launched:'launch',releases:'release',released:'release'};
+  // 9 Dec 2026: mirror of AI_STORY_SYNONYMS in scripts/refresh.py ("bans/blocks/bars ... break/crack encryption").
+  ['bans','banned','banning','block','blocks','blocked','blocking','bar','bars','barred','barring','locks'].forEach(w=>{AI_SYN[w]='ban'});
+  ['breaks','breaking','crack','cracks','cracked','cracking','codebreaking','codebreaker','codebreakers'].forEach(w=>{AI_SYN[w]='break'});
+  ['encryption','encrypted','cryptography','cryptographic'].forEach(w=>{AI_SYN[w]='encrypt'});
   function aiStoryTokens(item){
     const words=String(item?.title||'').toLowerCase().replace(/\u2019/g,"'").match(/[a-z0-9$][a-z0-9.$]*/g)||[];
     const out=new Set();
@@ -313,16 +323,23 @@
     return {seasonal, reference:`<div class="dida-library">${library}</div><p class="dida-source"><a href="https://stacks.cdc.gov/view/cdc/155268" target="_blank" rel="noopener">CDC ages 6–8 guide</a></p>`};
   }
 
+  // 9 Dec 2026: one definition of each list, used by both the Home tiles
+  // (js/living-sky.js) and the News/AI pages, so they can no longer disagree.
+  const whatsOnRegex=/\b(?:what['’]?s\s+(?:going\s+)?on|what\s+is\s+(?:going\s+)?on|things\s+to\s+do)\b/i;
+  const briefLists={
+    local:data=>newestFirst(deduplicateNews(homeAreaFirst(withinWeek(data?.sections?.['Local news']).filter(item=>!whatsOnRegex.test(`${item.title||''} ${item.summary||''}`)))).slice(0,12)),
+    sweden:data=>deduplicateNews(newestFirst(withinWeek(data?.sections?.Sweden))).slice(0,10),
+    ai:data=>aiOrder(withinWeek(data?.sections?.AI)).slice(0,10)
+  };
+  window.briefLists=briefLists;
   function renderProfileViews(data,profile){
     if(nav)nav.dataset.profile=profile;
     window.syncBriefInbox(profile);
     const news=[];
-    if(profile==='sofia'&&data.sections?.Sweden?.length)news.push(['Sweden',deduplicateNews(newestFirst(withinWeek(data.sections.Sweden))).slice(0,10)]);
-    const whatsOnRegex=/\b(?:what['’]?s\s+(?:going\s+)?on|what\s+is\s+(?:going\s+)?on|things\s+to\s+do)\b/i;
-    const localNews=newestFirst(deduplicateNews(homeAreaFirst(withinWeek(data.sections?.['Local news']).filter(item=>!whatsOnRegex.test(`${item.title||''} ${item.summary||''}`)))).slice(0,12));
-    news.push(['Local News',localNews]);
+    if(profile==='sofia'&&data.sections?.Sweden?.length)news.push(['Sweden',briefLists.sweden(data)]);
+    news.push(['Local News',briefLists.local(data)]);
     document.getElementById('newsTabGroups').innerHTML=news.map(x=>group(x[0],x[1])).join('');
-    document.getElementById('aiTabGroups').innerHTML=group('',aiOrder(withinWeek(data.sections?.AI)).slice(0,10),'ai');
+    document.getElementById('aiTabGroups').innerHTML=group('',briefLists.ai(data),'ai');
     const funItems=(data.sections?.Fun||[]).filter(item=>funEventInWindow(item));
     document.getElementById('funTabGroups').innerHTML=group('',funItems,'fun');
     document.getElementById('funCount').textContent=`${funItems.length} ${funItems.length===1?'event':'events'}`;

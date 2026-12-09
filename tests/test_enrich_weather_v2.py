@@ -89,3 +89,22 @@ class EnglandPlaceTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CommonsRetryAndAltTests(unittest.TestCase):
+    """9 Dec 2026: a throttled Commons request is retried; Wikidata boilerplate is not alt text."""
+
+    def test_throttled_request_is_retried(self):
+        from unittest.mock import MagicMock, patch
+        import enrich_weather_v2 as w
+        busy, ok = MagicMock(status_code=429, headers={"Retry-After": "0"}), MagicMock(status_code=200, headers={})
+        with patch.object(w.requests, "get", side_effect=[busy, ok]) as get, patch.object(w.time, "sleep") as sleep:
+            self.assertIs(w.commons_get({"action": "query"}), ok)
+        self.assertEqual(get.call_count, 2)
+        sleep.assert_called_once()
+
+    def test_wikidata_boilerplate_is_dropped_from_alt(self):
+        import enrich_weather_v2 as w
+        desc = "Chillingham Castle Wikidata has entry Chillingham Castle (Q1072990) with data related to this item."
+        self.assertEqual(w.photo_alt(desc, "Chillingham", "Northumberland"), "Chillingham Castle")
+        self.assertEqual(w.photo_alt("", "Chillingham", "Northumberland"), "Chillingham, Northumberland")

@@ -44,8 +44,11 @@
   }
 
   /* ---------- Weather helpers ---------- */
+  // The brief is a Europe/London edition: match its dated data on the London date,
+  // so a phone on another time zone (e.g. Sweden) still picks today's forecast.
+  const londonKey = (d = new Date()) => d.toLocaleDateString('en-CA', { timeZone: 'Europe/London' });
   function todayForecast(wx = {}) {
-    const key = new Date().toLocaleDateString('en-CA');
+    const key = londonKey();
     return (wx.daily || []).find(d => d.date === key) || null;
   }
   function writtenCondition(wx = {}) {
@@ -176,7 +179,7 @@
     while (heavy(to + 1)) to++;
     return { from, to };
   }
-  let dayData = null, dayWidth = 0;
+  let dayData = null, dayWidth = 0, hideDayTip = null, dayTipListener = null;
   function renderDay(data, fromResize = false) {
     const host = $('#skyDayChart');
     if (!host) return;
@@ -193,7 +196,11 @@
     const clampX = (v, half) => Math.min(Math.max(v, padX + half), W - padX - half);
     const now = new Date();
     const { sunrise, sunset } = sunTimes(now);
-    const hours = (data.weather?.hourly || [])
+    // Hourly values belong to one date (weather.hourlyDate). Before the morning
+    // edition, or when an edition fails, they are yesterday's: never plot them as today.
+    const hourlyDate = data.weather?.hourlyDate;
+    const hourlyIsToday = !hourlyDate || hourlyDate === londonKey(now);
+    const hours = (hourlyIsToday ? (data.weather?.hourly || []) : [])
       .map(h => ({ ...h, h: hourValue(h.time) }))
       .filter(h => h.h != null && h.h >= DAY_START - 1 && typeof h.temp === 'number');
     const inDay = hours.filter(h => h.h >= DAY_START);
@@ -260,7 +267,7 @@
       }
       svg.push(`<g class="day-now"><line x1="${x(nh).toFixed(1)}" x2="${x(nh).toFixed(1)}" y1="${top - 12}" y2="${bottom}"/><circle class="day-now-pulse" cx="${x(nh).toFixed(1)}" cy="${ny.toFixed(1)}" r="6"/><circle class="day-now-dot" cx="${x(nh).toFixed(1)}" cy="${ny.toFixed(1)}" r="4.5"/></g>`);
     }
-    const note = pts.length >= 2 ? '' : '<p class="sky-day-note">Hourly Met Office temperatures are not in this edition.</p>';
+    const note = pts.length >= 2 ? '' : `<p class="sky-day-note">${hourlyIsToday ? 'Hourly Met Office temperatures are not in this edition.' : 'Today’s hourly Met Office temperatures are not in this edition yet.'}</p>`;
     host.toggleAttribute('data-static', fromResize);
     svg.push(`<g class="day-scrub" visibility="hidden"><line y1="${top - 12}" y2="${bottom}"/><circle r="5"/></g>`);
     host.innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" tabindex="0" aria-label="Your day from 06:00 to midnight. Hover, tap or use the arrow keys to see a time."><title>Your day from 06:00 to midnight</title>${svg.join('')}</svg><div class="day-tip" role="status" aria-live="polite" hidden></div>${note}`;
@@ -316,7 +323,13 @@
       else if (e.key === 'Escape') hide();
     });
     svg.addEventListener('blur', hide);
-    document.addEventListener('pointerdown', e => { if (!host.contains(e.target)) hide(); }, { passive: true });
+    // One document listener for the life of the page (renderDay runs every few
+    // minutes and on resize; adding one per render piled them up).
+    hideDayTip = hide;
+    if (!dayTipListener) {
+      dayTipListener = e => { const h = $('#skyDayChart'); if (hideDayTip && h && !h.contains(e.target)) hideDayTip(); };
+      document.addEventListener('pointerdown', dayTipListener, { passive: true });
+    }
   }
   if ('ResizeObserver' in window) {
     let pending = 0;
@@ -360,7 +373,7 @@
     const day = todayForecast(wx), cond = writtenCondition(wx);
     const temp = parseInt(wx.temp, 10);
     const icon = typeof window.weatherIcon === 'function' ? window.weatherIcon(cond, 'large') : '';
-    const next = (wx.daily || []).filter(d => d.date > new Date().toLocaleDateString('en-CA')).slice(0, 3);
+    const next = (wx.daily || []).filter(d => d.date > londonKey()).slice(0, 3);
     face.innerHTML = `<div class="wx-now"><div class="wx-temp"><b${rollAttr(temp)}>${Number.isFinite(temp) ? temp : '—'}</b><span>°</span></div><div class="wx-icon">${icon}</div></div>
       <p class="wx-cond">${esc(cond || wx.summary || 'Forecast unavailable')}</p>
       <p class="wx-range">${day ? `High <b${rollAttr(day.high)}>${day.high}</b>° · Low <b${rollAttr(day.low)}>${day.low ?? '—'}</b>°` : ''}${day?.rainChance != null ? ` · Rain chance ${day.rainChance}%` : ''}</p>
@@ -449,13 +462,6 @@
       if (!fxHost) { fxHost = document.createElement('div'); fxHost.className = 'dida-fx'; fxHost.setAttribute('aria-hidden', 'true'); tile.prepend(fxHost); }
       window.didaFx?.mount(fxHost, a.colour);
     }
-  }
-  function worldDetail(fact = {}) {
-    const detail = $('#worldDetail');
-    if (!detail) return;
-    if (!fact.id) { detail.innerHTML = '<p class="sky-empty">Today’s verified fact is unavailable.</p>'; return; }
-    const src = fact.localImage || fact.image;
-    detail.innerHTML = `<p class="sheet-big">${esc(fact.fact)}</p><p>${esc([fact.place, fact.locationContext || fact.country].filter(Boolean).join(' · '))}</p>${src ? `<img class="sheet-image" src="${esc(src)}" alt="${esc(`${fact.place}, ${fact.locationContext || fact.country}`)}" loading="lazy">` : ''}<p class="sheet-source"><a href="${esc(fact.sourceUrl)}" target="_blank" rel="noopener noreferrer">Fact source · ${esc(fact.source)} ↗</a>${fact.photoCredit ? ` · Photo · ${esc(fact.photoCredit)}` : ''}</p>`;
   }
   function tvDetail() {
     const detail = $('#tvDetail');
@@ -632,36 +638,45 @@
     });
     nav.addEventListener('pointerleave', () => nav.classList.remove('glide-on'));
     nav.addEventListener('focusout', e => { if (!nav.contains(e.relatedTarget)) nav.classList.remove('glide-on'); });
-    let lastY = scrollY;
-    addEventListener('scroll', () => {
-      const y = scrollY;
-      document.documentElement.classList.toggle('menu-tucked', y > 140 && y > lastY);
-      lastY = y;
-    }, { passive: true });
+    // The scroll "tuck" of the menu button is gone with the button (v7.23).
   }
 
   /* ---------- Page navigation: history + back links ---------- */
   const activeView = () => document.querySelector('.brief-view.active')?.dataset.view || 'home';
+  // Each in-app entry carries its position (idx). homeIdx is the latest Home
+  // entry, so "← Today's brief" goes back to it instead of adding a new entry
+  // (the phone's Back gesture then leaves the brief rather than reopening a page).
+  const startIdx = Number.isInteger(history.state?.idx) ? history.state.idx : 0;
+  let homeIdx = activeView() === 'home' ? startIdx : -1;
   function recordView() {
     const v = activeView();
     if ((history.state?.view || 'home') === v) return;
     const url = location.pathname + location.search + (v === 'home' ? '' : `#${v}`);
-    history.pushState({ view: v }, '', url);
+    const idx = (Number.isInteger(history.state?.idx) ? history.state.idx : 0) + 1;
+    history.pushState({ view: v, idx }, '', url);
+    if (v === 'home') homeIdx = idx;
   }
-  history.replaceState({ view: activeView() }, '', location.href);
+  history.replaceState({ view: activeView(), idx: startIdx }, '', location.href);
   document.addEventListener('click', e => {
-    if (e.target.closest('[data-view-target],[data-goto-view],[data-open-calendar],[data-sky-home]')) setTimeout(recordView, 0);
+    if (e.target.closest('[data-view-target],[data-goto-view],[data-open-calendar]')) setTimeout(recordView, 0);
   });
   addEventListener('popstate', e => {
     if (sheet?.open) sheet.close();
     setMenu(false);
+    if ((e.state?.view || 'home') === 'home' && Number.isInteger(e.state?.idx)) homeIdx = e.state.idx;
     window.showBriefView?.(e.state?.view || 'home');
   });
   document.querySelectorAll('.brief-view:not(#view-home)').forEach(view => {
     if (view.querySelector('.sky-back') || view.id === 'view-inbox') return;
     view.insertAdjacentHTML('afterbegin', '<button type="button" class="sky-back" data-sky-home>← Today’s brief</button>');
   });
-  document.addEventListener('click', e => { if (e.target.closest('[data-sky-home]')) window.showBriefView?.('home'); });
+  document.addEventListener('click', e => {
+    if (!e.target.closest('[data-sky-home]')) return;
+    const idx = Number.isInteger(history.state?.idx) ? history.state.idx : 0;
+    if (homeIdx >= 0 && idx > homeIdx) { history.go(homeIdx - idx); return; } // popstate shows Home
+    window.showBriefView?.('home');
+    setTimeout(recordView, 0);
+  });
   window.livingSkyMenu = setMenu;
 
   /* ---------- Render ---------- */
@@ -674,11 +689,12 @@
     todayFace(data.calendar);
     arsenalTile(data.arsenal);
     comingFace();
-    newsTile('local', (window.briefLocalOrder || ((x, n) => newest(x).slice(0, n)))(withinWeek(data.sections?.['Local news']), 12), 6, 'No local stories from the last seven days.', 'news', 'Open News');
-    newsTile('ai', claudeFirst(withinWeek(data.sections?.AI)).slice(0, 10), 4, 'No AI stories from the last seven days.', 'ai', 'Open AI');
-    newsTile('sweden', newest(withinWeek(data.sections?.Sweden)).slice(0, 10), 4, 'No Sweden stories from the last seven days.', 'news', 'Open News');
+    // 9 Dec 2026: the same lists as the News and AI pages (window.briefLists, js/tabs-dida.js).
+    const lists = window.briefLists;
+    newsTile('local', lists ? lists.local(data) : (window.briefLocalOrder || ((x, n) => newest(x).slice(0, n)))(withinWeek(data.sections?.['Local news']), 12), 6, 'No local stories from the last seven days.', 'news', 'Open News');
+    newsTile('ai', lists ? lists.ai(data) : claudeFirst(withinWeek(data.sections?.AI)).slice(0, 10), 4, 'No AI stories from the last seven days.', 'ai', 'Open AI');
+    newsTile('sweden', lists ? lists.sweden(data) : newest(withinWeek(data.sections?.Sweden)).slice(0, 10), 4, 'No Sweden stories from the last seven days.', 'news', 'Open News');
     didaTile();
-    worldDetail(data.worldFact);
     footer(data);
     loadFactPicture();
     layout();

@@ -23,6 +23,7 @@
     {
       id: 'autumn-colour-hunt',
       title: 'Autumn colour hunt',
+      months: [9, 10, 11],
       image: 'assets/dida/autumn-colour-hunt.webp',
       steps: [
         'Draw four autumn colour patches on your paper.',
@@ -63,6 +64,7 @@
     {
       id: 'autumn-mini-museum',
       title: 'Our tiny autumn museum',
+      months: [9, 10, 11],
       image: 'assets/dida/autumn-mini-museum.webp',
       steps: [
         'Choose three interesting fallen leaves on your walk.',
@@ -180,7 +182,9 @@
   function mount(profile) {
     const host = document.getElementById('didaContent');
     if (!host) return;
-    const pool = DIDA_POOL;
+    // 9 Dec 2026: autumn-only activities (fallen leaves) stay out of other months.
+    const month = new Date().getMonth() + 1;
+    const pool = DIDA_POOL.filter(a => !a.months || a.months.includes(month));
     const dailyActivities = getDailyActivities(pool, new Date());
     const cardsHtml = dailyActivities.map((act, idx) => renderCard(act, idx)).join('');
     host.innerHTML = `<div class="dida-grid">${cardsHtml}</div>`;

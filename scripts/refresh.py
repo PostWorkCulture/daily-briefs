@@ -898,6 +898,11 @@ AI_STORY_SYNONYMS = {
     "valuation": "value", "valued": "value", "valuations": "value",
     "lawsuit": "sue", "sues": "sue", "sued": "sue",
     "launches": "launch", "launched": "launch", "releases": "release", "released": "release",
+    # 9 Dec 2026: four reports of one story ("bans / blocks / bars Claude ... break /
+    # crack encryption / cryptography") shared only one word and all stayed in AI.
+    **{w: "ban" for w in ("bans", "banned", "banning", "block", "blocks", "blocked", "blocking", "bar", "bars", "barred", "barring", "locks")},
+    **{w: "break" for w in ("breaks", "breaking", "crack", "cracks", "cracked", "cracking", "codebreaking", "codebreaker", "codebreakers")},
+    **{w: "encrypt" for w in ("encryption", "encrypted", "cryptography", "cryptographic")},
 }
 
 

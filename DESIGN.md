@@ -64,13 +64,13 @@ Tiles have a 24 px radius, the translucent `--glass` fill with no backdrop blur 
 ## 4. Components
 
 ### Header (`.sky-hero`)
-The dateline (`#briefDate` and the edition name only, e.g. `Afternoon edition`, since v7.12), then the greeting `#greeting` (Pete: `Good morning|afternoon|evening, Pete`: 05–12 morning, 12–18 afternoon, otherwise evening; Sofia: always `Hi Sofia`, v7.19), then the summary `#skySummary`, a template of `{condition}, up to {high}°.` + `First up: {event} at {time}.` / `Today: {all-day event}.` / `Nothing in the calendar today.` + (Pete only) `Arsenal host|visit {opponent}, {date} {kickoff}.`. On ≤899 px the hero still keeps 58 px of right padding for the menu button, although the button was removed in v7.23 (open item: reclaim it only with Pete's approval).
+The dateline (`#briefDate` and the edition name only, e.g. `Afternoon edition`, since v7.12), then the greeting `#greeting` (Pete: `Good morning|afternoon|evening, Pete`: 05–12 morning, 12–18 afternoon, otherwise evening; Sofia: always `Hi Sofia`, v7.19), then the summary `#skySummary`, a template of `{condition}, up to {high}°.` + `First up: {event} at {time}.` / `Today: {all-day event}.` / `Nothing in the calendar today.` + (Pete only) `Arsenal host|visit {opponent}, {date} {kickoff}.`. The hero uses the full width on every screen (the 58 px kept for the menu button at ≤899 px was removed on 9 Dec 2026).
 
 ### Your day (`#skyDayChart`)
 Drawn at the container's **real pixel width** (re-rendered on resize, with the draw-in animation only on first render), so type and strokes stay constant on every screen.
 - Height: 222 px desktop / 170 px at <560 px, plus 26 px only when today has timed calendar events. Side padding 16 px (10 px narrow); labels are clamped inside the edges.
 - x axis 06:00–24:00; grid and labels every 3 h (every 6 h at <560 px). Night before sunrise and after sunset is a soft rounded gradient panel.
-- Temperature: Met Office `weather.hourly` only, a Catmull-Rom white line (2.5 px) with a soft fill; the y range is padded by 1.5° (at least 4° span) so flat days stay calm. Max labelled above, min below.
+- Temperature: Met Office `weather.hourly` only, and only when `weather.hourlyDate` is today's London date (otherwise no line or rain band, and the note "Today’s hourly Met Office temperatures are not in this edition yet."), a Catmull-Rom white line (2.5 px) with a soft fill; the y range is padded by 1.5° (at least 4° span) so flat days stay calm. Max labelled above, min below.
 - Sunrise/Sunset: yellow 3.5 px dots with `Sunrise HH:MM` (just `HH:MM` when narrow).
 - **Heaviest rain**: only hours with a written rain/shower/drizzle/thunder condition whose chance is within 10 points of the day's peak (minimum 50%), contiguous around the peak. Shown as a fine 45° hatch with an `Heaviest rain` label at the top of the band.
 - Calendar bands (14 px pills), bin/birthday markers and the pulsing now dot as before.
@@ -113,7 +113,7 @@ Counts scale with tile area. The effect pauses off-screen (IntersectionObserver)
 - Behaviour: choosing a destination, Esc or a click/tap outside the panel closes it; the page behind is `inert` while open. Reduced motion: no springs, slides or glide movement.
 
 ### Back link (`.sky-back`)
-`← Today's brief` frosted pill at the top of every destination page (not Home or Inbox). Destination changes push browser history (`#calendar`, `#news`, …), so the back button returns to the single page.
+`← Today's brief` frosted pill at the top of every destination page (not Home or Inbox). Destination changes push browser history (`#calendar`, `#news`, …), so the back button returns to the single page. Since 9 Dec 2026 the pill goes back to the Home history entry (each entry carries an `idx`) rather than pushing a new one.
 
 ## 5. Motion catalogue
 
@@ -146,6 +146,8 @@ Counts scale with tile area. The effect pauses off-screen (IntersectionObserver)
 - Legacy stylesheets (`signal-grid.css`, `editorial-system.css`, …) still style destination pages and components inside sheets; `living-sky.css` loads last and overrides Home, the canvas and the navigation.
 
 ## 8. Design history
+
+- **9 Dec 2026 (fixes, no spec change)**: mobile hero reclaims the menu-button padding; Your day hides yesterday's hours; the Coming up clocks card shows "Clocks go forward" in spring; the back pill returns through history; Home news tiles share the News/AI page lists.
 
 - **v7.24, 4 Dec 2026**: footer refresh line (`.sky-refresh`) removed; the footer is just the Fact of the day.
 - **v7.23, 4 Dec 2026**: burger menu button removed from both briefs (`.sky-menu-button` hidden); navigation is tiles → sheets → destinations and back links. The hidden `#primaryNav` stays in the page for internal use (`window.skyMenu`).

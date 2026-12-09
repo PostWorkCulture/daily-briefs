@@ -358,7 +358,7 @@ nav#primaryNav [data-view-target="birthdays"]{--dest:rgb(255,150,205)}
   html body nav#primaryNav.bottom-nav,html.menu-open body nav#primaryNav button:hover{transform:none!important}
   html.menu-tucked:not(.menu-open) .sky-menu-button{transform:none;opacity:1}
 }
-@media(max-width:899px){.sky-hero{padding-right:58px}}
+/* 9 Dec 2026: the 58px reserved for the menu button went with the button (v7.23). */
 
 /* Your day scrubber (hover / tap / arrow keys) */
 .sky-day-chart svg{cursor:crosshair;touch-action:pan-y}

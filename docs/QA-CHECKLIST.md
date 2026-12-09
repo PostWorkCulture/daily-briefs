@@ -137,6 +137,9 @@ After every material change, report: Missing; Unexpectedly changed; Newly added;
 - [ ] No Anthropic/OpenAI dependency or paid API requirement.
 - [ ] No private calendar URL committed.
 - [ ] Morning workflow and protected validations pass.
+- [ ] Before today's edition (or after a failed one), Your day shows no hourly line or rain band from yesterday, only the "not in this edition yet" note.
+- [ ] Home Local news, Sweden and AI tiles list exactly what the News and AI pages list; no story appears twice in AI.
+- [ ] `index.html` cache tags changed for every edited CSS/JS file.
 - [ ] Full refresh targets 05:00 Europe/London across GMT and BST, retries only while the edition is stale, and skips once both profiles are current.
 - [ ] Live site resolves after deployment.
 

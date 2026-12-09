@@ -4,6 +4,7 @@ import html
 import hashlib
 import json
 import re
+import time
 from io import BytesIO
 from pathlib import Path
 from urllib.parse import quote, urljoin, urlparse
@@ -321,6 +322,37 @@ def osm_wikidata_id(location: str, county: str = "") -> str:
     return ""
 
 
+def commons_get(params: dict, attempts: int = 3) -> requests.Response:
+    """Commons API request that waits and retries when Wikimedia throttles (HTTP 429)
+    or briefly fails (5xx). 7-8 Dec 2026: the runner found no Chillingham photo while
+    the same lookup worked elsewhere, so a throttled request must not end the search."""
+    for attempt in range(attempts):
+        r = requests.get(COMMONS_API, params=params, headers=UA, timeout=20)
+        code = r.status_code if isinstance(getattr(r, "status_code", None), int) else 200
+        if code != 429 and code < 500:
+            break
+        if attempt < attempts - 1:
+            try:
+                wait = float(r.headers.get("Retry-After") or 0)
+            except ValueError:
+                wait = 0
+            time.sleep(min(max(wait, 2 * (attempt + 1)), 10))
+    r.raise_for_status()
+    return r
+
+
+WIKIDATA_BOILERPLATE = re.compile(r"\s*\bWikidata has entry\b.*$", re.I)
+
+
+def photo_alt(desc: str, place: str, county: str) -> str:
+    """A short description of the photo; Commons template text (e.g. "Wikidata has entry
+    ... with data related to this item") is dropped, and the place is the fallback."""
+    text = WIKIDATA_BOILERPLATE.sub("", clean(desc or "")).strip(" .,;")
+    if len(text) < 8 or len(text) > 160:
+        return f"{place}, {county}"
+    return text
+
+
 def commons_file_photo(filename: str, place: str, county: str) -> dict | None:
     params = {
         "action": "query",
@@ -331,8 +363,7 @@ def commons_file_photo(filename: str, place: str, county: str) -> dict | None:
         "format": "json",
         "origin": "*",
     }
-    r = requests.get(COMMONS_API, params=params, headers=UA, timeout=20)
-    r.raise_for_status()
+    r = commons_get(params)
     for page in ((r.json().get("query") or {}).get("pages") or {}).values():
         info = (page.get("imageinfo") or [{}])[0]
         if info.get("mime") not in {"image/jpeg", "image/png", "image/webp"}:
@@ -412,8 +443,7 @@ def exact_commons_photo(location: str, town: str = "", county: str = "") -> dict
                 "format": "json",
                 "origin": "*",
             }
-            r = requests.get(COMMONS_API, params=params, headers=UA, timeout=20)
-            r.raise_for_status()
+            r = commons_get(params)
             pages = (r.json().get("query") or {}).get("pages", {})
             for page in pages.values():
                 info = (page.get("imageinfo") or [{}])[0]
@@ -456,7 +486,7 @@ def exact_commons_photo(location: str, town: str = "", county: str = "") -> dict
             "src": info.get("thumburl") or info.get("url"),
             "page": "https://commons.wikimedia.org/wiki/File:" + quote(filename.replace(" ", "_"), safe="()_,.-"),
             "credit": " · ".join(x for x in (artist, licence) if x),
-            "alt": desc or f"{town or place}, {county or 'England'}",
+            "alt": photo_alt(desc, town or place, county or "England"),
         }
     return None
 

@@ -41,10 +41,24 @@
     return d;
   }
 
+  function lastSundayOfMarch(year) {
+    const d = new Date(year, 2, 31);
+    d.setDate(31 - d.getDay());
+    return d;
+  }
+
+  // UK clocks go forward on the last Sunday of March and back on the last Sunday
+  // of October. 9 Dec 2026: the March change was never shown. The returned date
+  // carries `direction` ('forward' | 'back').
   function nextClockChange(today = new Date()) {
     const now = startOfDay(today);
-    let date = lastSundayOfOctober(now.getFullYear());
-    if (date < now) date = lastSundayOfOctober(now.getFullYear() + 1);
+    const year = now.getFullYear();
+    const next = [
+      [lastSundayOfMarch(year), 'forward'], [lastSundayOfOctober(year), 'back'],
+      [lastSundayOfMarch(year + 1), 'forward']
+    ].find(([d]) => d >= now);
+    const date = next[0];
+    date.direction = next[1];
     return date;
   }
 
@@ -308,7 +322,7 @@
       },
       {
         date: clocks,
-        html: `<article class="home-reminder-card clocks has-art">${reminderArtwork(REMINDER_ART.clocks)}${reminderCopy(`<div class="home-reminder-top"><span class="home-reminder-icon">◷</span><span>Clocks change</span></div><strong>Clocks go back</strong><b>${clockDays === 0 ? 'Today' : clockDays === 1 ? 'Tomorrow' : `${clockDays} days to go`}</b><small>${fmtDate(clocks)} · back one hour</small>`)}</article>`
+        html: `<article class="home-reminder-card clocks has-art">${reminderArtwork(REMINDER_ART.clocks)}${reminderCopy(`<div class="home-reminder-top"><span class="home-reminder-icon">◷</span><span>Clocks change</span></div><strong>Clocks go ${clocks.direction}</strong><b>${clockDays === 0 ? 'Today' : clockDays === 1 ? 'Tomorrow' : `${clockDays} days to go`}</b><small>${fmtDate(clocks)} · ${clocks.direction} one hour</small>`)}</article>`
       },
       {
         date: festive.date,

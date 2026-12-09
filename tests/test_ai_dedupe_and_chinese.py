@@ -39,6 +39,19 @@ class AiDedupeTests(unittest.TestCase):
         ]
         self.assertEqual(len(refresh.dedupe_ai_stories(items)), 1)
 
+    def test_reworded_reports_of_one_story_appear_once(self) -> None:
+        # 8 Dec 2026: four outlets, four verbs; all four were published.
+        items = [
+            item("Anthropic bans Claude from work that could break encryption", "2026-12-08"),
+            item("Anthropic blocks Claude from cybersecurity research that could crack encryption", "2026-12-08"),
+            item("Anthropic bans Claude usage for cracking 'widely used cryptography'", "2026-12-08"),
+            item("Anthropic bars use of Claude to develop encryption-breaking methods", "2026-12-08"),
+            item("Anthropic Locks Down Claude to Block AI-Assisted Codebreaking", "2026-12-08"),
+            item("Using Claude to find a new dwarf planet candidate in public telescope data", "2026-12-08"),
+        ]
+        titles = [x["title"] for x in refresh.dedupe_ai_stories(items)]
+        self.assertEqual(titles, [items[0]["title"], items[5]["title"]])
+
     def test_different_stories_about_one_company_are_kept(self) -> None:
         items = [
             item("Anthropic makes Code Review generally available, with $50,000 in credits attached"),
