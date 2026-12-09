@@ -38,30 +38,30 @@
         "low": 11,
         "summary": "Overcast",
         "condition": "Overcast",
-        "rainChance": 30,
+        "rainChance": 4,
         "source": "Met Office"
       },
       {
         "date": "2026-12-10",
-        "high": 13,
+        "high": 12,
         "low": 6,
-        "summary": "Light rain",
-        "condition": "Light rain",
-        "rainChance": 90,
+        "summary": "Overcast",
+        "condition": "Overcast",
+        "rainChance": 95,
         "source": "Met Office"
       },
       {
         "date": "2026-12-11",
         "high": 8,
-        "low": 0,
+        "low": -1,
         "summary": "Sunny",
         "condition": "Sunny",
-        "rainChance": 70,
+        "rainChance": 60,
         "source": "Met Office"
       },
       {
         "date": "2026-12-12",
-        "high": 9,
+        "high": 10,
         "low": 8,
         "summary": "Light rain",
         "condition": "Light rain",
@@ -71,7 +71,7 @@
       {
         "date": "2026-12-13",
         "high": 10,
-        "low": 6,
+        "low": 7,
         "summary": "Cloudy",
         "condition": "Cloudy",
         "rainChance": 50,
@@ -79,20 +79,20 @@
       },
       {
         "date": "2026-12-14",
-        "high": 12,
-        "low": 10,
+        "high": 13,
+        "low": 11,
         "summary": "Light rain",
         "condition": "Light rain",
-        "rainChance": 60,
+        "rainChance": 70,
         "source": "Met Office"
       },
       {
         "date": "2026-12-15",
         "high": 13,
-        "low": 12,
-        "summary": "Cloudy",
-        "condition": "Cloudy",
-        "rainChance": 40,
+        "low": 11,
+        "summary": "Overcast",
+        "condition": "Overcast",
+        "rainChance": 30,
         "source": "Met Office"
       }
     ],
@@ -136,31 +136,36 @@
         "time": "17:00",
         "temp": 12,
         "rainChance": 20,
-        "condition": "Overcast"
+        "condition": "Overcast",
+        "earlier": true
       },
       {
         "time": "18:00",
         "temp": 12,
         "rainChance": 4,
-        "condition": "Overcast"
+        "condition": "Overcast",
+        "earlier": true
       },
       {
         "time": "19:00",
         "temp": 12,
         "rainChance": 20,
-        "condition": "Overcast"
+        "condition": "Overcast",
+        "earlier": true
       },
       {
         "time": "20:00",
         "temp": 12,
         "rainChance": 30,
-        "condition": "Overcast"
+        "condition": "Overcast",
+        "earlier": true
       },
       {
         "time": "21:00",
         "temp": 12,
         "rainChance": 4,
-        "condition": "Overcast"
+        "condition": "Overcast",
+        "earlier": true
       },
       {
         "time": "22:00",
@@ -172,13 +177,13 @@
         "time": "23:00",
         "temp": 12,
         "rainChance": 4,
-        "condition": "Cloudy"
+        "condition": "Overcast"
       }
     ],
     "hourlyDate": "2026-12-09",
     "bestOutdoor": {
       "label": "Good outdoor day",
-      "detail": "Overcast · rain chance around 30%",
+      "detail": "Overcast · rain chance around 4%",
       "source": "Met Office"
     },
     "source": "Met Office",
