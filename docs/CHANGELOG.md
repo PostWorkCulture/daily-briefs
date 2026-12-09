@@ -1,3 +1,8 @@
+## 9 December 2026: Docs brought back in line with v7.26
+
+- **`DESIGN.md`**: removed stale descriptions that contradicted the brief (dateline time, footer refresh line, Birthday tile span, menu button shown as live); Sofia's `Hi Sofia` added; the second Coming up row is labelled as its surface. **`docs/QA-CHECKLIST.md`**: footer has no refresh time; full refresh targets 05:00 (not 06:00). **`docs/PROJECT-INSTRUCTIONS.md`**: now matches `AGENTS.md` (reads CLAUDE.md and DESIGN.md; Live briefs output). **`CLAUDE.md`**: doc roles, local-PC working notes, test count, and the open items from a full review (late GitHub schedule, broken local task path, front-end bugs). No build change.
+- **Conflict noted, not changed**: the AGENTS.md hard rule still opens "Jobs belong only in Career" although Career was removed on 24 September; the rest of the rule is correct. Left for Pete.
+
 ## 9 December 2026: Arsenal latest result stuck on Brentford (2 Dec); unpushed 13 Nov work landed
 
 - **Problem (found in a full review)**: since 6 December every edition carried `arsenal.lastResult` forward, so Pete's brief still showed Brentford 1–1 (2 Dec) instead of Tottenham Hotspur 1–1 Arsenal (6 Dec). ESPN returned no completed matches, so the stadium could only come from the previous edition's next-fixture card; the 6 Dec evening run already had a next fixture of Real Madrid, so that reuse never matched again and the result stayed incomplete (no stadium, so no summary) for good.

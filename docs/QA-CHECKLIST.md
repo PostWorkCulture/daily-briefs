@@ -39,7 +39,7 @@ After every material change, report: Missing; Unexpectedly changed; Newly added;
 - [ ] v7 Living sky: the full-page gradient follows time of day and the written Met Office condition (pre-dawn indigo, sunrise amber, overcast grey-blue, dusk warm, night near-black) and every tile picks up its tint; greeting, date and tile titles stay light and readable on every sky.
 - [ ] Header shows the date and the edition name (e.g. `Morning edition`, no time), then the huge light Geist greeting (`Good morning/afternoon/evening, Pete`; v7.19: `Hi Sofia` for Sofia), then the template summary (weather + first calendar event + next Arsenal game for Pete only).
 - [ ] Your day line runs 06:00–midnight: real Met Office hourly temperatures only (an honest note when absent), sunrise/sunset labels, timed calendar events as bands, wettest window hatched only from written rain/shower conditions, bin day and birthday markers, pulsing now dot.
-- [ ] Home order (v7.10): header, Your day, Weather (2×2), Today (2×1), Coming up, Arsenal (Pete only), Local news (full), Geography (full), AI, Sweden (Sofia only), TV Picks (3, full), Dida, footer (fact of the day, refresh time).
+- [ ] Home order (v7.10): header, Your day, Weather (2×2), Today (2×1), Coming up, Arsenal (Pete only), Local news (full), Geography (full), AI, Sweden (Sofia only), TV Picks (3, full), Dida, footer (fact of the day only, no refresh time since v7.24). Later order changes (v7.16 Geography above AI, v7.20 Sweden above AI, v7.21 AI last for Sofia) are in the master brief.
 - [ ] Geography shows the same 3 questions for Pete and Sofia, a new set each London day; a tap reveals the right answer, an explanation and a working Wikipedia link; answers survive a reload; `python -m unittest tests.test_geo_quiz` passes. Markets and UK News do not appear.
 - [ ] Bento grid: 4 columns desktop, 2 at ≤820 px, 1 at ≤560 px; frosted tiles with 24 px radius and a faint 1 px edge.
 - [ ] Tapping a tile (or its title button) opens a detail sheet; Esc, the close button or the backdrop closes it and returns every moved control (calendar filters, Coming up cards, England extremes, TV feedback) to its tile.
@@ -137,7 +137,7 @@ After every material change, report: Missing; Unexpectedly changed; Newly added;
 - [ ] No Anthropic/OpenAI dependency or paid API requirement.
 - [ ] No private calendar URL committed.
 - [ ] Morning workflow and protected validations pass.
-- [ ] Full refresh targets 06:00 Europe/London across GMT and BST, retries only while the edition is stale, and skips once both profiles are current.
+- [ ] Full refresh targets 05:00 Europe/London across GMT and BST, retries only while the edition is stale, and skips once both profiles are current.
 - [ ] Live site resolves after deployment.
 
 ## Sign-off
