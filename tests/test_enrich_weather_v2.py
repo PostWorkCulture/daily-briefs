@@ -60,6 +60,15 @@ class EnglandPlaceTests(unittest.TestCase):
         )
         self.assertIn("Warcop", photo["alt"])
 
+    def test_bridgefoot_is_the_cumbrian_village_with_exact_place_photo(self):
+        self.assertEqual(england_place("Bridgefoot"), ("Bridgefoot", "Cumbria"))
+        photo = exact_commons_photo("Bridgefoot", "Bridgefoot", "Cumbria")
+        self.assertEqual(
+            photo["page"],
+            "https://commons.wikimedia.org/wiki/File:The_main_road_through_Bridgefoot_-_geograph.org.uk_-_4249358.jpg",
+        )
+        self.assertIn("Bridgefoot", photo["alt"])
+
     def test_spadeadam_has_verified_exact_place_photo(self):
         self.assertEqual(england_place("Spadeadam No 2"), ("Spadeadam", "Cumberland"))
         photo = exact_commons_photo("Spadeadam No 2", "Spadeadam", "Cumberland")

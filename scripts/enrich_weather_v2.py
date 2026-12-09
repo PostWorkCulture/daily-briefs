@@ -72,6 +72,12 @@ KNOWN_PHOTOS = {
         "credit": "Ben Brooksbank · CC BY-SA 2.0",
         "alt": "Entrance to RAF Spadeadam in Cumberland, England",
     },
+    "bridgefoot": {
+        "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/The_main_road_through_Bridgefoot_-_geograph.org.uk_-_4249358.jpg?width=1600",
+        "page": "https://commons.wikimedia.org/wiki/File:The_main_road_through_Bridgefoot_-_geograph.org.uk_-_4249358.jpg",
+        "credit": "Graham Robson · CC BY-SA 2.0",
+        "alt": "The main road through Bridgefoot, Cumbria, England",
+    },
 }
 
 KNOWN_ENGLISH_PLACES = {
@@ -94,6 +100,9 @@ KNOWN_ENGLISH_PLACES = {
     "heathrow": ("Heathrow", "Greater London"),
     "kew": ("Kew", "Greater London"),
     "spadeadam": ("Spadeadam", "Cumberland"),
+    # Met Office lists it under North West England; OSM's first "Bridgefoot" is in Angus, Scotland
+    # and the station link opens St. Bees Head, so neither lookup can confirm it.
+    "bridgefoot": ("Bridgefoot", "Cumbria"),
 }
 
 ENGLAND_REGION_IDS = {

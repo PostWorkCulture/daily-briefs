@@ -241,6 +241,20 @@
 - **Tests**: `tests/test_uk_positive_news.py` deleted; TV, Local, carry-forward and Met Office hourly tests updated/added. 200 Python tests pass; Node test passes.
 - **Known**: the committed data is the 18 November edition (the morning refresh has not published since); `validate_brief.py` and the Fun sale-card UI assertion fail on that stale data both before and after this change.
 
+## 13 November 2026: Yesterday in England could not place Bridgefoot; 5 wild facts added
+
+- **Problem (found in the daily check)**: the 13 November edition carried yesterday's England extremes forward ("England town/county could not be verified for Bridgefoot"). The Met Office listed Bridgefoot (North West England) as the coldest place at -4.6°C, but its station link opens the St. Bees Head page (name mismatch, rightly rejected) and OpenStreetMap's first "Bridgefoot" is in Angus, Scotland.
+- **`scripts/enrich_weather_v2.py`**: `Bridgefoot` → `("Bridgefoot", "Cumbria")` in `KNOWN_ENGLISH_PLACES`, with a verified exact-place photo (`The main road through Bridgefoot - geograph.org.uk - 4249358.jpg`, Graham Robson · CC BY-SA 2.0, geotagged 54.649, -3.465, the Cumbrian village). New test in `tests/test_enrich_weather_v2.py`.
+- **Facts: add 5 wild facts** (each source opened; each Commons image checked as existing, freely licensed and at least 2,200 × 1,000):
+  - `micronesia-nan-madol-basalt-islet-city` (UNESCO WHC 1503; Uhooep, CC BY-SA 4.0)
+  - `yemen-shibam-mud-brick-skyscrapers` (UNESCO WHC 192; Ala Askool, CC BY-SA 4.0)
+  - `poland-wieliczka-salt-carved-chapels` (UNESCO WHC 32; Arian Zwegers, CC BY 2.0)
+  - `benin-ganvie-stilt-village-we-survived` (AFD; Dr. Ondřej Havelka, CC BY-SA 4.0)
+  - `mali-djenne-largest-mud-building` (Guinness World Records; Ralf Steinberger, CC BY 2.0)
+- **Wild reserve**: 5 → 10 unused (101 human-first unused overall). The 12 November catalogue audit (missing or undersized Commons images on most older unused facts) still awaits Pete's decision.
+- **Validation**: 198/198 tests; `validate_brief.py` passes.
+- **Note (9 December 2026)**: this commit was made on 13 November but never pushed; it was rebased onto v7.26 on 9 December.
+
 ## 12 November 2026: Around the world showed the wrong photo; 5 wild facts added
 
 - **Problem (found in the daily check)**: since 6 November every Around the world card has shown the Skellig Michael photo from 5 November. The Commons files named for 6–12 November (Valencia Fallas, Namur stilts, Día de Muertos, Qeswachaka, Qoyllur Rit'i, Kumbh Mela, Kalbelia) do not exist. When the download failed, `cache_world_fact_image()` kept the previous `assets/scenery/world-fact.webp` without a warning.
