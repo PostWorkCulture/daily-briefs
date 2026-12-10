@@ -27,22 +27,22 @@
   },
   "weather": {
     "temp": "11°",
-    "summary": "Cloudy",
-    "condition": "Cloudy",
-    "currentRainChance": 30,
+    "summary": "Light rain",
+    "condition": "Light rain",
+    "currentRainChance": 60,
     "daily": [
       {
         "date": "2026-12-10",
-        "high": 12,
+        "high": 13,
         "low": 6,
         "summary": "Cloudy",
         "condition": "Cloudy",
-        "rainChance": 40,
+        "rainChance": 10,
         "source": "Met Office"
       },
       {
         "date": "2026-12-11",
-        "high": 7,
+        "high": 8,
         "low": -3,
         "summary": "Sunny",
         "condition": "Sunny",
@@ -51,8 +51,8 @@
       },
       {
         "date": "2026-12-12",
-        "high": 9,
-        "low": 9,
+        "high": 10,
+        "low": 8,
         "summary": "Overcast",
         "condition": "Overcast",
         "rainChance": 60,
@@ -60,11 +60,11 @@
       },
       {
         "date": "2026-12-13",
-        "high": 11,
-        "low": 6,
+        "high": 10,
+        "low": 7,
         "summary": "Cloudy",
         "condition": "Cloudy",
-        "rainChance": 50,
+        "rainChance": 70,
         "source": "Met Office"
       },
       {
@@ -78,11 +78,11 @@
       },
       {
         "date": "2026-12-15",
-        "high": 13,
+        "high": 14,
         "low": 11,
         "summary": "Overcast",
         "condition": "Overcast",
-        "rainChance": 50,
+        "rainChance": 40,
         "source": "Met Office"
       },
       {
@@ -95,42 +95,11 @@
         "source": "Met Office"
       }
     ],
-    "hourly": [
-      {
-        "time": "19:00",
-        "temp": 11,
-        "rainChance": 20,
-        "condition": "Cloudy"
-      },
-      {
-        "time": "20:00",
-        "temp": 11,
-        "rainChance": 30,
-        "condition": "Cloudy"
-      },
-      {
-        "time": "21:00",
-        "temp": 11,
-        "rainChance": 10,
-        "condition": "Cloudy"
-      },
-      {
-        "time": "22:00",
-        "temp": 11,
-        "rainChance": 10,
-        "condition": "Cloudy"
-      },
-      {
-        "time": "23:00",
-        "temp": 11,
-        "rainChance": 40,
-        "condition": "Cloudy"
-      }
-    ],
+    "hourly": [],
     "hourlyDate": "2026-12-10",
     "bestOutdoor": {
-      "label": "Drier spells likely best",
-      "detail": "Cloudy · peak rain chance around 40%",
+      "label": "Good outdoor day",
+      "detail": "Cloudy · rain chance around 10%",
       "source": "Met Office"
     },
     "source": "Met Office",
