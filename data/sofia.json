@@ -1,77 +1,67 @@
 {
-  "updatedLabel": "Wednesday, 9 December 2026 · refreshed 5:44pm",
+  "updatedLabel": "Thursday, 10 December 2026 · refreshed 7:24pm",
   "edition": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "slot": "evening",
     "label": "Evening edition",
-    "publishedAt": "2026-12-09T17:44:46.386782+00:00"
+    "publishedAt": "2026-12-10T19:24:03.943198+00:00"
   },
   "worldFact": {
-    "id": "mali-djenne-largest-mud-building",
+    "id": "noh-theatre-masked-drama",
     "editorialPriority": "human-first",
-    "category": "Community-rebuilt record",
-    "country": "Mali",
-    "place": "Great Mosque of Djenné",
-    "source": "Guinness World Records",
-    "sourceUrl": "https://www.guinnessworldrecords.com/world-records/largest-mud-building",
-    "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Annual_repair_of_the_world%27s_largest_mud_brick_building_the_Great_Mosque_of_Djenn%C3%A9_in_Mali._(32088227574).jpg?width=2400",
-    "imagePage": "https://commons.wikimedia.org/wiki/File:Annual_repair_of_the_world%27s_largest_mud_brick_building_the_Great_Mosque_of_Djenn%C3%A9_in_Mali._(32088227574).jpg",
-    "photoCredit": "Ralf Steinberger · CC BY 2.0",
-    "fact": "The Great Mosque of Djenné in Mali is the largest mud building in the world, 100 m long and 40 m wide, and because rain wears it away it has to be re-rendered every single year.",
-    "locationContext": "Djenné, Mopti Region · Mali",
-    "editorialBoost": "wild",
-    "date": "2026-12-09",
-    "sequence": 101,
-    "localImage": "assets/scenery/world-fact.webp?v=91d2373b7155",
+    "category": "Classical masked drama",
+    "country": "Japan",
+    "place": "Noh theatre",
+    "source": "UNESCO Intangible Cultural Heritage",
+    "sourceUrl": "https://ich.unesco.org/en/RL/nogaku-theatre-00012",
+    "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Stage_of_the_Kyoto-Kanze_Noh_and_Kyogen_theatre_(48885678827).jpg?width=2400",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Stage_of_the_Kyoto-Kanze_Noh_and_Kyogen_theatre_(48885678827).jpg",
+    "photoCredit": "Maarten Heerlien from Voorschoten, The Netherlands · CC BY 2.0",
+    "fact": "Noh drama uses carved wooden masks, stylised gliding footsteps, and poetic chanting to evoke supernatural tales on a minimalist cypress-wood stage.",
+    "locationContext": "Tokyo and Kyoto · Japan",
+    "date": "2026-12-10",
+    "sequence": 102,
+    "localImage": "assets/scenery/world-fact.webp?v=257f86d690bb",
     "imageWidth": 1920,
-    "imageHeight": 1277
+    "imageHeight": 1440
   },
   "weather": {
-    "temp": "12°",
-    "summary": "Overcast",
-    "condition": "Overcast",
-    "currentRainChance": 4,
+    "temp": "11°",
+    "summary": "Cloudy",
+    "condition": "Cloudy",
+    "currentRainChance": 30,
     "daily": [
-      {
-        "date": "2026-12-09",
-        "high": 12,
-        "low": 11,
-        "summary": "Overcast",
-        "condition": "Overcast",
-        "rainChance": 4,
-        "source": "Met Office"
-      },
       {
         "date": "2026-12-10",
         "high": 12,
         "low": 6,
-        "summary": "Overcast",
-        "condition": "Overcast",
-        "rainChance": 95,
+        "summary": "Cloudy",
+        "condition": "Cloudy",
+        "rainChance": 40,
         "source": "Met Office"
       },
       {
         "date": "2026-12-11",
-        "high": 8,
-        "low": -1,
+        "high": 7,
+        "low": -3,
         "summary": "Sunny",
         "condition": "Sunny",
-        "rainChance": 60,
+        "rainChance": 90,
         "source": "Met Office"
       },
       {
         "date": "2026-12-12",
-        "high": 10,
-        "low": 8,
-        "summary": "Light rain",
-        "condition": "Light rain",
-        "rainChance": 70,
+        "high": 9,
+        "low": 9,
+        "summary": "Overcast",
+        "condition": "Overcast",
+        "rainChance": 60,
         "source": "Met Office"
       },
       {
         "date": "2026-12-13",
-        "high": 10,
-        "low": 7,
+        "high": 11,
+        "low": 6,
         "summary": "Cloudy",
         "condition": "Cloudy",
         "rainChance": 50,
@@ -80,10 +70,10 @@
       {
         "date": "2026-12-14",
         "high": 13,
-        "low": 11,
-        "summary": "Light rain",
-        "condition": "Light rain",
-        "rainChance": 70,
+        "low": 12,
+        "summary": "Cloudy",
+        "condition": "Cloudy",
+        "rainChance": 40,
         "source": "Met Office"
       },
       {
@@ -92,98 +82,55 @@
         "low": 11,
         "summary": "Overcast",
         "condition": "Overcast",
-        "rainChance": 30,
+        "rainChance": 50,
+        "source": "Met Office"
+      },
+      {
+        "date": "2026-12-16",
+        "high": 12,
+        "low": 8,
+        "summary": "Light rain",
+        "condition": "Light rain",
+        "rainChance": 40,
         "source": "Met Office"
       }
     ],
     "hourly": [
       {
-        "time": "12:00",
-        "temp": 12,
-        "rainChance": 20,
-        "condition": "Overcast",
-        "earlier": true
-      },
-      {
-        "time": "13:00",
-        "temp": 12,
-        "rainChance": 50,
-        "condition": "Overcast",
-        "earlier": true
-      },
-      {
-        "time": "14:00",
-        "temp": 12,
-        "rainChance": 10,
-        "condition": "Overcast",
-        "earlier": true
-      },
-      {
-        "time": "15:00",
-        "temp": 12,
-        "rainChance": 10,
-        "condition": "Overcast",
-        "earlier": true
-      },
-      {
-        "time": "16:00",
-        "temp": 12,
-        "rainChance": 10,
-        "condition": "Overcast",
-        "earlier": true
-      },
-      {
-        "time": "17:00",
-        "temp": 12,
-        "rainChance": 20,
-        "condition": "Overcast",
-        "earlier": true
-      },
-      {
-        "time": "18:00",
-        "temp": 12,
-        "rainChance": 4,
-        "condition": "Overcast",
-        "earlier": true
-      },
-      {
         "time": "19:00",
-        "temp": 12,
+        "temp": 11,
         "rainChance": 20,
-        "condition": "Overcast",
-        "earlier": true
+        "condition": "Cloudy"
       },
       {
         "time": "20:00",
-        "temp": 12,
+        "temp": 11,
         "rainChance": 30,
-        "condition": "Overcast",
-        "earlier": true
+        "condition": "Cloudy"
       },
       {
         "time": "21:00",
-        "temp": 12,
-        "rainChance": 4,
-        "condition": "Overcast",
-        "earlier": true
+        "temp": 11,
+        "rainChance": 10,
+        "condition": "Cloudy"
       },
       {
         "time": "22:00",
-        "temp": 12,
-        "rainChance": 4,
-        "condition": "Overcast"
+        "temp": 11,
+        "rainChance": 10,
+        "condition": "Cloudy"
       },
       {
         "time": "23:00",
-        "temp": 12,
-        "rainChance": 4,
-        "condition": "Overcast"
+        "temp": 11,
+        "rainChance": 40,
+        "condition": "Cloudy"
       }
     ],
-    "hourlyDate": "2026-12-09",
+    "hourlyDate": "2026-12-10",
     "bestOutdoor": {
-      "label": "Good outdoor day",
-      "detail": "Overcast · rain chance around 4%",
+      "label": "Drier spells likely best",
+      "detail": "Cloudy · peak rain chance around 40%",
       "source": "Met Office"
     },
     "source": "Met Office",
@@ -191,37 +138,37 @@
     "location": "West Molesey, KT8 2LE",
     "forecastPoint": "Hampton W Wks",
     "yesterdayExtremes": {
-      "dateLabel": "Sunday 6 December 2026",
+      "dateLabel": "Wednesday 9 December 2026",
       "source": "Met Office",
       "sourceUrl": "https://weather.metoffice.gov.uk/observations/weather-extremes",
       "hot": {
-        "location": "Scilly: St Marys Airport",
-        "town": "Scilly",
-        "county": "Isles of Scilly",
+        "location": "Swanage",
+        "town": "Swanage",
+        "county": "Dorset",
         "country": "England",
-        "displayLocation": "Scilly, Isles of Scilly",
-        "value": "12.9°C",
+        "displayLocation": "Swanage, Dorset",
+        "value": "14.8°C",
         "photo": {
-          "src": "assets/weather-extremes/hot.webp?v=ae5ed4e1c63b",
-          "page": "https://commons.wikimedia.org/wiki/File:Isles_of_Scilly_NASA.jpg",
-          "credit": "ISS Crew Earth Observations experiment and the Image Science & Analysis Laboratory, Johnson Space Center · Public domain",
-          "alt": "Scilly, Isles of Scilly",
+          "src": "assets/weather-extremes/hot.webp?v=9ed084ed26c0",
+          "page": "https://commons.wikimedia.org/wiki/File:60163_Tornado,_16_June_2010.jpg",
+          "credit": "slideshow bob from Poole, UK · CC BY-SA 2.0",
+          "alt": "Swanage, Dorset",
           "width": 1600,
           "height": 900
         }
       },
       "cold": {
-        "location": "Kielder Castle",
-        "town": "Kielder",
-        "county": "Northumberland",
+        "location": "Manston",
+        "town": "Manston",
+        "county": "Kent",
         "country": "England",
-        "displayLocation": "Kielder, Northumberland",
-        "value": "-0.6°C",
+        "displayLocation": "Manston, Kent",
+        "value": "7.0°C",
         "photo": {
-          "src": "assets/weather-extremes/cold.webp?v=1d24ed8ba8e7",
-          "page": "https://commons.wikimedia.org/wiki/File:Kielder_water_uk_-_panoramio.jpg",
-          "credit": "Jim Walton · CC BY 3.0",
-          "alt": "Kielder Water in Kielder, Northumberland",
+          "src": "assets/weather-extremes/cold.webp?v=69eb3a97b047",
+          "page": "https://commons.wikimedia.org/wiki/File:Scaled_Composites_Virgin_Atlantic_Global_Flyer_%E2%80%98N277SF%E2%80%99_(51219806695).jpg",
+          "credit": "Alan Wilson from Peterborough, Cambs, UK · CC BY-SA 2.0",
+          "alt": "Manston, Kent",
           "width": 1600,
           "height": 900
         }
@@ -229,21 +176,6 @@
     }
   },
   "calendar": [
-    {
-      "title": "Playball - PU 3.45PM (main playground)",
-      "summary": "",
-      "url": "",
-      "start": "2026-12-08T00:00:00+00:00",
-      "end": "2026-12-09T00:00:00+00:00",
-      "date": "2026-12-08",
-      "time": "All day",
-      "allDay": true,
-      "color": "#ff887c",
-      "colorId": "4",
-      "googleEventId": "07p6b7rk3kikg3q6492ks4bkua_R20261201",
-      "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
     {
       "title": "Crafts - PU 4.15PM (reception)",
       "summary": "",
@@ -350,21 +282,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "XMAS BREAK",
-      "summary": "",
-      "url": "",
-      "start": "2026-12-21T00:00:00+00:00",
-      "end": "2027-01-01T00:00:00+00:00",
-      "date": "2026-12-21",
-      "time": "All day",
-      "allDay": true,
-      "color": null,
-      "colorId": null,
-      "googleEventId": "6o0e4m1jmitqlmslvre7r3rbf6",
-      "calendarColorSource": "calendar-default",
-      "feed": "4886e929"
-    },
-    {
       "title": "Pete Office",
       "summary": "",
       "url": "",
@@ -377,6 +294,21 @@
       "colorId": "2",
       "googleEventId": "2qhtko3pett9rat8mhqjbjl1vi",
       "calendarColorSource": "google",
+      "feed": "4886e929"
+    },
+    {
+      "title": "XMAS BREAK",
+      "summary": "",
+      "url": "",
+      "start": "2026-12-21T00:00:00+00:00",
+      "end": "2027-01-01T00:00:00+00:00",
+      "date": "2026-12-21",
+      "time": "All day",
+      "allDay": true,
+      "color": null,
+      "colorId": null,
+      "googleEventId": "6o0e4m1jmitqlmslvre7r3rbf6",
+      "calendarColorSource": "calendar-default",
       "feed": "4886e929"
     },
     {
@@ -500,21 +432,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "Clara's b-day party",
-      "summary": "",
-      "url": "",
-      "start": "2027-01-03T00:00:00+00:00",
-      "end": "2027-01-04T00:00:00+00:00",
-      "date": "2027-01-03",
-      "time": "All day",
-      "allDay": true,
-      "color": "#dbadff",
-      "colorId": "3",
-      "googleEventId": "ccrm6dr560oj0b9k70s30b9kccojibb164om8bb16krm6or3cpgjee35cg",
-      "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
-    {
       "title": "Football 10-11am",
       "summary": "",
       "url": "",
@@ -526,6 +443,21 @@
       "color": "#51b749",
       "colorId": "10",
       "googleEventId": "cks68cpgcdh36b9h6sqmab9k6ssjebb168om6b9h61gjaohmc4o3ee1pcg",
+      "calendarColorSource": "google",
+      "feed": "4886e929"
+    },
+    {
+      "title": "Clara's b-day party",
+      "summary": "",
+      "url": "",
+      "start": "2027-01-03T00:00:00+00:00",
+      "end": "2027-01-04T00:00:00+00:00",
+      "date": "2027-01-03",
+      "time": "All day",
+      "allDay": true,
+      "color": "#dbadff",
+      "colorId": "3",
+      "googleEventId": "ccrm6dr560oj0b9k70s30b9kccojibb164om8bb16krm6or3cpgjee35cg",
       "calendarColorSource": "google",
       "feed": "4886e929"
     },
@@ -861,60 +793,47 @@
     }
   ],
   "lead": {
-    "title": "Gudmundsson welcomes Swedish media legend to Elland Road",
+    "title": "Minding the Fault Lines: What Sweden Offers UK Information Defence",
     "summary": "",
-    "meta": "Wed 9 Dec",
-    "publishedAt": "2026-12-09T16:14:22+00:00",
-    "source": "Leeds United | Official Website",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVmVmdnJ0Q0xXNDJGbEEzWWYxSzJfdHhGckNLdUltTWxoNXUtZ25kQU1RVjFXZkFlZXhoT1h6cGgtTFNOek5WWi04MXpiNnkweFJnRkgybVFVUk11TEpHOW9leFRjV2kyMTVXQlhYb2tvdDRrU25yQV84SDFtVTZuU0gwNWZ5R0VyZ01tUlRmS0lDRDY0UTdV?oc=5",
+    "meta": "Thu 10 Dec",
+    "publishedAt": "2026-12-10T17:46:18+00:00",
+    "source": "Royal United Services Institute (RUSI)",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVl81OFZjcVlDaHdKUDFLclVpb1FiME9SMFJKYk5NeUtyMFVMWGtMWkt3cjBhMG5HMklUeEVXODlIbkdfNGx1cThVTVBQN3Z4YTE4TDZzbk90Q0pzNWsxX0Qyd01OUExsSVE3RUtrVzNSU1lnaUcweXN4YXlQYzhtam1RV2h5WTNXZ19qaHZ6aGJYZUVreHNLa2R1ZmppR1Zx?oc=5",
     "contentType": "article"
   },
   "interests": [
     {
-      "title": "Gudmundsson welcomes Swedish media legend to Elland Road",
+      "title": "Minding the Fault Lines: What Sweden Offers UK Information Defence",
       "summary": "",
-      "meta": "Wed 9 Dec",
-      "publishedAt": "2026-12-09T16:14:22+00:00",
-      "source": "Leeds United | Official Website",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVmVmdnJ0Q0xXNDJGbEEzWWYxSzJfdHhGckNLdUltTWxoNXUtZ25kQU1RVjFXZkFlZXhoT1h6cGgtTFNOek5WWi04MXpiNnkweFJnRkgybVFVUk11TEpHOW9leFRjV2kyMTVXQlhYb2tvdDRrU25yQV84SDFtVTZuU0gwNWZ5R0VyZ01tUlRmS0lDRDY0UTdV?oc=5",
+      "meta": "Thu 10 Dec",
+      "publishedAt": "2026-12-10T17:46:18+00:00",
+      "source": "Royal United Services Institute (RUSI)",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVl81OFZjcVlDaHdKUDFLclVpb1FiME9SMFJKYk5NeUtyMFVMWGtMWkt3cjBhMG5HMklUeEVXODlIbkdfNGx1cThVTVBQN3Z4YTE4TDZzbk90Q0pzNWsxX0Qyd01OUExsSVE3RUtrVzNSU1lnaUcweXN4YXlQYzhtam1RV2h5WTNXZ19qaHZ6aGJYZUVreHNLa2R1ZmppR1Zx?oc=5",
       "contentType": "article",
       "section": "Sweden"
     },
     {
-      "title": "Surbiton HMO appeal wins without parking obligation",
+      "title": "Kingston patients set for faster recovery folloiwng surgery as new equipment cuts waiting times",
       "summary": "",
-      "meta": "Tue 8 Dec",
-      "publishedAt": "2026-12-08T21:18:00+00:00",
-      "source": "Planning Geek",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lbmJmZjNYVVIzZ3VSbmYwOHRHeVhlVmNOVlU3MWtWMHhIVWxRU21kRFZhQlBEQ2FwUXR0LW5lLTBkb3VWVXJoaFBlbjVxX3MwZ0s3akxnS1F1amlESG9NaU5uYmNVWGM?oc=5",
+      "meta": "Thu 10 Dec",
+      "publishedAt": "2026-12-10T15:54:29+00:00",
+      "source": "Kingston Nub News",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNckZrMFJ4NjRLSkxnaE1sR08zdXJrTlBCMnM4TmdUYW13cXphRWVxYjZ1bFE1R3JYWmlOb3VPNGlRUmY2bnZXaE14Z0QtT0ZqM3R3VjhOd25iclNfQWVQbktpSERuM2RqVjZ3OVpIZkh2dXhPNmZuRTJ0endtd1A5SkNZRVZMTk1hYXllMVVvUWRvbVM0bDRZTWZlTDJnd2hocklzRjh2bDl5TXlBTEJuUmNIVWFBVm9mYXcxZFVHR1FaakFnWUt6QmxnM1F3U2VqODQ3R3dNZmVkdjQy?oc=5",
       "contentType": "article",
-      "localPublication": false,
+      "localPublication": true,
       "familyActivity": false,
       "homeArea": false,
       "section": "Local"
     },
     {
-      "title": "Global Eye",
-      "summary": "Award-winning investigations - revealing secrets, rooting out injustice, and exposing crime, corruption, and abuse. The biggest stories from BBC correspondents all over the world.",
-      "meta": "BBC Two · Available since Mon 7 Dec",
-      "source": "BBC Two",
-      "channel": "BBC Two",
-      "releaseDate": "2026-12-07",
-      "releaseDateLabel": "Available since Mon 7 Dec",
-      "url": "https://www.bbc.co.uk/programmes/m002j92n",
-      "badge": "Documentary",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/587/1467592.jpg",
-      "artworkAlt": "Global Eye programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-07",
-      "showId": 87011,
-      "episodeId": 3829211,
-      "contentType": "tv-pick",
-      "programmeType": "Documentary",
-      "genres": [],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-09",
-      "preferenceScore": 616.3,
+      "title": "'Severance' & 'Silo' Are Great, But Apple's Biggest Series Ever Is a 1,000-Day Streaming Smash",
+      "summary": "",
+      "meta": "Mon 7 Dec",
+      "publishedAt": "2026-12-07T11:21:03+00:00",
+      "source": "IMDb",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZT1VfVFBLQ0NWd2ZaTFFhUGI2NlhWS0hmZlZwejJXR0pmQ0tPLWFBT29mR3UxeHZWOVZnbnlJS3phUndVM2tZOTNWeTBNRGRrYndZOFpLRDRoLWxjdnZaMFByN0N4akE?oc=5",
+      "contentType": "article",
+      "preferenceScore": 130,
       "section": "Watch"
     }
   ],
@@ -939,43 +858,43 @@
       "programmeType": "Documentary",
       "genres": [],
       "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-09",
-      "preferenceScore": 616.3
+      "generatedDate": "2026-12-10",
+      "preferenceScore": 608.2
     },
     {
       "title": "The Murder of JonBenét Ramsey",
-      "summary": "The Murder of JonBenét Ramsey explores the tragic unsolved murder of six-year-old beauty queen JonBenét Ramsey. It follows the Ramsey family, before and after the tragedy as they go…",
-      "meta": "Netflix · New tomorrow",
+      "summary": "As the police begin interviewing witnesses, the media catches wind of JonBenét's murder and the investigation morphs into a painfully public story.",
+      "meta": "Netflix · New today",
       "source": "Netflix",
       "channel": "Netflix",
       "releaseDate": "2026-12-10",
-      "releaseDateLabel": "New tomorrow",
-      "url": "https://www.netflix.com/",
+      "releaseDateLabel": "New today",
+      "url": "https://www.netflix.com/title/82925778",
       "badge": "Crime",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/656/1641915.jpg",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/657/1642531.jpg",
       "artworkAlt": "The Murder of JonBenét Ramsey programme artwork",
       "artworkSource": "TVMaze",
       "airdate": "2026-12-10",
       "showId": 79407,
-      "episodeId": 3765169,
+      "episodeId": 3766782,
       "contentType": "tv-pick",
       "programmeType": "Scripted",
       "genres": [
         "Drama",
         "Crime"
       ],
-      "interestLane": "top-season",
-      "generatedDate": "2026-12-09",
-      "preferenceScore": 503.7
+      "interestLane": "police-series",
+      "generatedDate": "2026-12-10",
+      "preferenceScore": 579.7
     },
     {
       "title": "Forensics: Catching the Killer",
       "summary": "True crime series exploring horrific murders and the part forensic science played in finding the killers.",
-      "meta": "Sky Crime · Tomorrow, 9pm",
+      "meta": "Sky Crime · Today, 9pm",
       "source": "Sky Crime",
       "channel": "Sky Crime",
       "releaseDate": "2026-12-10",
-      "releaseDateLabel": "Tomorrow, 9pm",
+      "releaseDateLabel": "Today, 9pm",
       "url": "https://www.nowtv.com/watch/forensics-catching-the-killer/iYEQYZaTURDhxqFbdBt679",
       "badge": "True crime",
       "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/483/1207937.jpg",
@@ -990,167 +909,55 @@
         "Crime"
       ],
       "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-09",
-      "preferenceScore": 511.3
-    }
-  ],
-  "watchAlternatives": [
-    {
-      "title": "Murder: Suspect No 1",
-      "summary": "In this new heart-stopping police series, we follow one of Britain's top homicide teams as a series of horrific and violent murder investigations unfold. With extraordinary access…",
-      "meta": "Channel 5 · Available since Mon 7 Dec",
-      "source": "Channel 5",
-      "channel": "Channel 5",
-      "releaseDate": "2026-12-07",
-      "releaseDateLabel": "Available since Mon 7 Dec",
-      "url": "https://www.channel5.com/show/murder-suspect-no-1-7bfd33e6-d467-461b-a92c-131d18a9ecc2/#state=5",
-      "badge": "True crime",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/557/1393442.jpg",
-      "artworkAlt": "Murder: Suspect No 1 programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-07",
-      "showId": 82256,
-      "episodeId": 3839671,
-      "contentType": "tv-pick",
-      "programmeType": "Documentary",
-      "genres": [],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-09",
-      "preferenceScore": 461.4
-    },
-    {
-      "title": "Strike",
-      "summary": "A retired civil servant seeks the agency's help in extracting his son from the Universal Humanitarian Church, an alleged cult. Despite a disturbing personal connection, Strike takes the…",
-      "meta": "BBC iPlayer · Available since Sun 6 Dec",
-      "source": "BBC iPlayer",
-      "channel": "BBC iPlayer",
-      "releaseDate": "2026-12-06",
-      "releaseDateLabel": "Available since Sun 6 Dec",
-      "url": "http://www.bbc.co.uk/programmes/b093ypxy",
-      "badge": "Crime",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635656.jpg",
-      "artworkAlt": "Strike programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-06",
-      "showId": 22390,
-      "episodeId": 3823981,
-      "contentType": "tv-pick",
-      "programmeType": "Scripted",
-      "genres": [
-        "Drama",
-        "Crime",
-        "Mystery"
-      ],
-      "interestLane": "top-season",
-      "generatedDate": "2026-12-09",
-      "preferenceScore": 450.0
-    },
-    {
-      "title": "Dispatches",
-      "summary": "Fraser Nelson investigates Andy Burnham's high-profile promise to provide all rough sleepers a bed for Christmas. As winter takes hold, Fraser meets people sleeping rough and the teams…",
-      "meta": "Channel 4 · Tomorrow, 10pm",
-      "source": "Channel 4",
-      "channel": "Channel 4",
-      "releaseDate": "2026-12-10",
-      "releaseDateLabel": "Tomorrow, 10pm",
-      "url": "https://www.channel4.com/collection/dispatches",
-      "badge": "Documentary",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/222/556979.jpg",
-      "artworkAlt": "Dispatches programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-10",
-      "showId": 8541,
-      "episodeId": 3843115,
-      "contentType": "tv-pick",
-      "programmeType": "Documentary",
-      "genres": [],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-09",
-      "preferenceScore": 449.3
-    },
-    {
-      "title": "Britain's Most Evil Killers",
-      "summary": "Examining the most dangerous and prolific murderers in the UK, uncovering what drove them to commit such heinous crimes.",
-      "meta": "Sky Crime · Available since Mon 7 Dec",
-      "source": "Sky Crime",
-      "channel": "Sky Crime",
-      "releaseDate": "2026-12-07",
-      "releaseDateLabel": "Available since Mon 7 Dec",
-      "url": "https://www.sky.com/watch/title/series/0dd46b52-965b-4cb6-9b8d-9ddaa1bdddb3",
-      "badge": "Documentary",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635817.jpg",
-      "artworkAlt": "Britain's Most Evil Killers programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-07",
-      "showId": 34781,
-      "episodeId": 3842331,
-      "contentType": "tv-pick",
-      "programmeType": "Documentary",
-      "genres": [
-        "Crime"
-      ],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-09",
-      "preferenceScore": 437.5
-    },
-    {
-      "title": "Panorama",
-      "summary": "Millions of families face steep rises in energy bills this January when the price cap is predicted to go up. Zoe Conway investigates why Britain's energy bills are some of the highest in…",
-      "meta": "BBC One · Available since Mon 7 Dec",
-      "source": "BBC One",
-      "channel": "BBC One",
-      "releaseDate": "2026-12-07",
-      "releaseDateLabel": "Available since Mon 7 Dec",
-      "url": "http://www.bbc.co.uk/programmes/b006t14n",
-      "badge": "Documentary",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/219/549380.jpg",
-      "artworkAlt": "Panorama programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-07",
-      "showId": 8534,
-      "episodeId": 3842296,
-      "contentType": "tv-pick",
-      "programmeType": "Documentary",
-      "genres": [],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-09",
-      "preferenceScore": 432.7
-    },
-    {
-      "title": "Killer in My Village",
-      "summary": "Documentary series shedding light on shocking crimes that have taken place in small towns and villages across Britain, from execution murders by complete strangers to crimes of passion.",
-      "meta": "Sky Crime · Today, 9pm",
-      "source": "Sky Crime",
-      "channel": "Sky Crime",
-      "releaseDate": "2026-12-09",
-      "releaseDateLabel": "Today, 9pm",
-      "url": "https://www.sky.com/watch/title/series/45fde57c-d297-48b6-bc28-e4e13ae80f1c/killer-in-my-village-pick",
-      "badge": "Documentary",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/482/1206185.jpg",
-      "artworkAlt": "Killer in My Village programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-09",
-      "showId": 14517,
-      "episodeId": 3825257,
-      "contentType": "tv-pick",
-      "programmeType": "Documentary",
-      "genres": [
-        "Crime"
-      ],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-09",
-      "preferenceScore": 429.3
+      "generatedDate": "2026-12-10",
+      "preferenceScore": 519.3
     }
   ],
   "sections": {
     "Sweden": [
       {
-        "title": "Gudmundsson welcomes Swedish media legend to Elland Road",
+        "title": "Minding the Fault Lines: What Sweden Offers UK Information Defence",
         "summary": "",
-        "meta": "Wed 9 Dec",
-        "publishedAt": "2026-12-09T16:14:22+00:00",
-        "source": "Leeds United | Official Website",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVmVmdnJ0Q0xXNDJGbEEzWWYxSzJfdHhGckNLdUltTWxoNXUtZ25kQU1RVjFXZkFlZXhoT1h6cGgtTFNOek5WWi04MXpiNnkweFJnRkgybVFVUk11TEpHOW9leFRjV2kyMTVXQlhYb2tvdDRrU25yQV84SDFtVTZuU0gwNWZ5R0VyZ01tUlRmS0lDRDY0UTdV?oc=5",
+        "meta": "Thu 10 Dec",
+        "publishedAt": "2026-12-10T17:46:18+00:00",
+        "source": "Royal United Services Institute (RUSI)",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVl81OFZjcVlDaHdKUDFLclVpb1FiME9SMFJKYk5NeUtyMFVMWGtMWkt3cjBhMG5HMklUeEVXODlIbkdfNGx1cThVTVBQN3Z4YTE4TDZzbk90Q0pzNWsxX0Qyd01OUExsSVE3RUtrVzNSU1lnaUcweXN4YXlQYzhtam1RV2h5WTNXZ19qaHZ6aGJYZUVreHNLa2R1ZmppR1Zx?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Swedish academic deported by France, rejected by the UK: ‘It’s ridiculous’",
+        "summary": "",
+        "meta": "Thu 10 Dec",
+        "publishedAt": "2026-12-10T14:54:04+00:00",
+        "source": "Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV190Z29EMm5KbkJ5cUphQmM2SUdHMEpVMVppUnBNQmEzNXVBWDNyZUNJZ25SUVcyLXNqU1NkRUxiSG14ZE1HbVZ1dFYwU3haZW1RN2xiSlJUbXNFd0Q3VHktSXdWUlRhUmtxcGN3LV9HSWp5bTZJejcxQnh4UlA1N1htMVZoa0ZTMXRLWnVWbnhHLXR6b0pTdm1MSkNPRHdEci1TYUw4bDhYSXdIc1AyONIBtgFBVV95cUxOQVhkazRod0NqeE9LejBWbGV3SVZMbWp0Znc5Y1lOVjdKNXlfeFUxUDNtcDVCaW0tNnlGMTQ2OVdhS0RMbDhFbmFzM0QzbGduQWl3cExKTTFtWXZCNHpPUmdsRGoxNzdOamJFaVRHeTRIV3VrSnZXekJVRnM3MlhHWTdmY1Q3b1NtcmlORDBzTURRWDhWT1RHc3RpT3JKYjJuUFJ1cVNBWjN2aXVpN2pKNmI0Q29YUQ?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "GPA appoints Logic IT as regional business unit for Sweden",
+        "summary": "",
+        "meta": "Thu 10 Dec",
+        "publishedAt": "2026-12-10T15:34:01+00:00",
+        "source": "AV Magazine",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQy15U0xaSFBhZ3h1djVYZndUSWJCVFpQazc4WFM2TVhnaUNNSmI5WHlmY0s4cFhsWTNKS25Oc2thUGF5MkRUQnBNS1dBOThpSHhzbkdRZ3BiVjEtRDFJeVcydi1fbEthY2NGN3UzWml5WmhjcFFaWGFYMTd5Y1NzeER0MUZXVzlONHhHV2FQY2VQT3dtMDBERVVPdG02WUo1TWNKWXdsZzN0NnFxSVFSVzVPVTloa3JUM2h3MXk4SzNudw?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Paint Brand Alcro Challenges Sweden’s Love of White Walls with 14-Meter Mural — LBB - LBB",
+        "summary": "",
+        "meta": "Thu 10 Dec",
+        "publishedAt": "2026-12-10T11:56:11+00:00",
+        "source": "Little Black Book",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVDRGeXpmbkFlTDRWRzA2ZGtHN18zY2ZDeUcycW04aHRJNmdFUW9IVThJVExxM2xtUmRTQUEtYVg4aTExS3RfaWJjclRHLXlMTnhsd2xOMjh3TzhKU1JKbWkxNGVQOWVJVlRBMUdxTE5hN3JOTEItZzFiU1dxckg4T3ZJOUt2c3ZtRUtkUENjNXZEdTJFYnhDRTdJWGJETWhucTlLWUV1RQ?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Meva Energy gets EUR-6m grant for renewable gas plant in Sweden",
+        "summary": "",
+        "meta": "Thu 10 Dec",
+        "publishedAt": "2026-12-10T09:53:32+00:00",
+        "source": "Renewables Now",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZWdUZVVGRW9yakJCUGFILTBqU0dscEEyaHJkZ1EyWlhORmZxMlhScW5oVnBjZ3ZGdVcybEZLMkpibm11WC1NaDJ4MzZ5TjREN1VTZm9iV3UwQnFqcXBOQ3pPMnFjUExST2hDMGR6LVV0RVRWZ3cyZTlyMFdpSng3cmFMYWhILVRrUkJMWERCNjJIc2lzYlJ4Mm9Kc1UxdlIyZEcxVml3?oc=5",
         "contentType": "article"
       },
       {
@@ -1163,52 +970,64 @@
         "contentType": "article"
       },
       {
-        "title": "Sweden voted left. So why does the far right still hold the keys?",
+        "title": "Sweden shares lower at close of trade; OMX Stockholm 30 down 1.36%",
         "summary": "",
-        "meta": "Wed 9 Dec",
-        "publishedAt": "2026-12-09T15:33:22+00:00",
-        "source": "Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSzl2eHNKaC12RTl1YVBGZVRsOHZNT1JMQjJHSzV2YkNpSkZLQUJfYW5pWGVCNGxFVjVmOHhnQ3J0cTNINXI0eU1kWmR6N3RsNExiRFNtVFhmbTFiZU4tZ3dhMFZ1Ql9fUDFaM0FUd0I4RnlZYjcyOUI3SHlXd2REUjZlc19TdFpRM3VvaUwya2EyVjEwMVNycmdzTW1fX2tQcWc5VXE3T0lXOHRK0gGyAUFVX3lxTFB5dUlaVGV0eDlDbGN6SHJvZ2s3Zmg0RXVQclJaZHBld2kxeVBjb2dEOFNuWFNCRG16RW1PQnBKLWRrMGgtQmIzTkp6SUlScXRmcTUzUXhpdmxRcGhZZ1Q5YkVZenR3UExVbkwwQ1JGQjIxU2k4WTlySm1OTlFYaUZFYjNGa2M5VEhXcXU3aXpIV3ZieHNMaE10aHl1VlYyakUtdFNnMEVGSlVBMFhvOElya1E?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Swedish parliament approves interim 2027 budget",
-        "summary": "",
-        "meta": "Wed 9 Dec",
-        "publishedAt": "2026-12-09T15:07:53+00:00",
-        "source": "Yahoo News UK",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWnVKYzdRQi1LVTdpNVZJS1B6SC1RTmNJenJTM0ZWSmZWVVlfa1MwdVlkMUNoV0EwYzhHbmRPMVk2bWMxRlhyalhDTzZyQlUtNTBpNXFCV28wUkhhVnJyakVsbXRwNUF3SHpvWlZ6N2NQcWpMRmtDM0lfckROZDR3empub0kwaDJY?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Sweden’s Infranode appointed to manage Polhem Nordic infrastructure portfolio",
-        "summary": "",
-        "meta": "Wed 9 Dec",
-        "publishedAt": "2026-12-09T14:04:42+00:00",
-        "source": "IPE Real Assets",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeXJHMXpBNUV4eWhrV1MtZG1VUmMtd2RCWUk1X0Q5bDExZWdUcnZPRm1STXdZWERZaFVtTFV6UEpjS0hLbjhZWlNjUUh0Nm12S084aUtIN0dVMmpjQUtTd3JtaVQwR3hwMnhzb0wzR05SaVcwNXppellPakpzTWdMOHZ3LTBORnc3SFZsdUs0RFczTmVadkJacXpyQ3p2UmVmcjdpN3V1RWFsTHU1Nmk0dnZQWkh0MHh6ajkzWEJROUJtOEU?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Strandmollen to buy 10 GWh annually from new Swedish solar farm",
-        "summary": "",
-        "meta": "Wed 9 Dec",
-        "publishedAt": "2026-12-09T12:20:37+00:00",
-        "source": "Renewables Now",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVEFrR3lfeldBVlVEcHYzdFB6eFNNODNlSGtTbXlkMGxHWG9pdFlmdzVDVnF3Qi0xWGFqSWZGa0U5c1VFYmJSQ1h3M3J3aWpVcnE0X3M4alYycjk5QzBNU1VoWHk0bU16OTlJXzlvVkZzY2FuZTBremx5ZGhZS3JwWTNWY1VFZXRIc0tiSEJ1SkI1TTdwNTByZjhKWDNjQkVESXR3Ykxn?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Swedish gas maker Strandmöllen signs second solar PPA via Mind Energy",
-        "summary": "",
-        "meta": "Wed 9 Dec",
-        "publishedAt": "2026-12-09T13:26:23+00:00",
-        "source": "EnergyWatch",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WVUt6WVJpam1BY2Jva3BPSmVZSW91XzI3eGdjd1RLalVtZEJUeUhaVkRGZWNtbFRnUG13NzV6V0RnYkFXdF9OTnJ6WmRzeWtHak9CaDM3cFFTejMyOGZfQnFqQXFUYko4ZDk3MHE0dmg4Qnc?oc=5",
+        "meta": "Thu 10 Dec",
+        "publishedAt": "2026-12-10T17:00:00+00:00",
+        "source": "Investing.com UK",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTVRSakl5emFMdW5zOVJZX0pnZTBEX08xcFlxbkFUYW9xUER0N055MUc1dlpvNHlVWFBLV0tKN01YdEtmTUo5ekl5RVFWQ0M0a0pEbmh3bHVYWElEU0hBVzgzRkEtMklaRVJHZl9pX2htQXViRnpvcUUyeGFtNXJ4Zks5NGFLRGlUVzBsSWRhbElvZEpZb1dyc1VhWlduem0wM2Z3MndyelVIdXd0dkdzUzQzeDVZS3NLMS1N?oc=5",
         "contentType": "article"
       }
     ],
     "Local news": [
+      {
+        "title": "Kingston patients set for faster recovery folloiwng surgery as new equipment cuts waiting times",
+        "summary": "",
+        "meta": "Thu 10 Dec",
+        "publishedAt": "2026-12-10T15:54:29+00:00",
+        "source": "Kingston Nub News",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNckZrMFJ4NjRLSkxnaE1sR08zdXJrTlBCMnM4TmdUYW13cXphRWVxYjZ1bFE1R3JYWmlOb3VPNGlRUmY2bnZXaE14Z0QtT0ZqM3R3VjhOd25iclNfQWVQbktpSERuM2RqVjZ3OVpIZkh2dXhPNmZuRTJ0endtd1A5SkNZRVZMTk1hYXllMVVvUWRvbVM0bDRZTWZlTDJnd2hocklzRjh2bDl5TXlBTEJuUmNIVWFBVm9mYXcxZFVHR1FaakFnWUt6QmxnM1F3U2VqODQ3R3dNZmVkdjQy?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "60-year-old man arrested in Teddington after armed police respond to sword reports",
+        "summary": "",
+        "meta": "Thu 10 Dec",
+        "publishedAt": "2026-12-10T15:21:47+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZWtBNTd2YWNIN1JPRUgyQ3ZEdWlUZU53Q0hUZmExT2xBbUFEbjVqYXU3UlFSODZhUkV6WlV6aTlHTXlQQllTTE5SZ25FMEVHbXFKTmM4dDh2YlNUTTVUaHl4dzk0dXBWbWdFR2Jrc1ZxMHBueFFXcjdqWjE3RFJSd0tHaURHbURlMTJGT0ZhTEhCTTM1QnYydkZUV043TlhJS2xBY21lTUh4blRQZHdxNTBSU0E4Uk04V1NMdDNJM1ljTjlsMUR3eWVmeE9GZw?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Xcel Sports Hub, Walton & Hersham FC – 9 December update #Elmbridge",
+        "summary": "",
+        "meta": "Thu 10 Dec",
+        "publishedAt": "2026-12-10T13:55:11+00:00",
+        "source": "WordPress.com",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaDM1Q3lTUUR4MVVkM2FsTDRTdDRvU0NMbXJVWjFDTWx3c0EyS0xRZ1hpUUQ1VnVFc0NDOGVMb01fVmdoa1BXc0tENmYtYkQ5VkFWaDQxeGFheG9ZdGxuUFVYUWwycmlnSS0ybnU5YmFGMmttVXhYUnpHUno3c3FBNU84c0FJdW9qRmRSN1FNSTl4R1FXYzkyNnVicWkzZm44NUxMRnVyMVNZRUNzUlc4UGdoYVFEaUE?oc=5",
+        "contentType": "article",
+        "localPublication": false,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Plans for 18-storey tower block in Kingston town centre set for approval",
+        "summary": "",
+        "meta": "Thu 10 Dec",
+        "publishedAt": "2026-12-10T11:33:21+00:00",
+        "source": "Kingston Nub News",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNVJxSW1aWEp2UU9FeWhQdTRKRGU0SFVsRDZXWlpxOHZsYkowUmlYU3g3ZjBKX09EdVd5Vkg2cVNDb25tLUtLTmVuLWpMSEpWWWkxTHZmVnVWSlhyWUExYkJ2Tm9NdXNNU055QTVYV2ZJNFU4YjJnSllJUDVkQ1Blcnp3aVQxU3lRMW5hamVkMkotTVR0YUZyNklDOUdFZVpsRkhMVEplbkJPLVJIZW1OTUVzZjR5RWh0WGFSMU1n?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
       {
         "title": "Surbiton HMO appeal wins without parking obligation",
         "summary": "",
@@ -1282,16 +1101,16 @@
         "homeArea": false
       },
       {
-        "title": "Households in temporary accommodation double",
-        "summary": "Molesey Night Shelter volunteers say many cases of homelessness remain hidden from official counts.",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T11:08:51+00:00",
+        "title": "Long Ditton's forgotten shelter",
+        "summary": "A communications mast is due to be built over the site where a WW2 air raid shelter sits.",
+        "meta": "Mon 7 Dec",
+        "publishedAt": "2026-12-07T15:11:33+00:00",
         "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/crgj3pv3x3w0o?at_medium=RSS&at_campaign=rss",
+        "url": "https://www.bbc.co.uk/sounds/play/p0pryhwy?at_medium=RSS&at_campaign=rss",
         "contentType": "article",
         "localPublication": false,
         "familyActivity": false,
-        "homeArea": true
+        "homeArea": false
       },
       {
         "title": "Making the Most of Christmas Shopping in Kingston",
@@ -1304,147 +1123,99 @@
         "localPublication": true,
         "familyActivity": true,
         "homeArea": false
-      },
-      {
-        "title": "Bulls deliver \"performance of the season\" against Walton & Hersham",
-        "summary": "",
-        "meta": "Mon 7 Dec",
-        "publishedAt": "2026-12-07T12:48:50+00:00",
-        "source": "Jersey Evening Post",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeThKaHR5NmFwTTFMTTUtQ1duWm83a0YzMTdWOXJQTjlHUFJ6ZHFzVTRSWjR6ajNzaEN1U2tkSXJxUzBzTlBLMXhSTkx4RkVleWxmZGlNSlpVbVRsZHlLZ19DRjh2YlNGTTlzeVlSM09fdXZnOUVvUTE4TEVLTWpRSEtHWHI3VTJfN0NVNGp4SEJJTTBCTnd6bGpRa1lqWW9GSTZhb0dhTldKeE1vTU9r?oc=5",
-        "contentType": "article",
-        "localPublication": false,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Student artwork transforms Kingston underpass into riverside history trail",
-        "summary": "",
-        "meta": "Mon 7 Dec",
-        "publishedAt": "2026-12-07T11:19:39+00:00",
-        "source": "Kingston Nub News",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMHFVZUNKcGw4WFdnanhjMmVmeE9GT1pkUHF0UE9HUGQ1SzdaYm1ldlRxQW51TEtPbXJub00taGxveEhNcnNQZk0tMndmcmc3SFIzOTBSQUpscW1YaFFqalNBTmotVHlYb3lCMm52UE1wQ3RNRXQ2N1FvY2JEcU16T2pzaHRCUlN4SlFwZHBTcEF3YUdaWjFYM0pGNWY4ZXozMi1kWm5mMXlYaGk4LV9kSndZcjhYVG1GQ3NONU5oamw?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": true,
-        "homeArea": false
-      },
-      {
-        "title": "A lost JMW Turner watercolour of Hampton Court in Herefordshire, found in the attic at Kinsham Court among hunting prints, carried a £30,000 to £50,000 estimate and the hammer fell at £96,000 at Minster Auctions in Leominster in March 2024",
-        "summary": "",
-        "meta": "Mon 7 Dec",
-        "publishedAt": "2026-12-07T11:00:00+00:00",
-        "source": "British Heritage Travel",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSWNVNTdPM1ZmUVVsMG9rdWU4cVJxOHgyMTZWVmxCUGRWa0tPem8zNzlUbW01UGhxZWhHU05maldaZjBLYXZTbkxrMGtCR3UyVmJUV3hiY05jVzQ0Mk1FRzhzOHdDQUdFbzVvY1d4dDVidFRBem9fX3FRTGVzbDB2Zw?oc=5",
-        "contentType": "article",
-        "localPublication": false,
-        "familyActivity": false,
-        "homeArea": true
-      },
-      {
-        "title": "'Already too many HGVs': Esher residents push back at plans to increase lorry traffic at council depot",
-        "summary": "",
-        "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T12:01:00+00:00",
-        "source": "Surrey Live",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZzRNamdKRUY0dC1TTFc1ZTgzRXFwR1pqWmFiUEFXVEhkRUE1WHVyVTRoQkd0Q1F2ZDAxYmNkZTJNSzVOckZ5ZW1jOThOTUJFaVhuazNfc1l1QnZ4dThTbW9zSTJrQ2hVYmthN2tJR2o5bU51NlRRdUdvYmRuZzVhZGxTRHAySWZFYVotd1BvZk3SAZYBQVVfeXFMTlVKMWZBeGJ2LTNoQmdWakJ4Mk1CWVE2V2llTjFHTjEwSnY1RGp0S3FXQVAxVEFHb2tkSW9WblVNOUVhVHp6dEJmT24wYVFVbWlTQk5Hb2N2UWhLN1BVY0duRXlhT3hWb24waFNacWw0dnpsazQ4ZWV0T1JyeF9Yb0NsLXZod0RRWnhqRktMNW5VYkh2dzRR?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
       }
     ],
     "AI": [
       {
-        "title": "The Download: Are doctors training OpenAI/Anthropic?",
+        "title": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
         "summary": "",
-        "meta": "Wed 9 Dec",
-        "publishedAt": "2026-12-09T14:22:57+00:00",
-        "source": "HSJ | Health Service Journal",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRzR2cDNMYmVRQTktTVotNUxpSU9pRW5jaGJ6QVQxX0JuTkozdHl6N19veXNjUURmaDQ4SWhndktoTHJnUUo0TlR4cndXam5JbzMzUDM4Q2RlbGUwYnZtMENtWjhFUklMcUZIWGJCN3VsaGloWDlidzJhNHBZRS1BQWd4MkxuZk5nMFlCLWNKMkp1MG5aelBqS096VzViYXd0cFQzcC1Bdlc3UEpscVh5dC1KM2U?oc=5",
+        "meta": "Thu 10 Dec",
+        "publishedAt": "2026-12-10T17:52:00+00:00",
+        "source": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTGYycGtYdUxuNUNnR2FHYlpuV1VZSmV5YkYyZVV3VDdKaE96T0JIT3pXc21kQWFHMEJxdF9ZQmxHMU9LYWgtVmh5X3VPVnlqYllVQ2VYMndPWnVUX3MtQ0hZZmV3V1RYYldFUWN0eS1seE9BT0RSdjBCbUpYS1BPMUVtWWJ6aWd0ejNvaEo2STBPaUZsYWVOWWx4UlZXa0dRNmc?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Exclusive: Google allows Gemini enterprise agent to tap OpenAI, Anthropic models",
+        "title": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
         "summary": "",
-        "meta": "Wed 9 Dec",
-        "publishedAt": "2026-12-09T14:04:32+00:00",
-        "source": "Axios",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRYms2MVV1dGdxMmNpV2dGa3lQZXlPSXVFV055WURTUjVJeXlUR3hIdEp1VktsQklpRjZWeFpBYUtjVkUyUFdwRDhkVVVXZzdJTDdFMWp5WGJIeElpMGEwaFo0cy1UNFE1T1lmazhtTVZ5RTBlOHFUSw?oc=5",
+        "meta": "Thu 10 Dec",
+        "publishedAt": "2026-12-10T17:42:00+00:00",
+        "source": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTlqbFFQay1VSVY4eWtuY1NNdlZNVkFnV2o2YXpjR2Z2cldXeXFMOWM0RENUbnlXSW55ekZsOXNGX3phOXZWY0ZGZlEydzlPeGNiTkpZM1B2MDNSVk45V3JDajhqR1lYRzZPTnlwRWdWcDZLOWRyanQ5QTRRVTFGSkNzV0FvQXlLR0ZfSEdMMVFKTFBLNFVIZ043QmhFZw?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Claude AI helps researcher identify dwarf planet candidate",
+        "title": "Anthropic reins in Claude as Microsoft urges Congress to head off AI doomsday",
         "summary": "",
-        "meta": "Wed 9 Dec",
-        "publishedAt": "2026-12-09T12:06:32+00:00",
-        "source": "A News",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcXlxNVFxQ08teFloVDJ3MjlPdi00WXNOMmVHcWpTR0VtUzV6aHpMaUJlc3JQLUpZdFJWMlJyZUZReGczN1NsU21YY0dCUlNMWmJyR1c2b2d2VThLbVNqN2gyQzBmYlNLSTFhVHdRQTU2enFJRXVucFpFOHc5dHN3UkpTelVoaFdQS1pTVVZqOEpjTnc4Z2M0dkllYVE3Q2JH?oc=5",
+        "meta": "Thu 10 Dec",
+        "publishedAt": "2026-12-10T17:36:55+00:00",
+        "source": "Malwarebytes",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTTJKcGxGSlRRNXdvcUM2NXhFTlNyN0VzV00tRTZEUE9xQmxOOVhxM0RXOTlFQWJDWFBmQVlBekViejVwcWRYMk51Z2pYOGV2NE1QNzMwTDFIYjRnZkRuZ1F2SVRzTmFoVGsyV0VWdkFFWlAxSTZMUDRPVk15U3FSbW1RQUx5ak1EOXFPR1FWTmt0cENKM1JHUk5naF9aWFg1Qjl2WXhwVWszbFV1bV90Z0ZCVmlhS2p5TnQxZF9Ucw?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Anthropic clamps down on Claude over AI encryption fears",
+        "title": "Download the data — Your thoughts on AI",
         "summary": "",
-        "meta": "Wed 9 Dec",
-        "publishedAt": "2026-12-09T11:45:18+00:00",
-        "source": "City AM",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbVItVHJYdGpsbWRSRklHYWoxUFIzQnhsVHVDd0J0VTdyRlo2ZUR2QzlzZks1NFBqUkY5WmZXem1UMEdHQmtxdjRsU1p2R0xrLVVZeXhRQlRzVkhCbm53cnp6S2pNXy1pUVZCNlozMVFJazlTUjZOaU5fVXFoVTBsUkdSQUIwUTA?oc=5",
+        "meta": "Thu 10 Dec",
+        "publishedAt": "2026-12-10T17:08:12+00:00",
+        "source": "Anthropic",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JNlBHV3huZnlSaGx6ZVBwdERzWjkzcDMxUWd3X29EaUdWYW9kZC1UM1ZJZ3BVbEFXTzdBSVpXSlRTODhDSXVuTTg5aWlvWG9WbmZCZG1VX29uSkhaWkh5aGV6UVE2c21ZS0FhZ3dn?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Anthropic tests giving Claude agents their own credentials",
-        "summary": "",
-        "meta": "Wed 9 Dec",
-        "publishedAt": "2026-12-09T11:05:17+00:00",
-        "source": "Help Net Security",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRE5LTHQxdzQyckZvYllGaktOZ2ZjdGNMR00zcXJxenl2VURKTVlSMEg1TnJFdTNUSXF6bFBVZFFuc3RmRjJYaFlrbXZjdXUzX3EwQkJla3Z3NTdNUk82WFZ1Qm9xVXdFWF8xVk1QSmJuTDREOUNFbkZfbU9nNkIxQkd0LVZ0M2txdEkyeVVFOEN5SDZHdlBF?oc=5",
+        "title": "Meet the man who designed Anthropic’s wild corporate structure",
+        "summary": "Today, I&#8217;m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic&#8217;s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the ",
+        "meta": "Thu 10 Dec",
+        "publishedAt": "2026-12-10T15:00:00+00:00",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
         "contentType": "article"
       },
       {
-        "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-        "summary": "",
-        "meta": "Wed 9 Dec",
-        "publishedAt": "2026-12-09T14:30:00+00:00",
+        "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+        "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
+        "meta": "Thu 10 Dec",
+        "publishedAt": "2026-12-10T14:58:02+00:00",
         "source": "TechCrunch",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYlAtY19TdmplLW1CU3ZhYXpta2Q2RmNRZ2dOTW9pRDg4VGozb0tHWTB0c29DRXBFd3dlQlBIYUJPUGlqWGVGcWVKY1g2NzdiYV9sODVYOUxJeDBybmNsYVpBYm1rTjd6TU9WeE50aC1BekZKWTBfZGxNU29ULUVHMUFjOGNOb1pLYS16cWJmZVh1Q0psNlJIaGtLQlpmVElvOHVCSHVTd19uMUZMMlNVZW9VRDJxYTUxZW9UXzA0RTQ5NVYy?oc=5",
+        "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
         "contentType": "article"
       },
       {
-        "title": "Introducing mid-conversation instructions in the Gemini API",
-        "summary": "Mid-conversation instruction and tool changes preview",
-        "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T18:00:00+00:00",
-        "source": "Google",
-        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+        "title": "Citing safety concerns, Anthropic delays its next Claude model",
+        "summary": "",
+        "meta": "Thu 10 Dec",
+        "publishedAt": "2026-12-10T11:55:45+00:00",
+        "source": "Mashable",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMzVNQlBGWjZTOHhxdHlZdnJxTjRaeWVjOGg4cWxyS3oxbGNiRlNpQmV4Z1lROWw0NmlIbUUxV1BOM3V1ZFNiZjRUVXFVRVVFazJKeTZSVFV0cXdBT3hiMzVObWdkTTF0UkFvNFF6anFqREpSUm1XV0FiSDZUSFFORWduT2wyNnJybW5BYUNLTmU3QTJL?oc=5",
         "contentType": "article"
       },
       {
-        "title": "China’s DeepSeek Steps Up Embodied AI Push With New Investment, Recruitment",
+        "title": "Reuters: China’s DeepSeek eyes $250bn valuation in IPO",
+        "summary": "",
+        "meta": "Thu 10 Dec",
+        "publishedAt": "2026-12-10T17:28:45+00:00",
+        "source": "Silicon Republic",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTk9WcmI5VmRQNUhFdE1tNGNJeE82dHVoS0xuUF9CNGJjb05FTFVzalR3OFNYSXN2eWlLU2FhVm5xd1RVVk8xbThEdDJfTUlMVU5rS3ZIN3NwYUNvLUJZRU1kcWJDNUF2RnRoVWlDekVZYUZrSFJmWUF2RHlsOWJGeTlXUzdMa2phOEY4a21aazlEdkU?oc=5",
+        "contentType": "article",
+        "liveChineseLab": true
+      },
+      {
+        "title": "Moonshot AI’s Kimi K3.1 Closes Cyber Gap With Anthropic",
+        "summary": "",
+        "meta": "Thu 10 Dec",
+        "publishedAt": "2026-12-10T09:30:24+00:00",
+        "source": "Silicon UK",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93WjlZQWtQSzlVMTdDWWExZzhUNF96MldHdV81enFVMC1kUmN6UkhNeTRoT2tUOTN4cTlUdm4yVGFDRHVGM3VPaGtRVDRjV2hUcGRkV0g0dGdoeEs0dkFjYlh1M0hRYnFvLTg5VVh3NTBMV3NX?oc=5",
+        "contentType": "article",
+        "liveChineseLab": true
+      },
+      {
+        "title": "China's MiniMax open-sources its SSD-backed AI engine — but there's a catch",
         "summary": "",
         "meta": "Wed 9 Dec",
-        "publishedAt": "2026-12-09T04:16:48+00:00",
-        "source": "Yicai Global",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc3NUVjRmdENrLWRtZFQ3NnlPX2paRFVHbHdOMWdaVVVWQlg1VUgzUHp3czNSenRTN3dnWTlqX2JCdDlXdWhZZzdaNVlabWswSUhjTDI1Umh1dUNWb0NkanJLQ2Z0UVBpQUNqQnRqWHk5dy1rSHJzcnBBNkhFTDlCanNIanh0bXA0Y3pvbktrMWVNT3R2aW9uS0tKSG9OeHMtMWd4aHhoZFljdw?oc=5",
-        "contentType": "article",
-        "liveChineseLab": true
-      },
-      {
-        "title": "Kimi K3.1 Pro Rivals Claude Mythos 5 in UK Cyber Tests",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T17:13:59+00:00",
-        "source": "The Defiant",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOHJ5V3AyUUNZbHlYV3NyT3k0OERZLXdvZlkzLVBIQTZnRS1UYUZMWVZhM0Z0N2JBY0V3VTd4UGdfR1NMaVFUamNXMThzaktodFAxaklZY0lqZWFqclJ3WkN2WDZrdnl4OVJOTXVzX3RFQXZCelJsaFk0NjliLVZuZ3g2bWRHZnctNDBENzE3QXQzUQ?oc=5",
-        "contentType": "article",
-        "liveChineseLab": true
-      },
-      {
-        "title": "China's Homegrown LLM Landscape Shifts in 2026: Zhipu and MiniMax Lead Post-IPO, Flash Lightweight Models Become New Compute Battleground",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T11:35:00+00:00",
-        "source": "BigGo Finance",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QcktPcmFvclpST0ExY08yNURGcGx4NDQyR3pWMnVRTG5UQ2VhQVFqbC02MTBJcTFqb21Sc1dPRlZqaF9sNWtGNGtaVDRGM2YydXFySkNEN2Rad0xQd2xsNmlaSW4zWi0xd1Fsa3NyWWU2cWphWFE?oc=5",
+        "publishedAt": "2026-12-09T10:09:59+00:00",
+        "source": "TechRadar",
+        "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQUV9vdU5PVE5VbXc5T21RcllBSXdMWVMtX25SUHF2U25ubGRWMGZZSG9Gd19Gb25JMUd1MnVITjJ1bUdDQm1tYUFmU3pYSjJRdG1aY0toaVFDYW5zeUJ3NERKaDdJM0ZRN012VGtIQi1wQ25OcGRzVVZRWnJoMzJjRU9ZR3VnbTNoTV9CaWhmODR4bWQybVJSVzNZQnM1NF92SUFKSmFlcmo0c3dTaFRLNzJVNVlvWlpBLVk3dHRabUZreGpUZ3ZnaEdSeUxjV2E1VFo4VDFTQVM1QXBHbFE1dEpKaEVlTlhzRUp4TkRMNHVWeVY0NE92dXlRWjM4XzdoNmxRcUpWbG9LVGFVcFpuaGZWSTd4TU9ISmpmWFNjUQ?oc=5",
         "contentType": "article",
         "liveChineseLab": true
       }
@@ -1471,7 +1242,7 @@
         "venue": "chessington",
         "kind": "event",
         "contentType": "activity",
-        "verifiedAt": "2026-12-09"
+        "verifiedAt": "2026-12-10"
       },
       {
         "id": "bentall-santas-grotto-2026",
@@ -1493,7 +1264,7 @@
         "venue": "bentalls-kingston",
         "kind": "event",
         "contentType": "activity",
-        "verifiedAt": "2026-12-09"
+        "verifiedAt": "2026-12-10"
       },
       {
         "id": "orleans-play-explore-draw-2026",
@@ -1515,7 +1286,7 @@
         "venue": "orleans",
         "kind": "event",
         "contentType": "activity",
-        "verifiedAt": "2026-12-09"
+        "verifiedAt": "2026-12-10"
       },
       {
         "id": "richmond-park-carriage-rides-2026",
@@ -1537,7 +1308,7 @@
         "venue": "richmond-park",
         "kind": "event",
         "contentType": "activity",
-        "verifiedAt": "2026-12-09"
+        "verifiedAt": "2026-12-10"
       },
       {
         "id": "bushy-park-carols-2026",
@@ -1559,7 +1330,7 @@
         "venue": "bushy-park",
         "kind": "event",
         "contentType": "activity",
-        "verifiedAt": "2026-12-09"
+        "verifiedAt": "2026-12-10"
       },
       {
         "id": "orleans-kids-aloud-2026",
@@ -1581,7 +1352,7 @@
         "venue": "orleans",
         "kind": "event",
         "contentType": "activity",
-        "verifiedAt": "2026-12-09"
+        "verifiedAt": "2026-12-10"
       },
       {
         "id": "brooklands-christmas-holidays-2026",
@@ -1604,7 +1375,7 @@
         "venue": "brooklands",
         "kind": "event",
         "contentType": "activity",
-        "verifiedAt": "2026-12-09"
+        "verifiedAt": "2026-12-10"
       },
       {
         "id": "stwc-christmas-grotto-2026",
@@ -1626,7 +1397,7 @@
         "venue": "stwc-kingston",
         "kind": "event",
         "contentType": "activity",
-        "verifiedAt": "2026-12-09"
+        "verifiedAt": "2026-12-10"
       },
       {
         "id": "kempton-new-year-steam-2026",
@@ -1648,7 +1419,7 @@
         "venue": "kempton-steam",
         "kind": "event",
         "contentType": "activity",
-        "verifiedAt": "2026-12-09"
+        "verifiedAt": "2026-12-10"
       },
       {
         "id": "brooklands-new-years-day-2027",
@@ -1670,7 +1441,7 @@
         "venue": "brooklands",
         "kind": "event",
         "contentType": "activity",
-        "verifiedAt": "2026-12-09"
+        "verifiedAt": "2026-12-10"
       },
       {
         "id": "landmark-rapunzel-2027",
@@ -1692,7 +1463,7 @@
         "venue": "landmark",
         "kind": "event",
         "contentType": "activity",
-        "verifiedAt": "2026-12-09"
+        "verifiedAt": "2026-12-10"
       },
       {
         "id": "chessington-february-half-term-2027",
@@ -1715,16 +1486,162 @@
         "venue": "chessington",
         "kind": "event",
         "contentType": "activity",
-        "verifiedAt": "2026-12-09"
+        "verifiedAt": "2026-12-10"
       }
     ]
   },
-  "refreshStatus": {
-    "date": "2026-12-09",
-    "degraded": true,
-    "carriedForward": {
-      "weather": "Met Office data incomplete (England town/county could not be verified for Scilly: St Marys Airport)"
+  "watchAlternatives": [
+    {
+      "title": "Dispatches",
+      "summary": "Fraser Nelson investigates Andy Burnham's high-profile promise to provide all rough sleepers a bed for Christmas. As winter takes hold, Fraser meets people sleeping rough and the teams…",
+      "meta": "Channel 4 · Today, 10pm",
+      "source": "Channel 4",
+      "channel": "Channel 4",
+      "releaseDate": "2026-12-10",
+      "releaseDateLabel": "Today, 10pm",
+      "url": "https://www.channel4.com/collection/dispatches",
+      "badge": "Documentary",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/222/556979.jpg",
+      "artworkAlt": "Dispatches programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-10",
+      "showId": 8541,
+      "episodeId": 3843115,
+      "contentType": "tv-pick",
+      "programmeType": "Documentary",
+      "genres": [],
+      "interestLane": "dark-documentary",
+      "generatedDate": "2026-12-10",
+      "preferenceScore": 457.3
     },
+    {
+      "title": "Murder: Suspect No 1",
+      "summary": "In this new heart-stopping police series, we follow one of Britain's top homicide teams as a series of horrific and violent murder investigations unfold. With extraordinary access…",
+      "meta": "Channel 5 · Available since Mon 7 Dec",
+      "source": "Channel 5",
+      "channel": "Channel 5",
+      "releaseDate": "2026-12-07",
+      "releaseDateLabel": "Available since Mon 7 Dec",
+      "url": "https://www.channel5.com/show/murder-suspect-no-1-7bfd33e6-d467-461b-a92c-131d18a9ecc2/#state=5",
+      "badge": "True crime",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/557/1393442.jpg",
+      "artworkAlt": "Murder: Suspect No 1 programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-07",
+      "showId": 82256,
+      "episodeId": 3839671,
+      "contentType": "tv-pick",
+      "programmeType": "Documentary",
+      "genres": [],
+      "interestLane": "dark-documentary",
+      "generatedDate": "2026-12-10",
+      "preferenceScore": 453.4
+    },
+    {
+      "title": "Strike",
+      "summary": "A retired civil servant seeks the agency's help in extracting his son from the Universal Humanitarian Church, an alleged cult. Despite a disturbing personal connection, Strike takes the…",
+      "meta": "BBC iPlayer · Available since Sun 6 Dec",
+      "source": "BBC iPlayer",
+      "channel": "BBC iPlayer",
+      "releaseDate": "2026-12-06",
+      "releaseDateLabel": "Available since Sun 6 Dec",
+      "url": "http://www.bbc.co.uk/programmes/b093ypxy",
+      "badge": "Crime",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635656.jpg",
+      "artworkAlt": "Strike programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-06",
+      "showId": 22390,
+      "episodeId": 3823981,
+      "contentType": "tv-pick",
+      "programmeType": "Scripted",
+      "genres": [
+        "Drama",
+        "Crime",
+        "Mystery"
+      ],
+      "interestLane": "top-season",
+      "generatedDate": "2026-12-10",
+      "preferenceScore": 442.0
+    },
+    {
+      "title": "Britain's Most Evil Killers",
+      "summary": "Examining the most dangerous and prolific murderers in the UK, uncovering what drove them to commit such heinous crimes.",
+      "meta": "Sky Crime · Available since Mon 7 Dec",
+      "source": "Sky Crime",
+      "channel": "Sky Crime",
+      "releaseDate": "2026-12-07",
+      "releaseDateLabel": "Available since Mon 7 Dec",
+      "url": "https://www.sky.com/watch/title/series/0dd46b52-965b-4cb6-9b8d-9ddaa1bdddb3",
+      "badge": "Documentary",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635817.jpg",
+      "artworkAlt": "Britain's Most Evil Killers programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-07",
+      "showId": 34781,
+      "episodeId": 3842331,
+      "contentType": "tv-pick",
+      "programmeType": "Documentary",
+      "genres": [
+        "Crime"
+      ],
+      "interestLane": "dark-documentary",
+      "generatedDate": "2026-12-10",
+      "preferenceScore": 429.6
+    },
+    {
+      "title": "Panorama",
+      "summary": "Millions of families face steep rises in energy bills this January when the price cap is predicted to go up. Zoe Conway investigates why Britain's energy bills are some of the highest in…",
+      "meta": "BBC One · Available since Mon 7 Dec",
+      "source": "BBC One",
+      "channel": "BBC One",
+      "releaseDate": "2026-12-07",
+      "releaseDateLabel": "Available since Mon 7 Dec",
+      "url": "http://www.bbc.co.uk/programmes/b006t14n",
+      "badge": "Documentary",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/219/549380.jpg",
+      "artworkAlt": "Panorama programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-07",
+      "showId": 8534,
+      "episodeId": 3842296,
+      "contentType": "tv-pick",
+      "programmeType": "Documentary",
+      "genres": [],
+      "interestLane": "dark-documentary",
+      "generatedDate": "2026-12-10",
+      "preferenceScore": 424.7
+    },
+    {
+      "title": "Killer in My Village",
+      "summary": "Documentary series shedding light on shocking crimes that have taken place in small towns and villages across Britain, from execution murders by complete strangers to crimes of passion.",
+      "meta": "Sky Crime · Available since yesterday",
+      "source": "Sky Crime",
+      "channel": "Sky Crime",
+      "releaseDate": "2026-12-09",
+      "releaseDateLabel": "Available since yesterday",
+      "url": "https://www.sky.com/watch/title/series/45fde57c-d297-48b6-bc28-e4e13ae80f1c/killer-in-my-village-pick",
+      "badge": "Documentary",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/482/1206185.jpg",
+      "artworkAlt": "Killer in My Village programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-09",
+      "showId": 14517,
+      "episodeId": 3825257,
+      "contentType": "tv-pick",
+      "programmeType": "Documentary",
+      "genres": [
+        "Crime"
+      ],
+      "interestLane": "dark-documentary",
+      "generatedDate": "2026-12-10",
+      "preferenceScore": 417.3
+    }
+  ],
+  "refreshStatus": {
+    "date": "2026-12-10",
+    "degraded": false,
+    "carriedForward": {},
     "toppedUpSections": {},
     "failedSteps": {}
   }
