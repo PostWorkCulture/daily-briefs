@@ -1,10 +1,10 @@
 {
-  "updatedLabel": "Friday, 11 December 2026 · refreshed 5:36am",
+  "updatedLabel": "Friday, 11 December 2026 · refreshed 8:37pm",
   "edition": {
     "date": "2026-12-11",
-    "slot": "morning",
-    "label": "Morning edition",
-    "publishedAt": "2026-12-11T05:36:23.463373+00:00"
+    "slot": "evening",
+    "label": "Evening edition",
+    "publishedAt": "2026-12-11T20:37:08.311350+00:00"
   },
   "worldFact": {
     "id": "kazakhstan-dombra-kuy-music",
@@ -26,18 +26,18 @@
     "imageHeight": 1280
   },
   "weather": {
-    "temp": "7°",
-    "summary": "Cloudy",
-    "condition": "Cloudy",
-    "currentRainChance": 30,
+    "temp": "0°",
+    "summary": "Clear",
+    "condition": "Clear",
+    "currentRainChance": 40,
     "daily": [
       {
         "date": "2026-12-11",
-        "high": 8,
+        "high": 2,
         "low": -2,
         "summary": "Sunny",
         "condition": "Sunny",
-        "rainChance": 30,
+        "rainChance": 4,
         "source": "Met Office"
       },
       {
@@ -46,22 +46,22 @@
         "low": 7,
         "summary": "Overcast",
         "condition": "Overcast",
-        "rainChance": 70,
+        "rainChance": 80,
         "source": "Met Office"
       },
       {
         "date": "2026-12-13",
         "high": 10,
-        "low": 9,
+        "low": 7,
         "summary": "Cloudy",
         "condition": "Cloudy",
-        "rainChance": 70,
+        "rainChance": 60,
         "source": "Met Office"
       },
       {
         "date": "2026-12-14",
         "high": 13,
-        "low": 13,
+        "low": 11,
         "summary": "Cloudy",
         "condition": "Cloudy",
         "rainChance": 50,
@@ -73,22 +73,22 @@
         "low": 11,
         "summary": "Overcast",
         "condition": "Overcast",
-        "rainChance": 40,
+        "rainChance": 30,
         "source": "Met Office"
       },
       {
         "date": "2026-12-16",
-        "high": 12,
+        "high": 13,
         "low": 7,
-        "summary": "Light rain",
-        "condition": "Light rain",
-        "rainChance": 40,
+        "summary": "Overcast",
+        "condition": "Overcast",
+        "rainChance": 60,
         "source": "Met Office"
       },
       {
         "date": "2026-12-17",
         "high": 10,
-        "low": 6,
+        "low": 7,
         "summary": "Cloudy",
         "condition": "Cloudy",
         "rainChance": 50,
@@ -100,91 +100,106 @@
         "time": "05:00",
         "temp": 8,
         "rainChance": 10,
-        "condition": "Overcast"
+        "condition": "Overcast",
+        "earlier": true
       },
       {
         "time": "06:00",
         "temp": 7,
         "rainChance": 30,
-        "condition": "Cloudy"
+        "condition": "Cloudy",
+        "earlier": true
       },
       {
         "time": "07:00",
         "temp": 6,
         "rainChance": 10,
-        "condition": "Cloudy"
+        "condition": "Cloudy",
+        "earlier": true
       },
       {
         "time": "08:00",
         "temp": 7,
         "rainChance": 4,
-        "condition": "Sunny intervals"
+        "condition": "Sunny intervals",
+        "earlier": true
       },
       {
         "time": "09:00",
         "temp": 7,
         "rainChance": 4,
-        "condition": "Sunny intervals"
+        "condition": "Sunny intervals",
+        "earlier": true
       },
       {
         "time": "10:00",
         "temp": 7,
         "rainChance": 4,
-        "condition": "Sunny"
+        "condition": "Sunny",
+        "earlier": true
       },
       {
         "time": "11:00",
         "temp": 7,
         "rainChance": 4,
-        "condition": "Sunny"
+        "condition": "Sunny",
+        "earlier": true
       },
       {
         "time": "12:00",
         "temp": 7,
         "rainChance": 4,
-        "condition": "Sunny"
+        "condition": "Sunny",
+        "earlier": true
       },
       {
         "time": "13:00",
         "temp": 7,
         "rainChance": 4,
-        "condition": "Sunny"
+        "condition": "Sunny",
+        "earlier": true
       },
       {
         "time": "14:00",
         "temp": 7,
         "rainChance": 4,
-        "condition": "Sunny"
+        "condition": "Sunny",
+        "earlier": true
       },
       {
         "time": "15:00",
         "temp": 7,
         "rainChance": 4,
-        "condition": "Sunny"
+        "condition": "Sunny",
+        "earlier": true
       },
       {
         "time": "16:00",
         "temp": 5,
         "rainChance": 4,
-        "condition": "Clear night"
+        "condition": "Clear night",
+        "earlier": true
       },
       {
         "time": "17:00",
         "temp": 4,
         "rainChance": 4,
-        "condition": "Clear night"
+        "condition": "Clear night",
+        "earlier": true
       },
       {
         "time": "18:00",
         "temp": 3,
         "rainChance": 4,
-        "condition": "Clear night"
+        "condition": "Clear night",
+        "earlier": true
       },
       {
         "time": "19:00",
         "temp": 2,
         "rainChance": 4,
-        "condition": "Clear night"
+        "condition": "Clear night",
+        "earlier": true
       },
       {
         "time": "20:00",
@@ -196,25 +211,25 @@
         "time": "21:00",
         "temp": 0,
         "rainChance": 4,
-        "condition": "Mist"
+        "condition": "Clear night"
       },
       {
         "time": "22:00",
-        "temp": -1,
+        "temp": 0,
         "rainChance": 4,
-        "condition": "Mist"
+        "condition": "Clear night"
       },
       {
         "time": "23:00",
         "temp": -1,
         "rainChance": 4,
-        "condition": "Mist"
+        "condition": "Clear night"
       }
     ],
     "hourlyDate": "2026-12-11",
     "bestOutdoor": {
       "label": "Good outdoor day",
-      "detail": "Sunny · rain chance around 30%",
+      "detail": "Sunny · rain chance around 4%",
       "source": "Met Office"
     },
     "source": "Met Office",
@@ -351,6 +366,21 @@
       "feed": "4886e929"
     },
     {
+      "title": "Hampton Court Palace",
+      "summary": "",
+      "url": "",
+      "start": "2026-12-19T00:00:00+00:00",
+      "end": "2026-12-20T00:00:00+00:00",
+      "date": "2026-12-19",
+      "time": "All day",
+      "allDay": true,
+      "color": null,
+      "colorId": null,
+      "googleEventId": "cco64e9iccrm2b9m64s64b9k60omcb9pcgr6cbb36or32oj1c4pjco9g6c",
+      "calendarColorSource": "calendar-default",
+      "feed": "4886e929"
+    },
+    {
       "title": "XMAS BREAK",
       "summary": "",
       "url": "",
@@ -366,21 +396,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "Pete Office",
-      "summary": "",
-      "url": "",
-      "start": "2026-12-21T00:00:00+00:00",
-      "end": "2026-12-22T00:00:00+00:00",
-      "date": "2026-12-21",
-      "time": "All day",
-      "allDay": true,
-      "color": "#7ae7bf",
-      "colorId": "2",
-      "googleEventId": "2qhtko3pett9rat8mhqjbjl1vi",
-      "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
-    {
       "title": "FULL DAYS",
       "summary": "",
       "url": "",
@@ -392,6 +407,21 @@
       "color": "#7ae7bf",
       "colorId": "2",
       "googleEventId": "3v3g7b8i8ak713e7kb0udbupru",
+      "calendarColorSource": "google",
+      "feed": "4886e929"
+    },
+    {
+      "title": "Pete Office",
+      "summary": "",
+      "url": "",
+      "start": "2026-12-21T00:00:00+00:00",
+      "end": "2026-12-22T00:00:00+00:00",
+      "date": "2026-12-21",
+      "time": "All day",
+      "allDay": true,
+      "color": "#7ae7bf",
+      "colorId": "2",
+      "googleEventId": "2qhtko3pett9rat8mhqjbjl1vi",
       "calendarColorSource": "google",
       "feed": "4886e929"
     },
@@ -711,6 +741,21 @@
       "feed": "4886e929"
     },
     {
+      "title": "Vasectomy Follow Up!",
+      "summary": "",
+      "url": "",
+      "start": "2027-01-18T10:00:00+00:00",
+      "end": "2027-01-18T11:00:00+00:00",
+      "date": "2027-01-18",
+      "time": "10am",
+      "allDay": false,
+      "color": null,
+      "colorId": null,
+      "googleEventId": "70q68ohg6cs6ab9p60o68b9kc8q3ibb16op68b9lcdim6opm6li3ecph6k",
+      "calendarColorSource": "calendar-default",
+      "feed": "4886e929"
+    },
+    {
       "title": "ASC - PU ?PM (main playground)",
       "summary": "",
       "url": "",
@@ -873,8 +918,8 @@
       "arsenalScore": 2,
       "opponentScore": 4,
       "result": "2–4",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBDR01Wb2w5cXd2aF9pS3dBUTZMdWE0RDJ2S0k4NnRjY1I1cjVrQ2JxcnRlRGZpSW41WUxvdFJuUV94LURoZDR0SXlvZXdndWc0YWJEYU5wdm02OTMyOHNIdGhDYzF2OFhlQ3NhNmRBTDhvcEdvSHQyNFlwRlM?oc=5",
-      "source": "Arsenal.com",
+      "url": "https://www.skysports.com/football/arsenal-vs-real-madrid/5133596974365870232",
+      "source": "Sky Sports",
       "tvChannel": "TBC",
       "stadium": "Emirates Stadium",
       "scorers": [
@@ -951,48 +996,48 @@
     "played": 14,
     "news": [
       {
-        "title": "Arsenal 2-4 Real Madrid: Jose Mourinho says his team exploited Arsenal's DNA as Jude Bellingham praises manager masterclass",
+        "title": "Every word of Mikel’s pre-Bournemouth press conference",
         "summary": "",
-        "meta": "Thu 10 Dec",
-        "publishedAt": "2026-12-10T13:33:30+00:00",
-        "source": "Sky Sports",
-        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQaXdDMUNpY1Q1Y0tWTlRfekhOdGRacVdacWxCdExMQTlxZXRpaU9FWENtNFJ5bTBDQm1MSnFMSkY0d2tqRnIyTjlaREgxMW5IZW1IWXZGd2NHUlFlSnRkY0Zqd2o0QVZCdkVnMUk0RFBmUHZpTDVKUE1HY0lsQm9XZThYQk1TWG0zbFh4c0xYYU9yOG9tTFBnTW1Wa2czQTROZDNmWlYyV3YxOXZfZ3pkT0tBU0lqNFUzdHNNektzMHhyMXlPRGRNMDhmekN0aFpEaGh2dGhuMVVaVnVGZ3pSVlM1V1dqSjNsdVBnb3ZYekZpbi12TGE5T2RJNWlyZEE?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "How bizarre Arteta decision left Arsenal in a firefight they could not win",
-        "summary": "",
-        "meta": "Thu 10 Dec",
-        "publishedAt": "2026-12-10T11:28:16+00:00",
-        "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTVQyVndKR3pmLVZMa1hoTGNmUE1DUUdrRkJ4Yld1LXdhX0dqRDZINEJBZlVyLVpBVEloZ0JxeWVwb004dE1RTlNTRjd4eXdaZEtFbkhxTGNZRC0wUHRsLTN1bDl5REgwZXE0d25sQ3pFelgzbzE2UnlZdF9lWkxZTE0wRktKMk1SOGN1aUFNcUJZdVk3cllhOVFubTNTclVhQ0E?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Arsenal were opened up by Real Madrid but Champions League loss also highlighted need for attacking investment",
-        "summary": "",
-        "meta": "Thu 10 Dec",
-        "publishedAt": "2026-12-10T10:58:44+00:00",
-        "source": "Sky Sports",
-        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQW9iQVc0TXVKWGc4dkhZRW92SXFZZ2ZONUE4VUNwdGx1V0ZxbFNmUmJjMk81NUc1Uk9jQ2QzNXRZRHNNXzVCc3QxWjNaQXpoQ1UwMHp3amFlUlZ1dGtFVW9IY3FRM1F3YjdJejlCODVFTlp3blRiUjdwdXIxTzA1YjRMaXpWWVNMN19JNjNkX3k2b0NkSzZsTEJIM0c5VzM1dmV6TUdlTkI3RTVmZWlhcm5jRExfR1ItdVFZUjRISFd0U2JaWmNRT3RnTF96ckM5Z2g5Nktla0JYYzF1QllsVEwwRjF5czFCUHJqMGdEZng?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Report: Arsenal 2-4 Real Madrid",
-        "summary": "",
-        "meta": "Wed 9 Dec",
-        "publishedAt": "2026-12-09T22:05:32+00:00",
+        "meta": "Fri 11 Dec",
+        "publishedAt": "2026-12-11T15:19:08+00:00",
         "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBDR01Wb2w5cXd2aF9pS3dBUTZMdWE0RDJ2S0k4NnRjY1I1cjVrQ2JxcnRlRGZpSW41WUxvdFJuUV94LURoZDR0SXlvZXdndWc0YWJEYU5wdm02OTMyOHNIdGhDYzF2OFhlQ3NhNmRBTDhvcEdvSHQyNFlwRlM?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTl9haHBFamVSMVFVM3BPTUI0cjJTeGw1ZFI1S0R6YWdUTGhMY083aGoxSFhzOVBzdXMxTWNScjJoNlJ5Nk11dHRlclJtNFpRSTY2ZjBVeEt3WjZIS3ZTdVRJa1VtUEllOHg1bGlYNTVYVHJSWTN3SGo3ckpjX1NIN1dnQTBJdXJTWHFlbzlWVk1VMmVxUUZsR2djRQ?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Mourinho issues verdict after ‘not normal’ Real Madrid win vs Arsenal",
+        "title": "Mikel Arteta reveals Ezri Konsa talks after Arsenal nightmare",
         "summary": "",
-        "meta": "Thu 10 Dec",
-        "publishedAt": "2026-12-10T23:40:20+00:00",
+        "meta": "Fri 11 Dec",
+        "publishedAt": "2026-12-11T14:46:15+00:00",
         "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0NuM0FnNmlrYXVJdWVkNWZjdl82b1lLWHVWSEw0X1R0NmlfeHpLcjBScTVINDhJaVFzbllZQ2JNWVk4SVlHdDZRRFNrazZtaVdocG1nSk5JYnFBdFdjUzU5amlZR1FVbWlMSFpablRTU1FaaVZscFl2TVA5S3RPYkY1alg3Q0pVdWF0emd6Yk02R2xOUi1hQlZtcG1XdzRJS3NueFhtcw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQXp5WUVyS0M0MGNLWEg2aDg3UWNTYnNUUGZoazA1OUkyYTdkVXB1OWMySXBaSDNYTFVXZTdvZ19wV1pRcDRyZnpoeTNIUGRjbWU0SWlBcDB6UmwtbzhpZ2IyZDU2cVJpVkM0eHJGYldEdVh2TTZNWmE4UkhrTl95UHQtLVdNd0U0OE82c1V4dw?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Arsenal transfer news: Antonio Nusa interest intensifying ahead of January transfer window",
+        "summary": "",
+        "meta": "Fri 11 Dec",
+        "publishedAt": "2026-12-11T17:55:53+00:00",
+        "source": "Sky Sports",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkI5MksxNWJqNFlsRS1uTG1RWHVHVFVnTzQxdWp3U3UwY1ZoUkozNzYxOHN3Q0w1SW90SFZyX1hnMWFjMDV3a09YNW1qWExkODJsdmxxUWx1My1Ia1NwWTNuMkRJZzVmUzFacUpnWjFxU3ppMl8zNUUyLUs1WE5qX3JBbDJ3ZDF6TkF1aEFSYlZrMktITVNRQUd0anVJUXdqSXpJc3Y1STNJTGlEb1ZGTlFQcVFKUnZuMG5QdmF0Unp6OFJ2RHFINWQ4cWpmV2g2MzR0eA?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "BANTAMS v ARSENAL: FIXTURE AND TICKET INFORMATION",
+        "summary": "",
+        "meta": "Fri 11 Dec",
+        "publishedAt": "2026-12-11T14:52:56+00:00",
+        "source": "Bradford City AFC",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLWIxd3F3TVFMc0plU3pkRkswU1NVUk9xSXV3eXBHQ0hJeVBGd0RyNlcxYk4tUnpXUzJqNzdidk9QaFFhZjREQzd6LW03NVg3dmZzT1VZYlk3NllheFhiWGdSUi15Tk8wM0U5Z1NyRjRlX0EzX01rNXROTTY4bmMydVdDTlExb2RMOWU1bEVjTlFXRWtScDdkTTN1VXlhRS0wakdYRjNaTQ?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Arteta welcomes Saka Christmas present, Arsenal FC",
+        "summary": "",
+        "meta": "Fri 11 Dec",
+        "publishedAt": "2026-12-11T15:28:14+00:00",
+        "source": "Forza Football",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ0Nybno4LXVMOGpRdnJFTS1FSXZSd2VpNHQyRXcyM3RUd1BwU1RjcHM1UjNnWkVNTjBmTl9PZXJGejJBUlhyTE9OQmFfWFBIX0NremFNdVhxclpMN2ZBUE9sLTNSOU1TeWlzOXdnYk1Sb0pYSFB1b2JLNVFSSkdIUTdBUDMzUQ?oc=5",
         "contentType": "article"
       }
     ],
@@ -1005,6 +1050,16 @@
     ],
     "scope": "Arsenal men's first team · all competitions",
     "transfers": [
+      {
+        "title": "Arsenal transfer news: Antonio Nusa interest intensifying ahead of January transfer window",
+        "summary": "",
+        "meta": "Fri 11 Dec",
+        "publishedAt": "2026-12-11T17:55:53+00:00",
+        "source": "Sky Sports",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkI5MksxNWJqNFlsRS1uTG1RWHVHVFVnTzQxdWp3U3UwY1ZoUkozNzYxOHN3Q0w1SW90SFZyX1hnMWFjMDV3a09YNW1qWExkODJsdmxxUWx1My1Ia1NwWTNuMkRJZzVmUzFacUpnWjFxU3ppMl8zNUUyLUs1WE5qX3JBbDJ3ZDF6TkF1aEFSYlZrMktITVNRQUd0anVJUXdqSXpJc3Y1STNJTGlEb1ZGTlFQcVFKUnZuMG5QdmF0Unp6OFJ2RHFINWQ4cWpmV2g2MzR0eA?oc=5",
+        "contentType": "transfer-update",
+        "trust": "Trusted report"
+      },
       {
         "title": "Behind the scenes as Declan Rice signs new deal",
         "summary": "",
@@ -1038,16 +1093,6 @@
         }
       },
       {
-        "title": "Arsenal boss Mikel Arteta defends Gunners' five-match winless run amid calls for signings in January transfer window",
-        "summary": "",
-        "meta": "Sun 6 Dec",
-        "publishedAt": "2026-12-06T22:54:14+00:00",
-        "source": "Sky Sports",
-        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPYmRIb3dxclRybXc0b1R0cEp6VUxJT2hYSnpEb2tqeGNlOG5SY1B4SmdzOERYTzZPTENod0M2SnFRcmdpallzQW9EWG1WZEtqc3dNVFRKZ2xTdVN1dDBETE8wcHlrQnVHdkdwRTdLcW05NXg1RUVUSF9kOGg5czRCbXFlVWFiTUg3bzJmc01teFBiaEhfanY1bXgyWlZiVkhJOWp1WFZwU0d5bTh4dmZDeGtGUVloY0ZWdkdrYWVDRTgtcm41UlRFWk5KQTh5U1BZdXFPSTNxdDFzMzBHdTJVN3ZhSGRlLUhrWmxmeW16cjBwZHZIMTFr?oc=5",
-        "contentType": "transfer-update",
-        "trust": "Trusted report"
-      },
-      {
         "title": "Arsenal are reportedly ready to compete with Manchester United for the signing of Como star Nico Paz - Daily Mirror",
         "summary": "",
         "meta": "Thu 3 Dec",
@@ -1059,6 +1104,34 @@
       }
     ],
     "transferRumours": [
+      {
+        "title": "Mikel Arteta on Kylian Mbappé: “He has now beaten the record of Messi in the Champions League, I need to applaud this”. “The first time I faced Mbappé was at Manchester City, and he was at AS Monaco. He was 17 years of age. I could not believe what",
+        "summary": "",
+        "meta": "Fri 11 Dec",
+        "publishedAt": "2026-12-11T14:51:04+00:00",
+        "source": "Fabrizio Romano",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLWEJNNm9nbzVKSjhEOHdNVERGWDRxNXZTLXdEc2VjSzk4OV9qNURhVEQwWWpTaU9CeE16S2lidkhPR0xOYXJncEV1anJaZHpfMVpIU0VBaUVRMHhobkhCSEdDOUc0UQ?oc=5",
+        "contentType": "transfer-rumour",
+        "trust": "Unconfirmed",
+        "speculative": true,
+        "sourceType": "X",
+        "confidence": "Established reporter",
+        "sourceUrl": "https://x.com/FabrizioRomano"
+      },
+      {
+        "title": "Mikel Arteta on Bukayo Saka: “It will be around a week or 10 days before he starts to train with them, but he is quite close”. “He is doing really well”.",
+        "summary": "",
+        "meta": "Fri 11 Dec",
+        "publishedAt": "2026-12-11T13:53:33+00:00",
+        "source": "Fabrizio Romano",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MaU1XNGo1YVhhdGdBNF9JQzBSbzBVUDRXYXEtSF9VYWlPcndGa3FlWHBDLXZ3eHRFTkI1LW5CVF9VMzNnbXdFUHhhWkVUaDZvMWt5X1NIZUw1OUlOcXk5YlJMZ0cxdw?oc=5",
+        "contentType": "transfer-rumour",
+        "trust": "Unconfirmed",
+        "speculative": true,
+        "sourceType": "X",
+        "confidence": "Established reporter",
+        "sourceUrl": "https://x.com/FabrizioRomano"
+      },
       {
         "title": "Mikel Arteta: “There have been many goals that are very unusual for us to concede”. “That's clear, and that's something we have to improve immediately”.",
         "summary": "",
@@ -1100,76 +1173,48 @@
         "sourceType": "X",
         "confidence": "Established reporter",
         "sourceUrl": "https://x.com/FabrizioRomano"
-      },
-      {
-        "title": "Mikel Arteta on Mbappé vs Konsa: “He's probably the one player in the world who can do what he's done”. “Credit to the players and to the opponent, the quality they have”.",
-        "summary": "",
-        "meta": "Thu 10 Dec",
-        "publishedAt": "2026-12-10T01:45:19+00:00",
-        "source": "Fabrizio Romano",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1IUFVlUkRtQ0laSHVONnJNRTNDVjNwWjVQWFpWMy1DSEp1bGdkRFlWZm53MVhxUjZkbjBEQXItUXgtZkIxaU4tU3F6d1VLSWdfQ0ZYSXE4MHlZZHJpeGE4VERMY25HZw?oc=5",
-        "contentType": "transfer-rumour",
-        "trust": "Unconfirmed",
-        "speculative": true,
-        "sourceType": "X",
-        "confidence": "Established reporter",
-        "sourceUrl": "https://x.com/FabrizioRomano"
-      },
-      {
-        "title": "The dalliance with short corners is not a new thing for Arsenal. It’s a trend that dates back to January. The longer it has run the more mediocre the set piece attack has looked. Tonight it handed Madrid a goal and required a fan revolt to end. https://t.co/0mu1Xc2",
-        "summary": "",
-        "meta": "Wed 9 Dec",
-        "publishedAt": "2026-12-09T23:50:36+00:00",
-        "source": "James Benge",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVMlpHMm54ZDM5NTB6RmFSRklBcnZaTVhYWjY0X2RrTWFnY3RpSzh4bzczMnU3MlpkY0VnanV5d1RrVXllVDJZSU02WVdlNFhmWV9GdnhhRkFWYU9XRG10RQ?oc=5",
-        "contentType": "transfer-rumour",
-        "trust": "Unconfirmed",
-        "speculative": true,
-        "sourceType": "X",
-        "confidence": "Arsenal specialist",
-        "sourceUrl": "https://x.com/jamesbenge"
       }
     ]
   },
   "lead": {
-    "title": "Anthropic claims risk of catastrophic harm from AI systems no longer ‘low’",
+    "title": "Everything we know so far about Anthropic’s powerful, internal Model 7",
     "summary": "",
     "meta": "Fri 11 Dec",
-    "publishedAt": "2026-12-11T04:39:00+00:00",
-    "source": "The Independent",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSGFsVGRoV0xFV0c5ZjJlcktCeTNmeG15eGdBdmFVZXpZenN6Tkt6ZHJKSFJWLUN1TzJUOFcxbU52bkVmUFZleG9NMHF0WGMtRHF3QzJ0UmFrbkJNSTdPZk1QdjhfTmZ5d2Q4RjVrSTU1YlhZTGFycUNEV09Gc0I0R0tmb0NjdVl0NHRLeHFnVlFVQVBEYkpJ?oc=5",
+    "publishedAt": "2026-12-11T17:52:57+00:00",
+    "source": "VentureBeat",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa2p6dklaT2ZvdHlSN2R6cldSc3RYZ3lOZmJWanBmY0pqVnN2UTVVT2p5N1Zoc2JiaVR3eVVMYmpRNzZZOUNyLUZnUl9TTV9wRV9sbmtSdy1tZ185d0pKaFd0bk83NVkwbEhKb195VVhjVnJxWnZyYS1iT1dGMG4tNzdpQ3pJMXlKSVVKS0JPMVpqUkhpbG5oNHJKMFI5SVdVVm0w?oc=5",
     "contentType": "article"
   },
   "interests": [
     {
-      "title": "Anthropic claims risk of catastrophic harm from AI systems no longer ‘low’",
+      "title": "Everything we know so far about Anthropic’s powerful, internal Model 7",
       "summary": "",
       "meta": "Fri 11 Dec",
-      "publishedAt": "2026-12-11T04:39:00+00:00",
-      "source": "The Independent",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSGFsVGRoV0xFV0c5ZjJlcktCeTNmeG15eGdBdmFVZXpZenN6Tkt6ZHJKSFJWLUN1TzJUOFcxbU52bkVmUFZleG9NMHF0WGMtRHF3QzJ0UmFrbkJNSTdPZk1QdjhfTmZ5d2Q4RjVrSTU1YlhZTGFycUNEV09Gc0I0R0tmb0NjdVl0NHRLeHFnVlFVQVBEYkpJ?oc=5",
+      "publishedAt": "2026-12-11T17:52:57+00:00",
+      "source": "VentureBeat",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa2p6dklaT2ZvdHlSN2R6cldSc3RYZ3lOZmJWanBmY0pqVnN2UTVVT2p5N1Zoc2JiaVR3eVVMYmpRNzZZOUNyLUZnUl9TTV9wRV9sbmtSdy1tZ185d0pKaFd0bk83NVkwbEhKb195VVhjVnJxWnZyYS1iT1dGMG4tNzdpQ3pJMXlKSVVKS0JPMVpqUkhpbG5oNHJKMFI5SVdVVm0w?oc=5",
       "contentType": "article",
       "section": "AI"
     },
     {
-      "title": "Arsenal 2-4 Real Madrid: Jose Mourinho says his team exploited Arsenal's DNA as Jude Bellingham praises manager masterclass",
+      "title": "Every word of Mikel’s pre-Bournemouth press conference",
       "summary": "",
-      "meta": "Thu 10 Dec",
-      "publishedAt": "2026-12-10T13:33:30+00:00",
-      "source": "Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQaXdDMUNpY1Q1Y0tWTlRfekhOdGRacVdacWxCdExMQTlxZXRpaU9FWENtNFJ5bTBDQm1MSnFMSkY0d2tqRnIyTjlaREgxMW5IZW1IWXZGd2NHUlFlSnRkY0Zqd2o0QVZCdkVnMUk0RFBmUHZpTDVKUE1HY0lsQm9XZThYQk1TWG0zbFh4c0xYYU9yOG9tTFBnTW1Wa2czQTROZDNmWlYyV3YxOXZfZ3pkT0tBU0lqNFUzdHNNektzMHhyMXlPRGRNMDhmekN0aFpEaGh2dGhuMVVaVnVGZ3pSVlM1V1dqSjNsdVBnb3ZYekZpbi12TGE5T2RJNWlyZEE?oc=5",
+      "meta": "Fri 11 Dec",
+      "publishedAt": "2026-12-11T15:19:08+00:00",
+      "source": "Arsenal.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTl9haHBFamVSMVFVM3BPTUI0cjJTeGw1ZFI1S0R6YWdUTGhMY083aGoxSFhzOVBzdXMxTWNScjJoNlJ5Nk11dHRlclJtNFpRSTY2ZjBVeEt3WjZIS3ZTdVRJa1VtUEllOHg1bGlYNTVYVHJSWTN3SGo3ckpjX1NIN1dnQTBJdXJTWHFlbzlWVk1VMmVxUUZsR2djRQ?oc=5",
       "contentType": "article",
       "section": "Arsenal"
     },
     {
-      "title": "Truro City vs Walton & Hersham: FA Trophy stats & head-to-head",
+      "title": "Selling in January? Teddington property expert explains what to do in the next three weeks",
       "summary": "",
       "meta": "Fri 11 Dec",
-      "publishedAt": "2026-12-11T03:43:39+00:00",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvYl9lekhiYktydGhuQm9EOWFxZWhyRW1jSEhqN3Q2NXVYRmJIYkR5RzVzRVRTc003Wm4xWXFfeGY4eWU0enFNODlXclZjZDZjWVd5ZVdKbmFxZ2tsbjFWTG55MWNqQQ?oc=5",
+      "publishedAt": "2026-12-11T16:02:01+00:00",
+      "source": "Teddington Nub News",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVGh1NEFkZlF1cnZZQ2YydzJJUjhFYnMweWhYZVlCWmdTM2tXbTFyZmNLNXRPQktzZmpnSmp3dlgtNFoxU3luNkhLc3dMcnB3Y3d4VVZrLXVjcFdtWldXUmgtN0dsMTZLaTlteFdJajJVRzFHNWdLbUZLMXNtb2RaVzgzR2NoUXRMbjB4UWdrMUFEMlEyaEpyaHlIY0lhbEpIUXRaSExrTTZXUmlhdHl2UmRTQzBhelRIdllFWGJLbGpxLTV6MFltdGNtM0Vncy1JbnJCNDFDLUpfRWt2YnlxcjU1LWdxZXQtWUE?oc=5",
       "contentType": "article",
-      "localPublication": false,
+      "localPublication": true,
       "familyActivity": false,
       "homeArea": false,
       "section": "Local"
@@ -1251,155 +1296,330 @@
       "preferenceScore": 507.3
     }
   ],
+  "watchAlternatives": [
+    {
+      "title": "Murder: Suspect No 1",
+      "summary": "In this new heart-stopping police series, we follow one of Britain's top homicide teams as a series of horrific and violent murder investigations unfold. With extraordinary access…",
+      "meta": "Channel 5 · Available since Mon 7 Dec",
+      "source": "Channel 5",
+      "channel": "Channel 5",
+      "releaseDate": "2026-12-07",
+      "releaseDateLabel": "Available since Mon 7 Dec",
+      "url": "https://www.channel5.com/show/murder-suspect-no-1-7bfd33e6-d467-461b-a92c-131d18a9ecc2/#state=5",
+      "badge": "True crime",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/557/1393442.jpg",
+      "artworkAlt": "Murder: Suspect No 1 programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-07",
+      "showId": 82256,
+      "episodeId": 3839671,
+      "contentType": "tv-pick",
+      "programmeType": "Documentary",
+      "genres": [],
+      "interestLane": "dark-documentary",
+      "generatedDate": "2026-12-11",
+      "preferenceScore": 445.4
+    },
+    {
+      "title": "Dispatches",
+      "summary": "Fraser Nelson investigates Andy Burnham's high-profile promise to provide all rough sleepers a bed for Christmas. As winter takes hold, Fraser meets people sleeping rough and the teams…",
+      "meta": "Channel 4 · Available since yesterday",
+      "source": "Channel 4",
+      "channel": "Channel 4",
+      "releaseDate": "2026-12-10",
+      "releaseDateLabel": "Available since yesterday",
+      "url": "https://www.channel4.com/collection/dispatches",
+      "badge": "Documentary",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/222/556979.jpg",
+      "artworkAlt": "Dispatches programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-10",
+      "showId": 8541,
+      "episodeId": 3843115,
+      "contentType": "tv-pick",
+      "programmeType": "Documentary",
+      "genres": [],
+      "interestLane": "dark-documentary",
+      "generatedDate": "2026-12-11",
+      "preferenceScore": 445.3
+    },
+    {
+      "title": "Strike",
+      "summary": "A retired civil servant seeks the agency's help in extracting his son from the Universal Humanitarian Church, an alleged cult. Despite a disturbing personal connection, Strike takes the…",
+      "meta": "BBC iPlayer · Available since Sun 6 Dec",
+      "source": "BBC iPlayer",
+      "channel": "BBC iPlayer",
+      "releaseDate": "2026-12-06",
+      "releaseDateLabel": "Available since Sun 6 Dec",
+      "url": "http://www.bbc.co.uk/programmes/b093ypxy",
+      "badge": "Crime",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635656.jpg",
+      "artworkAlt": "Strike programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-06",
+      "showId": 22390,
+      "episodeId": 3823981,
+      "contentType": "tv-pick",
+      "programmeType": "Scripted",
+      "genres": [
+        "Drama",
+        "Crime",
+        "Mystery"
+      ],
+      "interestLane": "top-season",
+      "generatedDate": "2026-12-11",
+      "preferenceScore": 434.0
+    },
+    {
+      "title": "Panorama",
+      "summary": "Reporter Richard Bilton meets the high street heroes who are determined to breathe new life into the communities they love. Are the odds stacked against them? Or can they pull it off?",
+      "meta": "BBC One · Mon 14 Dec, 8pm",
+      "source": "BBC One",
+      "channel": "BBC One",
+      "releaseDate": "2026-12-14",
+      "releaseDateLabel": "Mon 14 Dec, 8pm",
+      "url": "http://www.bbc.co.uk/programmes/b006t14n",
+      "badge": "Documentary",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/219/549380.jpg",
+      "artworkAlt": "Panorama programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-14",
+      "showId": 8534,
+      "episodeId": 3842297,
+      "contentType": "tv-pick",
+      "programmeType": "Documentary",
+      "genres": [],
+      "interestLane": "dark-documentary",
+      "generatedDate": "2026-12-11",
+      "preferenceScore": 428.7
+    },
+    {
+      "title": "Britain's Most Evil Killers",
+      "summary": "Examining the most dangerous and prolific murderers in the UK, uncovering what drove them to commit such heinous crimes.",
+      "meta": "Sky Crime · Available since Mon 7 Dec",
+      "source": "Sky Crime",
+      "channel": "Sky Crime",
+      "releaseDate": "2026-12-07",
+      "releaseDateLabel": "Available since Mon 7 Dec",
+      "url": "https://www.sky.com/watch/title/series/0dd46b52-965b-4cb6-9b8d-9ddaa1bdddb3",
+      "badge": "Documentary",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635817.jpg",
+      "artworkAlt": "Britain's Most Evil Killers programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-07",
+      "showId": 34781,
+      "episodeId": 3842331,
+      "contentType": "tv-pick",
+      "programmeType": "Documentary",
+      "genres": [
+        "Crime"
+      ],
+      "interestLane": "dark-documentary",
+      "generatedDate": "2026-12-11",
+      "preferenceScore": 421.6
+    },
+    {
+      "title": "Killer in My Village",
+      "summary": "Documentary series shedding light on shocking crimes that have taken place in small towns and villages across Britain, from execution murders by complete strangers to crimes of passion.",
+      "meta": "Sky Crime · Available since Wed 9 Dec",
+      "source": "Sky Crime",
+      "channel": "Sky Crime",
+      "releaseDate": "2026-12-09",
+      "releaseDateLabel": "Available since Wed 9 Dec",
+      "url": "https://www.sky.com/watch/title/series/45fde57c-d297-48b6-bc28-e4e13ae80f1c/killer-in-my-village-pick",
+      "badge": "Documentary",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/482/1206185.jpg",
+      "artworkAlt": "Killer in My Village programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-09",
+      "showId": 14517,
+      "episodeId": 3825257,
+      "contentType": "tv-pick",
+      "programmeType": "Documentary",
+      "genres": [
+        "Crime"
+      ],
+      "interestLane": "dark-documentary",
+      "generatedDate": "2026-12-11",
+      "preferenceScore": 409.3
+    }
+  ],
   "sections": {
     "AI": [
       {
-        "title": "Anthropic claims risk of catastrophic harm from AI systems no longer ‘low’",
+        "title": "Everything we know so far about Anthropic’s powerful, internal Model 7",
         "summary": "",
         "meta": "Fri 11 Dec",
-        "publishedAt": "2026-12-11T04:39:00+00:00",
-        "source": "The Independent",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSGFsVGRoV0xFV0c5ZjJlcktCeTNmeG15eGdBdmFVZXpZenN6Tkt6ZHJKSFJWLUN1TzJUOFcxbU52bkVmUFZleG9NMHF0WGMtRHF3QzJ0UmFrbkJNSTdPZk1QdjhfTmZ5d2Q4RjVrSTU1YlhZTGFycUNEV09Gc0I0R0tmb0NjdVl0NHRLeHFnVlFVQVBEYkpJ?oc=5",
+        "publishedAt": "2026-12-11T17:52:57+00:00",
+        "source": "VentureBeat",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa2p6dklaT2ZvdHlSN2R6cldSc3RYZ3lOZmJWanBmY0pqVnN2UTVVT2p5N1Zoc2JiaVR3eVVMYmpRNzZZOUNyLUZnUl9TTV9wRV9sbmtSdy1tZ185d0pKaFd0bk83NVkwbEhKb195VVhjVnJxWnZyYS1iT1dGMG4tNzdpQ3pJMXlKSVVKS0JPMVpqUkhpbG5oNHJKMFI5SVdVVm0w?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment",
+        "title": "Anthropic CEO says early fears about AI threats are becoming reality",
         "summary": "",
         "meta": "Fri 11 Dec",
-        "publishedAt": "2026-12-11T04:22:43+00:00",
-        "source": "Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLS1jMkx6NUdWNlFSRS1tWHREcDdMQ3Y2VDVSVlFKYmNXbFl4N1hBTnk2RTRUZi04WERBZDhTTzAyZE1BRnZXQ2dnendPT0Q3cGhVdFFoRzNGTUxVUWViMko2bk9GdzRBYkI0cm11bHMyTGE5U0djYm9MaEFZZzlWZ1psWFlLaExyVlNlMGZvQnBZdzFBTjJ6Wkdnb3I0VGE0VGhLX3VVTjI3RVBNZVlGU0VodDnSAboBQVVfeXFMUEhHWGttNF9LYmpkWWsyejE5XzJHY3ZXeVJpYlQtWWliVnBtZERPeW1MOG4xVUxZQVU5b1dLLXQwOXl4dFVHc20tMzVRN1FFZU1VaDVBYkVfQTNYUXA3OUVMYkJ5S2RGeEpqckNVWndpc2dqYW4wcnUzOUZzTG04bnc2cmV5RVhvUWlDY2t5YXFPQldhS19VNGdkcUQwVDFIa2NyZV9ldE91ZHdZbDFLVkVneW1JYkY3TmFR?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Anthropic raises AI risk assessment, says security concerns cloud automated AI research",
-        "summary": "",
-        "meta": "Fri 11 Dec",
-        "publishedAt": "2026-12-11T03:23:56+00:00",
+        "publishedAt": "2026-12-11T16:47:44+00:00",
         "source": "Anadolu Ajansı",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdDdsemFiaUZyRlh1ODlXc19QcWVYU2ZSczllTk1iRFgwRHJaa1FOVURCRHVkd013SGU5SktYNm9RYmtlcUtacUt5ZTk1dlNXdDRaMzFVMWxtM09OY3V6azZobGFrSTQwTjZVMXpOelh6NWxUMHRNYjdwTU1TdXVOTzVfMWd6VkdwRjJZRFhJYnZHRmpENXBCd0RfaS00eW1kWmZ2T3pwQ1hZcHpfQV9MbWhJOHZxTHJ5LW05dVRzWjJSNnZTSkNr?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMUM0WUhBUkpfUEQ1X0xlU2dIQ1k3ZXBHRE85bE9iOXhKZmtndGhyaEtTOFVRX1hyWV9wWDAxRVlvRnRHT0lsWG5KSmlDNXlzSzdhYWdaRjNiVXkwS2dsVm9zRFpBUmVlRjlkaTQ1SmFUYWVBVkxtQmNnSHZ1VjVITmYxalUtRVpLMUpLTmROSENIRmMxR3FHOEU2LXZvcVVhejZyZ09PZ0V0Zkk?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+        "title": "We won't need all the chips: What Anthropic's Model 7 analysis tells us about the AI infrastructure trade",
         "summary": "",
         "meta": "Fri 11 Dec",
-        "publishedAt": "2026-12-11T00:35:13+00:00",
-        "source": "Anthropic",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5",
+        "publishedAt": "2026-12-11T15:16:00+00:00",
+        "source": "Saxo",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVWdwQ1N1bi1Tb2FsekNQeUJRckVPODFNT05qdTB5eXpoeS1wT3BTWVZKWXZMY1ZKQ0NFbFdFWU9jbFJ1V0dCTkNJc1ZEdk0yWW1Ucy1RWHc1SzVla3FqOElvd3ZSdmVSOEFpZGJHcXlXMV9NNXlRTDE5Z2ZodTNuNkJCT1EwQQ?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Recursive Self-Improvement and the Pace of AI Progress",
-        "summary": "",
-        "meta": "Thu 10 Dec",
-        "publishedAt": "2026-12-10T22:13:54+00:00",
-        "source": "Anthropic",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rVWF0cTZXOWViN2dSTUs5MVlnMkw0OFc1ZFpFN1dfOWJRQU1pbFJUVWI2MFo2cFVjM3p2d3YtbE5Jdmkzd0V6aFZoLWwzS3NyYURPanZXVGVTZUVhMU9GTUFqeURtbXFx?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Understanding the acceleration in AI capabilities",
-        "summary": "",
-        "meta": "Thu 10 Dec",
-        "publishedAt": "2026-12-10T22:05:24+00:00",
-        "source": "Anthropic",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51QTRxWnJTTHRGM29tMWU3Q3BGX1p6S0JUNzVfSmRZa19WcTJqMjZ2U2Y0UnkybkExQk5CbVRNTHdUQWx0RC1qYlp0TFk5MU16b1lRUTdzT3pJeTlIeDQtekd6RWN6X09iaU1adUtLNHU0STFR?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-        "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released",
-        "meta": "Thu 10 Dec",
-        "publishedAt": "2026-12-10T21:59:56+00:00",
-        "source": "The Verge",
-        "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-        "contentType": "article"
-      },
-      {
-        "title": "DeepSeek’s IPO Plans Come as Chinese Models Lose Steam",
+        "title": "Anthropic opens Claude Duet to more than 150 countries",
         "summary": "",
         "meta": "Fri 11 Dec",
-        "publishedAt": "2026-12-11T05:06:03+00:00",
-        "source": "The Daily Upside",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcXl1cnRHRWJET2R2RW9iQVpGVFZDMkY5VmN4SUw3dTduejhRVmc1WUkwNlJCZnNQZVR0OUMycWxZblhsWVl1TzlOOXl6aWV6YVU2bTdyelZvb1ZEQmVYUks1VnNHaDZ5RnBLOFIwQ0lhS05yS015QTBKZHJTN3g0OG9rZVlZazUyYlNTa2p2Z251TXd6ZkxXczZmUkhJaEdCSklaZ1QzWGdEX0hZNkZBd2RnY1BnaG5RSXU5dA?oc=5",
+        "publishedAt": "2026-12-11T14:12:50+00:00",
+        "source": "The Rundown AI",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90SVJHUGJFZm1vLTF2MFhGbGZQVzZ1amJ0ZmRJTHZIbnlVWHBFdVBxVld3UlZVZ3hzdEZsS1lfM2lvVTZHM2tNNXJqczQtZE9pN2Z2TU8wdGx6WWoyaFB1cHMwdFlyVlMz?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "How to get free AI support from OpenAI for your small business – in 18 US states",
+        "summary": "",
+        "meta": "Fri 11 Dec",
+        "publishedAt": "2026-12-11T18:49:27+00:00",
+        "source": "ZDNET",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUmVkVkdwMWM4czRXdExVN3dYRXZSelYtT1BsWkZUaGJsOGYxS29qZHVpa2dzbmVWUU9kRkgxMTlEMVJDUkpnOFl1SE1kOUppeTNFTnJxRnBMZFZPQnROMzZaaGtFQS1GZXVSbVJyZnVXVkVTaTRNclFxalBrZDNUV1ExZldVejlhWUdFYWx3?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+        "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+        "meta": "Fri 11 Dec",
+        "publishedAt": "2026-12-11T16:10:27+00:00",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+        "contentType": "article"
+      },
+      {
+        "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+        "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI ",
+        "meta": "Fri 11 Dec",
+        "publishedAt": "2026-12-11T16:05:06+00:00",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+        "contentType": "article"
+      },
+      {
+        "title": "Deepseek eyes $250bn IPO amid AI price war",
+        "summary": "",
+        "meta": "Fri 11 Dec",
+        "publishedAt": "2026-12-11T16:36:11+00:00",
+        "source": "City AM",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10YlRYN21MQ1A5endMYnlGY3dGZTdEdGpMREwwMnFMbWp0QXJwTGpHMG0yaUpZM2FwMW5wMFJTbW1JUUZ1RVVNeVdRaWpIeWRJM3J1XzI1NWVGdERyRkZUY1d0T013X2tXZFFrcjgyRjBTTnM?oc=5",
         "contentType": "article",
         "liveChineseLab": true
       },
       {
-        "title": "MiniMax M4 Weights Go on Hold as the Lab Fences Off Its Codebreaking Skills, and DeepSeek Weighs the Same Move",
+        "title": "Moonshot Kimi K3.1 Pro Matches Claude Mythos in Cyber Tests",
         "summary": "",
-        "meta": "Thu 10 Dec",
-        "publishedAt": "2026-12-10T10:09:33+00:00",
-        "source": "Hardware Busters",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTFVtMkF0Umk1LVlzMHpfUERoZ2dTLS1iRkl4UWk5bVhZWmUwb3dYaS1zT2ZOY2w3OWM1MXFkM04yLWpMeGw1OXJfZ2dfUGdpZG1Ldi1fcGQzRUE4SkloQk5yYVJUV2JyVTJldWxFSm9kcjMzNzZvZ1JiWVAtSk52c0dGNVBjZG9CN0hSN3NsUHZMa1FGNEVsVkNFbmVpTEhoOW5mWnZRUG9FekRBdDZkZlBOOTNKZEFfVnpVRkxoV3I4SWxGNmxZaVNmNHFoUEhrd2RR?oc=5",
+        "meta": "Fri 11 Dec",
+        "publishedAt": "2026-12-11T16:08:00+00:00",
+        "source": "AI Magazine",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd29zeXVhU2xfbnAxNEFTR0ZVaXB1cnZnaFEtX3RiNjItRnlHbHlCOEJUY29aQW1ZTVNBUVgwZTZTSFdsek05aWVCLTA4TDhkdGdzV0loNVl5cE5rMVRNVjEtcnhCTk1hX2o0a1hDdFppWmhlM25ieFpuejUwUnlkdTVBWFlXeExyeWpSdEVaUTJCRFAtWjQtT1JpUHk0ZzRGcktRY1M3Q08?oc=5",
         "contentType": "article",
         "liveChineseLab": true
       },
       {
-        "title": "Moonshot AI’s Kimi K3.1 Closes Cyber Gap With Anthropic",
+        "title": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed",
         "summary": "",
         "meta": "Thu 10 Dec",
-        "publishedAt": "2026-12-10T09:30:24+00:00",
-        "source": "Silicon UK",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93WjlZQWtQSzlVMTdDWWExZzhUNF96MldHdV81enFVMC1kUmN6UkhNeTRoT2tUOTN4cTlUdm4yVGFDRHVGM3VPaGtRVDRjV2hUcGRkV0g0dGdoeEs0dkFjYlh1M0hRYnFvLTg5VVh3NTBMV3NX?oc=5",
+        "publishedAt": "2026-12-10T04:21:02+00:00",
+        "source": "MarkTechPost",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNktxUFgxRmZaVFprdklldXNXYlRRNl85V256WVVtY2Y3MmtKQlNoOU5jdEM0eUNJbkJnaWRIeGR0WE9RTlZvWVUtR1JYMUZTZFBONFl5RnVXTExrR0VvRnlKQ3R5aW1IRHIwM0JEVlZnb1NBZm0xSHdiRmhCTWpJTDhnSdIBgwFBVV95cUxPNktxUFgxRmZaVFprdklldXNXYlRRNl85V256WVVtY2Y3MmtKQlNoOU5jdEM0eUNJbkJnaWRIeGR0WE9RTlZvWVUtR1JYMUZTZFBONFl5RnVXTExrR0VvRnlKQ3R5aW1IRHIwM0JEVlZnb1NBZm0xSHdiRmhCTWpJTDhnSQ?oc=5",
         "contentType": "article",
         "liveChineseLab": true
       }
     ],
     "Arsenal news": [
       {
-        "title": "Arsenal 2-4 Real Madrid: Jose Mourinho says his team exploited Arsenal's DNA as Jude Bellingham praises manager masterclass",
+        "title": "Every word of Mikel’s pre-Bournemouth press conference",
         "summary": "",
-        "meta": "Thu 10 Dec",
-        "publishedAt": "2026-12-10T13:33:30+00:00",
-        "source": "Sky Sports",
-        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQaXdDMUNpY1Q1Y0tWTlRfekhOdGRacVdacWxCdExMQTlxZXRpaU9FWENtNFJ5bTBDQm1MSnFMSkY0d2tqRnIyTjlaREgxMW5IZW1IWXZGd2NHUlFlSnRkY0Zqd2o0QVZCdkVnMUk0RFBmUHZpTDVKUE1HY0lsQm9XZThYQk1TWG0zbFh4c0xYYU9yOG9tTFBnTW1Wa2czQTROZDNmWlYyV3YxOXZfZ3pkT0tBU0lqNFUzdHNNektzMHhyMXlPRGRNMDhmekN0aFpEaGh2dGhuMVVaVnVGZ3pSVlM1V1dqSjNsdVBnb3ZYekZpbi12TGE5T2RJNWlyZEE?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "How bizarre Arteta decision left Arsenal in a firefight they could not win",
-        "summary": "",
-        "meta": "Thu 10 Dec",
-        "publishedAt": "2026-12-10T11:28:16+00:00",
-        "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTVQyVndKR3pmLVZMa1hoTGNmUE1DUUdrRkJ4Yld1LXdhX0dqRDZINEJBZlVyLVpBVEloZ0JxeWVwb004dE1RTlNTRjd4eXdaZEtFbkhxTGNZRC0wUHRsLTN1bDl5REgwZXE0d25sQ3pFelgzbzE2UnlZdF9lWkxZTE0wRktKMk1SOGN1aUFNcUJZdVk3cllhOVFubTNTclVhQ0E?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Arsenal were opened up by Real Madrid but Champions League loss also highlighted need for attacking investment",
-        "summary": "",
-        "meta": "Thu 10 Dec",
-        "publishedAt": "2026-12-10T10:58:44+00:00",
-        "source": "Sky Sports",
-        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQW9iQVc0TXVKWGc4dkhZRW92SXFZZ2ZONUE4VUNwdGx1V0ZxbFNmUmJjMk81NUc1Uk9jQ2QzNXRZRHNNXzVCc3QxWjNaQXpoQ1UwMHp3amFlUlZ1dGtFVW9IY3FRM1F3YjdJejlCODVFTlp3blRiUjdwdXIxTzA1YjRMaXpWWVNMN19JNjNkX3k2b0NkSzZsTEJIM0c5VzM1dmV6TUdlTkI3RTVmZWlhcm5jRExfR1ItdVFZUjRISFd0U2JaWmNRT3RnTF96ckM5Z2g5Nktla0JYYzF1QllsVEwwRjF5czFCUHJqMGdEZng?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Report: Arsenal 2-4 Real Madrid",
-        "summary": "",
-        "meta": "Wed 9 Dec",
-        "publishedAt": "2026-12-09T22:05:32+00:00",
+        "meta": "Fri 11 Dec",
+        "publishedAt": "2026-12-11T15:19:08+00:00",
         "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBDR01Wb2w5cXd2aF9pS3dBUTZMdWE0RDJ2S0k4NnRjY1I1cjVrQ2JxcnRlRGZpSW41WUxvdFJuUV94LURoZDR0SXlvZXdndWc0YWJEYU5wdm02OTMyOHNIdGhDYzF2OFhlQ3NhNmRBTDhvcEdvSHQyNFlwRlM?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTl9haHBFamVSMVFVM3BPTUI0cjJTeGw1ZFI1S0R6YWdUTGhMY083aGoxSFhzOVBzdXMxTWNScjJoNlJ5Nk11dHRlclJtNFpRSTY2ZjBVeEt3WjZIS3ZTdVRJa1VtUEllOHg1bGlYNTVYVHJSWTN3SGo3ckpjX1NIN1dnQTBJdXJTWHFlbzlWVk1VMmVxUUZsR2djRQ?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Mourinho issues verdict after ‘not normal’ Real Madrid win vs Arsenal",
+        "title": "Mikel Arteta reveals Ezri Konsa talks after Arsenal nightmare",
         "summary": "",
-        "meta": "Thu 10 Dec",
-        "publishedAt": "2026-12-10T23:40:20+00:00",
+        "meta": "Fri 11 Dec",
+        "publishedAt": "2026-12-11T14:46:15+00:00",
         "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0NuM0FnNmlrYXVJdWVkNWZjdl82b1lLWHVWSEw0X1R0NmlfeHpLcjBScTVINDhJaVFzbllZQ2JNWVk4SVlHdDZRRFNrazZtaVdocG1nSk5JYnFBdFdjUzU5amlZR1FVbWlMSFpablRTU1FaaVZscFl2TVA5S3RPYkY1alg3Q0pVdWF0emd6Yk02R2xOUi1hQlZtcG1XdzRJS3NueFhtcw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQXp5WUVyS0M0MGNLWEg2aDg3UWNTYnNUUGZoazA1OUkyYTdkVXB1OWMySXBaSDNYTFVXZTdvZ19wV1pRcDRyZnpoeTNIUGRjbWU0SWlBcDB6UmwtbzhpZ2IyZDU2cVJpVkM0eHJGYldEdVh2TTZNWmE4UkhrTl95UHQtLVdNd0U0OE82c1V4dw?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Arsenal 2-4 Real Madrid: What did Arsenal get so wrong? The Verdict",
+        "title": "Arsenal transfer news: Antonio Nusa interest intensifying ahead of January transfer window",
         "summary": "",
-        "meta": "Thu 10 Dec",
-        "publishedAt": "2026-12-10T09:07:11+00:00",
+        "meta": "Fri 11 Dec",
+        "publishedAt": "2026-12-11T17:55:53+00:00",
         "source": "Sky Sports",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOVV4MmU3OUhzZTU4Q25uWTRSMjAyZEhBZE05QXlVM0l0LXh6YVVKMTNWbzRwM3ZUc09vUVZ2aWNyU1hKeWVGUS1ydnE2VWZrMjFSUWszOVFpb25xYlFmaXhRVjFLYlhieWM5RGhrVmc1aTJvRl9id2RZQmlBSGFhVHVkMmVoUGk0X09JSW5pQnowemVMTjlGY3IydzMzZjQ4SVNyaTM0cXJYN3hXYUlaYWZrUDJGdw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkI5MksxNWJqNFlsRS1uTG1RWHVHVFVnTzQxdWp3U3UwY1ZoUkozNzYxOHN3Q0w1SW90SFZyX1hnMWFjMDV3a09YNW1qWExkODJsdmxxUWx1My1Ia1NwWTNuMkRJZzVmUzFacUpnWjFxU3ppMl8zNUUyLUs1WE5qX3JBbDJ3ZDF6TkF1aEFSYlZrMktITVNRQUd0anVJUXdqSXpJc3Y1STNJTGlEb1ZGTlFQcVFKUnZuMG5QdmF0Unp6OFJ2RHFINWQ4cWpmV2g2MzR0eA?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "BANTAMS v ARSENAL: FIXTURE AND TICKET INFORMATION",
+        "summary": "",
+        "meta": "Fri 11 Dec",
+        "publishedAt": "2026-12-11T14:52:56+00:00",
+        "source": "Bradford City AFC",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLWIxd3F3TVFMc0plU3pkRkswU1NVUk9xSXV3eXBHQ0hJeVBGd0RyNlcxYk4tUnpXUzJqNzdidk9QaFFhZjREQzd6LW03NVg3dmZzT1VZYlk3NllheFhiWGdSUi15Tk8wM0U5Z1NyRjRlX0EzX01rNXROTTY4bmMydVdDTlExb2RMOWU1bEVjTlFXRWtScDdkTTN1VXlhRS0wakdYRjNaTQ?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Arteta welcomes Saka Christmas present, Arsenal FC",
+        "summary": "",
+        "meta": "Fri 11 Dec",
+        "publishedAt": "2026-12-11T15:28:14+00:00",
+        "source": "Forza Football",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ0Nybno4LXVMOGpRdnJFTS1FSXZSd2VpNHQyRXcyM3RUd1BwU1RjcHM1UjNnWkVNTjBmTl9PZXJGejJBUlhyTE9OQmFfWFBIX0NremFNdVhxclpMN2ZBUE9sLTNSOU1TeWlzOXdnYk1Sb0pYSFB1b2JLNVFSSkdIUTdBUDMzUQ?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Arsenal XI vs Bournemouth: Confirmed team news and predicted lineup",
+        "summary": "",
+        "meta": "Fri 11 Dec",
+        "publishedAt": "2026-12-11T15:19:34+00:00",
+        "source": "London Evening Standard",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObmw0NWFfT3UxMGlnVVNKeEJfb1FRM1NxaTFfOEl1dkliSVNBUThjeWhpNjhya1U0WF9SVE1VR3psQ1RZM09xU3hQaE1jMU44dEhCQUdwQTRHUE5WM2kxZEZNNm5Nb2RQQzV0dDc4by1TMGpKNU84bW5EcDRod0doeDcwQVZFZHgxR3pnTUdXS21yZzZ1akNzbGozWjhBY2RXR3ZOeGxoTF9zMXBYYmJQTjJLejdQT0pEMC1GT0tNM2dQT1A3TWhrcjVrbms5ZVF0c0xNQTdZZTlOOXd0clZ0VnBXZ3BnaXZwcFhJ?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Ezri Konsa: Arsenal boss Mikel Arteta shares thoughts on defender after Real Madrid defeat",
+        "summary": "",
+        "meta": "Fri 11 Dec",
+        "publishedAt": "2026-12-11T14:06:12+00:00",
+        "source": "Sky Sports",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbjdyWEtVb0RFTjkyUUdwN1c5eXVpUWpRMkJZbGJXQU9wSVNqNGIzMHdFbXI0ZUJUSjR5OVNRVzhObE53ZmZTZlFyYURxZXdRY2JzU09HbUNqLWRJQjlQOVV0bmZLTFREYlJuN01HMWdhcno4WDRycXB2cVVhZW5FT1ZnZnk1a2JXSnJjSVRjZGV6QW5Ob2NrYXVIdzY3ZHU4TGtGNk9rNGRIMGtRRWVEdzdDRUFiMUlRUjN5Y2tBOTlkY1k?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "'That's the monster that we have created' - Arteta on Arsenal standards",
+        "summary": "Arsenal head coach Mikel Arteta says that questions around his side's form are down to the 'monster that they have created' in reference to their standards.",
+        "meta": "Fri 11 Dec",
+        "publishedAt": "2026-12-11T16:04:21+00:00",
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cw4gnynnzl5vo?at_medium=RSS&at_campaign=rss",
+        "contentType": "article"
+      },
+      {
+        "title": "Premier League sides are falling short in the Champions League",
+        "summary": "Premier League sides were winless in the Champions League for the first time since 2014",
+        "meta": "Fri 11 Dec",
+        "publishedAt": "2026-12-11T12:02:09+00:00",
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/videos/ck8dv2z1ng4qo?at_medium=RSS&at_campaign=rss",
         "contentType": "article"
       },
       {
@@ -1446,34 +1666,76 @@
         "source": "BBC Sport",
         "url": "https://www.bbc.co.uk/sport/football/articles/cmy0x20j9kq7o?at_medium=RSS&at_campaign=rss",
         "contentType": "article"
-      },
-      {
-        "title": "Arteta reacts to Mbappe's stunner against Arsenal",
-        "summary": "Mikel Arteta reacted in his post-match news conference to Kylian Mbappe's stunning second goal which left his Arsenal defence exposed.",
-        "meta": "Wed 9 Dec",
-        "publishedAt": "2026-12-09T23:49:02+00:00",
-        "source": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/videos/cwq6ep6e61eyo?at_medium=RSS&at_campaign=rss",
-        "contentType": "article"
-      },
-      {
-        "title": "How 'ruthless' Real Madrid were able to beat Arsenal",
-        "summary": "Match of the Day Champions League analysts Nedum Onuoha, Stephen Warnock and Rory Smith analyse Real Madrid's 4-2 win over Arsenal and the role that Kylian Mbappe played in the victory.",
-        "meta": "Wed 9 Dec",
-        "publishedAt": "2026-12-09T23:17:37+00:00",
-        "source": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/videos/cm930x0q31wyo?at_medium=RSS&at_campaign=rss",
-        "contentType": "article"
       }
     ],
     "Local news": [
       {
-        "title": "Truro City vs Walton & Hersham: FA Trophy stats & head-to-head",
+        "title": "Selling in January? Teddington property expert explains what to do in the next three weeks",
         "summary": "",
         "meta": "Fri 11 Dec",
-        "publishedAt": "2026-12-11T03:43:39+00:00",
-        "source": "BBC",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvYl9lekhiYktydGhuQm9EOWFxZWhyRW1jSEhqN3Q2NXVYRmJIYkR5RzVzRVRTc003Wm4xWXFfeGY4eWU0enFNODlXclZjZDZjWVd5ZVdKbmFxZ2tsbjFWTG55MWNqQQ?oc=5",
+        "publishedAt": "2026-12-11T16:02:01+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVGh1NEFkZlF1cnZZQ2YydzJJUjhFYnMweWhYZVlCWmdTM2tXbTFyZmNLNXRPQktzZmpnSmp3dlgtNFoxU3luNkhLc3dMcnB3Y3d4VVZrLXVjcFdtWldXUmgtN0dsMTZLaTlteFdJajJVRzFHNWdLbUZLMXNtb2RaVzgzR2NoUXRMbjB4UWdrMUFEMlEyaEpyaHlIY0lhbEpIUXRaSExrTTZXUmlhdHl2UmRTQzBhelRIdllFWGJLbGpxLTV6MFltdGNtM0Vncy1JbnJCNDFDLUpfRWt2YnlxcjU1LWdxZXQtWUE?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "£107.6m housing boost to deliver 402 new homes in Kingston",
+        "summary": "",
+        "meta": "Fri 11 Dec",
+        "publishedAt": "2026-12-11T13:29:48+00:00",
+        "source": "Kingston Nub News",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMm9BbFF3QmlXVjcxLXB3Q01SZGd3dUl5RFQtWTBidm5RYVJXcGVNNXd5dkxMaDdsMFdzSGNaUy0zcjZzdmNlOW54V3hJQVZNRi1NaHNJNVZHcE5YSTh0Xy04dXlLcGFzQ040RUhsTmpvTjFuZ3QtUm5Ta3E2MkxIVVMyY2RDaExBUjhhMmg3YUJzWEg4RDZNX1dBQ1RNbld4LVZtSzVIMUk5RDA?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Avoid cooking this Christmas as popular Teddington spot offers festive feast",
+        "summary": "",
+        "meta": "Fri 11 Dec",
+        "publishedAt": "2026-12-11T11:55:44+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRFlDbjdMSkZEdTFjc0VoaVBCOXN2Y0oxWFFuMW90ODFkZW15QVdhaFlvVWRiUl92NlNRcV9RU0VyQkV4QkFJby1MeFRkanpaNVZLekV0UGkwRnQxbzNQNFhuRXNucXpsMGhXY09ZTzlkTnNROUFYeEZIYjhDZTFxVVNiaDlwZGR1Wk1lUGRJX3JpeVdQdUwwanlPdDJtVS1zblROUktDUWZJR1I4MlctVTVkQlRvZXA5U1hHQUU5cUxrQUhPVmNWNVFvYkJMaW8?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": true,
+        "homeArea": false
+      },
+      {
+        "title": "Kingston park entrance transformed as historic gates return to former glory",
+        "summary": "",
+        "meta": "Fri 11 Dec",
+        "publishedAt": "2026-12-11T11:05:21+00:00",
+        "source": "Kingston Nub News",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZFNRWnZxNWkwSFdBVlFhX0hSWG1FMExUendyQWJoVXNOOTRsZUdSenlrTWFFQ0pUMGRINGpLM3hZRUd1QzhvMlMzZF9GT2RUOTh1bGI4SkIzWGtaS3NKdEx5Rm1maXVvQVlqcHA1RHlhdi1sX083ZDRsbzhRNzNnaXBmdFBpNXJtaS02c2RCVUN2QWh4cXlqTHYzVVdYRDIyZ255Y2xGRWVkYVZ5N3IxVFJvbU1BT0ZXVEpRV3lZbi0zQQ?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "A man has died after being hit by a car in East Molesey. More here: https://bbc.in/3XrVh0B",
+        "summary": "",
+        "meta": "Fri 11 Dec",
+        "publishedAt": "2026-12-11T08:35:21+00:00",
+        "source": "Facebook",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYzJkQ1NqVExxa1I3S2poTWxsbkRiSUZ2eVUxTmc1NmpGamVnc2xoVjFwb18xMW16ZlpHSkoxZzhoRnQ4UlZFcWNPbW5YWFJ4WEh5OWlVQmZUb3FtZWxKb0phVmJ6b2s0R2NKN1lfSEI2X3BDX29Db0FneXctTXo0a2Q1WjZyV1N4YWFnRHJsS1YzeVMwdHpBeC1GMUFXVHlUQmtjMDRNc1NReVhWNDl0QnZpRzAtOHBwa1doT3l5TGZodw?oc=5",
+        "contentType": "article",
+        "localPublication": false,
+        "familyActivity": false,
+        "homeArea": true
+      },
+      {
+        "title": "Truro vs Walton & Hersham, 12 December 2026",
+        "summary": "",
+        "meta": "Fri 11 Dec",
+        "publishedAt": "2026-12-11T01:54:26+00:00",
+        "source": "Footboom",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfcENOV3U0TmRSa3BQaXdIYUcyTE5DUGxtaU1fdVlucjlPMmI5V1FzOHpEWnJIRUNsczBzTEwwNHNIMENUQUlWNnd0UXdldkt5cXlOOEl5Ym5iWjhQY3o0Y3c1dmNDcUxsUWZEVnBwLXVoN2JQVHVXcUVtc1NSTWc?oc=5",
         "contentType": "article",
         "localPublication": false,
         "familyActivity": false,
@@ -1488,42 +1750,6 @@
         "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORFRrQl9iWmM4OFBkUFRKb3plTXZtbnBHbjBmNkI4ZkV4cl9YTVFRY24xUU9nbUZPbU5IcVBrdWZsZFVmOEZaOFRGdFJoQUJsRV9MWk44SkhHcWpfNVJLcTAyYnd5OUJqeWdpU0RQZmJMYzJZYjdYaTM3LUhJWDJwVVJHVnhOQ01HTjNWY1pzOXJ0X3ZiV0ZtcHhTM08wRFR2UmNmXzZBT3FWczVjZWpnbFkyNlo2cVZPZmVqc2xnR1pHakZlNWZWZTVVcXVWSWNaRFQ3QXRn?oc=5",
         "contentType": "article",
         "localPublication": false,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "60-year-old man arrested in Teddington after armed police respond to sword reports",
-        "summary": "",
-        "meta": "Thu 10 Dec",
-        "publishedAt": "2026-12-10T21:52:29+00:00",
-        "source": "Teddington Nub News",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZWtBNTd2YWNIN1JPRUgyQ3ZEdWlUZU53Q0hUZmExT2xBbUFEbjVqYXU3UlFSODZhUkV6WlV6aTlHTXlQQllTTE5SZ25FMEVHbXFKTmM4dDh2YlNUTTVUaHl4dzk0dXBWbWdFR2Jrc1ZxMHBueFFXcjdqWjE3RFJSd0tHaURHbURlMTJGT0ZhTEhCTTM1QnYydkZUV043TlhJS2xBY21lTUh4blRQZHdxNTBSU0E4Uk04V1NMdDNJM1ljTjlsMUR3eWVmeE9GZw?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Woman taken to hospital as a priority following Kingston crash",
-        "summary": "",
-        "meta": "Thu 10 Dec",
-        "publishedAt": "2026-12-10T18:48:57+00:00",
-        "source": "Kingston Nub News",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd2N1RGNiVjRvQlM2NWZqVkFUcE56d2hFbks0ZnptZ1VBMFkxLWRhdWpNVnltWUVVU3FDRFRBZk0xSXA0SVFobEdUNDNIa1lLZXAyTVdtNWNubUN0QXFKYktTMW50YS1MdnNZVldaTElrYzROYTVLVVFQMzZ6RXh5a19PZmpsdzIxSEtCRDdPekNCZElQY2ZRNkl6TDBpNDFyNG1aeGRPQ0s5V2lLeG9jbA?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Kingston patients set for faster recovery folloiwng surgery as new equipment cuts waiting times",
-        "summary": "",
-        "meta": "Thu 10 Dec",
-        "publishedAt": "2026-12-10T16:33:06+00:00",
-        "source": "Kingston Nub News",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNckZrMFJ4NjRLSkxnaE1sR08zdXJrTlBCMnM4TmdUYW13cXphRWVxYjZ1bFE1R3JYWmlOb3VPNGlRUmY2bnZXaE14Z0QtT0ZqM3R3VjhOd25iclNfQWVQbktpSERuM2RqVjZ3OVpIZkh2dXhPNmZuRTJ0endtd1A5SkNZRVZMTk1hYXllMVVvUWRvbVM0bDRZTWZlTDJnd2hocklzRjh2bDl5TXlBTEJuUmNIVWFBVm9mYXcxZFVHR1FaakFnWUt6QmxnM1F3U2VqODQ3R3dNZmVkdjQy?oc=5",
-        "contentType": "article",
-        "localPublication": true,
         "familyActivity": false,
         "homeArea": false
       },
@@ -1570,30 +1796,6 @@
         "publishedAt": "2026-12-08T17:10:50+00:00",
         "source": "Teddington Nub News",
         "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUXZROUhrLUVydTlkcGoxcHlOY3FWMUpEd2lGMUk2VW1Rb3l4MGllRm9VVDhqRkNBNDl5cUNzX2xFdFROc0Zja1FGeXg3TGsta1BWb0dmYVB1RnFDbkZWSXRWZWtsOFVMQ2NGWlEtVmozZFlDN2hibWU3anVJSDZKcWJuSU5RNjd1MU5CWmVvNTVNU3A5QkhRNW96LUN0S3hybEw0b2NPSGF4QVRQeTdvM19zMHJLR2dWdFBNRHdNUU42YTMwMGVReVM3dUc1ZHc?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": true,
-        "homeArea": false
-      },
-      {
-        "title": "Santa swaps sleigh for Harley-Davidson to surprise sick children in Teddington",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T17:01:49+00:00",
-        "source": "Teddington Nub News",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRS1RTXlvTHJsYW1MU0duU0kzMUY5R3g0Yjg2RkpZQU8zY1FHb0F0Yk92YW53SVE5NUctZmJvNW5GX1MweHE1Y1cxMU53OFJqa2FpX1BodkEyS25mSG5zeW1uU01uZzdpclA2UHJ2MFpKTmhPZ3hPNEZXeHlPOVlHTWk5S0ladHNsdUdCV0g3cVh4YUY4LU1kR1pGQ255Sm50QTRlR2huMjBrejZqV2M4N0JEdGVJVzJ6MERpSGV5dERHaUlJTEtKcg?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": true,
-        "homeArea": false
-      },
-      {
-        "title": "Santa rides classic sports car to bring Christmas cheer to ill Kingston children",
-        "summary": "",
-        "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T17:00:52+00:00",
-        "source": "Kingston Nub News",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObDY3YzFhYWIyZmRsckJ3enFpZUFURUthbWxRRmV3ZjNiVkNKcjdaT014bGMwRE5Gck9RMzlTYUwxMFY3QUI2VEtKYldUMjhic0cwOFFKY0pMXzBnV0x3S0pUemtfa3RlMXg4ajVlNFZHQklpWXN6MXVCQjVfd3dMT3o1NW9lal93WlVudi1WZ2RUVkZoSVFuWllLZnYwUnM3R09HWUpmYTVHRDBuaXNJcC16Z0dRRUprR29TLTY3NG5wYzA0aWVKeg?oc=5",
         "contentType": "article",
         "localPublication": true,
         "familyActivity": true,
@@ -1882,154 +2084,6 @@
       }
     ]
   },
-  "watchAlternatives": [
-    {
-      "title": "Murder: Suspect No 1",
-      "summary": "In this new heart-stopping police series, we follow one of Britain's top homicide teams as a series of horrific and violent murder investigations unfold. With extraordinary access…",
-      "meta": "Channel 5 · Available since Mon 7 Dec",
-      "source": "Channel 5",
-      "channel": "Channel 5",
-      "releaseDate": "2026-12-07",
-      "releaseDateLabel": "Available since Mon 7 Dec",
-      "url": "https://www.channel5.com/show/murder-suspect-no-1-7bfd33e6-d467-461b-a92c-131d18a9ecc2/#state=5",
-      "badge": "True crime",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/557/1393442.jpg",
-      "artworkAlt": "Murder: Suspect No 1 programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-07",
-      "showId": 82256,
-      "episodeId": 3839671,
-      "contentType": "tv-pick",
-      "programmeType": "Documentary",
-      "genres": [],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-11",
-      "preferenceScore": 445.4
-    },
-    {
-      "title": "Dispatches",
-      "summary": "Fraser Nelson investigates Andy Burnham's high-profile promise to provide all rough sleepers a bed for Christmas. As winter takes hold, Fraser meets people sleeping rough and the teams…",
-      "meta": "Channel 4 · Available since yesterday",
-      "source": "Channel 4",
-      "channel": "Channel 4",
-      "releaseDate": "2026-12-10",
-      "releaseDateLabel": "Available since yesterday",
-      "url": "https://www.channel4.com/collection/dispatches",
-      "badge": "Documentary",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/222/556979.jpg",
-      "artworkAlt": "Dispatches programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-10",
-      "showId": 8541,
-      "episodeId": 3843115,
-      "contentType": "tv-pick",
-      "programmeType": "Documentary",
-      "genres": [],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-11",
-      "preferenceScore": 445.3
-    },
-    {
-      "title": "Strike",
-      "summary": "A retired civil servant seeks the agency's help in extracting his son from the Universal Humanitarian Church, an alleged cult. Despite a disturbing personal connection, Strike takes the…",
-      "meta": "BBC iPlayer · Available since Sun 6 Dec",
-      "source": "BBC iPlayer",
-      "channel": "BBC iPlayer",
-      "releaseDate": "2026-12-06",
-      "releaseDateLabel": "Available since Sun 6 Dec",
-      "url": "http://www.bbc.co.uk/programmes/b093ypxy",
-      "badge": "Crime",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635656.jpg",
-      "artworkAlt": "Strike programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-06",
-      "showId": 22390,
-      "episodeId": 3823981,
-      "contentType": "tv-pick",
-      "programmeType": "Scripted",
-      "genres": [
-        "Drama",
-        "Crime",
-        "Mystery"
-      ],
-      "interestLane": "top-season",
-      "generatedDate": "2026-12-11",
-      "preferenceScore": 434.0
-    },
-    {
-      "title": "Panorama",
-      "summary": "Reporter Richard Bilton meets the high street heroes who are determined to breathe new life into the communities they love. Are the odds stacked against them? Or can they pull it off?",
-      "meta": "BBC One · Mon 14 Dec, 8pm",
-      "source": "BBC One",
-      "channel": "BBC One",
-      "releaseDate": "2026-12-14",
-      "releaseDateLabel": "Mon 14 Dec, 8pm",
-      "url": "http://www.bbc.co.uk/programmes/b006t14n",
-      "badge": "Documentary",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/219/549380.jpg",
-      "artworkAlt": "Panorama programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-14",
-      "showId": 8534,
-      "episodeId": 3842297,
-      "contentType": "tv-pick",
-      "programmeType": "Documentary",
-      "genres": [],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-11",
-      "preferenceScore": 428.7
-    },
-    {
-      "title": "Britain's Most Evil Killers",
-      "summary": "Examining the most dangerous and prolific murderers in the UK, uncovering what drove them to commit such heinous crimes.",
-      "meta": "Sky Crime · Available since Mon 7 Dec",
-      "source": "Sky Crime",
-      "channel": "Sky Crime",
-      "releaseDate": "2026-12-07",
-      "releaseDateLabel": "Available since Mon 7 Dec",
-      "url": "https://www.sky.com/watch/title/series/0dd46b52-965b-4cb6-9b8d-9ddaa1bdddb3",
-      "badge": "Documentary",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635817.jpg",
-      "artworkAlt": "Britain's Most Evil Killers programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-07",
-      "showId": 34781,
-      "episodeId": 3842331,
-      "contentType": "tv-pick",
-      "programmeType": "Documentary",
-      "genres": [
-        "Crime"
-      ],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-11",
-      "preferenceScore": 421.6
-    },
-    {
-      "title": "Killer in My Village",
-      "summary": "Documentary series shedding light on shocking crimes that have taken place in small towns and villages across Britain, from execution murders by complete strangers to crimes of passion.",
-      "meta": "Sky Crime · Available since Wed 9 Dec",
-      "source": "Sky Crime",
-      "channel": "Sky Crime",
-      "releaseDate": "2026-12-09",
-      "releaseDateLabel": "Available since Wed 9 Dec",
-      "url": "https://www.sky.com/watch/title/series/45fde57c-d297-48b6-bc28-e4e13ae80f1c/killer-in-my-village-pick",
-      "badge": "Documentary",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/482/1206185.jpg",
-      "artworkAlt": "Killer in My Village programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-09",
-      "showId": 14517,
-      "episodeId": 3825257,
-      "contentType": "tv-pick",
-      "programmeType": "Documentary",
-      "genres": [
-        "Crime"
-      ],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-11",
-      "preferenceScore": 409.3
-    }
-  ],
   "refreshStatus": {
     "date": "2026-12-11",
     "degraded": false,
