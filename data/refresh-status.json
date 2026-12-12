@@ -1,7 +1,9 @@
 {
-  "date": "2026-12-11",
-  "degraded": false,
-  "carriedForward": {},
+  "date": "2026-12-12",
+  "degraded": true,
+  "carriedForward": {
+    "weather": "Met Office data incomplete (England town/county could not be verified for Scilly: St Marys Airport)"
+  },
   "toppedUpSections": {},
   "failedSteps": {}
 }
