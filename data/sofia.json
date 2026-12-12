@@ -26,45 +26,36 @@
     "imageHeight": 1280
   },
   "weather": {
-    "temp": "0°",
-    "summary": "Clear",
-    "condition": "Clear",
-    "currentRainChance": 40,
+    "temp": "-2°",
+    "summary": "Mist",
+    "condition": "Mist",
+    "currentRainChance": 80,
     "daily": [
-      {
-        "date": "2026-12-11",
-        "high": 2,
-        "low": -2,
-        "summary": "Sunny",
-        "condition": "Sunny",
-        "rainChance": 4,
-        "source": "Met Office"
-      },
       {
         "date": "2026-12-12",
         "high": 11,
-        "low": 7,
+        "low": 6,
         "summary": "Overcast",
         "condition": "Overcast",
-        "rainChance": 80,
+        "rainChance": 95,
         "source": "Met Office"
       },
       {
         "date": "2026-12-13",
         "high": 10,
         "low": 7,
-        "summary": "Cloudy",
-        "condition": "Cloudy",
-        "rainChance": 60,
+        "summary": "Sunny intervals",
+        "condition": "Sunny intervals",
+        "rainChance": 80,
         "source": "Met Office"
       },
       {
         "date": "2026-12-14",
         "high": 13,
         "low": 11,
-        "summary": "Cloudy",
-        "condition": "Cloudy",
-        "rainChance": 50,
+        "summary": "Sunny intervals",
+        "condition": "Sunny intervals",
+        "rainChance": 20,
         "source": "Met Office"
       },
       {
@@ -73,13 +64,13 @@
         "low": 11,
         "summary": "Overcast",
         "condition": "Overcast",
-        "rainChance": 30,
+        "rainChance": 40,
         "source": "Met Office"
       },
       {
         "date": "2026-12-16",
-        "high": 13,
-        "low": 7,
+        "high": 12,
+        "low": 8,
         "summary": "Overcast",
         "condition": "Overcast",
         "rainChance": 60,
@@ -93,143 +84,167 @@
         "condition": "Cloudy",
         "rainChance": 50,
         "source": "Met Office"
+      },
+      {
+        "date": "2026-12-18",
+        "high": 11,
+        "low": 8,
+        "summary": "Cloudy",
+        "condition": "Cloudy",
+        "rainChance": 50,
+        "source": "Met Office"
       }
     ],
     "hourly": [
       {
+        "time": "00:00",
+        "temp": -1,
+        "rainChance": 4,
+        "condition": "Mist"
+      },
+      {
+        "time": "01:00",
+        "temp": -2,
+        "rainChance": 4,
+        "condition": "Mist"
+      },
+      {
+        "time": "02:00",
+        "temp": -1,
+        "rainChance": 4,
+        "condition": "Mist"
+      },
+      {
+        "time": "03:00",
+        "temp": -1,
+        "rainChance": 4,
+        "condition": "Mist"
+      },
+      {
+        "time": "04:00",
+        "temp": -1,
+        "rainChance": 4,
+        "condition": "Mist"
+      },
+      {
         "time": "05:00",
-        "temp": 8,
-        "rainChance": 10,
-        "condition": "Overcast",
-        "earlier": true
+        "temp": 0,
+        "rainChance": 4,
+        "condition": "Overcast"
       },
       {
         "time": "06:00",
-        "temp": 7,
-        "rainChance": 30,
-        "condition": "Cloudy",
-        "earlier": true
+        "temp": 1,
+        "rainChance": 4,
+        "condition": "Cloudy"
       },
       {
         "time": "07:00",
-        "temp": 6,
-        "rainChance": 10,
-        "condition": "Cloudy",
-        "earlier": true
+        "temp": 2,
+        "rainChance": 4,
+        "condition": "Overcast"
       },
       {
         "time": "08:00",
-        "temp": 7,
-        "rainChance": 4,
-        "condition": "Sunny intervals",
-        "earlier": true
+        "temp": 2,
+        "rainChance": 10,
+        "condition": "Overcast"
       },
       {
         "time": "09:00",
-        "temp": 7,
-        "rainChance": 4,
-        "condition": "Sunny intervals",
-        "earlier": true
+        "temp": 3,
+        "rainChance": 10,
+        "condition": "Overcast"
       },
       {
         "time": "10:00",
-        "temp": 7,
+        "temp": 4,
         "rainChance": 4,
-        "condition": "Sunny",
-        "earlier": true
+        "condition": "Overcast"
       },
       {
         "time": "11:00",
-        "temp": 7,
+        "temp": 6,
         "rainChance": 4,
-        "condition": "Sunny",
-        "earlier": true
+        "condition": "Overcast"
       },
       {
         "time": "12:00",
         "temp": 7,
-        "rainChance": 4,
-        "condition": "Sunny",
-        "earlier": true
+        "rainChance": 10,
+        "condition": "Overcast"
       },
       {
         "time": "13:00",
-        "temp": 7,
-        "rainChance": 4,
-        "condition": "Sunny",
-        "earlier": true
+        "temp": 8,
+        "rainChance": 10,
+        "condition": "Overcast"
       },
       {
         "time": "14:00",
-        "temp": 7,
-        "rainChance": 4,
-        "condition": "Sunny",
-        "earlier": true
+        "temp": 8,
+        "rainChance": 10,
+        "condition": "Overcast"
       },
       {
         "time": "15:00",
-        "temp": 7,
-        "rainChance": 4,
-        "condition": "Sunny",
-        "earlier": true
+        "temp": 9,
+        "rainChance": 30,
+        "condition": "Mist"
       },
       {
         "time": "16:00",
-        "temp": 5,
-        "rainChance": 4,
-        "condition": "Clear night",
-        "earlier": true
+        "temp": 9,
+        "rainChance": 50,
+        "condition": "Drizzle"
       },
       {
         "time": "17:00",
-        "temp": 4,
-        "rainChance": 4,
-        "condition": "Clear night",
-        "earlier": true
+        "temp": 10,
+        "rainChance": 50,
+        "condition": "Light rain"
       },
       {
         "time": "18:00",
-        "temp": 3,
-        "rainChance": 4,
-        "condition": "Clear night",
-        "earlier": true
+        "temp": 10,
+        "rainChance": 50,
+        "condition": "Overcast"
       },
       {
         "time": "19:00",
-        "temp": 2,
-        "rainChance": 4,
-        "condition": "Clear night",
-        "earlier": true
+        "temp": 10,
+        "rainChance": 40,
+        "condition": "Overcast"
       },
       {
         "time": "20:00",
-        "temp": 1,
-        "rainChance": 4,
-        "condition": "Clear night"
+        "temp": 11,
+        "rainChance": 40,
+        "condition": "Cloudy"
       },
       {
         "time": "21:00",
-        "temp": 0,
-        "rainChance": 4,
-        "condition": "Clear night"
+        "temp": 11,
+        "rainChance": 40,
+        "condition": "Overcast"
       },
       {
         "time": "22:00",
-        "temp": 0,
-        "rainChance": 4,
-        "condition": "Clear night"
+        "temp": 11,
+        "rainChance": 60,
+        "condition": "Light rain"
       },
       {
         "time": "23:00",
-        "temp": -1,
-        "rainChance": 4,
-        "condition": "Clear night"
+        "temp": 11,
+        "rainChance": 95,
+        "condition": "Light rain"
       }
     ],
-    "hourlyDate": "2026-12-11",
+    "hourlyDate": "2026-12-12",
     "bestOutdoor": {
-      "label": "Good outdoor day",
-      "detail": "Sunny · rain chance around 4%",
+      "label": "Drier spells likely best",
+      "detail": "Overcast · peak rain chance around 95%",
       "source": "Met Office"
     },
     "source": "Met Office",
