@@ -26,14 +26,14 @@
     "imageHeight": 1080
   },
   "weather": {
-    "temp": "7°",
+    "temp": "8°",
     "summary": "Cloudy",
     "condition": "Cloudy",
-    "currentRainChance": 4,
+    "currentRainChance": 10,
     "daily": [
       {
         "date": "2026-12-13",
-        "high": 8,
+        "high": 10,
         "low": 7,
         "summary": "Cloudy",
         "condition": "Cloudy",
@@ -46,7 +46,7 @@
         "low": 11,
         "summary": "Sunny intervals",
         "condition": "Sunny intervals",
-        "rainChance": 30,
+        "rainChance": 20,
         "source": "Met Office"
       },
       {
@@ -55,16 +55,16 @@
         "low": 11,
         "summary": "Overcast",
         "condition": "Overcast",
-        "rainChance": 50,
+        "rainChance": 40,
         "source": "Met Office"
       },
       {
         "date": "2026-12-16",
-        "high": 13,
+        "high": 12,
         "low": 6,
-        "summary": "Overcast",
-        "condition": "Overcast",
-        "rainChance": 70,
+        "summary": "Cloudy",
+        "condition": "Cloudy",
+        "rainChance": 60,
         "source": "Met Office"
       },
       {
@@ -73,25 +73,25 @@
         "low": 8,
         "summary": "Sunny intervals",
         "condition": "Sunny intervals",
-        "rainChance": 80,
+        "rainChance": 60,
         "source": "Met Office"
       },
       {
         "date": "2026-12-18",
         "high": 10,
-        "low": 5,
+        "low": 6,
         "summary": "Forecast",
         "condition": "Forecast",
-        "rainChance": 80,
+        "rainChance": 60,
         "source": "Met Office"
       },
       {
         "date": "2026-12-19",
-        "high": 8,
-        "low": 4,
+        "high": 10,
+        "low": 5,
         "summary": "Heavy rain",
         "condition": "Heavy rain",
-        "rainChance": 60,
+        "rainChance": 70,
         "source": "Met Office"
       }
     ],
@@ -100,30 +100,34 @@
         "time": "18:00",
         "temp": 7,
         "rainChance": 4,
-        "condition": "Clear night"
+        "condition": "Clear night",
+        "earlier": true
       },
       {
         "time": "19:00",
         "temp": 7,
         "rainChance": 4,
-        "condition": "Cloudy"
+        "condition": "Cloudy",
+        "earlier": true
       },
       {
         "time": "20:00",
         "temp": 7,
         "rainChance": 4,
-        "condition": "Cloudy"
+        "condition": "Cloudy",
+        "earlier": true
       },
       {
         "time": "21:00",
         "temp": 7,
         "rainChance": 4,
-        "condition": "Cloudy"
+        "condition": "Cloudy",
+        "earlier": true
       },
       {
         "time": "22:00",
-        "temp": 7,
-        "rainChance": 10,
+        "temp": 8,
+        "rainChance": 4,
         "condition": "Cloudy"
       },
       {
