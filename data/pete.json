@@ -1,42 +1,42 @@
 {
-  "updatedLabel": "Monday, 14 December 2026 · refreshed 8:35pm",
+  "updatedLabel": "Tuesday, 15 December 2026 · refreshed 8:50am",
   "edition": {
-    "date": "2026-12-14",
-    "slot": "evening",
-    "label": "Evening edition",
-    "publishedAt": "2026-12-14T20:35:46.905201+00:00"
+    "date": "2026-12-15",
+    "slot": "morning",
+    "label": "Morning edition",
+    "publishedAt": "2026-12-15T08:50:08.298680+00:00"
   },
   "worldFact": {
-    "id": "basque-bertsolaritza-improvised-poetry",
+    "id": "finland-sauna-culture-living-tradition",
     "editorialPriority": "human-first",
-    "category": "Oral poetry tradition",
-    "country": "Spain and France",
-    "place": "Bertsolaritza",
-    "source": "Basque Cultural Institute",
-    "sourceUrl": "https://www.eke.eus/en",
-    "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Maialen_Lujanbio_eta_Aitor_Mendiluze_Beasaingo_batzokiko_bertso_saioan.jpg?width=2400",
-    "imagePage": "https://commons.wikimedia.org/wiki/File:Maialen_Lujanbio_eta_Aitor_Mendiluze_Beasaingo_batzokiko_bertso_saioan.jpg",
-    "photoCredit": "Xabier Eskisabelek · CC BY-SA 4.0",
-    "fact": "Bertsolaris compose and sing rhymed, metred verses entirely on the spot in the ancient Basque language, debating philosophical and everyday prompts before thousands of spectators.",
-    "locationContext": "Gipuzkoa and Biscay · Basque Country, northern Spain",
-    "date": "2026-12-14",
-    "sequence": 106,
-    "localImage": "assets/scenery/world-fact.webp?v=d544d5940503",
+    "category": "Community living tradition",
+    "country": "Finland",
+    "place": "Sauna culture in Finland",
+    "source": "UNESCO Intangible Cultural Heritage",
+    "sourceUrl": "https://ich.unesco.org/en/RL/sauna-culture-in-finland-01596",
+    "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Traditional_Finnish_sauna_whisking.jpg?width=2400",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Traditional_Finnish_sauna_whisking.jpg",
+    "photoCredit": "Ville Kurki · CC BY-SA 4.0",
+    "fact": "With over three million saunas for 5.5 million inhabitants, the Finnish sauna is an essential communal ritual of cleansing, tranquility, and bonding practiced across all generations.",
+    "locationContext": "Helsinki and Tampere · Finland, Northern Europe",
+    "date": "2026-12-15",
+    "sequence": 107,
+    "localImage": "assets/scenery/world-fact.webp?v=1b92ce174310",
     "imageWidth": 1920,
     "imageHeight": 1280
   },
   "weather": {
     "temp": "13°",
-    "summary": "Cloudy",
-    "condition": "Cloudy",
+    "summary": "Overcast",
+    "condition": "Overcast",
     "currentRainChance": 4,
     "daily": [
       {
         "date": "2026-12-15",
         "high": 14,
         "low": 11,
-        "summary": "Sunny intervals",
-        "condition": "Sunny intervals",
+        "summary": "Overcast",
+        "condition": "Overcast",
         "rainChance": 40,
         "source": "Met Office"
       },
@@ -44,18 +44,18 @@
         "date": "2026-12-16",
         "high": 13,
         "low": 5,
-        "summary": "Cloudy",
-        "condition": "Cloudy",
-        "rainChance": 80,
+        "summary": "Light rain",
+        "condition": "Light rain",
+        "rainChance": 70,
         "source": "Met Office"
       },
       {
         "date": "2026-12-17",
         "high": 11,
-        "low": 9,
+        "low": 8,
         "summary": "Sunny intervals",
         "condition": "Sunny intervals",
-        "rainChance": 50,
+        "rainChance": 40,
         "source": "Met Office"
       },
       {
@@ -64,7 +64,7 @@
         "low": 6,
         "summary": "Light rain",
         "condition": "Light rain",
-        "rainChance": 90,
+        "rainChance": 80,
         "source": "Met Office"
       },
       {
@@ -73,24 +73,24 @@
         "low": 5,
         "summary": "Forecast",
         "condition": "Forecast",
-        "rainChance": 95,
+        "rainChance": 90,
         "source": "Met Office"
       },
       {
         "date": "2026-12-20",
         "high": 8,
-        "low": 5,
+        "low": 4,
         "summary": "Overcast",
         "condition": "Overcast",
-        "rainChance": 70,
+        "rainChance": 60,
         "source": "Met Office"
       },
       {
         "date": "2026-12-21",
         "high": 8,
-        "low": 6,
-        "summary": "Cloudy",
-        "condition": "Cloudy",
+        "low": 7,
+        "summary": "Overcast",
+        "condition": "Overcast",
         "rainChance": 40,
         "source": "Met Office"
       }
@@ -100,31 +100,36 @@
         "time": "03:00",
         "temp": 13,
         "rainChance": 4,
-        "condition": "Cloudy"
+        "condition": "Cloudy",
+        "earlier": true
       },
       {
         "time": "04:00",
         "temp": 13,
         "rainChance": 4,
-        "condition": "Cloudy"
+        "condition": "Cloudy",
+        "earlier": true
       },
       {
         "time": "05:00",
         "temp": 13,
         "rainChance": 4,
-        "condition": "Cloudy"
+        "condition": "Cloudy",
+        "earlier": true
       },
       {
         "time": "06:00",
         "temp": 12,
         "rainChance": 4,
-        "condition": "Overcast"
+        "condition": "Overcast",
+        "earlier": true
       },
       {
         "time": "07:00",
         "temp": 13,
         "rainChance": 4,
-        "condition": "Overcast"
+        "condition": "Overcast",
+        "earlier": true
       },
       {
         "time": "08:00",
@@ -136,19 +141,19 @@
         "time": "09:00",
         "temp": 13,
         "rainChance": 4,
-        "condition": "Cloudy"
+        "condition": "Overcast"
       },
       {
         "time": "10:00",
         "temp": 13,
-        "rainChance": 10,
+        "rainChance": 4,
         "condition": "Overcast"
       },
       {
         "time": "11:00",
         "temp": 13,
-        "rainChance": 10,
-        "condition": "Cloudy"
+        "rainChance": 4,
+        "condition": "Overcast"
       },
       {
         "time": "12:00",
@@ -165,60 +170,60 @@
       {
         "time": "14:00",
         "temp": 14,
-        "rainChance": 4,
+        "rainChance": 10,
         "condition": "Sunny intervals"
       },
       {
         "time": "15:00",
         "temp": 13,
         "rainChance": 10,
-        "condition": "Cloudy"
+        "condition": "Overcast"
       },
       {
         "time": "16:00",
         "temp": 13,
-        "rainChance": 20,
-        "condition": "Cloudy"
+        "rainChance": 10,
+        "condition": "Overcast"
       },
       {
         "time": "17:00",
         "temp": 13,
         "rainChance": 10,
-        "condition": "Cloudy"
+        "condition": "Overcast"
       },
       {
         "time": "18:00",
         "temp": 13,
-        "rainChance": 30,
+        "rainChance": 20,
         "condition": "Cloudy"
       },
       {
         "time": "19:00",
         "temp": 13,
-        "rainChance": 40,
+        "rainChance": 20,
         "condition": "Cloudy"
       },
       {
         "time": "20:00",
         "temp": 13,
-        "rainChance": 30,
+        "rainChance": 20,
         "condition": "Cloudy"
       },
       {
         "time": "21:00",
         "temp": 13,
-        "rainChance": 30,
+        "rainChance": 20,
         "condition": "Cloudy"
       },
       {
         "time": "22:00",
-        "temp": 12,
-        "rainChance": 30,
+        "temp": 13,
+        "rainChance": 20,
         "condition": "Cloudy"
       },
       {
         "time": "23:00",
-        "temp": 12,
+        "temp": 13,
         "rainChance": 40,
         "condition": "Cloudy"
       }
@@ -226,7 +231,7 @@
     "hourlyDate": "2026-12-15",
     "bestOutdoor": {
       "label": "Drier spells likely best",
-      "detail": "Sunny intervals · peak rain chance around 40%",
+      "detail": "Overcast · peak rain chance around 40%",
       "source": "Met Office"
     },
     "source": "Met Office",
@@ -234,37 +239,37 @@
     "location": "West Molesey, KT8 2LE",
     "forecastPoint": "Hampton W Wks",
     "yesterdayExtremes": {
-      "dateLabel": "Saturday 12 December 2026",
+      "dateLabel": "Monday 14 December 2026",
       "source": "Met Office",
       "sourceUrl": "https://weather.metoffice.gov.uk/observations/weather-extremes",
       "hot": {
-        "location": "Merryfield",
-        "town": "East Hampshire",
-        "county": "Hampshire",
+        "location": "Boulmer",
+        "town": "Boulmer",
+        "county": "Northumberland",
         "country": "England",
-        "displayLocation": "East Hampshire, Hampshire",
-        "value": "13.2°C",
+        "displayLocation": "Boulmer, Northumberland",
+        "value": "13.8°C",
         "photo": {
-          "src": "assets/weather-extremes/hot.webp?v=443a0202133d",
-          "page": "https://commons.wikimedia.org/wiki/File:PP4080182.JPG",
-          "credit": "Bashereyre ( talk ) · CC BY-SA 3.0",
-          "alt": "East Hampshire District Council Offices",
+          "src": "assets/weather-extremes/hot.webp?v=5444c2c7592f",
+          "page": "https://commons.wikimedia.org/wiki/File:Bridge_across_Howick_Burn_-_geograph.org.uk_-_413144.jpg",
+          "credit": "Phil Champion · CC BY-SA 2.0",
+          "alt": "Bridge across Howick Burn Sustrans cycle route 1 follows a BOAT between Boulmer and Howick, crossing the burn via this bridge",
           "width": 1600,
           "height": 900
         }
       },
       "cold": {
-        "location": "Topcliffe",
-        "town": "Topcliffe",
-        "county": "North Yorkshire",
+        "location": "Cavendish",
+        "town": "West Suffolk",
+        "county": "Suffolk",
         "country": "England",
-        "displayLocation": "Topcliffe, North Yorkshire",
-        "value": "-7.1°C",
+        "displayLocation": "West Suffolk, Suffolk",
+        "value": "3.0°C",
         "photo": {
-          "src": "assets/weather-extremes/cold.webp?v=b8ef08b00659",
-          "page": "https://commons.wikimedia.org/wiki/File:Church_Street_from_above_-_geograph.org.uk_-_6179037.jpg",
-          "credit": "Gordon Hatton · CC BY-SA 2.0",
-          "alt": "Church Street in Topcliffe, North Yorkshire",
+          "src": "assets/weather-extremes/cold.webp?v=604633f61aec",
+          "page": "https://commons.wikimedia.org/wiki/File:West_Suffolk_House_-_geograph.org.uk_-_1724161.jpg",
+          "credit": "Keith Evans · CC BY-SA 2.0",
+          "alt": "West Suffolk House. This is the new county council offices and local council offices Eastern way Bury St. Edmunds, Suffolk. For other views see 1724168 1724172",
           "width": 1600,
           "height": 900
         }
@@ -272,36 +277,6 @@
     }
   },
   "calendar": [
-    {
-      "title": "Kids",
-      "summary": "",
-      "url": "",
-      "start": "2026-12-12T00:00:00+00:00",
-      "end": "2026-12-14T00:00:00+00:00",
-      "date": "2026-12-12",
-      "time": "All day",
-      "allDay": true,
-      "color": "#e1e1e1",
-      "colorId": "8",
-      "googleEventId": "5vafgrp9vlhpssm07fb6kepm93",
-      "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
-    {
-      "title": "Football 10-11am",
-      "summary": "",
-      "url": "",
-      "start": "2026-12-13T00:00:00+00:00",
-      "end": "2026-12-14T00:00:00+00:00",
-      "date": "2026-12-13",
-      "time": "All day",
-      "allDay": true,
-      "color": "#51b749",
-      "colorId": "10",
-      "googleEventId": "6li62dhgcgsjebb2ckp38b9k61hj8bb26gom6b9g60p64cr670o38cb4co",
-      "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
     {
       "title": "Footy - PU 4.15pm (main playground)",
       "summary": "",
@@ -348,18 +323,18 @@
       "feed": "4886e929"
     },
     {
-      "title": "XMAS BREAK",
+      "title": "Pete Office",
       "summary": "",
       "url": "",
       "start": "2026-12-21T00:00:00+00:00",
-      "end": "2027-01-01T00:00:00+00:00",
+      "end": "2026-12-22T00:00:00+00:00",
       "date": "2026-12-21",
       "time": "All day",
       "allDay": true,
-      "color": null,
-      "colorId": null,
-      "googleEventId": "6o0e4m1jmitqlmslvre7r3rbf6",
-      "calendarColorSource": "calendar-default",
+      "color": "#7ae7bf",
+      "colorId": "2",
+      "googleEventId": "2qhtko3pett9rat8mhqjbjl1vi",
+      "calendarColorSource": "google",
       "feed": "4886e929"
     },
     {
@@ -378,18 +353,18 @@
       "feed": "4886e929"
     },
     {
-      "title": "Pete Office",
+      "title": "XMAS BREAK",
       "summary": "",
       "url": "",
       "start": "2026-12-21T00:00:00+00:00",
-      "end": "2026-12-22T00:00:00+00:00",
+      "end": "2027-01-01T00:00:00+00:00",
       "date": "2026-12-21",
       "time": "All day",
       "allDay": true,
-      "color": "#7ae7bf",
-      "colorId": "2",
-      "googleEventId": "2qhtko3pett9rat8mhqjbjl1vi",
-      "calendarColorSource": "google",
+      "color": null,
+      "colorId": null,
+      "googleEventId": "6o0e4m1jmitqlmslvre7r3rbf6",
+      "calendarColorSource": "calendar-default",
       "feed": "4886e929"
     },
     {
@@ -498,21 +473,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "Football 10-11am",
-      "summary": "",
-      "url": "",
-      "start": "2027-01-03T00:00:00+00:00",
-      "end": "2027-01-04T00:00:00+00:00",
-      "date": "2027-01-03",
-      "time": "All day",
-      "allDay": true,
-      "color": "#51b749",
-      "colorId": "10",
-      "googleEventId": "cks68cpgcdh36b9h6sqmab9k6ssjebb168om6b9h61gjaohmc4o3ee1pcg",
-      "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
-    {
       "title": "Clara's b-day party",
       "summary": "",
       "url": "",
@@ -524,6 +484,21 @@
       "color": "#dbadff",
       "colorId": "3",
       "googleEventId": "ccrm6dr560oj0b9k70s30b9kccojibb164om8bb16krm6or3cpgjee35cg",
+      "calendarColorSource": "google",
+      "feed": "4886e929"
+    },
+    {
+      "title": "Football 10-11am",
+      "summary": "",
+      "url": "",
+      "start": "2027-01-03T00:00:00+00:00",
+      "end": "2027-01-04T00:00:00+00:00",
+      "date": "2027-01-03",
+      "time": "All day",
+      "allDay": true,
+      "color": "#51b749",
+      "colorId": "10",
+      "googleEventId": "cks68cpgcdh36b9h6sqmab9k6ssjebb168om6b9h61gjaohmc4o3ee1pcg",
       "calendarColorSource": "google",
       "feed": "4886e929"
     },
@@ -885,8 +860,8 @@
       "arsenalScore": 4,
       "opponentScore": 1,
       "result": "4–1",
-      "url": "https://www.skysports.com/football/arsenal-vs-bournemouth/4668588711014480232",
-      "source": "Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWVhvc3ZLellvNmdaRThTY3YwZEF2Rlh1cWl6alVScjZ1ZzRsN01Lc2hHVkh2Q2dGdlNoWHphZE40ZVVLTXBCMXl0enFxLTlpT1hRMHlObjVib2lwd2RsbnkydktiX1VubE0xb25fckRZMnFzX1VsT1d6ZzdmbXI4MmV3?oc=5",
+      "source": "Arsenal.com",
       "tvChannel": "TBC",
       "stadium": "Emirates Stadium",
       "scorers": [
@@ -965,37 +940,37 @@
         "contentType": "article"
       },
       {
-        "title": "Arsenal’s next five Premier League fixtures compared to Man City after big twist",
+        "title": "Arsenal handed early transfer setback as ‘PSG enter race for January target’",
         "summary": "",
-        "meta": "Mon 14 Dec",
-        "publishedAt": "2026-12-14T12:19:56+00:00",
+        "meta": "Tue 15 Dec",
+        "publishedAt": "2026-12-15T01:46:04+00:00",
         "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQnkzYTlQaXpYMDZ0N1R3d1kwcHV5UGJtMHNxalpFdFNhS3ZnRG4xaEs1Ym4zaFZfdnMwZHpjYlV1ejdFT2NYcWlMNWNqY0lJU0lMNTJjSXQybEkwUnhac25iQzA2YlhOOUo0aUdheTRhZWpSZm5FM2RhN0c2M3VveFNBal91bjVSMk9rMENRNjlJQjFTY3h4SVJITGxfT3hndmxHaEVBdTAyTFVT?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUXE3NW1QOFlVVFFRNVhzVGRXZE14Z2o5UFZWajgwdFlkQ2tzUW5LX043WlhkUkdKWHdWbVl2a3d4TjV3eGI3aDhoVHZweWNLR1g4TWlWMTZuXzl1Y0JkZzNBZ2hrWmJSSEFOeFRHRmFFcEZub2RNR3dLQTdqeVJWUVZDMHUzTlExMV9zSEpiTWJ0Q21GcXc?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Arsenal were opened up by Real Madrid but Champions League loss also highlighted need for attacking investment",
+        "title": "Return is close! Arsenal star steps up recovery in bid to get back on the pitch",
         "summary": "",
         "meta": "Mon 14 Dec",
-        "publishedAt": "2026-12-14T10:55:08+00:00",
+        "publishedAt": "2026-12-14T20:47:49+00:00",
+        "source": "fc-arsenal.com",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUlI3RUQtNUdMZEJsOUpZbUp1blZjS1RVRHpxUkExSjcwa3VyUFprYmdEYlBCZ2p5NDF5TVZkQzFYNXFIU1VNdWZibDFKUDZRN1ZqVXUzVjhMNTRGZ0hBMVpXNjgzSzg1TnBiWmFQZ1k0OG43Z0daY3pGcllpNEt6N2hGV3FkTXg1MXlmVEtVdnRiaVVRbWhLZWNDNERYLUtYM0ZkZQ?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Arsenal lift the mood at the Emirates as Aston Villa finally flex their muscles - Premier League hits and misses",
+        "summary": "",
+        "meta": "Mon 14 Dec",
+        "publishedAt": "2026-12-14T08:20:19+00:00",
         "source": "Sky Sports",
-        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQW9iQVc0TXVKWGc4dkhZRW92SXFZZ2ZONUE4VUNwdGx1V0ZxbFNmUmJjMk81NUc1Uk9jQ2QzNXRZRHNNXzVCc3QxWjNaQXpoQ1UwMHp3amFlUlZ1dGtFVW9IY3FRM1F3YjdJejlCODVFTlp3blRiUjdwdXIxTzA1YjRMaXpWWVNMN19JNjNkX3k2b0NkSzZsTEJIM0c5VzM1dmV6TUdlTkI3RTVmZWlhcm5jRExfR1ItdVFZUjRISFd0U2JaWmNRT3RnTF96ckM5Z2g5Nktla0JYYzF1QllsVEwwRjF5czFCUHJqMGdEZng?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Arsenal Analysed: Five reasons we beat Bournemouth",
-        "summary": "",
-        "meta": "Mon 14 Dec",
-        "publishedAt": "2026-12-14T17:56:31+00:00",
-        "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNalFJcjk0cGhKT2R6TE4tV0sxWVNtNFV0OFc0OUtXZFJsc01TYXlhNjZNanNMd0NsQXBPZ3hDTU0zQk50NFIyb0p4SmhEVHRMcUEyelJNUFppNzdOeERTcXluT181Ykp5UUc2anM4NGNpbWM3cU1lalNuRTBwQUY3ZUo2Y2VTZDJTWFB4SXBwT1VWUThhY2hBaUt3?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYjNxSmt0N0VIYlVuSk5IdUxSZWpMVjNnT2hzYlU2WmpObFF0SGNJam13YldPdnlqS2hfVTkweU1NNGZUeUR1V2NnMkR3bDJobE0zcFNVZWFlX0lBeUU5Mm9hYkN5VkxDVWF6WTV0MGJ2ZDBEWVhsU0FVQllidS1VVDQtczdUeTdMUWR1dzZaSGhyb3BhQlJrSG5aUlNBWldFSkJMVE92dFFDQTZ5alZkM3RCdmZWRmVTQ2tHa3FqUmU4NUtDZDhWd0Q4alRvanZVbGJ2aHA5TldkdmtjX2VnNkFkeUpUTGpsQmNvdGZCWlA?oc=5",
         "contentType": "article"
       },
       {
         "title": "Arsenal learn new penalty verdict after Tzolis accused of diving",
         "summary": "",
         "meta": "Mon 14 Dec",
-        "publishedAt": "2026-12-14T14:21:46+00:00",
+        "publishedAt": "2026-12-14T23:22:03+00:00",
         "source": "London Evening Standard",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzRZR0d3TzdnTjRUVjBVRVRTTVJsbi1GcHpKeWxIYXVMSHRGR2hWRFQ1ZGpfZXpVNzNXcVlLcHdnRmFDTzBuMmlXMlh4cUhxNTNoTFY5REo4Qm5ueHcwVkZrTjYtQkhGSjZUd1V1bmcxMnFETDB1cll4ekhyU3hHb0pYUFNVZWRWZ2NRNHVabjVWTGZfR1duclBIeEEyUXEzX2I0?oc=5",
         "contentType": "article"
@@ -1121,22 +1096,22 @@
     ]
   },
   "lead": {
-    "title": "I kept hitting my Claude Code limit, so I gave the boring half of the work to a local model",
+    "title": "Anthropic refuses UK parliament’s demand for AI safety report- City AM",
     "summary": "",
-    "meta": "Mon 14 Dec",
-    "publishedAt": "2026-12-14T19:00:21+00:00",
-    "source": "XDA",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOTVoSHNoRWQ2VGpBcjJIRmlSVWZ6ellaMEIxNTFPbXQzZC1ZZmZINEZBd1JCTnotVHZndVlWdnNmNHNJY0hUNVBlNUVkV3RvNFZ1SXZMS0h1QmRiTjFoc3pJSHBodG55QjM3TlNJZkc1ZUVEeGhpbjZQTXR6dkh0ZXpzSjF0U2JSSlp0RjAyV2wwZFJJT05ySnN4dURqZWFueFFkVDgwT3FYOVp2TDBpWU5kSVdRbXN3YkE?oc=5",
+    "meta": "Tue 15 Dec",
+    "publishedAt": "2026-12-15T05:07:46+00:00",
+    "source": "Investing.com",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeXpCY3NNdmt2M3ZoWjVQWnJneG4zU2R6S3ZUbVNyamZFOEJlUXpfRFBiQThQUnhQVmtBNEFVbkNaR3ZacS1UZ2pXa0JaekNhdzE5b1pWSHN0dmFtUDhIUWQtN2NzRzFzbFF6TzJBRERpdHJpSWhxek45RlotV0xvV3ExS015UUhzNmJCdVhNYnR2STFxazR2bXZVcUhKZWs5NkctdnVuZnFaQlZzb3dNMmxiQWdMWm1nRThOTTJuWE1xU28?oc=5",
     "contentType": "article"
   },
   "interests": [
     {
-      "title": "I kept hitting my Claude Code limit, so I gave the boring half of the work to a local model",
+      "title": "Anthropic refuses UK parliament’s demand for AI safety report- City AM",
       "summary": "",
-      "meta": "Mon 14 Dec",
-      "publishedAt": "2026-12-14T19:00:21+00:00",
-      "source": "XDA",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOTVoSHNoRWQ2VGpBcjJIRmlSVWZ6ellaMEIxNTFPbXQzZC1ZZmZINEZBd1JCTnotVHZndVlWdnNmNHNJY0hUNVBlNUVkV3RvNFZ1SXZMS0h1QmRiTjFoc3pJSHBodG55QjM3TlNJZkc1ZUVEeGhpbjZQTXR6dkh0ZXpzSjF0U2JSSlp0RjAyV2wwZFJJT05ySnN4dURqZWFueFFkVDgwT3FYOVp2TDBpWU5kSVdRbXN3YkE?oc=5",
+      "meta": "Tue 15 Dec",
+      "publishedAt": "2026-12-15T05:07:46+00:00",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeXpCY3NNdmt2M3ZoWjVQWnJneG4zU2R6S3ZUbVNyamZFOEJlUXpfRFBiQThQUnhQVmtBNEFVbkNaR3ZacS1UZ2pXa0JaekNhdzE5b1pWSHN0dmFtUDhIUWQtN2NzRzFzbFF6TzJBRERpdHJpSWhxek45RlotV0xvV3ExS015UUhzNmJCdVhNYnR2STFxazR2bXZVcUhKZWs5NkctdnVuZnFaQlZzb3dNMmxiQWdMWm1nRThOTTJuWE1xU28?oc=5",
       "contentType": "article",
       "section": "AI"
     },
@@ -1151,14 +1126,14 @@
       "section": "Arsenal"
     },
     {
-      "title": "Vacant Esher Old Post Office set for revival under new lease agreement | News - Hits Radio (Surrey & East Hampshire)",
+      "title": "Esher close gap on Oundle after 12th successive win at Leicester Lions",
       "summary": "",
-      "meta": "Mon 14 Dec",
-      "publishedAt": "2026-12-14T18:41:13+00:00",
-      "source": "Rayo",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaUlONmFoUk9LTFlXSnl3U2NQWmxPX1VsNjhXdFRGcEh2YUVVVm1RQjU0R2pMSkp3TU8wbXlodHFzeG5vcGtEOVdsSm10d0VxM2NpRk1Td0tkMms0dnFSUXdDWHNLMW5qX3hIS2pQTlVYWldPSjh1WlYzU21yTjdaY3JKR2c4bEpUbmFmZE4zdzZockVoblBLa2hHNTZMS05xbVVkWTZjRzU4ekp0NTZBdkN3?oc=5",
+      "meta": "Tue 15 Dec",
+      "publishedAt": "2026-12-15T05:00:00+00:00",
+      "source": "Surrey Comet",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaC1uZVdmYnZta2pSUTVjdmswVUtQcktORmZMVmxkR2xfZHlwWU9vTDczU09IWE1nUmV6Z3A4U1BwZ3REMXhvUk1nc2ktMWQ4dE00NVgwcjNoaUstak9ZTjJrNlZQUDRaR3FBZ003aklJVDc2aUFZNnk0ME03NGRsc0FiUzFodDl1NGtaN0phQlB4QXlkYm1QR2xn?oc=5",
       "contentType": "article",
-      "localPublication": false,
+      "localPublication": true,
       "familyActivity": false,
       "homeArea": false,
       "section": "Local"
@@ -1168,11 +1143,11 @@
     {
       "title": "Global Eye",
       "summary": "Award-winning investigations - revealing secrets, rooting out injustice, and exposing crime, corruption, and abuse. The biggest stories from BBC correspondents all over the world.",
-      "meta": "BBC Two · Today, 7pm",
+      "meta": "BBC Two · Available since yesterday",
       "source": "BBC Two",
       "channel": "BBC Two",
       "releaseDate": "2026-12-14",
-      "releaseDateLabel": "Today, 7pm",
+      "releaseDateLabel": "Available since yesterday",
       "url": "https://www.bbc.co.uk/programmes/m002j92n",
       "badge": "Documentary",
       "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/587/1467592.jpg",
@@ -1185,8 +1160,8 @@
       "programmeType": "Documentary",
       "genres": [],
       "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-14",
-      "preferenceScore": 635.4
+      "generatedDate": "2026-12-15",
+      "preferenceScore": 624.2
     },
     {
       "title": "The Murder of JonBenét Ramsey",
@@ -1211,108 +1186,107 @@
         "Crime"
       ],
       "interestLane": "police-series",
-      "generatedDate": "2026-12-14",
-      "preferenceScore": 543.8
+      "generatedDate": "2026-12-15",
+      "preferenceScore": 535.8
     },
     {
-      "title": "Hope Street",
-      "summary": "Feature-length special. When popular barmaid Brandi is assaulted, Sergeant Marlene's new girlfriend is the suspect - but is the true culprit closer to home?",
-      "meta": "BBC iPlayer · Today, 6am",
-      "source": "BBC iPlayer",
-      "channel": "BBC iPlayer",
-      "releaseDate": "2026-12-14",
-      "releaseDateLabel": "Today, 6am",
-      "url": "https://www.bbc.co.uk/programmes/m0011yc0",
-      "badge": "Crime",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/378/947043.jpg",
-      "artworkAlt": "Hope Street programme artwork",
+      "title": "Forensics: Catching the Killer",
+      "summary": "True crime series exploring horrific murders and the part forensic science played in finding the killers.",
+      "meta": "Sky Crime · Thu 17 Dec, 9pm",
+      "source": "Sky Crime",
+      "channel": "Sky Crime",
+      "releaseDate": "2026-12-17",
+      "releaseDateLabel": "Thu 17 Dec, 9pm",
+      "url": "https://www.nowtv.com/watch/forensics-catching-the-killer/iYEQYZaTURDhxqFbdBt679",
+      "badge": "True crime",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/483/1207937.jpg",
+      "artworkAlt": "Forensics: Catching the Killer programme artwork",
       "artworkSource": "TVMaze",
-      "airdate": "2026-12-14",
-      "showId": 57165,
-      "episodeId": 3861826,
+      "airdate": "2026-12-17",
+      "showId": 59349,
+      "episodeId": 3860767,
       "contentType": "tv-pick",
-      "programmeType": "Scripted",
+      "programmeType": "Documentary",
       "genres": [
-        "Drama",
         "Crime"
       ],
-      "interestLane": "police-series",
-      "generatedDate": "2026-12-14",
-      "preferenceScore": 495.8
+      "interestLane": "dark-documentary",
+      "generatedDate": "2026-12-15",
+      "preferenceScore": 503.2
     }
   ],
   "sections": {
     "AI": [
       {
-        "title": "I kept hitting my Claude Code limit, so I gave the boring half of the work to a local model",
+        "title": "Anthropic refuses UK parliament’s demand for AI safety report- City AM",
+        "summary": "",
+        "meta": "Tue 15 Dec",
+        "publishedAt": "2026-12-15T05:07:46+00:00",
+        "source": "Investing.com",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeXpCY3NNdmt2M3ZoWjVQWnJneG4zU2R6S3ZUbVNyamZFOEJlUXpfRFBiQThQUnhQVmtBNEFVbkNaR3ZacS1UZ2pXa0JaekNhdzE5b1pWSHN0dmFtUDhIUWQtN2NzRzFzbFF6TzJBRERpdHJpSWhxek45RlotV0xvV3ExS015UUhzNmJCdVhNYnR2STFxazR2bXZVcUhKZWs5NkctdnVuZnFaQlZzb3dNMmxiQWdMWm1nRThOTTJuWE1xU28?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Anthropic launches reseller program for Claude AI in Korea, Japan",
+        "summary": "",
+        "meta": "Tue 15 Dec",
+        "publishedAt": "2026-12-15T02:08:26+00:00",
+        "source": "Korea JoongAng Daily",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQekgzei1JQ0gtQXluV3cwY0VHVlNWSEc5blpmM09fS3pZWUtOTGN2Z2w4Q0gyamRRemIxalVkUlN0anp5NHpmYkF6Y3VkZDN1a3d3TnZPeWRIanV6TXJRQnY2X09lV2gzY25lYjQyVjhDN0F5ZjgxSHRnaEhTVjA0VEVwVmU3T0diQUFvWEVEbVVTb1lEMWpjNGJrQ3ZFUWl2R0JxYVNBMDVUSGwyY0VDS05NS1BEdWVW?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Anthropic co-founder: AI in 2027 will 'feel like 10 times this year'",
+        "summary": "",
+        "meta": "Tue 15 Dec",
+        "publishedAt": "2026-12-15T00:44:33+00:00",
+        "source": "Sky News",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDB6d25uZUllYmdzNlVxelNBTHZ5MGFxY25mR3hqZDJTaDBjV21keUt6ZFlrdi1Dalcya1REWDRZT01vdGN0b2g5NzIwMmtLenphekY3QTF1N0tud0FhblpKRVhVWTJrbGhXSGVMdUc3YVhhbm5SU09CNDBNcU1XQ3R3UlpCYVRodUdVNkZObWc2NUFPU1ZyUGV6bTdodXYtMEpj?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Students praise their own AI use more often than their classmates’, Anthropic finds",
+        "summary": "",
+        "meta": "Tue 15 Dec",
+        "publishedAt": "2026-12-15T00:05:09+00:00",
+        "source": "EdTech Innovation Hub",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM3ZYYlRLQTVNaWtwdFBmaXJ0b0VpRnJtWFJsOEw0Z0Z6TVU3ZzBYWlVDZWwzM2JQMXc4QS1EeGQ1TE9OYnEycjZqMndCUmJ3dkNnVDY3YXduSWZ1bmp3czdOTEZzWEV6WG9tejgwaWs5VHdQM1JySW5zNFdtdGxUdjdqX2RuRkZHRUhEbDBBVHhqdnJlamRxUXRVeGcydWdLRHoyZDV0cHU3eWktMXVRSWw4NFN0Z2pvVnhhVXliTQ?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Social Media Disclosure",
         "summary": "",
         "meta": "Mon 14 Dec",
-        "publishedAt": "2026-12-14T19:00:21+00:00",
-        "source": "XDA",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOTVoSHNoRWQ2VGpBcjJIRmlSVWZ6ellaMEIxNTFPbXQzZC1ZZmZINEZBd1JCTnotVHZndVlWdnNmNHNJY0hUNVBlNUVkV3RvNFZ1SXZMS0h1QmRiTjFoc3pJSHBodG55QjM3TlNJZkc1ZUVEeGhpbjZQTXR6dkh0ZXpzSjF0U2JSSlp0RjAyV2wwZFJJT05ySnN4dURqZWFueFFkVDgwT3FYOVp2TDBpWU5kSVdRbXN3YkE?oc=5",
+        "publishedAt": "2026-12-14T23:44:25+00:00",
+        "source": "Anthropic",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeGd3QU40MnFObzkwY2Yzb2pjd2NoMDZrS2c2X0t4TEtQa1FsRy1lME8zd3E3Nl9HdDJZclJuSzc5TTdVN2JkZjg0elZ5eExPc203NFRKeUl0U1U3R3ZadnppQk9KdWk0S0ltTUd3TEFXMG9jRFNnTm1EVU5OTG9PdEpGMA?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Anthropic wins bullish initiations from UBS and BofA",
+        "title": "Wall Street banks bullish on Anthropic",
         "summary": "",
         "meta": "Mon 14 Dec",
-        "publishedAt": "2026-12-14T17:17:00+00:00",
-        "source": "Proactive financial news",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUnIzaGp3VWpfWUJyQnpENzRmcDNzaG1NYV9UdnVnR1l6TkFaNWtmWjVWMmlGSTA0a0lwSktHZ2JDQnZsWnE2Sk96OVU1LUdZbnJ4TU1TRmxZX3cxbjFEamNLZUxxQ2xxeXBYTmR2allMeTZjS2szaWdtZ2RmZ2p2ckZBSnFaTTMwZXV0dFY2WjQyVi05Nm9EMDRvSEw2TDlKQWphWlp6ZDY4dWtha1hnYnV0UXJrN0ZucXlpeWZ6RGQ?oc=5",
+        "publishedAt": "2026-12-14T22:27:00+00:00",
+        "source": "Semafor",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcHFCeUtjV3dhTnZRLTNrbW44UEprd1ZlMHdJZkNiSm96dUc4RUF2dVpJQXJUWTh3OFRURi13U3JKZlZ3LUFQbl9icUpLUVNhRk9XeWhKNG1LY253VmNIby1IQzRhaUpRM290SXdGUndsTGRqeEp1UWhFSEkxeTM0MER5cnZwaVNx?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Stack Overflow’s boss insists it isn’t dying",
-        "summary": "Today, I&#8217;m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically di",
-        "meta": "Mon 14 Dec",
-        "publishedAt": "2026-12-14T15:00:00+00:00",
-        "source": "The Verge",
-        "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
-        "contentType": "article"
-      },
-      {
-        "title": "What is Anthropic’s Model 7? Alignment Risks and AI Safety",
+        "title": "Breaking world records with ChatGPT",
         "summary": "",
-        "meta": "Mon 14 Dec",
-        "publishedAt": "2026-12-14T14:00:00+00:00",
-        "source": "AI Magazine",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaXFYbWt6czlDNnFjSDRzN0ZBRmR3V0d0RWpJRWxKY2Y2NExPOGxPU3k2R2NlNFJoTDdMZkt2Z2RWaElJdTI0QWlFQ1dXWG8tNHJkT0pCUUNwc3FlOFpIYkEyVnlLN3Z6ckZNQ1UzZ0JUTDBnVkQyZFRMS2huaHRmTXVrWl8zbkhFUzBtUmdzVXhsLThsOVpWV3ZmUFc4c2VVbW1zd0RhWXBmempOd2NwOVRTSWlfUQ?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Anthropic boss says we need to slow AI ‘down to human speed’",
-        "summary": "",
-        "meta": "Mon 14 Dec",
-        "publishedAt": "2026-12-14T12:13:00+00:00",
-        "source": "The Independent",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVkY5WTNsNW81STFEdzFlNHEyd0x1aVpFUlJBMHo5Nk5ZdEtJNDZDOEpuN01uOXBNb2JjRWh4ZUxRMTl2WUJVMWRBNjRmQ3hmYm5UbGlGdmNSUEZ6VlFrWlRZaFJpNU1jakppbl9rQXF6aTZKVWZoNVQ0MlVETUdEMk9iMUNnbnhaSF8xa1BHckYzZVE?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Oracle and Anthropic divide the tech trade",
-        "summary": "",
-        "meta": "Mon 14 Dec",
-        "publishedAt": "2026-12-14T11:49:05+00:00",
-        "source": "CNBC",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4wVnBnamhiTE1TYkVxRF9sZEJoSUFBa3ZoUmdHSjhibGw5UlJ0OVNBU2hoZm9GR3BzWTBWOXpmTm9sVnVGZF93X0FXakYxQUlWT1VIZVUwR0tfb0s1OW9oTzc5SmRLMm5tU2ZLNEsxUWZNaDM1Nkl6MlI3RdIBgAFBVV95cUxQUERXUUdiWkFpZENrUG1STU8yYkcwOU1USGRDcThLd3lpN1RYeTdFWW1iS3Bjbk9BQ2ZUTUx0SkZld0RvdHhUWl80LVZGcmZ3RGROUWVtdHlRR25sQllfMFZhaEpRVUtaY2Z0MlUxT29CTlN3cGM1SFR0andlZ3o0Nw?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-        "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-        "meta": "Mon 14 Dec",
-        "publishedAt": "2026-12-14T20:00:00+00:00",
+        "meta": "Tue 15 Dec",
+        "publishedAt": "2026-12-15T06:06:46+00:00",
         "source": "OpenAI",
-        "url": "https://openai.com/index/norad-tracks-santa-2026",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iZlItNWR2U0pWOUhDTzRvTUtvWFA1Vzg2SGdtdy0wQl82c2p4clBXZ2wzcmJ0ejk2VHU3c0F6clV6Y1JFRlFpYkUxU1J0Y0N5UDNQZlBRRlNUTlduV1pVaHBSbTM5dw?oc=5",
         "contentType": "article"
       },
       {
-        "title": "DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs",
+        "title": "DeepSeek V4.1 Flash 1214: A Third Fewer Failed Runs",
         "summary": "",
-        "meta": "Mon 14 Dec",
-        "publishedAt": "2026-12-14T19:15:00+00:00",
-        "source": "The Register",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSkpiSk5uMk1walNqeVk5UFE0SFdRUzQyVnlSaGw4UzA0RHBFMzdmUW5MZjR0Mm1pdXp0akNPRGRSTlFQRzh6MWlWS01RWmhLUXBNcjhMRmx5YkV5SEtVV1JlMnRKZ0JaZVFtTWpXcC1BVjR5cjZtSEJGdGxiYmNFM3ZVTDNUQ0NhakRNV0RUUGlqNnRJb2xiNEJhTDZYMi1vVGJ5RVpKWjNEZFhjZDBYX3VGSVZaZ0ZqeHBGRG5rYXpRMTNnZXhVdWpnMzRwbkdMWHFDZ0JQb2dwNms?oc=5",
+        "meta": "Tue 15 Dec",
+        "publishedAt": "2026-12-15T04:35:40+00:00",
+        "source": "OrcaRouter",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWkduQkJWZXBIaDZ1VGFnQmVPczNHUm9sbjNIVUFEQnIxSXFRdGkzTHdfQlZRUENGN09SOGN0MTRNUWxOU3VxZTlnRDd6RzhQR2xUbWdwcFowT3d6RG1udWg1dDM5SVppWndQekowTTNPS3QzV2pGbk1hM1lDWEx2NVozeERiQQ?oc=5",
         "contentType": "article",
         "liveChineseLab": true
       },
@@ -1348,39 +1322,21 @@
         "contentType": "article"
       },
       {
-        "title": "Arsenal’s next five Premier League fixtures compared to Man City after big twist",
+        "title": "Arsenal handed early transfer setback as ‘PSG enter race for January target’",
         "summary": "",
-        "meta": "Mon 14 Dec",
-        "publishedAt": "2026-12-14T12:19:56+00:00",
+        "meta": "Tue 15 Dec",
+        "publishedAt": "2026-12-15T01:46:04+00:00",
         "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQnkzYTlQaXpYMDZ0N1R3d1kwcHV5UGJtMHNxalpFdFNhS3ZnRG4xaEs1Ym4zaFZfdnMwZHpjYlV1ejdFT2NYcWlMNWNqY0lJU0lMNTJjSXQybEkwUnhac25iQzA2YlhOOUo0aUdheTRhZWpSZm5FM2RhN0c2M3VveFNBal91bjVSMk9rMENRNjlJQjFTY3h4SVJITGxfT3hndmxHaEVBdTAyTFVT?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUXE3NW1QOFlVVFFRNVhzVGRXZE14Z2o5UFZWajgwdFlkQ2tzUW5LX043WlhkUkdKWHdWbVl2a3d4TjV3eGI3aDhoVHZweWNLR1g4TWlWMTZuXzl1Y0JkZzNBZ2hrWmJSSEFOeFRHRmFFcEZub2RNR3dLQTdqeVJWUVZDMHUzTlExMV9zSEpiTWJ0Q21GcXc?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Arsenal were opened up by Real Madrid but Champions League loss also highlighted need for attacking investment",
+        "title": "Return is close! Arsenal star steps up recovery in bid to get back on the pitch",
         "summary": "",
         "meta": "Mon 14 Dec",
-        "publishedAt": "2026-12-14T10:55:08+00:00",
-        "source": "Sky Sports",
-        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQW9iQVc0TXVKWGc4dkhZRW92SXFZZ2ZONUE4VUNwdGx1V0ZxbFNmUmJjMk81NUc1Uk9jQ2QzNXRZRHNNXzVCc3QxWjNaQXpoQ1UwMHp3amFlUlZ1dGtFVW9IY3FRM1F3YjdJejlCODVFTlp3blRiUjdwdXIxTzA1YjRMaXpWWVNMN19JNjNkX3k2b0NkSzZsTEJIM0c5VzM1dmV6TUdlTkI3RTVmZWlhcm5jRExfR1ItdVFZUjRISFd0U2JaWmNRT3RnTF96ckM5Z2g5Nktla0JYYzF1QllsVEwwRjF5czFCUHJqMGdEZng?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Arsenal Analysed: Five reasons we beat Bournemouth",
-        "summary": "",
-        "meta": "Mon 14 Dec",
-        "publishedAt": "2026-12-14T17:56:31+00:00",
-        "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNalFJcjk0cGhKT2R6TE4tV0sxWVNtNFV0OFc0OUtXZFJsc01TYXlhNjZNanNMd0NsQXBPZ3hDTU0zQk50NFIyb0p4SmhEVHRMcUEyelJNUFppNzdOeERTcXluT181Ykp5UUc2anM4NGNpbWM3cU1lalNuRTBwQUY3ZUo2Y2VTZDJTWFB4SXBwT1VWUThhY2hBaUt3?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Arsenal learn new penalty verdict after Tzolis accused of diving",
-        "summary": "",
-        "meta": "Mon 14 Dec",
-        "publishedAt": "2026-12-14T14:21:46+00:00",
-        "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzRZR0d3TzdnTjRUVjBVRVRTTVJsbi1GcHpKeWxIYXVMSHRGR2hWRFQ1ZGpfZXpVNzNXcVlLcHdnRmFDTzBuMmlXMlh4cUhxNTNoTFY5REo4Qm5ueHcwVkZrTjYtQkhGSjZUd1V1bmcxMnFETDB1cll4ekhyU3hHb0pYUFNVZWRWZ2NRNHVabjVWTGZfR1duclBIeEEyUXEzX2I0?oc=5",
+        "publishedAt": "2026-12-14T20:47:49+00:00",
+        "source": "fc-arsenal.com",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUlI3RUQtNUdMZEJsOUpZbUp1blZjS1RVRHpxUkExSjcwa3VyUFprYmdEYlBCZ2p5NDF5TVZkQzFYNXFIU1VNdWZibDFKUDZRN1ZqVXUzVjhMNTRGZ0hBMVpXNjgzSzg1TnBiWmFQZ1k0OG43Z0daY3pGcllpNEt6N2hGV3FkTXg1MXlmVEtVdnRiaVVRbWhLZWNDNERYLUtYM0ZkZQ?oc=5",
         "contentType": "article"
       },
       {
@@ -1393,12 +1349,30 @@
         "contentType": "article"
       },
       {
-        "title": "😍 Limbs",
+        "title": "Arsenal learn new penalty verdict after Tzolis accused of diving",
         "summary": "",
         "meta": "Mon 14 Dec",
-        "publishedAt": "2026-12-14T13:07:18+00:00",
+        "publishedAt": "2026-12-14T23:22:03+00:00",
+        "source": "London Evening Standard",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzRZR0d3TzdnTjRUVjBVRVRTTVJsbi1GcHpKeWxIYXVMSHRGR2hWRFQ1ZGpfZXpVNzNXcVlLcHdnRmFDTzBuMmlXMlh4cUhxNTNoTFY5REo4Qm5ueHcwVkZrTjYtQkhGSjZUd1V1bmcxMnFETDB1cll4ekhyU3hHb0pYUFNVZWRWZ2NRNHVabjVWTGZfR1duclBIeEEyUXEzX2I0?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Arsenal Analysed: Five reasons we beat Bournemouth",
+        "summary": "",
+        "meta": "Mon 14 Dec",
+        "publishedAt": "2026-12-14T17:56:31+00:00",
         "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PYkxEczNtN05OYklOZ0tDY0tzOG9UX091RE85ZW96N2NhR21UeFNfZTYwWWNFU0xJTVF4TDN5VV93NVg5cDZyNW9KTEFJNXBZYk5KbXRMS1VWcWFpdXFF?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNalFJcjk0cGhKT2R6TE4tV0sxWVNtNFV0OFc0OUtXZFJsc01TYXlhNjZNanNMd0NsQXBPZ3hDTU0zQk50NFIyb0p4SmhEVHRMcUEyelJNUFppNzdOeERTcXluT181Ykp5UUc2anM4NGNpbWM3cU1lalNuRTBwQUY3ZUo2Y2VTZDJTWFB4SXBwT1VWUThhY2hBaUt3?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Highlights: Arsenal 4-1 Bournemouth",
+        "summary": "",
+        "meta": "Sun 13 Dec",
+        "publishedAt": "2026-12-13T19:16:46+00:00",
+        "source": "Arsenal.com",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWVhvc3ZLellvNmdaRThTY3YwZEF2Rlh1cWl6alVScjZ1ZzRsN01Lc2hHVkh2Q2dGdlNoWHphZE40ZVVLTXBCMXl0enFxLTlpT1hRMHlObjVib2lwd2RsbnkydktiX1VubE0xb25fckRZMnFzX1VsT1d6ZzdmbXI4MmV3?oc=5",
         "contentType": "article"
       },
       {
@@ -1431,15 +1405,27 @@
     ],
     "Local news": [
       {
-        "title": "Vacant Esher Old Post Office set for revival under new lease agreement | News - Hits Radio (Surrey & East Hampshire)",
+        "title": "Esher close gap on Oundle after 12th successive win at Leicester Lions",
+        "summary": "",
+        "meta": "Tue 15 Dec",
+        "publishedAt": "2026-12-15T05:00:00+00:00",
+        "source": "Surrey Comet",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaC1uZVdmYnZta2pSUTVjdmswVUtQcktORmZMVmxkR2xfZHlwWU9vTDczU09IWE1nUmV6Z3A4U1BwZ3REMXhvUk1nc2ktMWQ4dE00NVgwcjNoaUstak9ZTjJrNlZQUDRaR3FBZ003aklJVDc2aUFZNnk0ME03NGRsc0FiUzFodDl1NGtaN0phQlB4QXlkYm1QR2xn?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Tickets remain available for magical family Christmas show in Teddington",
         "summary": "",
         "meta": "Mon 14 Dec",
-        "publishedAt": "2026-12-14T18:41:13+00:00",
-        "source": "Rayo",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaUlONmFoUk9LTFlXSnl3U2NQWmxPX1VsNjhXdFRGcEh2YUVVVm1RQjU0R2pMSkp3TU8wbXlodHFzeG5vcGtEOVdsSm10d0VxM2NpRk1Td0tkMms0dnFSUXdDWHNLMW5qX3hIS2pQTlVYWldPSjh1WlYzU21yTjdaY3JKR2c4bEpUbmFmZE4zdzZockVoblBLa2hHNTZMS05xbVVkWTZjRzU4ekp0NTZBdkN3?oc=5",
+        "publishedAt": "2026-12-14T19:58:56+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTXlpVEl1T0JIY0VQcHU5RXAzcVByd1lQZ1JRekpxRGl1X0VFVWwtdUVTbnlBMHh3c0dfT1VRWWt2RXFYS29JaC1GeFRnaUNHZTFnRTFYRFZtYWVLX0IxYkxhVzlTenVDSkdSd2RycktwX2FSRGUzc2RtX2VTQlZPSkJYQ192S0ZxM3hMVFVoTXhmRExFQmZKdjN6M1hqZ242OElnTzJfU0xQQnBHc0tNRFhjMGd4RVR6OEhaQkp0by1WbjdEVDdETEdB?oc=5",
         "contentType": "article",
-        "localPublication": false,
-        "familyActivity": false,
+        "localPublication": true,
+        "familyActivity": true,
         "homeArea": false
       },
       {
@@ -1479,19 +1465,7 @@
         "homeArea": false
       },
       {
-        "title": "Tickets remain available for magical family Christmas show in Teddington",
-        "summary": "",
-        "meta": "Mon 14 Dec",
-        "publishedAt": "2026-12-14T14:39:35+00:00",
-        "source": "Teddington Nub News",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTXlpVEl1T0JIY0VQcHU5RXAzcVByd1lQZ1JRekpxRGl1X0VFVWwtdUVTbnlBMHh3c0dfT1VRWWt2RXFYS29JaC1GeFRnaUNHZTFnRTFYRFZtYWVLX0IxYkxhVzlTenVDSkdSd2RycktwX2FSRGUzc2RtX2VTQlZPSkJYQ192S0ZxM3hMVFVoTXhmRExFQmZKdjN6M1hqZ242OElnTzJfU0xQQnBHc0tNRFhjMGd4RVR6OEhaQkp0by1WbjdEVDdETEdB?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": true,
-        "homeArea": false
-      },
-      {
-        "title": "Hersham Boys Meaning: Sham 69's Afterthought Hit of 1979",
+        "title": "Hersham Boys Meaning: How Sham 69’s Biggest Hit Started as Album Filler",
         "summary": "",
         "meta": "Mon 14 Dec",
         "publishedAt": "2026-12-14T11:13:54+00:00",
@@ -1567,7 +1541,7 @@
         "summary": "",
         "meta": "Tue 8 Dec",
         "publishedAt": "2026-12-08T17:20:54+00:00",
-        "source": "Stereoboard.com",
+        "source": "Stereoboard Tickets",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyNy12MzNnUzdCdnczX2dHSzJmNlZyR2U0aDRJZVB1WWREUnc1VEdkQ0NId2dLaU1JbENVN29WaXUyaFM2UjdyRVZ0Tko3eGxYRVB4SVBWa3RSelVZNWc?oc=5",
         "contentType": "article",
         "localPublication": false,
@@ -1597,7 +1571,7 @@
         "venue": "chessington",
         "kind": "event",
         "contentType": "activity",
-        "verifiedAt": "2026-12-14"
+        "verifiedAt": "2026-12-15"
       },
       {
         "id": "bentall-santas-grotto-2026",
@@ -1619,7 +1593,7 @@
         "venue": "bentalls-kingston",
         "kind": "event",
         "contentType": "activity",
-        "verifiedAt": "2026-12-14"
+        "verifiedAt": "2026-12-15"
       },
       {
         "id": "orleans-play-explore-draw-2026",
@@ -1641,7 +1615,7 @@
         "venue": "orleans",
         "kind": "event",
         "contentType": "activity",
-        "verifiedAt": "2026-12-14"
+        "verifiedAt": "2026-12-15"
       },
       {
         "id": "richmond-park-carriage-rides-2026",
@@ -1663,7 +1637,7 @@
         "venue": "richmond-park",
         "kind": "event",
         "contentType": "activity",
-        "verifiedAt": "2026-12-14"
+        "verifiedAt": "2026-12-15"
       },
       {
         "id": "orleans-kids-aloud-2026",
@@ -1685,7 +1659,7 @@
         "venue": "orleans",
         "kind": "event",
         "contentType": "activity",
-        "verifiedAt": "2026-12-14"
+        "verifiedAt": "2026-12-15"
       },
       {
         "id": "brooklands-christmas-holidays-2026",
@@ -1708,7 +1682,7 @@
         "venue": "brooklands",
         "kind": "event",
         "contentType": "activity",
-        "verifiedAt": "2026-12-14"
+        "verifiedAt": "2026-12-15"
       },
       {
         "id": "stwc-christmas-grotto-2026",
@@ -1730,7 +1704,7 @@
         "venue": "stwc-kingston",
         "kind": "event",
         "contentType": "activity",
-        "verifiedAt": "2026-12-14"
+        "verifiedAt": "2026-12-15"
       },
       {
         "id": "kempton-new-year-steam-2026",
@@ -1752,7 +1726,7 @@
         "venue": "kempton-steam",
         "kind": "event",
         "contentType": "activity",
-        "verifiedAt": "2026-12-14"
+        "verifiedAt": "2026-12-15"
       },
       {
         "id": "brooklands-new-years-day-2027",
@@ -1774,7 +1748,7 @@
         "venue": "brooklands",
         "kind": "event",
         "contentType": "activity",
-        "verifiedAt": "2026-12-14"
+        "verifiedAt": "2026-12-15"
       },
       {
         "id": "landmark-rapunzel-2027",
@@ -1796,7 +1770,7 @@
         "venue": "landmark",
         "kind": "event",
         "contentType": "activity",
-        "verifiedAt": "2026-12-14"
+        "verifiedAt": "2026-12-15"
       },
       {
         "id": "chessington-february-half-term-2027",
@@ -1819,44 +1793,45 @@
         "venue": "chessington",
         "kind": "event",
         "contentType": "activity",
-        "verifiedAt": "2026-12-14"
+        "verifiedAt": "2026-12-15"
       }
     ]
   },
   "watchAlternatives": [
     {
-      "title": "Forensics: Catching the Killer",
-      "summary": "True crime series exploring horrific murders and the part forensic science played in finding the killers.",
-      "meta": "Sky Crime · Thu 17 Dec, 9pm",
-      "source": "Sky Crime",
-      "channel": "Sky Crime",
-      "releaseDate": "2026-12-17",
-      "releaseDateLabel": "Thu 17 Dec, 9pm",
-      "url": "https://www.nowtv.com/watch/forensics-catching-the-killer/iYEQYZaTURDhxqFbdBt679",
-      "badge": "True crime",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/483/1207937.jpg",
-      "artworkAlt": "Forensics: Catching the Killer programme artwork",
+      "title": "Hope Street",
+      "summary": "Feature-length special. When popular barmaid Brandi is assaulted, Sergeant Marlene's new girlfriend is the suspect - but is the true culprit closer to home?",
+      "meta": "BBC iPlayer · Available since yesterday",
+      "source": "BBC iPlayer",
+      "channel": "BBC iPlayer",
+      "releaseDate": "2026-12-14",
+      "releaseDateLabel": "Available since yesterday",
+      "url": "https://www.bbc.co.uk/programmes/m0011yc0",
+      "badge": "Crime",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/378/947043.jpg",
+      "artworkAlt": "Hope Street programme artwork",
       "artworkSource": "TVMaze",
-      "airdate": "2026-12-17",
-      "showId": 59349,
-      "episodeId": 3860767,
+      "airdate": "2026-12-14",
+      "showId": 57165,
+      "episodeId": 3861826,
       "contentType": "tv-pick",
-      "programmeType": "Documentary",
+      "programmeType": "Scripted",
       "genres": [
+        "Drama",
         "Crime"
       ],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-14",
-      "preferenceScore": 495.3
+      "interestLane": "police-series",
+      "generatedDate": "2026-12-15",
+      "preferenceScore": 483.8
     },
     {
       "title": "Panorama",
       "summary": "Reporter Richard Bilton meets the high street heroes who are determined to breathe new life into the communities they love. Are the odds stacked against them? Or can they pull it off?",
-      "meta": "BBC One · Today, 8pm",
+      "meta": "BBC One · Available since yesterday",
       "source": "BBC One",
       "channel": "BBC One",
       "releaseDate": "2026-12-14",
-      "releaseDateLabel": "Today, 8pm",
+      "releaseDateLabel": "Available since yesterday",
       "url": "http://www.bbc.co.uk/programmes/b006t14n",
       "badge": "Documentary",
       "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/219/549380.jpg",
@@ -1869,33 +1844,8 @@
       "programmeType": "Documentary",
       "genres": [],
       "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-14",
-      "preferenceScore": 452.7
-    },
-    {
-      "title": "Britain's Most Evil Killers",
-      "summary": "Examining the most dangerous and prolific murderers in the UK, uncovering what drove them to commit such heinous crimes.",
-      "meta": "Sky Crime · Today, 9pm",
-      "source": "Sky Crime",
-      "channel": "Sky Crime",
-      "releaseDate": "2026-12-14",
-      "releaseDateLabel": "Today, 9pm",
-      "url": "https://www.sky.com/watch/title/series/0dd46b52-965b-4cb6-9b8d-9ddaa1bdddb3",
-      "badge": "Documentary",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635817.jpg",
-      "artworkAlt": "Britain's Most Evil Killers programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-14",
-      "showId": 34781,
-      "episodeId": 3842332,
-      "contentType": "tv-pick",
-      "programmeType": "Documentary",
-      "genres": [
-        "Crime"
-      ],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-14",
-      "preferenceScore": 429.6
+      "generatedDate": "2026-12-15",
+      "preferenceScore": 440.7
     },
     {
       "title": "Dispatches",
@@ -1917,40 +1867,40 @@
       "programmeType": "Documentary",
       "genres": [],
       "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-14",
-      "preferenceScore": 425.4
+      "generatedDate": "2026-12-15",
+      "preferenceScore": 433.3
     },
     {
-      "title": "Murder: Suspect No 1",
-      "summary": "In this new heart-stopping police series, we follow one of Britain's top homicide teams as a series of horrific and violent murder investigations unfold. With extraordinary access…",
-      "meta": "Channel 5 · Available since Mon 7 Dec",
-      "source": "Channel 5",
-      "channel": "Channel 5",
-      "releaseDate": "2026-12-07",
-      "releaseDateLabel": "Available since Mon 7 Dec",
-      "url": "https://www.channel5.com/show/murder-suspect-no-1-7bfd33e6-d467-461b-a92c-131d18a9ecc2/#state=5",
-      "badge": "True crime",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/557/1393442.jpg",
-      "artworkAlt": "Murder: Suspect No 1 programme artwork",
+      "title": "Celebrity Escape to the Country",
+      "summary": "Briony May Williams is on the case to find crime-busting former police detective Rav Wilding a new character-filled home in the Kent countryside.",
+      "meta": "BBC One · Tue 22 Dec, 6:30pm",
+      "source": "BBC One",
+      "channel": "BBC One",
+      "releaseDate": "2026-12-22",
+      "releaseDateLabel": "Tue 22 Dec, 6:30pm",
+      "url": "https://www.bbc.co.uk/programmes/m001tl4n",
+      "badge": "Police",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/496/1241211.jpg",
+      "artworkAlt": "Celebrity Escape to the Country programme artwork",
       "artworkSource": "TVMaze",
-      "airdate": "2026-12-07",
-      "showId": 82256,
-      "episodeId": 3839671,
+      "airdate": "2026-12-22",
+      "showId": 72639,
+      "episodeId": 3861850,
       "contentType": "tv-pick",
-      "programmeType": "Documentary",
+      "programmeType": "Reality",
       "genres": [],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-14",
-      "preferenceScore": 421.4
+      "interestLane": "police-series",
+      "generatedDate": "2026-12-15",
+      "preferenceScore": 432.5
     },
     {
       "title": "Killer in My Village",
       "summary": "Documentary series shedding light on shocking crimes that have taken place in small towns and villages across Britain, from execution murders by complete strangers to crimes of passion.",
-      "meta": "Sky Crime · Wed 16 Dec, 9pm",
+      "meta": "Sky Crime · Tomorrow, 9pm",
       "source": "Sky Crime",
       "channel": "Sky Crime",
       "releaseDate": "2026-12-16",
-      "releaseDateLabel": "Wed 16 Dec, 9pm",
+      "releaseDateLabel": "Tomorrow, 9pm",
       "url": "https://www.sky.com/watch/title/series/45fde57c-d297-48b6-bc28-e4e13ae80f1c/killer-in-my-village-pick",
       "badge": "Documentary",
       "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/482/1206185.jpg",
@@ -1965,16 +1915,39 @@
         "Crime"
       ],
       "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-14",
-      "preferenceScore": 413.3
+      "generatedDate": "2026-12-15",
+      "preferenceScore": 421.3
+    },
+    {
+      "title": "Britain's Most Evil Killers",
+      "summary": "Examining the most dangerous and prolific murderers in the UK, uncovering what drove them to commit such heinous crimes.",
+      "meta": "Sky Crime · Available since yesterday",
+      "source": "Sky Crime",
+      "channel": "Sky Crime",
+      "releaseDate": "2026-12-14",
+      "releaseDateLabel": "Available since yesterday",
+      "url": "https://www.sky.com/watch/title/series/0dd46b52-965b-4cb6-9b8d-9ddaa1bdddb3",
+      "badge": "Documentary",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635817.jpg",
+      "artworkAlt": "Britain's Most Evil Killers programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-14",
+      "showId": 34781,
+      "episodeId": 3842332,
+      "contentType": "tv-pick",
+      "programmeType": "Documentary",
+      "genres": [
+        "Crime"
+      ],
+      "interestLane": "dark-documentary",
+      "generatedDate": "2026-12-15",
+      "preferenceScore": 417.6
     }
   ],
   "refreshStatus": {
-    "date": "2026-12-14",
-    "degraded": true,
-    "carriedForward": {
-      "weather": "Met Office data incomplete (England town/county could not be verified for Scilly: St Marys Airport)"
-    },
+    "date": "2026-12-15",
+    "degraded": false,
+    "carriedForward": {},
     "toppedUpSections": {},
     "failedSteps": {}
   }
