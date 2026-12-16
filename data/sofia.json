@@ -1,10 +1,10 @@
 {
-  "updatedLabel": "Wednesday, 16 December 2026 · refreshed 3:13pm",
+  "updatedLabel": "Wednesday, 16 December 2026 · refreshed 8:23pm",
   "edition": {
     "date": "2026-12-16",
-    "slot": "afternoon",
-    "label": "Afternoon edition",
-    "publishedAt": "2026-12-16T15:13:12.810469+00:00"
+    "slot": "evening",
+    "label": "Evening edition",
+    "publishedAt": "2026-12-16T20:23:24.816818+00:00"
   },
   "worldFact": {
     "id": "italy-varia-di-palmi-procession",
@@ -26,14 +26,14 @@
     "imageHeight": 1440
   },
   "weather": {
-    "temp": "10°",
-    "summary": "Heavy rain",
-    "condition": "Heavy rain",
-    "currentRainChance": 40,
+    "temp": "8°",
+    "summary": "Light rain",
+    "condition": "Light rain",
+    "currentRainChance": 70,
     "daily": [
       {
         "date": "2026-12-16",
-        "high": 12,
+        "high": 9,
         "low": 5,
         "summary": "Heavy rain",
         "condition": "Heavy rain",
@@ -46,15 +46,15 @@
         "low": 8,
         "summary": "Sunny intervals",
         "condition": "Sunny intervals",
-        "rainChance": 40,
+        "rainChance": 50,
         "source": "Met Office"
       },
       {
         "date": "2026-12-18",
-        "high": 11,
-        "low": 8,
-        "summary": "Sunny intervals",
-        "condition": "Sunny intervals",
+        "high": 10,
+        "low": 9,
+        "summary": "Light rain",
+        "condition": "Light rain",
         "rainChance": 95,
         "source": "Met Office"
       },
@@ -71,8 +71,8 @@
         "date": "2026-12-20",
         "high": 9,
         "low": 4,
-        "summary": "Light rain",
-        "condition": "Light rain",
+        "summary": "Overcast",
+        "condition": "Overcast",
         "rainChance": 60,
         "source": "Met Office"
       },
@@ -82,15 +82,15 @@
         "low": 6,
         "summary": "Light rain",
         "condition": "Light rain",
-        "rainChance": 80,
+        "rainChance": 90,
         "source": "Met Office"
       },
       {
         "date": "2026-12-22",
         "high": 8,
-        "low": 6,
-        "summary": "Sunny intervals",
-        "condition": "Sunny intervals",
+        "low": 5,
+        "summary": "Cloudy",
+        "condition": "Cloudy",
         "rainChance": 30,
         "source": "Met Office"
       }
@@ -205,42 +205,45 @@
         "time": "17:00",
         "temp": 11,
         "rainChance": 95,
-        "condition": "Heavy rain"
+        "condition": "Heavy rain",
+        "earlier": true
       },
       {
         "time": "18:00",
         "temp": 10,
         "rainChance": 95,
-        "condition": "Heavy rain"
+        "condition": "Heavy rain",
+        "earlier": true
       },
       {
         "time": "19:00",
         "temp": 9,
         "rainChance": 90,
-        "condition": "Heavy rain"
+        "condition": "Heavy rain",
+        "earlier": true
       },
       {
         "time": "20:00",
         "temp": 8,
-        "rainChance": 80,
-        "condition": "Light rain"
+        "rainChance": 95,
+        "condition": "Heavy rain"
       },
       {
         "time": "21:00",
         "temp": 8,
-        "rainChance": 40,
+        "rainChance": 70,
         "condition": "Light rain"
       },
       {
         "time": "22:00",
-        "temp": 8,
-        "rainChance": 10,
+        "temp": 7,
+        "rainChance": 20,
         "condition": "Cloudy"
       },
       {
         "time": "23:00",
         "temp": 7,
-        "rainChance": 4,
+        "rainChance": 10,
         "condition": "Cloudy"
       }
     ],
@@ -324,21 +327,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "XMAS BREAK",
-      "summary": "",
-      "url": "",
-      "start": "2026-12-21T00:00:00+00:00",
-      "end": "2027-01-01T00:00:00+00:00",
-      "date": "2026-12-21",
-      "time": "All day",
-      "allDay": true,
-      "color": null,
-      "colorId": null,
-      "googleEventId": "6o0e4m1jmitqlmslvre7r3rbf6",
-      "calendarColorSource": "calendar-default",
-      "feed": "4886e929"
-    },
-    {
       "title": "Pete Office",
       "summary": "",
       "url": "",
@@ -366,6 +354,21 @@
       "colorId": "2",
       "googleEventId": "3v3g7b8i8ak713e7kb0udbupru",
       "calendarColorSource": "google",
+      "feed": "4886e929"
+    },
+    {
+      "title": "XMAS BREAK",
+      "summary": "",
+      "url": "",
+      "start": "2026-12-21T00:00:00+00:00",
+      "end": "2027-01-01T00:00:00+00:00",
+      "date": "2026-12-21",
+      "time": "All day",
+      "allDay": true,
+      "color": null,
+      "colorId": null,
+      "googleEventId": "6o0e4m1jmitqlmslvre7r3rbf6",
+      "calendarColorSource": "calendar-default",
       "feed": "4886e929"
     },
     {
@@ -850,34 +853,34 @@
     }
   ],
   "lead": {
-    "title": "Folksam “failed significantly” in Heimstaden Bostad investment, rules Swedish FSA",
+    "title": "Swedish teacher fined for taping shut mouths of six-year-old pupils",
     "summary": "",
     "meta": "Wed 16 Dec",
-    "publishedAt": "2026-12-16T13:06:44+00:00",
-    "source": "Investment & Pensions Europe",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZFY4UmZJNTFKUUQyWURaY2xtM2Q2VUFyM2RlUmg2Zmd2UGJGVlJXUzU1b0JMaWRVa2dXbEpMZFBteEo3Q0NVYXRoRTFPQUk4NFZMNGtsM003bEZNVjM1blVzaERDdjhMbjZBR2tkNk1oX2E2dm5zczFyd0ZyTkJrWTlNek9EZ0x4amdsRWEzZklsUHNHN0J1NUFTX1dyVGR1X3pteEZVcUM0bEJFQzBORFNtbFdDWk5Pc2NIQw?oc=5",
+    "publishedAt": "2026-12-16T17:44:00+00:00",
+    "source": "The Guardian",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPekNnVWUtWXJ1UlRZakxCQzVFQ05ZMmxuOHZSZGRzVGJXVTZ1Y1RodGFqVWVhX2lYQ1pzVVl6WjJvMTFFTkZfcUgxTlNDVE5UUFFOTGJxbnRmYUl5TC1YLTJrSlRZVEMtVi1Wb3R4MEF3Y25nc0t1TV94d0hmYmpLbHJqTmFqX3ZXaUo3X1lHem1DU3NvQnZPcm9HbFVlVXk4SGNGdG5pajN3d0MyS1R1UlZR?oc=5",
     "contentType": "article"
   },
   "interests": [
     {
-      "title": "Folksam “failed significantly” in Heimstaden Bostad investment, rules Swedish FSA",
+      "title": "Swedish teacher fined for taping shut mouths of six-year-old pupils",
       "summary": "",
       "meta": "Wed 16 Dec",
-      "publishedAt": "2026-12-16T13:06:44+00:00",
-      "source": "Investment & Pensions Europe",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZFY4UmZJNTFKUUQyWURaY2xtM2Q2VUFyM2RlUmg2Zmd2UGJGVlJXUzU1b0JMaWRVa2dXbEpMZFBteEo3Q0NVYXRoRTFPQUk4NFZMNGtsM003bEZNVjM1blVzaERDdjhMbjZBR2tkNk1oX2E2dm5zczFyd0ZyTkJrWTlNek9EZ0x4amdsRWEzZklsUHNHN0J1NUFTX1dyVGR1X3pteEZVcUM0bEJFQzBORFNtbFdDWk5Pc2NIQw?oc=5",
+      "publishedAt": "2026-12-16T17:44:00+00:00",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPekNnVWUtWXJ1UlRZakxCQzVFQ05ZMmxuOHZSZGRzVGJXVTZ1Y1RodGFqVWVhX2lYQ1pzVVl6WjJvMTFFTkZfcUgxTlNDVE5UUFFOTGJxbnRmYUl5TC1YLTJrSlRZVEMtVi1Wb3R4MEF3Y25nc0t1TV94d0hmYmpLbHJqTmFqX3ZXaUo3X1lHem1DU3NvQnZPcm9HbFVlVXk4SGNGdG5pajN3d0MyS1R1UlZR?oc=5",
       "contentType": "article",
       "section": "Sweden"
     },
     {
-      "title": "Closed coffee shop near Surbiton Station becomes new independent bakery",
+      "title": "A team of newly-trained firefighters are pulling a sleigh filled with toys from Walton-on-Thames to Reigate to raise money for charity. More here: https://bbc.in/3XJgbZc",
       "summary": "",
       "meta": "Wed 16 Dec",
-      "publishedAt": "2026-12-16T15:05:14+00:00",
-      "source": "Kingston Nub News",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeWRxTGdZYTBBMlVFbU9RaW4tN0RnRk1GaFVUOGlGWFVuMVVRYVJMbG91OHZmZEZmN3R4MXVvdWMxSzVXMzVWcHVkZ1NqUi1QejR5bUcwUUFneGNIaldPV0dkWmUyMmItVFNWZ21GM2FTdDJtcTA0MzRJdXhVUTlXWnhrRUx4Q21ucEhyV2FScDBrOGRId1FyQnp4WkhPdzJlMGthNzBEMXVzdXllbWl0dEpNdEhydkpLa1JjTg?oc=5",
+      "publishedAt": "2026-12-16T15:15:05+00:00",
+      "source": "Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWGkzbG9nQWpSd1Z6YlZWcG9FbjRTYldaMG4xSG0tUGFMVDQyUmJib2ZWR2RIM0lvejkzQXM4amRQY05oenZxZEsxX094TmUwOV9qV0hJS1pEa2FqWFdPWWZRbUdyVkR2VDFmeHBhRzNfbkxJaGxHQ3Y0SzZJdkhnTDQ3dFF4dXozRFhJcF8yeGRhbXhJTmIwTmdiZ3h6Zl95YjVIakJ2RnNGZms1cV9HZjZxb28ybFRIaEZmYlVTbUFKV3B6Tk1uYWsyaldLVkszbDFWNQ?oc=5",
       "contentType": "article",
-      "localPublication": true,
+      "localPublication": false,
       "familyActivity": false,
       "homeArea": false,
       "section": "Local"
@@ -1131,7 +1134,16 @@
   "sections": {
     "Sweden": [
       {
-        "title": "Folksam “failed significantly” in Heimstaden Bostad investment, rules Swedish FSA",
+        "title": "Swedish teacher fined for taping shut mouths of six-year-old pupils",
+        "summary": "",
+        "meta": "Wed 16 Dec",
+        "publishedAt": "2026-12-16T17:44:00+00:00",
+        "source": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPekNnVWUtWXJ1UlRZakxCQzVFQ05ZMmxuOHZSZGRzVGJXVTZ1Y1RodGFqVWVhX2lYQ1pzVVl6WjJvMTFFTkZfcUgxTlNDVE5UUFFOTGJxbnRmYUl5TC1YLTJrSlRZVEMtVi1Wb3R4MEF3Y25nc0t1TV94d0hmYmpLbHJqTmFqX3ZXaUo3X1lHem1DU3NvQnZPcm9HbFVlVXk4SGNGdG5pajN3d0MyS1R1UlZR?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Folksam ‘failed significantly’ in Heimstaden Bostad investment, rules Swedish FSA",
         "summary": "",
         "meta": "Wed 16 Dec",
         "publishedAt": "2026-12-16T13:06:44+00:00",
@@ -1149,12 +1161,30 @@
         "contentType": "article"
       },
       {
+        "title": "Sandberg on Sweden, Old Trafford and playing under Eva",
+        "summary": "",
+        "meta": "Wed 16 Dec",
+        "publishedAt": "2026-12-16T11:13:03+00:00",
+        "source": "Manchester United Website",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN3lSb0FBR0oyZlJpR1RSTFBuLV81U0stM1dicVFHaHEwUnZMR2tUZTRONm5LNmZjSkpKMXRteWNETnVpU0hFamN0cmF1OEhxN0dQS3ZaMTA1ZEtPREgta3FaZVNFR0ROLVlIYU1IYzhuMXdFZEJZNEZDT1RydXFKSVZHalNQWG51eXV5dHVQT2MyVUpmcThVUjZn?oc=5",
+        "contentType": "article"
+      },
+      {
         "title": "Swedish Regulator Receives Application For Preliminary Decision On Blykalla Nuclear Plant",
         "summary": "",
         "meta": "Wed 16 Dec",
         "publishedAt": "2026-12-16T15:00:33+00:00",
         "source": "NucNet",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdXRZOEdNMHVYUXNqQUI1Q19RX1hPM3FvMnR6RnMwM0x2YWtCTXgzSmZRZ0plT0NfOXR6RDNNVG00VFZmVEtuVkszdjAyVFhva0d4TldLMlhKWWFqMFpjOEZyVmpkZlJmRDVGNFBaVmY0a1hLZjFFenJHa3Y4MWtmT0lkbENZUnE1bjVzNmFqb0dveVU3TDg5bloxQmJ2T3RhZDVEeGN1a1oweGxNTXRVSmNoVUwzUEs2aGkxNFFtRlNWQWV3YWc?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "A century of Swedish caries data offers new insights for dental care",
+        "summary": "",
+        "meta": "Wed 16 Dec",
+        "publishedAt": "2026-12-16T18:20:06+00:00",
+        "source": "Medical Xpress",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZkNldTRyeEtnUFBoN3psVHRaZTRJbnIyeExYNDFsX0RzQnVWNk1VUXN3WjgtdkFyOGFBTDhxT1dzNEJ4eExDTGM3TXdNQ3dieFBzZkw1YzdlMzV6RC1QQS0tRHBGeW81NmdhM3hMeTAyNzFFMGR6U18zZmdYc2doQWtmemlRMF9Nb3c?oc=5",
         "contentType": "article"
       },
       {
@@ -1165,34 +1195,40 @@
         "source": "High North News",
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORUxjdjRiYUVjdXJveHNLS25tSW5URUxXbDk2VF9iZjc5d2g2RkliRVpIWEp3cDFaYVJ6a2RBV1RHTkNCYkdOVlN3Vi1jRUUxUlNlVUh1cEdKeHV3UFZJQmxKUE04MTAwcXJWTGdSRS1RT3Y2OC13eHU4bjFjeDlYQ3o1RHdSN290bkx6R3RFRDJHcEZHTFpaOXBlaGszSVBWcW9iaTA5X090M2gxdXRQcC1VV1hNUTl0UXRSVm9McWV4QQ?oc=5",
         "contentType": "article"
-      },
-      {
-        "title": "Amid Rainbet probe: Swedish access alone not enough to apply gambling law, says regulator",
-        "summary": "",
-        "meta": "Wed 16 Dec",
-        "publishedAt": "2026-12-16T12:38:49+00:00",
-        "source": "iGaming Business",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObjM2TGhhYmJ6dEU4WWRQTzBMQzktOTB3R3M1SlBmdmsyRHBWOTVheU1JY0dmNVJwM1Y2MHh3YmI1cDN4WTRWQUN4dE04VXM5ajdTM0JJZVRjVVlfZlVUaVBRVWdBN2hLekJkVC13VWgycGNDZ2d3Z1NsYlB4aEtXNklDc015TnI5RHR0Y0tDUkVuamFtRU9TclVKSlN5eHdLWG5MRHZCclRGMzFvVXJGcC0xa0Q5N0VleXVsOEdfN1lMT3pqcVdnNFh5VVFqQQ?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "2 teams each from Sweden & Germany reach CHL semi-finals",
-        "summary": "",
-        "meta": "Wed 16 Dec",
-        "publishedAt": "2026-12-16T06:28:16+00:00",
-        "source": "IIHF",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSWFBX2lEV0I5SS1PNU5KQmdhSDZmM2w0ZWtuWVZmb2MyeGpJUl9vN1dnZy1IR21ldFM5Sm8taXgwbTJMdjREeVVueU1YajdOWExrd2RoT1pxa2xWUlZQb2pWX2VHaWl1ZXQ4ZHBfNjJnNTlOcG9mSXJKY2Y1UmxsLUQzQk4wa2xEanBsTGpFTDlSUmxVMG9TMXREdw?oc=5",
-        "contentType": "article"
       }
     ],
     "Local news": [
       {
+        "title": "A team of newly-trained firefighters are pulling a sleigh filled with toys from Walton-on-Thames to Reigate to raise money for charity. More here: https://bbc.in/3XJgbZc",
+        "summary": "",
+        "meta": "Wed 16 Dec",
+        "publishedAt": "2026-12-16T15:15:05+00:00",
+        "source": "Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWGkzbG9nQWpSd1Z6YlZWcG9FbjRTYldaMG4xSG0tUGFMVDQyUmJib2ZWR2RIM0lvejkzQXM4amRQY05oenZxZEsxX094TmUwOV9qV0hJS1pEa2FqWFdPWWZRbUdyVkR2VDFmeHBhRzNfbkxJaGxHQ3Y0SzZJdkhnTDQ3dFF4dXozRFhJcF8yeGRhbXhJTmIwTmdiZ3h6Zl95YjVIakJ2RnNGZms1cV9HZjZxb28ybFRIaEZmYlVTbUFKV3B6Tk1uYWsyaldLVkszbDFWNQ?oc=5",
+        "contentType": "article",
+        "localPublication": false,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
         "title": "Closed coffee shop near Surbiton Station becomes new independent bakery",
         "summary": "",
         "meta": "Wed 16 Dec",
-        "publishedAt": "2026-12-16T15:05:14+00:00",
+        "publishedAt": "2026-12-16T15:04:44+00:00",
         "source": "Kingston Nub News",
         "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeWRxTGdZYTBBMlVFbU9RaW4tN0RnRk1GaFVUOGlGWFVuMVVRYVJMbG91OHZmZEZmN3R4MXVvdWMxSzVXMzVWcHVkZ1NqUi1QejR5bUcwUUFneGNIaldPV0dkWmUyMmItVFNWZ21GM2FTdDJtcTA0MzRJdXhVUTlXWnhrRUx4Q21ucEhyV2FScDBrOGRId1FyQnp4WkhPdzJlMGthNzBEMXVzdXllbWl0dEpNdEhydkpLa1JjTg?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Local officer accused of exposing himself while on duty faces court in Kingston",
+        "summary": "",
+        "meta": "Wed 16 Dec",
+        "publishedAt": "2026-12-16T13:10:45+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOT2g3ZEFNY0c1QkdsTGtUZ3hzTUFNZjlWSWVGMkpiRmw1QkEtWmFkazF6RTNJcVBISlZheEVJRkxkMnhRSUJFM1RGVlYxSkZ1QXJZZGNVYUVmZlRmX3V0VTNxMTVaQ0JhVDVXLVlRb3U4SHNOVXhMRVN4M0UtZHJyYW1ZenhLMWFadmI1aERYbUp1aWpWWkxsQko0bm14RzFxeDNYeDNCbi1NMF90LTNNWVBYSmpUSzA0X081MnZhM1d1QWpTa2pkMnd3?oc=5",
         "contentType": "article",
         "localPublication": true,
         "familyActivity": false,
@@ -1208,18 +1244,6 @@
         "contentType": "article",
         "localPublication": false,
         "familyActivity": true,
-        "homeArea": false
-      },
-      {
-        "title": "Train delays hit travellers in Kingston after vehicle crashes into level crossing",
-        "summary": "",
-        "meta": "Wed 16 Dec",
-        "publishedAt": "2026-12-16T12:23:58+00:00",
-        "source": "Kingston Nub News",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNT3RGQjBWc0pJNVFwM3dJV3Fqb09MUC1SOWNsTWtnVksxc0g5a1h3NG5OQTVmaXFwSjMyNGJ0UmRhSE9Yd3pzMUdpNEhUcFJKU0NoNXktU2tSZjFTb2hRX1NMRG1HNFFtdEZuV00ycmpob0otbDJ2SXYza2tpZkhDdFBZT2VfZnB4QkhyeXQ0U3ZVM0FOeGhMODE5YWZuaXZMZC03Y2ZEWmdxbWRZWUozWW9Vd1ZTNURTaTVOcVNoUEpDYXhJclE4c0FR?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
         "homeArea": false
       },
       {
@@ -1295,18 +1319,6 @@
         "homeArea": false
       },
       {
-        "title": "Hersham Boys Meaning: How Sham 69’s Biggest Hit Started as Album Filler",
-        "summary": "",
-        "meta": "Mon 14 Dec",
-        "publishedAt": "2026-12-14T11:13:54+00:00",
-        "source": "Neon Music",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DMXJpTURrbnlPVVl0a2RXdG9pX2NaRjdFczdfVUZCak4xSDFYMVpnZjM0azE3aEFrVkZtY2lGemN1SlhqSy1ZRDVkLUM5UzdZekVFWXRaeGtURnBKUlJxSHR3?oc=5",
-        "contentType": "article",
-        "localPublication": false,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
         "title": "Avoid cooking this Christmas as popular Teddington spot offers festive feast",
         "summary": "",
         "meta": "Fri 11 Dec",
@@ -1333,30 +1345,21 @@
     ],
     "AI": [
       {
-        "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+        "title": "Liam Byrne demands confidential access to Anthropic safety report after refusal",
         "summary": "",
         "meta": "Wed 16 Dec",
-        "publishedAt": "2026-12-16T14:46:00+00:00",
-        "source": "BBC",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82RUtkY1ZiYkc1aUhsXzJJSWJnTEtmWm9yYXhjdUlRV0U3ZUZjVHQ0MWpNekstT1JfcXZYcllXQktwamg4X3BaVk51bGlONU1qSU56S3RES2pvNjA?oc=5",
+        "publishedAt": "2026-12-16T19:26:58+00:00",
+        "source": "www.labourhome.co.uk",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPanZtUWhzSExUeUhQYktTWjFDbmVpUERsTk11VWNleGFQa0J4LTBZcHZxQ1U3cklla3hEbEVMcVlkVkFvT09MM3BQUkdwVlVVRjNmT1ZsRVRtcmFMNWpPYXlMSkNhQ0tSN0hGMDhjMWpSM1Y2RmpMeGcxNHB3WktWVWxVc20tbWE4b3FnbEZKM0g5aW54UWtvejFRM3h6Tnp0ME45WTJWMmlVYVBZ?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Humans can no longer keep up with AI, says Anthropic",
+        "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
         "summary": "",
         "meta": "Wed 16 Dec",
-        "publishedAt": "2026-12-16T11:31:41+00:00",
-        "source": "LBC",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOGo0MTJ6T0Vka2xPVmFXSXRVRzhYTk5QakhSOXgxeWxocmQxM3cxREtCdEJNVGhCRDJZa1o3NVR0ajEyVlR2aGh2RS1IMUpWQy1yZG9QT25xZzdUekVNdmtxYUQzYW1OZ2hsWFRZUURBTVZPVDI5THNLandJN3FySFAyWloxNldVR0tLU3ZHdDVIQVpjYXFr?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Anthropic faces MP grilling over missing safety report",
-        "summary": "",
-        "meta": "Wed 16 Dec",
-        "publishedAt": "2026-12-16T09:51:45+00:00",
-        "source": "City AM",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOVUzLVZFVlBhT1plNk1oVXFBbHRJSlZZOVpBUmxOZnUwOWswU0Z2Vjg2d09wM01UVU01bGtja1F3YjJJTHZYRUhWQ19sZGFuY0I4VmRMcEREQmkwTHdzM2MtZjhWYk5kcWg1Z1BnTHlHakJDa3RiSEhDdVFLUE51MzIwTzA?oc=5",
+        "publishedAt": "2026-12-16T19:25:33+00:00",
+        "source": "Axios",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51UkxPTHlUWnNYc3hQd2g3SllRZ0gyZTNhcHVKX0s1VG1pTnZfVWtuNnhabHMtOWphWVhLcWozX01abklwSUNrM0dCcy1rLUkwVHBHVk5HNVlBUi1NRF9iVHpMcnI1dmxzUWczbE1BUE1zVU5V?oc=5",
         "contentType": "article"
       },
       {
@@ -1378,30 +1381,39 @@
         "contentType": "article"
       },
       {
-        "title": "Disrupting a deceptive recruitment operation",
+        "title": "Anthropic Economic Index report: Undercurrents",
         "summary": "",
         "meta": "Tue 15 Dec",
-        "publishedAt": "2026-12-15T17:12:04+00:00",
+        "publishedAt": "2026-12-15T18:07:56+00:00",
         "source": "Anthropic",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BRDZHb0E4X2VLY1lYM0RIRlZpYmtJV1VFeVJNcnRZdHlZV3AyWWRjWTFSeWFnWDFHSFlnbENNbzFnZ2ZYTjNIUzF0am40U0hIMmJmby1JN19yb1p1b1J3aFNzYmNVLTc4T2UtLVprV0xLZ1lzQnBweVRn?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DM0ExcUZfSzJpZDAycTgxeTdZeWViMzNjNF93MkhQTFhQQVNpSVNqS1Q0a3hETTBaR2UxcU5nbzdDcWhiejZmWDNfeEt2N0xxanFhZVRyckxPX0NsTDVxT2dfS204ZHBGa0haQWg1ZHViRGVEa19SLW5R?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Lyria 4: Evolving music generation into co-production",
+        "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
         "summary": "",
-        "meta": "Tue 15 Dec",
-        "publishedAt": "2026-12-15T18:01:30+00:00",
-        "source": "Google DeepMind",
-        "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+        "meta": "Wed 16 Dec",
+        "publishedAt": "2026-12-16T16:00:01+00:00",
+        "source": "CNBC",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbzFXM0RiSGFQZ21KUXBfSm9mZGVmTlZ4MGtrdGVSNl8wd2h1Y195dHJWZDF4RkxFbUFTdEtJNGI3WWQzZDZ1ek9TajBFNTljYXdwTWJXcV9KdklleUtydWEtZFlQdzFuT2p6WlpJQW85VmpNQUlsMWhDMDRBcndHYVEtNEtZQXfSAYwBQVVfeXFMT0FiVjlFYmx0V2pBdkRfU1NIN2RXcTF0VnFjWGdoU3otb2VLV1Y4dVVpVGFkTEZRR05WY1JrNUdVNXB2NHZIOXJ6Z3pEUHNoY2RmR0V2ejF4NDdFOWpwSWp0UEx0bDZyMEd2cGtFTnQ0dUlDX0FWd3paTTJJSlZHZjlqU3ZUSzlHY3N0cEw?oc=5",
         "contentType": "article"
       },
       {
-        "title": "DeepSeek Did It Again: V4.1 Flash Gets Frontier-Level Coding",
+        "title": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours",
         "summary": "",
-        "meta": "Tue 15 Dec",
-        "publishedAt": "2026-12-15T22:59:22+00:00",
-        "source": "Medium",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdE9JTnhWSkNicDJFc0RvUXFRZnc3eVJxenN4MFBhd1QyZnN5NWo3X01YNVZubkkzdUhzWUsyYUFfcWh4TU54WTNrdTUxckU2ekhmRzdUWHpRTmVSOVFjazVEUmFkZkZURHhQMGt1MjMyRzRQa0lYcUF4Vkt6cnlwZllZQS1aRGUtelZoZGZfUl82bmpEMGw1am5ybWNpQlVCcEFkLWp6WQ?oc=5",
+        "meta": "Wed 16 Dec",
+        "publishedAt": "2026-12-16T16:00:00+00:00",
+        "source": "VentureBeat",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSGFKV0ZYTFFrbzFjWHFHSEExbTRncVpQaHFpTU53d2pwQ0ZYRlpoczE5X3k3Z0hldV9hOVgwd3JnSXkzU3g5MXNZYUVzTVBHVUxieVRRb1FxMTlvTl9femNIUkd6VUtJRElBOXByRlVONTVJdmRIb1doaGlBSW1aNFNfQjdkMlQzdHFEYnhMY0pNaXJMNVUwOW81M0pPUmNzVVVjWTRDUGN1Xzdqbm9DM1dwdGhDZnNiRE5leWpIRXJxN0M5YUZ2b1dNbU0yX0JjbE9EUlc5VHljUnF2c25mcFJtXzI?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "DeepSeek speeds up agents on its V4.1 Flash model at an unchanged price",
+        "summary": "",
+        "meta": "Wed 16 Dec",
+        "publishedAt": "2026-12-16T11:33:00+00:00",
+        "source": "ActuIA",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSVNOMnRRUExiYlBIZDVrQWFmZUc2VlBmTUNRbXRySTFMZmFUeWlOSHc0WUR3NVl4S0M4b0UxejU2c3JNYzFNdHZlTXVWMFBWZHRtYUl5NVZEQzVoeUJFVGFxVzNZdUkxWlZrUnBKSlVsRExRTTlVbWhMYkVTVWx1SGptZGEzVEVKb3R2YUY3WEQzbXZobVJMYVNOTDZrcGRyUU9Udg?oc=5",
         "contentType": "article",
         "liveChineseLab": true
       },
@@ -1446,6 +1458,28 @@
         "source": "Chessington World of Adventures",
         "url": "https://www.chessington.com/explore/events/christmas/",
         "venue": "chessington",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "bentall-santas-grotto-2026",
+        "title": "Santa’s Grotto at The Bentall Centre",
+        "location": "The Bentall Centre · Kingston upon Thames",
+        "summary": "Meet Santa and his elves and share your Christmas wishes in the centre’s grotto. Book a slot before visiting.",
+        "when": "Selected dates 1–20 December, then 21–23 December · 11am–5pm",
+        "startDate": "2026-12-01",
+        "endDate": "2026-12-23",
+        "ages": "Families; see booking page",
+        "cost": "Booking required; see booking page for details",
+        "tags": [
+          "Events",
+          "Christmas",
+          "Indoors"
+        ],
+        "source": "The Bentall Centre",
+        "url": "https://www.bentallcentre.co.uk/whats-on/",
+        "venue": "bentalls-kingston",
         "kind": "event",
         "contentType": "activity",
         "verifiedAt": "2026-12-16"
@@ -1606,6 +1640,28 @@
         "verifiedAt": "2026-12-16"
       },
       {
+        "id": "landmark-rapunzel-2027",
+        "title": "Rapunzel",
+        "location": "Landmark Arts Centre · Teddington",
+        "summary": "Nix Theatre Company presents Tom Whalley’s Rapunzel with the full pantomime treatment: comedy, heroes and villains, and plenty of audience participation. About 2 hours including interval.",
+        "when": "Friday 15 – Saturday 16 January 2027; see booking page for times",
+        "startDate": "2027-01-15",
+        "endDate": "2027-01-16",
+        "ages": "Family pantomime; check the booking page for guidance",
+        "cost": "See booking page for ticket prices",
+        "tags": [
+          "Events",
+          "Panto",
+          "Indoors"
+        ],
+        "source": "Landmark Arts Centre",
+        "url": "https://www.landmarkartscentre.org/shows/rapunzel/",
+        "venue": "landmark",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-16"
+      },
+      {
         "id": "chessington-february-half-term-2027",
         "title": "February Half-Term at Chessington",
         "location": "Chessington World of Adventures · Chessington",
@@ -1634,7 +1690,7 @@
     "date": "2026-12-16",
     "degraded": true,
     "carriedForward": {
-      "weather": "Met Office data incomplete (No verified landmark, civic, town-centre or exact-place photo found for Shawbury, Shropshire)"
+      "weather": "Met Office data incomplete (No verified landmark, civic, town-centre or exact-place photo found for Albemarle, Northumberland)"
     },
     "toppedUpSections": {},
     "failedSteps": {}

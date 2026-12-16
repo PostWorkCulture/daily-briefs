@@ -1,10 +1,10 @@
 {
-  "updatedLabel": "Wednesday, 16 December 2026 · refreshed 3:13pm",
+  "updatedLabel": "Wednesday, 16 December 2026 · refreshed 8:23pm",
   "edition": {
     "date": "2026-12-16",
-    "slot": "afternoon",
-    "label": "Afternoon edition",
-    "publishedAt": "2026-12-16T15:13:12.810469+00:00"
+    "slot": "evening",
+    "label": "Evening edition",
+    "publishedAt": "2026-12-16T20:23:24.816818+00:00"
   },
   "worldFact": {
     "id": "italy-varia-di-palmi-procession",
@@ -26,14 +26,14 @@
     "imageHeight": 1440
   },
   "weather": {
-    "temp": "10°",
-    "summary": "Heavy rain",
-    "condition": "Heavy rain",
-    "currentRainChance": 40,
+    "temp": "8°",
+    "summary": "Light rain",
+    "condition": "Light rain",
+    "currentRainChance": 70,
     "daily": [
       {
         "date": "2026-12-16",
-        "high": 12,
+        "high": 9,
         "low": 5,
         "summary": "Heavy rain",
         "condition": "Heavy rain",
@@ -46,15 +46,15 @@
         "low": 8,
         "summary": "Sunny intervals",
         "condition": "Sunny intervals",
-        "rainChance": 40,
+        "rainChance": 50,
         "source": "Met Office"
       },
       {
         "date": "2026-12-18",
-        "high": 11,
-        "low": 8,
-        "summary": "Sunny intervals",
-        "condition": "Sunny intervals",
+        "high": 10,
+        "low": 9,
+        "summary": "Light rain",
+        "condition": "Light rain",
         "rainChance": 95,
         "source": "Met Office"
       },
@@ -71,8 +71,8 @@
         "date": "2026-12-20",
         "high": 9,
         "low": 4,
-        "summary": "Light rain",
-        "condition": "Light rain",
+        "summary": "Overcast",
+        "condition": "Overcast",
         "rainChance": 60,
         "source": "Met Office"
       },
@@ -82,15 +82,15 @@
         "low": 6,
         "summary": "Light rain",
         "condition": "Light rain",
-        "rainChance": 80,
+        "rainChance": 90,
         "source": "Met Office"
       },
       {
         "date": "2026-12-22",
         "high": 8,
-        "low": 6,
-        "summary": "Sunny intervals",
-        "condition": "Sunny intervals",
+        "low": 5,
+        "summary": "Cloudy",
+        "condition": "Cloudy",
         "rainChance": 30,
         "source": "Met Office"
       }
@@ -205,42 +205,45 @@
         "time": "17:00",
         "temp": 11,
         "rainChance": 95,
-        "condition": "Heavy rain"
+        "condition": "Heavy rain",
+        "earlier": true
       },
       {
         "time": "18:00",
         "temp": 10,
         "rainChance": 95,
-        "condition": "Heavy rain"
+        "condition": "Heavy rain",
+        "earlier": true
       },
       {
         "time": "19:00",
         "temp": 9,
         "rainChance": 90,
-        "condition": "Heavy rain"
+        "condition": "Heavy rain",
+        "earlier": true
       },
       {
         "time": "20:00",
         "temp": 8,
-        "rainChance": 80,
-        "condition": "Light rain"
+        "rainChance": 95,
+        "condition": "Heavy rain"
       },
       {
         "time": "21:00",
         "temp": 8,
-        "rainChance": 40,
+        "rainChance": 70,
         "condition": "Light rain"
       },
       {
         "time": "22:00",
-        "temp": 8,
-        "rainChance": 10,
+        "temp": 7,
+        "rainChance": 20,
         "condition": "Cloudy"
       },
       {
         "time": "23:00",
         "temp": 7,
-        "rainChance": 4,
+        "rainChance": 10,
         "condition": "Cloudy"
       }
     ],
@@ -324,21 +327,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "XMAS BREAK",
-      "summary": "",
-      "url": "",
-      "start": "2026-12-21T00:00:00+00:00",
-      "end": "2027-01-01T00:00:00+00:00",
-      "date": "2026-12-21",
-      "time": "All day",
-      "allDay": true,
-      "color": null,
-      "colorId": null,
-      "googleEventId": "6o0e4m1jmitqlmslvre7r3rbf6",
-      "calendarColorSource": "calendar-default",
-      "feed": "4886e929"
-    },
-    {
       "title": "Pete Office",
       "summary": "",
       "url": "",
@@ -366,6 +354,21 @@
       "colorId": "2",
       "googleEventId": "3v3g7b8i8ak713e7kb0udbupru",
       "calendarColorSource": "google",
+      "feed": "4886e929"
+    },
+    {
+      "title": "XMAS BREAK",
+      "summary": "",
+      "url": "",
+      "start": "2026-12-21T00:00:00+00:00",
+      "end": "2027-01-01T00:00:00+00:00",
+      "date": "2026-12-21",
+      "time": "All day",
+      "allDay": true,
+      "color": null,
+      "colorId": null,
+      "googleEventId": "6o0e4m1jmitqlmslvre7r3rbf6",
+      "calendarColorSource": "calendar-default",
       "feed": "4886e929"
     },
     {
@@ -932,21 +935,21 @@
     "played": 15,
     "news": [
       {
-        "title": "Jurrien Timber: All action",
+        "title": "The best training snaps ahead of Manchester United",
         "summary": "",
         "meta": "Wed 16 Dec",
-        "publishedAt": "2026-12-16T12:00:06+00:00",
+        "publishedAt": "2026-12-16T17:54:18+00:00",
         "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vNlgxTGVDTV9uZmtBTERDT1FiUEVTNTZUTW9FOTV0enBLbkZKcGJEWkd0OHFIQ1lsYjZIaU0xOE9kMnJMd1lNOUQ5NVhzWllibmNnZmhGcGc0YWw2cnlfTmZPN2k1REc2aGdWUzdfVUI5ZzNjMWc?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNHVkT05hRjBGOGVZNHRoaXJlVXNhc0lMaHVhS3NMbTZBZjcweGNTUTZYa2o4MDBrTTMzTTdSOFN4azBTaXBkS1J3emU3T3RyZERmcDlzVGhZRmlGWXdaRXlrT2dISFV1dUUzaFNmVnBTRG1HWTFFUTItRjFuYUx5WDV1YlI2UUtlTWVwMm93ZGhteDhIZTcw?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Arsenal player ratings: 9/10 ‘key to dominance’ as Odegaard excels",
+        "title": "Arsenal and Chelsea boost as easiest festive fixture schedules ranked",
         "summary": "",
         "meta": "Wed 16 Dec",
-        "publishedAt": "2026-12-16T10:04:16+00:00",
+        "publishedAt": "2026-12-16T17:44:33+00:00",
         "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcmp5TE10VjgzRmZjZkYtbThzS3JxbVE5QnI4QW10WVI3RkhuTVMybE42ZmYxWnJmTzRZWlZYXzJQdEpXME5QOXJ1NWVNZFpIUmdSSmFkbU10ZW85c3AxT2U3blJINktQRVE0RDdRQzJhc0JzNXdPeXZJMHItd2VneFlRRG02dUU0cndtUG1DdEZJcE5iMG0zbkp4YktneXFQVGg4V0tJa0ZnTC0t?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNREo3UzJQZlFOQVQwWG5vRkNlZWhaaVhEekxRZ3BSR3lNUzdtUEZHVUNOeUpKYko5dDdkZkE0a3FBSE9qYlB6NmFNVi10bUNlX1p5ejRKcjM0R0hGWUtZbjZMbDlmSWQ2cnJiR0RYb2ZxUlctU0JiSFBydmhzSWVOdjNFOGFSOHZEX25hZmgxYmxTTmNULXFNbTkxRWNrY3dlWFpR?oc=5",
         "contentType": "article"
       },
       {
@@ -959,21 +962,21 @@
         "contentType": "article"
       },
       {
-        "title": "Arsenal transfer news: David Ornstein provides update on Mikel Arteta's sides' pursuit for Antonio Nusa",
+        "title": "Nusa has already told Arsenal his transfer preference amid PSG links",
         "summary": "",
-        "meta": "Tue 15 Dec",
-        "publishedAt": "2026-12-15T23:20:29+00:00",
-        "source": "Sky Sports",
-        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPdnhKY2Qwd1Fhc0ZTMllTUDl1N25LZElnSm01dktLVjZXdDJDR2VUVXlUNWhUVngxbGYtWDFGaEkwc0NCUmlzTWw2Y3pwbXRTdVR3VW11UUpHLXMybHc2VE1jaHJHM3RIX3N2WFRzUFBnSUdZbG4zUHNGVG5tZHJEbmplLVRidW5SMmtEaFVWV3ItWWl0RXhiajh1QWhzMHNvVUQwQk1sUFlFTlpzSTZCaGFRSG1qcm9QYWJ5QUZ2TWY1amstMU9lTWcya3FrR01tTUxvLUNyN2Q1RjZjWkxja2prdVhFYXUybXg4SzlvUHZxMEVTVUE?oc=5",
+        "meta": "Wed 16 Dec",
+        "publishedAt": "2026-12-16T07:06:32+00:00",
+        "source": "London Evening Standard",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjdzQkYxNURHRkFJMklvd0pqV19ud24wOXVSTGhDeUNTQXRNQlduQzR1cWlycG5zMy1TTTlCTW5tUTZXZnJ6UE05T2M2N1djRE1ZNnE2RWNaS3NKMDA2WG9STnRjUjhrZEFyQ1hIcDdRSmItM1EzekpjQi1mdjhrcmo2NEt4Vk9udkxRZ0M0S056MUh5MWNCWC10M1hhZw?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Arsenal announce new Timber contract, Arsenal FC",
+        "title": "Jurrien Timber: All action",
         "summary": "",
         "meta": "Wed 16 Dec",
-        "publishedAt": "2026-12-16T12:02:35+00:00",
-        "source": "Forza Football",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaDFfWl9vNXdWZWRNeXpsclBkZXQ5bEZrQXk5c21XZ1paemhtamdOdFU2RXF1YkIwaWx6VU5selU5VlZQT2FKRzlrb2REcmZ3X2xRQUV3U05yM2dWdlNKTUVCcW5YaDRIR2hOZTk0c2NFQkNwWXVmazM3WTlyQWZkQlJ5dw?oc=5",
+        "publishedAt": "2026-12-16T12:00:06+00:00",
+        "source": "Arsenal.com",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vNlgxTGVDTV9uZmtBTERDT1FiUEVTNTZUTW9FOTV0enBLbkZKcGJEWkd0OHFIQ1lsYjZIaU0xOE9kMnJMd1lNOUQ5NVhzWllibmNnZmhGcGc0YWw2cnlfTmZPN2k1REc2aGdWUzdfVUI5ZzNjMWc?oc=5",
         "contentType": "article"
       }
     ],
@@ -997,12 +1000,22 @@
         "trust": "Trusted report"
       },
       {
-        "title": "Arsenal transfer news: David Ornstein provides update on Mikel Arteta's sides' pursuit for Antonio Nusa",
+        "title": "Marcus Rashford to Arsenal?! Jamie O'Hara makes surprise transfer claim",
         "summary": "",
-        "meta": "Tue 15 Dec",
-        "publishedAt": "2026-12-15T23:20:29+00:00",
+        "meta": "Wed 16 Dec",
+        "publishedAt": "2026-12-16T12:20:31+00:00",
         "source": "Sky Sports",
-        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPdnhKY2Qwd1Fhc0ZTMllTUDl1N25LZElnSm01dktLVjZXdDJDR2VUVXlUNWhUVngxbGYtWDFGaEkwc0NCUmlzTWw2Y3pwbXRTdVR3VW11UUpHLXMybHc2VE1jaHJHM3RIX3N2WFRzUFBnSUdZbG4zUHNGVG5tZHJEbmplLVRidW5SMmtEaFVWV3ItWWl0RXhiajh1QWhzMHNvVUQwQk1sUFlFTlpzSTZCaGFRSG1qcm9QYWJ5QUZ2TWY1amstMU9lTWcya3FrR01tTUxvLUNyN2Q1RjZjWkxja2prdVhFYXUybXg4SzlvUHZxMEVTVUE?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQWRQNXh2NFZQWmVEa2VSM2xHUFZtdmRTb2otVjNQVTNmUWdTdlhlV3RDYkUyNHVkUDhzY0Y2dUtkRWZ5d0psSVBnU0RMOF9fRWEtZmNScXJJeFpJWWVhWnJpUGppemNBNzIycm44ZVdZRERKVUwtdV9TRXVPVVlEQk9zaGQxb3VINzhaYTc4MW52Q3dmOWYyNC1Kell5aTdlRXVoSFBybmh2b2Q5bzk1MHlBSDI0N2pSOFE?oc=5",
+        "contentType": "transfer-update",
+        "trust": "Trusted report"
+      },
+      {
+        "title": "Arsenal transfer news: Antonio Nusa interest intensifying ahead of January transfer window",
+        "summary": "",
+        "meta": "Fri 11 Dec",
+        "publishedAt": "2026-12-11T09:04:02+00:00",
+        "source": "Sky Sports",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkI5MksxNWJqNFlsRS1uTG1RWHVHVFVnTzQxdWp3U3UwY1ZoUkozNzYxOHN3Q0w1SW90SFZyX1hnMWFjMDV3a09YNW1qWExkODJsdmxxUWx1My1Ia1NwWTNuMkRJZzVmUzFacUpnWjFxU3ppMl8zNUUyLUs1WE5qX3JBbDJ3ZDF6TkF1aEFSYlZrMktITVNRQUd0anVJUXdqSXpJc3Y1STNJTGlEb1ZGTlFQcVFKUnZuMG5QdmF0Unp6OFJ2RHFINWQ4cWpmV2g2MzR0eA?oc=5",
         "contentType": "transfer-update",
         "trust": "Trusted report"
       },
@@ -1010,30 +1023,34 @@
         "title": "Declan Rice signs new long-term Arsenal contract",
         "summary": "",
         "meta": "Tue 8 Dec",
-        "publishedAt": "2026-12-08T14:07:48+00:00",
+        "publishedAt": "2026-12-08T08:00:00+00:00",
         "source": "Arsenal.com",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTWQ2QlVGMmVfZWZCYTZDTlI0a0Q4a195NUx5NC1kVml0Nk1rN2hnamd3UjE3eTMzUTlpanZfejlDVVhPTzYxSDFMd2ZQOXRCZnZOcWhkZG5GTlBrWUZ5MXNfSmRqTFh0R09oUTRLZkphdk03M1hKeWxhbjdhRU9KWThoMjVYMDdaWmhKM1Q5aFR0dWZ3?oc=5",
         "contentType": "transfer-update",
         "trust": "Official",
         "corroboratedBy": {
-          "title": "Declan Rice has signed a new long-term contract at Arsenal.",
+          "title": "Declan Rice contract: Arsenal midfielder extends deal at Premier League champions until 2031 with option of further year",
           "source": "Sky Sports",
           "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQazNPRlgtVHhieEp3VTVHcUxUNDVES21NU1hzQ20ydllwb1poVnBpdEpkbk5BSXNMM3BSUTRPR2J4S05yZXNZcklSXzZWV3luUFREeWxJQ3VOdVc2LThCc0lHTGgyazlmTWcwZTFvS0pnakRtYVcwYW5MRENXd1UyMTItUHE2bVhOZzRzTGl2OVBCOENyVF9KMmxqZS0wMlVwRGZabGVPR1dIbENBbkl2Yl9ObHdsNWRPUXgwNzF1WHl3U280U0VrNGZXVklHQldTdWpLZVpkNGJmeXZfa0JBVVo0VGNLY2tWUjhZTzgyejJNLXA0MnU4Y1VwOXM?oc=5",
-          "publishedAt": "2026-12-08T10:01:51+00:00"
+          "publishedAt": "2026-12-08T08:00:00+00:00"
         }
-      },
-      {
-        "title": "Arsenal are reportedly ready to compete with Manchester United for the signing of Como star Nico Paz - Daily Mirror",
-        "summary": "",
-        "meta": "Thu 3 Dec",
-        "publishedAt": "2026-12-03T08:00:00+00:00",
-        "source": "Sky Sports",
-        "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNa3B4VXJ6b0tPdkcycExqbDBaN1p2MGRCM2M5ZlZ2Zkc4TGprSmJhSU5kblQ5SFB5VTlaYkEyaFdNNlNteWc1emY4YUxUSVpoOTFHTTNKRjBmcnhGRzY3QjBKSmp5elYxYTktb0VURmw2cEhibGw2RDBtMER2Z2Vsb3dPN2d2eWtIWDJlY0FLWFhTc1JpSW1ObndURVR0SGtYQWVhQXpvUkVWcm1SOG1qUmczZllxRkJWY0luVlFvOVd2VkJIMzVUbFRCRUtkNEQzeFRBZW9rVWloRzRiMjc2bFVmOFh2RXVvbHV3ZjNUWW9ZMnFTQzUzaDUwUy1lOTUxT1JFMlBJenBmNXlHSUhWVm1RblljWTNFUHkxWEMtMS1rb1JoZURfY2pTSDZvZw?oc=5",
-        "contentType": "transfer-update",
-        "trust": "Trusted report"
       }
     ],
     "transferRumours": [
+      {
+        "title": "Confirmed: Jurrien Timber has signed a new long term deal at Arsenal, as reported.",
+        "summary": "",
+        "meta": "Wed 16 Dec",
+        "publishedAt": "2026-12-16T11:46:15+00:00",
+        "source": "Fabrizio Romano",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mQnFlblFjN0MzT0luTGdXMUpsU2RKdUdTTXQ4Z3ZHV2NsdUpvR1dQVks4MDc0VzFMYmlsTlB6ZVdoT3gtUVNzd0F6eVZhZkw0TktNVEd4OGpCeUNOWXdFMHBpRGZoZw?oc=5",
+        "contentType": "transfer-rumour",
+        "trust": "Unconfirmed",
+        "speculative": true,
+        "sourceType": "X",
+        "confidence": "Established reporter",
+        "sourceUrl": "https://x.com/FabrizioRomano"
+      },
       {
         "title": "Enzo Maresca on Cherki out vs Arsenal: “You always try to prioritise the team than one player. All the decisions I take every day, everything, every time, is about the team, team, team, team”. “Rayan in FA Cup was good. But, for me, you have to be good not ju",
         "summary": "",
@@ -1089,62 +1106,48 @@
         "sourceType": "X",
         "confidence": "Established reporter",
         "sourceUrl": "https://x.com/FabrizioRomano"
-      },
-      {
-        "title": "Arteta: “Bruno has beautiful ears!”. “He has celebrated like this in the past. He has beautiful ears! I had a conversation with him yesterday, I could sense how much he wants it, what he’s trying to do & he got rewarded”.",
-        "summary": "",
-        "meta": "Mon 14 Dec",
-        "publishedAt": "2026-12-14T06:00:01+00:00",
-        "source": "Fabrizio Romano",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16RFBodl9sTjVUeHBMR19KTFJ5TFIzdVdBWnJXRVplMGx6UktiX2Z4U3NLT2NiOFNHTDhuUlA1VGM0Z0EtOG80V3d3MkNEZzhKNkpBZ05McTI1OS1pZG5mMTZXSFpDUQ?oc=5",
-        "contentType": "transfer-rumour",
-        "trust": "Unconfirmed",
-        "speculative": true,
-        "sourceType": "X",
-        "confidence": "Established reporter",
-        "sourceUrl": "https://x.com/FabrizioRomano"
       }
     ]
   },
   "lead": {
-    "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+    "title": "Liam Byrne demands confidential access to Anthropic safety report after refusal",
     "summary": "",
     "meta": "Wed 16 Dec",
-    "publishedAt": "2026-12-16T14:46:00+00:00",
-    "source": "BBC",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82RUtkY1ZiYkc1aUhsXzJJSWJnTEtmWm9yYXhjdUlRV0U3ZUZjVHQ0MWpNekstT1JfcXZYcllXQktwamg4X3BaVk51bGlONU1qSU56S3RES2pvNjA?oc=5",
+    "publishedAt": "2026-12-16T19:26:58+00:00",
+    "source": "www.labourhome.co.uk",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPanZtUWhzSExUeUhQYktTWjFDbmVpUERsTk11VWNleGFQa0J4LTBZcHZxQ1U3cklla3hEbEVMcVlkVkFvT09MM3BQUkdwVlVVRjNmT1ZsRVRtcmFMNWpPYXlMSkNhQ0tSN0hGMDhjMWpSM1Y2RmpMeGcxNHB3WktWVWxVc20tbWE4b3FnbEZKM0g5aW54UWtvejFRM3h6Tnp0ME45WTJWMmlVYVBZ?oc=5",
     "contentType": "article"
   },
   "interests": [
     {
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "title": "Liam Byrne demands confidential access to Anthropic safety report after refusal",
       "summary": "",
       "meta": "Wed 16 Dec",
-      "publishedAt": "2026-12-16T14:46:00+00:00",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82RUtkY1ZiYkc1aUhsXzJJSWJnTEtmWm9yYXhjdUlRV0U3ZUZjVHQ0MWpNekstT1JfcXZYcllXQktwamg4X3BaVk51bGlONU1qSU56S3RES2pvNjA?oc=5",
+      "publishedAt": "2026-12-16T19:26:58+00:00",
+      "source": "www.labourhome.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPanZtUWhzSExUeUhQYktTWjFDbmVpUERsTk11VWNleGFQa0J4LTBZcHZxQ1U3cklla3hEbEVMcVlkVkFvT09MM3BQUkdwVlVVRjNmT1ZsRVRtcmFMNWpPYXlMSkNhQ0tSN0hGMDhjMWpSM1Y2RmpMeGcxNHB3WktWVWxVc20tbWE4b3FnbEZKM0g5aW54UWtvejFRM3h6Tnp0ME45WTJWMmlVYVBZ?oc=5",
       "contentType": "article",
       "section": "AI"
     },
     {
-      "title": "Jurrien Timber: All action",
+      "title": "The best training snaps ahead of Manchester United",
       "summary": "",
       "meta": "Wed 16 Dec",
-      "publishedAt": "2026-12-16T12:00:06+00:00",
+      "publishedAt": "2026-12-16T17:54:18+00:00",
       "source": "Arsenal.com",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vNlgxTGVDTV9uZmtBTERDT1FiUEVTNTZUTW9FOTV0enBLbkZKcGJEWkd0OHFIQ1lsYjZIaU0xOE9kMnJMd1lNOUQ5NVhzWllibmNnZmhGcGc0YWw2cnlfTmZPN2k1REc2aGdWUzdfVUI5ZzNjMWc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNHVkT05hRjBGOGVZNHRoaXJlVXNhc0lMaHVhS3NMbTZBZjcweGNTUTZYa2o4MDBrTTMzTTdSOFN4azBTaXBkS1J3emU3T3RyZERmcDlzVGhZRmlGWXdaRXlrT2dISFV1dUUzaFNmVnBTRG1HWTFFUTItRjFuYUx5WDV1YlI2UUtlTWVwMm93ZGhteDhIZTcw?oc=5",
       "contentType": "article",
       "section": "Arsenal"
     },
     {
-      "title": "Closed coffee shop near Surbiton Station becomes new independent bakery",
+      "title": "A team of newly-trained firefighters are pulling a sleigh filled with toys from Walton-on-Thames to Reigate to raise money for charity. More here: https://bbc.in/3XJgbZc",
       "summary": "",
       "meta": "Wed 16 Dec",
-      "publishedAt": "2026-12-16T15:05:14+00:00",
-      "source": "Kingston Nub News",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeWRxTGdZYTBBMlVFbU9RaW4tN0RnRk1GaFVUOGlGWFVuMVVRYVJMbG91OHZmZEZmN3R4MXVvdWMxSzVXMzVWcHVkZ1NqUi1QejR5bUcwUUFneGNIaldPV0dkWmUyMmItVFNWZ21GM2FTdDJtcTA0MzRJdXhVUTlXWnhrRUx4Q21ucEhyV2FScDBrOGRId1FyQnp4WkhPdzJlMGthNzBEMXVzdXllbWl0dEpNdEhydkpLa1JjTg?oc=5",
+      "publishedAt": "2026-12-16T15:15:05+00:00",
+      "source": "Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWGkzbG9nQWpSd1Z6YlZWcG9FbjRTYldaMG4xSG0tUGFMVDQyUmJib2ZWR2RIM0lvejkzQXM4amRQY05oenZxZEsxX094TmUwOV9qV0hJS1pEa2FqWFdPWWZRbUdyVkR2VDFmeHBhRzNfbkxJaGxHQ3Y0SzZJdkhnTDQ3dFF4dXozRFhJcF8yeGRhbXhJTmIwTmdiZ3h6Zl95YjVIakJ2RnNGZms1cV9HZjZxb28ybFRIaEZmYlVTbUFKV3B6Tk1uYWsyaldLVkszbDFWNQ?oc=5",
       "contentType": "article",
-      "localPublication": true,
+      "localPublication": false,
       "familyActivity": false,
       "homeArea": false,
       "section": "Local"
@@ -1374,30 +1377,21 @@
   "sections": {
     "AI": [
       {
-        "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+        "title": "Liam Byrne demands confidential access to Anthropic safety report after refusal",
         "summary": "",
         "meta": "Wed 16 Dec",
-        "publishedAt": "2026-12-16T14:46:00+00:00",
-        "source": "BBC",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82RUtkY1ZiYkc1aUhsXzJJSWJnTEtmWm9yYXhjdUlRV0U3ZUZjVHQ0MWpNekstT1JfcXZYcllXQktwamg4X3BaVk51bGlONU1qSU56S3RES2pvNjA?oc=5",
+        "publishedAt": "2026-12-16T19:26:58+00:00",
+        "source": "www.labourhome.co.uk",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPanZtUWhzSExUeUhQYktTWjFDbmVpUERsTk11VWNleGFQa0J4LTBZcHZxQ1U3cklla3hEbEVMcVlkVkFvT09MM3BQUkdwVlVVRjNmT1ZsRVRtcmFMNWpPYXlMSkNhQ0tSN0hGMDhjMWpSM1Y2RmpMeGcxNHB3WktWVWxVc20tbWE4b3FnbEZKM0g5aW54UWtvejFRM3h6Tnp0ME45WTJWMmlVYVBZ?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Humans can no longer keep up with AI, says Anthropic",
+        "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
         "summary": "",
         "meta": "Wed 16 Dec",
-        "publishedAt": "2026-12-16T11:31:41+00:00",
-        "source": "LBC",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOGo0MTJ6T0Vka2xPVmFXSXRVRzhYTk5QakhSOXgxeWxocmQxM3cxREtCdEJNVGhCRDJZa1o3NVR0ajEyVlR2aGh2RS1IMUpWQy1yZG9QT25xZzdUekVNdmtxYUQzYW1OZ2hsWFRZUURBTVZPVDI5THNLandJN3FySFAyWloxNldVR0tLU3ZHdDVIQVpjYXFr?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Anthropic faces MP grilling over missing safety report",
-        "summary": "",
-        "meta": "Wed 16 Dec",
-        "publishedAt": "2026-12-16T09:51:45+00:00",
-        "source": "City AM",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOVUzLVZFVlBhT1plNk1oVXFBbHRJSlZZOVpBUmxOZnUwOWswU0Z2Vjg2d09wM01UVU01bGtja1F3YjJJTHZYRUhWQ19sZGFuY0I4VmRMcEREQmkwTHdzM2MtZjhWYk5kcWg1Z1BnTHlHakJDa3RiSEhDdVFLUE51MzIwTzA?oc=5",
+        "publishedAt": "2026-12-16T19:25:33+00:00",
+        "source": "Axios",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51UkxPTHlUWnNYc3hQd2g3SllRZ0gyZTNhcHVKX0s1VG1pTnZfVWtuNnhabHMtOWphWVhLcWozX01abklwSUNrM0dCcy1rLUkwVHBHVk5HNVlBUi1NRF9iVHpMcnI1dmxzUWczbE1BUE1zVU5V?oc=5",
         "contentType": "article"
       },
       {
@@ -1419,30 +1413,39 @@
         "contentType": "article"
       },
       {
-        "title": "Disrupting a deceptive recruitment operation",
+        "title": "Anthropic Economic Index report: Undercurrents",
         "summary": "",
         "meta": "Tue 15 Dec",
-        "publishedAt": "2026-12-15T17:12:04+00:00",
+        "publishedAt": "2026-12-15T18:07:56+00:00",
         "source": "Anthropic",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BRDZHb0E4X2VLY1lYM0RIRlZpYmtJV1VFeVJNcnRZdHlZV3AyWWRjWTFSeWFnWDFHSFlnbENNbzFnZ2ZYTjNIUzF0am40U0hIMmJmby1JN19yb1p1b1J3aFNzYmNVLTc4T2UtLVprV0xLZ1lzQnBweVRn?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DM0ExcUZfSzJpZDAycTgxeTdZeWViMzNjNF93MkhQTFhQQVNpSVNqS1Q0a3hETTBaR2UxcU5nbzdDcWhiejZmWDNfeEt2N0xxanFhZVRyckxPX0NsTDVxT2dfS204ZHBGa0haQWg1ZHViRGVEa19SLW5R?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Lyria 4: Evolving music generation into co-production",
+        "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
         "summary": "",
-        "meta": "Tue 15 Dec",
-        "publishedAt": "2026-12-15T18:01:30+00:00",
-        "source": "Google DeepMind",
-        "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+        "meta": "Wed 16 Dec",
+        "publishedAt": "2026-12-16T16:00:01+00:00",
+        "source": "CNBC",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbzFXM0RiSGFQZ21KUXBfSm9mZGVmTlZ4MGtrdGVSNl8wd2h1Y195dHJWZDF4RkxFbUFTdEtJNGI3WWQzZDZ1ek9TajBFNTljYXdwTWJXcV9KdklleUtydWEtZFlQdzFuT2p6WlpJQW85VmpNQUlsMWhDMDRBcndHYVEtNEtZQXfSAYwBQVVfeXFMT0FiVjlFYmx0V2pBdkRfU1NIN2RXcTF0VnFjWGdoU3otb2VLV1Y4dVVpVGFkTEZRR05WY1JrNUdVNXB2NHZIOXJ6Z3pEUHNoY2RmR0V2ejF4NDdFOWpwSWp0UEx0bDZyMEd2cGtFTnQ0dUlDX0FWd3paTTJJSlZHZjlqU3ZUSzlHY3N0cEw?oc=5",
         "contentType": "article"
       },
       {
-        "title": "DeepSeek Did It Again: V4.1 Flash Gets Frontier-Level Coding",
+        "title": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours",
         "summary": "",
-        "meta": "Tue 15 Dec",
-        "publishedAt": "2026-12-15T22:59:22+00:00",
-        "source": "Medium",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdE9JTnhWSkNicDJFc0RvUXFRZnc3eVJxenN4MFBhd1QyZnN5NWo3X01YNVZubkkzdUhzWUsyYUFfcWh4TU54WTNrdTUxckU2ekhmRzdUWHpRTmVSOVFjazVEUmFkZkZURHhQMGt1MjMyRzRQa0lYcUF4Vkt6cnlwZllZQS1aRGUtelZoZGZfUl82bmpEMGw1am5ybWNpQlVCcEFkLWp6WQ?oc=5",
+        "meta": "Wed 16 Dec",
+        "publishedAt": "2026-12-16T16:00:00+00:00",
+        "source": "VentureBeat",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSGFKV0ZYTFFrbzFjWHFHSEExbTRncVpQaHFpTU53d2pwQ0ZYRlpoczE5X3k3Z0hldV9hOVgwd3JnSXkzU3g5MXNZYUVzTVBHVUxieVRRb1FxMTlvTl9femNIUkd6VUtJRElBOXByRlVONTVJdmRIb1doaGlBSW1aNFNfQjdkMlQzdHFEYnhMY0pNaXJMNVUwOW81M0pPUmNzVVVjWTRDUGN1Xzdqbm9DM1dwdGhDZnNiRE5leWpIRXJxN0M5YUZ2b1dNbU0yX0JjbE9EUlc5VHljUnF2c25mcFJtXzI?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "DeepSeek speeds up agents on its V4.1 Flash model at an unchanged price",
+        "summary": "",
+        "meta": "Wed 16 Dec",
+        "publishedAt": "2026-12-16T11:33:00+00:00",
+        "source": "ActuIA",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSVNOMnRRUExiYlBIZDVrQWFmZUc2VlBmTUNRbXRySTFMZmFUeWlOSHc0WUR3NVl4S0M4b0UxejU2c3JNYzFNdHZlTXVWMFBWZHRtYUl5NVZEQzVoeUJFVGFxVzNZdUkxWlZrUnBKSlVsRExRTTlVbWhMYkVTVWx1SGptZGEzVEVKb3R2YUY3WEQzbXZobVJMYVNOTDZrcGRyUU9Udg?oc=5",
         "contentType": "article",
         "liveChineseLab": true
       },
@@ -1469,21 +1472,21 @@
     ],
     "Arsenal news": [
       {
-        "title": "Jurrien Timber: All action",
+        "title": "The best training snaps ahead of Manchester United",
         "summary": "",
         "meta": "Wed 16 Dec",
-        "publishedAt": "2026-12-16T12:00:06+00:00",
+        "publishedAt": "2026-12-16T17:54:18+00:00",
         "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vNlgxTGVDTV9uZmtBTERDT1FiUEVTNTZUTW9FOTV0enBLbkZKcGJEWkd0OHFIQ1lsYjZIaU0xOE9kMnJMd1lNOUQ5NVhzWllibmNnZmhGcGc0YWw2cnlfTmZPN2k1REc2aGdWUzdfVUI5ZzNjMWc?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNHVkT05hRjBGOGVZNHRoaXJlVXNhc0lMaHVhS3NMbTZBZjcweGNTUTZYa2o4MDBrTTMzTTdSOFN4azBTaXBkS1J3emU3T3RyZERmcDlzVGhZRmlGWXdaRXlrT2dISFV1dUUzaFNmVnBTRG1HWTFFUTItRjFuYUx5WDV1YlI2UUtlTWVwMm93ZGhteDhIZTcw?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Arsenal player ratings: 9/10 ‘key to dominance’ as Odegaard excels",
+        "title": "Arsenal and Chelsea boost as easiest festive fixture schedules ranked",
         "summary": "",
         "meta": "Wed 16 Dec",
-        "publishedAt": "2026-12-16T10:04:16+00:00",
+        "publishedAt": "2026-12-16T17:44:33+00:00",
         "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcmp5TE10VjgzRmZjZkYtbThzS3JxbVE5QnI4QW10WVI3RkhuTVMybE42ZmYxWnJmTzRZWlZYXzJQdEpXME5QOXJ1NWVNZFpIUmdSSmFkbU10ZW85c3AxT2U3blJINktQRVE0RDdRQzJhc0JzNXdPeXZJMHItd2VneFlRRG02dUU0cndtUG1DdEZJcE5iMG0zbkp4YktneXFQVGg4V0tJa0ZnTC0t?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNREo3UzJQZlFOQVQwWG5vRkNlZWhaaVhEekxRZ3BSR3lNUzdtUEZHVUNOeUpKYko5dDdkZkE0a3FBSE9qYlB6NmFNVi10bUNlX1p5ejRKcjM0R0hGWUtZbjZMbDlmSWQ2cnJiR0RYb2ZxUlctU0JiSFBydmhzSWVOdjNFOGFSOHZEX25hZmgxYmxTTmNULXFNbTkxRWNrY3dlWFpR?oc=5",
         "contentType": "article"
       },
       {
@@ -1496,39 +1499,21 @@
         "contentType": "article"
       },
       {
-        "title": "Arsenal transfer news: David Ornstein provides update on Mikel Arteta's sides' pursuit for Antonio Nusa",
+        "title": "Nusa has already told Arsenal his transfer preference amid PSG links",
         "summary": "",
-        "meta": "Tue 15 Dec",
-        "publishedAt": "2026-12-15T23:20:29+00:00",
-        "source": "Sky Sports",
-        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPdnhKY2Qwd1Fhc0ZTMllTUDl1N25LZElnSm01dktLVjZXdDJDR2VUVXlUNWhUVngxbGYtWDFGaEkwc0NCUmlzTWw2Y3pwbXRTdVR3VW11UUpHLXMybHc2VE1jaHJHM3RIX3N2WFRzUFBnSUdZbG4zUHNGVG5tZHJEbmplLVRidW5SMmtEaFVWV3ItWWl0RXhiajh1QWhzMHNvVUQwQk1sUFlFTlpzSTZCaGFRSG1qcm9QYWJ5QUZ2TWY1amstMU9lTWcya3FrR01tTUxvLUNyN2Q1RjZjWkxja2prdVhFYXUybXg4SzlvUHZxMEVTVUE?oc=5",
+        "meta": "Wed 16 Dec",
+        "publishedAt": "2026-12-16T07:06:32+00:00",
+        "source": "London Evening Standard",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjdzQkYxNURHRkFJMklvd0pqV19ud24wOXVSTGhDeUNTQXRNQlduQzR1cWlycG5zMy1TTTlCTW5tUTZXZnJ6UE05T2M2N1djRE1ZNnE2RWNaS3NKMDA2WG9STnRjUjhrZEFyQ1hIcDdRSmItM1EzekpjQi1mdjhrcmo2NEt4Vk9udkxRZ0M0S056MUh5MWNCWC10M1hhZw?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Arsenal announce new Timber contract, Arsenal FC",
+        "title": "Jurrien Timber: All action",
         "summary": "",
         "meta": "Wed 16 Dec",
-        "publishedAt": "2026-12-16T12:02:35+00:00",
-        "source": "Forza Football",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaDFfWl9vNXdWZWRNeXpsclBkZXQ5bEZrQXk5c21XZ1paemhtamdOdFU2RXF1YkIwaWx6VU5selU5VlZQT2FKRzlrb2REcmZ3X2xRQUV3U05yM2dWdlNKTUVCcW5YaDRIR2hOZTk0c2NFQkNwWXVmazM3WTlyQWZkQlJ5dw?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "How to watch Arsenal v Manchester United live on TV",
-        "summary": "",
-        "meta": "Wed 16 Dec",
-        "publishedAt": "2026-12-16T14:00:39+00:00",
+        "publishedAt": "2026-12-16T12:00:06+00:00",
         "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOWhyNGJrZHRiV2trcmRJRzlteWdqRW5Yd3dnVTlGVUNYdEhnaU1COWhkOW5PdHFPWEphUEt2a2hlVTlOZHZ3VklxdGVTb3FtNU1iWWZacTVabXlXN2tNMU44SWZoOVoxY0Nxb29vcUR4XzZCVnN0cHRPQWtGSkVFR1NMY21JcnREZkg2czJlQWJ5SWVhbDRKRw?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Arteta celebrates emphatic Arsenal victory over Bournemouth, Arsenal FC",
-        "summary": "",
-        "meta": "Wed 16 Dec",
-        "publishedAt": "2026-12-16T10:04:53+00:00",
-        "source": "Forza Football",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb3NsUEFpVXZLM3N5VGlhRjZsRGx1cnd3X2ZSY25IRUhzVHFsN1NQbV9rQlBzbWdrSlZiUGxRZGpMa056RGtDRXpFY19RQkxXNDRfcFZOWEpVa28tX09qMS1NdVUzaVlTYVk4UTBPaERUeVM5VHdoQkhrc0Q5RzBGSS1NQzcwUWlJU0JiUjhzMERDMVdMUzE3OXdiY3hXZGloclE?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vNlgxTGVDTV9uZmtBTERDT1FiUEVTNTZUTW9FOTV0enBLbkZKcGJEWkd0OHFIQ1lsYjZIaU0xOE9kMnJMd1lNOUQ5NVhzWllibmNnZmhGcGc0YWw2cnlfTmZPN2k1REc2aGdWUzdfVUI5ZzNjMWc?oc=5",
         "contentType": "article"
       },
       {
@@ -1575,43 +1560,40 @@
         "source": "BBC Sport",
         "url": "https://www.bbc.co.uk/sport/football/articles/cmgqxw3pl2xeo?at_medium=RSS&at_campaign=rss",
         "contentType": "article"
-      },
-      {
-        "title": "Guimaraes and Odegaard 'silence the haters' for Arsenal",
-        "summary": "Arsenal fan MK says the Premier League title may be 'wrapped up'",
-        "meta": "Sun 13 Dec",
-        "publishedAt": "2026-12-13T20:01:03+00:00",
-        "source": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/videos/cq0k6lg7llmyo?at_medium=RSS&at_campaign=rss",
-        "contentType": "article"
-      },
-      {
-        "title": "Title feels like a formality for Arsenal side yet to hit top gear",
-        "summary": "Why does Arsenal's Premier League title defence increasingly feel like a formality, despite the Gunners failing to hit top gear so far?",
-        "meta": "Sun 13 Dec",
-        "publishedAt": "2026-12-13T18:24:49+00:00",
-        "source": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cmqlqwd3lp3go?at_medium=RSS&at_campaign=rss",
-        "contentType": "article"
-      },
-      {
-        "title": "Odegaard 9/10 but who got 4? Player ratings for Arsenal v Bournemouth",
-        "summary": "How Arsenal and Bournemouth's players rated in their Premier League match.",
-        "meta": "Sun 13 Dec",
-        "publishedAt": "2026-12-13T15:56:27+00:00",
-        "source": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cqd018zk9781o?at_medium=RSS&at_campaign=rss",
-        "contentType": "article"
       }
     ],
     "Local news": [
       {
+        "title": "A team of newly-trained firefighters are pulling a sleigh filled with toys from Walton-on-Thames to Reigate to raise money for charity. More here: https://bbc.in/3XJgbZc",
+        "summary": "",
+        "meta": "Wed 16 Dec",
+        "publishedAt": "2026-12-16T15:15:05+00:00",
+        "source": "Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWGkzbG9nQWpSd1Z6YlZWcG9FbjRTYldaMG4xSG0tUGFMVDQyUmJib2ZWR2RIM0lvejkzQXM4amRQY05oenZxZEsxX094TmUwOV9qV0hJS1pEa2FqWFdPWWZRbUdyVkR2VDFmeHBhRzNfbkxJaGxHQ3Y0SzZJdkhnTDQ3dFF4dXozRFhJcF8yeGRhbXhJTmIwTmdiZ3h6Zl95YjVIakJ2RnNGZms1cV9HZjZxb28ybFRIaEZmYlVTbUFKV3B6Tk1uYWsyaldLVkszbDFWNQ?oc=5",
+        "contentType": "article",
+        "localPublication": false,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
         "title": "Closed coffee shop near Surbiton Station becomes new independent bakery",
         "summary": "",
         "meta": "Wed 16 Dec",
-        "publishedAt": "2026-12-16T15:05:14+00:00",
+        "publishedAt": "2026-12-16T15:04:44+00:00",
         "source": "Kingston Nub News",
         "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeWRxTGdZYTBBMlVFbU9RaW4tN0RnRk1GaFVUOGlGWFVuMVVRYVJMbG91OHZmZEZmN3R4MXVvdWMxSzVXMzVWcHVkZ1NqUi1QejR5bUcwUUFneGNIaldPV0dkWmUyMmItVFNWZ21GM2FTdDJtcTA0MzRJdXhVUTlXWnhrRUx4Q21ucEhyV2FScDBrOGRId1FyQnp4WkhPdzJlMGthNzBEMXVzdXllbWl0dEpNdEhydkpLa1JjTg?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Local officer accused of exposing himself while on duty faces court in Kingston",
+        "summary": "",
+        "meta": "Wed 16 Dec",
+        "publishedAt": "2026-12-16T13:10:45+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOT2g3ZEFNY0c1QkdsTGtUZ3hzTUFNZjlWSWVGMkpiRmw1QkEtWmFkazF6RTNJcVBISlZheEVJRkxkMnhRSUJFM1RGVlYxSkZ1QXJZZGNVYUVmZlRmX3V0VTNxMTVaQ0JhVDVXLVlRb3U4SHNOVXhMRVN4M0UtZHJyYW1ZenhLMWFadmI1aERYbUp1aWpWWkxsQko0bm14RzFxeDNYeDNCbi1NMF90LTNNWVBYSmpUSzA0X081MnZhM1d1QWpTa2pkMnd3?oc=5",
         "contentType": "article",
         "localPublication": true,
         "familyActivity": false,
@@ -1627,18 +1609,6 @@
         "contentType": "article",
         "localPublication": false,
         "familyActivity": true,
-        "homeArea": false
-      },
-      {
-        "title": "Train delays hit travellers in Kingston after vehicle crashes into level crossing",
-        "summary": "",
-        "meta": "Wed 16 Dec",
-        "publishedAt": "2026-12-16T12:23:58+00:00",
-        "source": "Kingston Nub News",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNT3RGQjBWc0pJNVFwM3dJV3Fqb09MUC1SOWNsTWtnVksxc0g5a1h3NG5OQTVmaXFwSjMyNGJ0UmRhSE9Yd3pzMUdpNEhUcFJKU0NoNXktU2tSZjFTb2hRX1NMRG1HNFFtdEZuV00ycmpob0otbDJ2SXYza2tpZkhDdFBZT2VfZnB4QkhyeXQ0U3ZVM0FOeGhMODE5YWZuaXZMZC03Y2ZEWmdxbWRZWUozWW9Vd1ZTNURTaTVOcVNoUEpDYXhJclE4c0FR?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
         "homeArea": false
       },
       {
@@ -1714,18 +1684,6 @@
         "homeArea": false
       },
       {
-        "title": "Hersham Boys Meaning: How Sham 69’s Biggest Hit Started as Album Filler",
-        "summary": "",
-        "meta": "Mon 14 Dec",
-        "publishedAt": "2026-12-14T11:13:54+00:00",
-        "source": "Neon Music",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DMXJpTURrbnlPVVl0a2RXdG9pX2NaRjdFczdfVUZCak4xSDFYMVpnZjM0azE3aEFrVkZtY2lGemN1SlhqSy1ZRDVkLUM5UzdZekVFWXRaeGtURnBKUlJxSHR3?oc=5",
-        "contentType": "article",
-        "localPublication": false,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
         "title": "Avoid cooking this Christmas as popular Teddington spot offers festive feast",
         "summary": "",
         "meta": "Fri 11 Dec",
@@ -1770,6 +1728,28 @@
         "source": "Chessington World of Adventures",
         "url": "https://www.chessington.com/explore/events/christmas/",
         "venue": "chessington",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-16"
+      },
+      {
+        "id": "bentall-santas-grotto-2026",
+        "title": "Santa’s Grotto at The Bentall Centre",
+        "location": "The Bentall Centre · Kingston upon Thames",
+        "summary": "Meet Santa and his elves and share your Christmas wishes in the centre’s grotto. Book a slot before visiting.",
+        "when": "Selected dates 1–20 December, then 21–23 December · 11am–5pm",
+        "startDate": "2026-12-01",
+        "endDate": "2026-12-23",
+        "ages": "Families; see booking page",
+        "cost": "Booking required; see booking page for details",
+        "tags": [
+          "Events",
+          "Christmas",
+          "Indoors"
+        ],
+        "source": "The Bentall Centre",
+        "url": "https://www.bentallcentre.co.uk/whats-on/",
+        "venue": "bentalls-kingston",
         "kind": "event",
         "contentType": "activity",
         "verifiedAt": "2026-12-16"
@@ -1930,6 +1910,28 @@
         "verifiedAt": "2026-12-16"
       },
       {
+        "id": "landmark-rapunzel-2027",
+        "title": "Rapunzel",
+        "location": "Landmark Arts Centre · Teddington",
+        "summary": "Nix Theatre Company presents Tom Whalley’s Rapunzel with the full pantomime treatment: comedy, heroes and villains, and plenty of audience participation. About 2 hours including interval.",
+        "when": "Friday 15 – Saturday 16 January 2027; see booking page for times",
+        "startDate": "2027-01-15",
+        "endDate": "2027-01-16",
+        "ages": "Family pantomime; check the booking page for guidance",
+        "cost": "See booking page for ticket prices",
+        "tags": [
+          "Events",
+          "Panto",
+          "Indoors"
+        ],
+        "source": "Landmark Arts Centre",
+        "url": "https://www.landmarkartscentre.org/shows/rapunzel/",
+        "venue": "landmark",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-16"
+      },
+      {
         "id": "chessington-february-half-term-2027",
         "title": "February Half-Term at Chessington",
         "location": "Chessington World of Adventures · Chessington",
@@ -1958,7 +1960,7 @@
     "date": "2026-12-16",
     "degraded": true,
     "carriedForward": {
-      "weather": "Met Office data incomplete (No verified landmark, civic, town-centre or exact-place photo found for Shawbury, Shropshire)"
+      "weather": "Met Office data incomplete (No verified landmark, civic, town-centre or exact-place photo found for Albemarle, Northumberland)"
     },
     "toppedUpSections": {},
     "failedSteps": {}
