@@ -1,10 +1,10 @@
 {
-  "updatedLabel": "Thursday, 17 December 2026 · refreshed 10:51am",
+  "updatedLabel": "Thursday, 17 December 2026 · refreshed 5:17pm",
   "edition": {
     "date": "2026-12-17",
-    "slot": "morning",
-    "label": "Morning edition",
-    "publishedAt": "2026-12-17T10:51:25.774541+00:00"
+    "slot": "afternoon",
+    "label": "Afternoon edition",
+    "publishedAt": "2026-12-17T17:17:24.503440+00:00"
   },
   "worldFact": {
     "id": "italy-venetian-art-of-glass-beads",
@@ -26,10 +26,10 @@
     "imageHeight": 925
   },
   "weather": {
-    "temp": "10°",
-    "summary": "Sunny intervals",
-    "condition": "Sunny intervals",
-    "currentRainChance": 10,
+    "temp": "9°",
+    "summary": "Cloudy",
+    "condition": "Cloudy",
+    "currentRainChance": 20,
     "daily": [
       {
         "date": "2026-12-17",
@@ -37,7 +37,7 @@
         "low": 9,
         "summary": "Sunny intervals",
         "condition": "Sunny intervals",
-        "rainChance": 20,
+        "rainChance": 30,
         "source": "Met Office"
       },
       {
@@ -51,8 +51,8 @@
       },
       {
         "date": "2026-12-19",
-        "high": 10,
-        "low": 6,
+        "high": 11,
+        "low": 5,
         "summary": "Forecast",
         "condition": "Forecast",
         "rainChance": 95,
@@ -62,36 +62,36 @@
         "date": "2026-12-20",
         "high": 9,
         "low": 5,
-        "summary": "Cloudy",
-        "condition": "Cloudy",
-        "rainChance": 60,
+        "summary": "Overcast",
+        "condition": "Overcast",
+        "rainChance": 40,
         "source": "Met Office"
       },
       {
         "date": "2026-12-21",
-        "high": 9,
+        "high": 8,
         "low": 5,
         "summary": "Light rain",
         "condition": "Light rain",
-        "rainChance": 80,
+        "rainChance": 90,
         "source": "Met Office"
       },
       {
         "date": "2026-12-22",
         "high": 8,
-        "low": 3,
-        "summary": "Cloudy",
-        "condition": "Cloudy",
+        "low": 1,
+        "summary": "Sunny intervals",
+        "condition": "Sunny intervals",
         "rainChance": 60,
         "source": "Met Office"
       },
       {
         "date": "2026-12-23",
         "high": 10,
-        "low": 5,
+        "low": 8,
         "summary": "Sunny intervals",
         "condition": "Sunny intervals",
-        "rainChance": 10,
+        "rainChance": 20,
         "source": "Met Office"
       }
     ],
@@ -128,24 +128,27 @@
         "time": "14:00",
         "temp": 10,
         "rainChance": 20,
-        "condition": "Sunny intervals"
+        "condition": "Sunny intervals",
+        "earlier": true
       },
       {
         "time": "15:00",
         "temp": 10,
         "rainChance": 10,
-        "condition": "Sunny intervals"
+        "condition": "Sunny intervals",
+        "earlier": true
       },
       {
         "time": "16:00",
         "temp": 9,
         "rainChance": 10,
-        "condition": "Cloudy"
+        "condition": "Cloudy",
+        "earlier": true
       },
       {
         "time": "17:00",
         "temp": 9,
-        "rainChance": 20,
+        "rainChance": 10,
         "condition": "Cloudy"
       },
       {
@@ -163,7 +166,7 @@
       {
         "time": "20:00",
         "temp": 9,
-        "rainChance": 20,
+        "rainChance": 30,
         "condition": "Cloudy"
       },
       {
@@ -181,14 +184,14 @@
       {
         "time": "23:00",
         "temp": 10,
-        "rainChance": 20,
+        "rainChance": 10,
         "condition": "Cloudy"
       }
     ],
     "hourlyDate": "2026-12-17",
     "bestOutdoor": {
       "label": "Good outdoor day",
-      "detail": "Sunny intervals · rain chance around 20%",
+      "detail": "Sunny intervals · rain chance around 30%",
       "source": "Met Office"
     },
     "source": "Met Office",
@@ -207,10 +210,10 @@
         "displayLocation": "Heathrow, Greater London",
         "value": "13.2°C",
         "photo": {
-          "src": "assets/weather-extremes/hot.webp?v=e411b86a07b7",
-          "page": "https://commons.wikimedia.org/wiki/File:North_east_end_of_central_bus_station,_Heathrow_Airport_-_geograph.org.uk_-_4795671.jpg",
-          "credit": "Richard Vince · CC BY-SA 2.0",
-          "alt": "North east end of central bus station, Heathrow Airport",
+          "src": "assets/weather-extremes/hot.webp?v=25e202c5a99c",
+          "page": "https://commons.wikimedia.org/wiki/File:UTC_Heathrow,_Potter_Street_-_geograph.org.uk_-_7746272.jpg",
+          "credit": "Bryn Holmes · CC BY-SA 2.0",
+          "alt": "UTC Heathrow, Potter Street",
           "width": 1600,
           "height": 900
         }
@@ -223,10 +226,10 @@
         "displayLocation": "Shap, Cumbria",
         "value": "3.4°C",
         "photo": {
-          "src": "assets/weather-extremes/cold.webp?v=8e8504d9fd4c",
-          "page": "https://commons.wikimedia.org/wiki/File:Main_Street_(A6),_Shap_-_geograph.org.uk_-_3344660.jpg",
-          "credit": "David Dixon · CC BY-SA 2.0",
-          "alt": "Main Street (A6), Shap",
+          "src": "assets/weather-extremes/cold.webp?v=8ee28f2c0296",
+          "page": "https://commons.wikimedia.org/wiki/File:Cottage_in_Main_Street_Shap_dated_1696_-_geograph.org.uk_-_3137368.jpg",
+          "credit": "Martin Dawes · CC BY-SA 2.0",
+          "alt": "Cottage in Main Street Shap dated 1696",
           "width": 1600,
           "height": 900
         }
@@ -265,18 +268,18 @@
       "feed": "4886e929"
     },
     {
-      "title": "XMAS BREAK",
+      "title": "Pete Office",
       "summary": "",
       "url": "",
       "start": "2026-12-21T00:00:00+00:00",
-      "end": "2027-01-01T00:00:00+00:00",
+      "end": "2026-12-22T00:00:00+00:00",
       "date": "2026-12-21",
       "time": "All day",
       "allDay": true,
-      "color": null,
-      "colorId": null,
-      "googleEventId": "6o0e4m1jmitqlmslvre7r3rbf6",
-      "calendarColorSource": "calendar-default",
+      "color": "#7ae7bf",
+      "colorId": "2",
+      "googleEventId": "2qhtko3pett9rat8mhqjbjl1vi",
+      "calendarColorSource": "google",
       "feed": "4886e929"
     },
     {
@@ -295,18 +298,18 @@
       "feed": "4886e929"
     },
     {
-      "title": "Pete Office",
+      "title": "XMAS BREAK",
       "summary": "",
       "url": "",
       "start": "2026-12-21T00:00:00+00:00",
-      "end": "2026-12-22T00:00:00+00:00",
+      "end": "2027-01-01T00:00:00+00:00",
       "date": "2026-12-21",
       "time": "All day",
       "allDay": true,
-      "color": "#7ae7bf",
-      "colorId": "2",
-      "googleEventId": "2qhtko3pett9rat8mhqjbjl1vi",
-      "calendarColorSource": "google",
+      "color": null,
+      "colorId": null,
+      "googleEventId": "6o0e4m1jmitqlmslvre7r3rbf6",
+      "calendarColorSource": "calendar-default",
       "feed": "4886e929"
     },
     {
@@ -415,21 +418,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "Clara's b-day party",
-      "summary": "",
-      "url": "",
-      "start": "2027-01-03T00:00:00+00:00",
-      "end": "2027-01-04T00:00:00+00:00",
-      "date": "2027-01-03",
-      "time": "All day",
-      "allDay": true,
-      "color": "#dbadff",
-      "colorId": "3",
-      "googleEventId": "ccrm6dr560oj0b9k70s30b9kccojibb164om8bb16krm6or3cpgjee35cg",
-      "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
-    {
       "title": "Football 10-11am",
       "summary": "",
       "url": "",
@@ -441,6 +429,21 @@
       "color": "#51b749",
       "colorId": "10",
       "googleEventId": "cks68cpgcdh36b9h6sqmab9k6ssjebb168om6b9h61gjaohmc4o3ee1pcg",
+      "calendarColorSource": "google",
+      "feed": "4886e929"
+    },
+    {
+      "title": "Clara's b-day party",
+      "summary": "",
+      "url": "",
+      "start": "2027-01-03T00:00:00+00:00",
+      "end": "2027-01-04T00:00:00+00:00",
+      "date": "2027-01-03",
+      "time": "All day",
+      "allDay": true,
+      "color": "#dbadff",
+      "colorId": "3",
+      "googleEventId": "ccrm6dr560oj0b9k70s30b9kccojibb164om8bb16krm6or3cpgjee35cg",
       "calendarColorSource": "google",
       "feed": "4886e929"
     },
@@ -873,48 +876,48 @@
     "played": 15,
     "news": [
       {
-        "title": "Nusa has already told Arsenal his transfer preference amid PSG links",
+        "title": "Arsenal awarded surprise cash boost after FIFA reach £195m agreement",
         "summary": "",
         "meta": "Thu 17 Dec",
-        "publishedAt": "2026-12-17T10:34:22+00:00",
+        "publishedAt": "2026-12-17T14:29:14+00:00",
         "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjdzQkYxNURHRkFJMklvd0pqV19ud24wOXVSTGhDeUNTQXRNQlduQzR1cWlycG5zMy1TTTlCTW5tUTZXZnJ6UE05T2M2N1djRE1ZNnE2RWNaS3NKMDA2WG9STnRjUjhrZEFyQ1hIcDdRSmItM1EzekpjQi1mdjhrcmo2NEt4Vk9udkxRZ0M0S056MUh5MWNCWC10M1hhZw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcHpfVVhGSDlnRkZwVkt4UFlOcnZQeEpFZDEtS1NMb1ozM0I4T2FQR0I1Z1VhNEptVERWNXhHY0dMMGg0QUZycHBMWjNtZUxRTkx4SlBqMkFDLWpxUDY1cWdkRnBDNTdDUHNFU2Z4QUxVZC0xeHhuc09kbkQtRzdHelJqMVFDVW9kb0E?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Antonio Nusa: Why are Arsenal interested in Leipzig winger?",
+        "title": "Arsenal transfer news: Antonio Nusa interest intensifying ahead of January transfer window",
         "summary": "",
-        "meta": "Wed 16 Dec",
-        "publishedAt": "2026-12-16T19:40:49+00:00",
+        "meta": "Thu 17 Dec",
+        "publishedAt": "2026-12-17T13:57:08+00:00",
         "source": "Sky Sports",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ1hxU3hob1EwaGxVSFd3ZEl0RFItbmN3TTF1bUo1Tno5YnFNQmpla2JUWUhkdklsOVdpdW5meE5hNDA5ZEtPUDFRUXZoQ1k4QWxsaS1YdzlEb1l0UnhCTDdFOWlDNmFTaldjQ1VzSUo0dDQ5cU5BQ181VGNlNTB4M2FoUU04QXdBV2c4NU9neXRJRmZsSy03VTltLThGMlhsR0xRc09pTWJ5ZG8?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkI5MksxNWJqNFlsRS1uTG1RWHVHVFVnTzQxdWp3U3UwY1ZoUkozNzYxOHN3Q0w1SW90SFZyX1hnMWFjMDV3a09YNW1qWExkODJsdmxxUWx1My1Ia1NwWTNuMkRJZzVmUzFacUpnWjFxU3ppMl8zNUUyLUs1WE5qX3JBbDJ3ZDF6TkF1aEFSYlZrMktITVNRQUd0anVJUXdqSXpJc3Y1STNJTGlEb1ZGTlFQcVFKUnZuMG5QdmF0Unp6OFJ2RHFINWQ4cWpmV2g2MzR0eA?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Arsenal injury update: Saka and Zubimendi latest return dates",
+        "title": "Arsenal vs Manchester United predicted lineups, possible XI’s, latest team news",
         "summary": "",
         "meta": "Thu 17 Dec",
-        "publishedAt": "2026-12-17T06:00:28+00:00",
-        "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOG5IWDFaUGN3azQzdGZ5NHlzM2hBNjJNSEJRZEJzNkJLX2J2ajQ2QV8wSUFtX2hlMDVZQjJRZ0M3M3hReVo1X2N1bEppeGpnTmsyWDU5NWRJUmxhNHFuVm9JZ25tRk1PUGJiWGJORzFNeFVXSmJEa2FHN0ItdVN3bjRUQml1VXZBczZFcmZoQ3k5dlQ5bVE1RjI3bFhDNzJCMnJrZW1PNi1xMnBFU2YxX2lqVmNvNHZ0UTlHeA?oc=5",
+        "publishedAt": "2026-12-17T13:58:15+00:00",
+        "source": "NBC Sports",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWg1RGJnaDNZUktwV0l4UHZDcG1laXJ6dDZaNUhqSFF0eWVBbHpVVld6M2IyU0FJNDU5UG43bk5tYTJfbVB3T09lTkJjOHctekxxWW9QWm5nN3VKVURVMklTOTNxeHVXRi1pS3kxVDFBdTlucVh0M0JRYnhoaU9KVjEtVmw0ZXBXSkVLUGF5U2VIV1FacGJmRXpZcUtxR2JNLUNKV2VCa1lTSFRlYUNTWEdhd3o?oc=5",
         "contentType": "article"
       },
       {
-        "title": "How to watch Arsenal v Manchester United live on TV",
-        "summary": "",
-        "meta": "Wed 16 Dec",
-        "publishedAt": "2026-12-16T14:00:39+00:00",
-        "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOWhyNGJrZHRiV2trcmRJRzlteWdqRW5Yd3dnVTlGVUNYdEhnaU1COWhkOW5PdHFPWEphUEt2a2hlVTlOZHZ3VklxdGVTb3FtNU1iWWZacTVabXlXN2tNMU44SWZoOVoxY0Nxb29vcUR4XzZCVnN0cHRPQWtGSkVFR1NMY21JcnREZkg2czJlQWJ5SWVhbDRKRw?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Arsenal and Chelsea boost as easiest festive fixture schedules ranked",
+        "title": "Antonio Nusa gives Arsenal £108m ultimatum after three transfer setbacks",
         "summary": "",
         "meta": "Thu 17 Dec",
-        "publishedAt": "2026-12-17T03:13:24+00:00",
+        "publishedAt": "2026-12-17T12:39:53+00:00",
+        "source": "Football London",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWjRSQXp4a2NTbndwRV9SUU9qMWgzanBTM213T2hkc0x2bjc1eVZjTDhsa0RDV3dlVUJ1M0QzcVRSVlpIZDhEQzl0SzBkVDhaS2p2SEkwdmZqa1dhUWQzWWxtVTE4d1VDbWRYNkZyNzVFSjQxOVdnMFJhMkJYSEY1T0lOSVh2MkloWVpaZHRxTlc1NEZoekhJSNIBngFBVV95cUxNdkNhMWo1VUE0V3JtdmItblpnWlBIOW1HLXFpNnJOMDFSNWFKWXh2M3Y2QXd1N1ZBSlRyZXlkTnpnOWNJa2FxdHN4Q0tMN1dDeWs3LWR5YllzY0ExZnVUVDBsWVQ1MU9KN3ZJM09WVE1SQnlkbXhZdUVMRjNiOE5LaG9DZGZ2RHhjTjVpRlpRVnQ5cXlHaWpMR1RCM0Qxdw?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "‘Unbelievably good’: Arsenal tipped to make ‘frightening’ £100m transfer",
+        "summary": "",
+        "meta": "Thu 17 Dec",
+        "publishedAt": "2026-12-17T12:57:25+00:00",
         "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNREo3UzJQZlFOQVQwWG5vRkNlZWhaaVhEekxRZ3BSR3lNUzdtUEZHVUNOeUpKYko5dDdkZkE0a3FBSE9qYlB6NmFNVi10bUNlX1p5ejRKcjM0R0hGWUtZbjZMbDlmSWQ2cnJiR0RYb2ZxUlctU0JiSFBydmhzSWVOdjNFOGFSOHZEX25hZmgxYmxTTmNULXFNbTkxRWNrY3dlWFpR?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTjUwTUNoU0hOMTVuTVFJZnJuLWhoQ19hX0FkenozYWNlYzhvMGJjU2huMTIydGhncmpjSG9oeEFaRGFoN3NyTF9mV0tYWVBNSk9KRlpqZHNaLTdGalNWTHRnLTlJcWVxdGFBUElZdWktMTVsRHJScG01TGV6VnJUbXpPUUlreVJMTi0zNnZUZw?oc=5",
         "contentType": "article"
       }
     ],
@@ -928,32 +931,22 @@
     "scope": "Arsenal men's first team · all competitions",
     "transfers": [
       {
+        "title": "Arsenal transfer news: Antonio Nusa interest intensifying ahead of January transfer window",
+        "summary": "",
+        "meta": "Thu 17 Dec",
+        "publishedAt": "2026-12-17T13:57:08+00:00",
+        "source": "Sky Sports",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkI5MksxNWJqNFlsRS1uTG1RWHVHVFVnTzQxdWp3U3UwY1ZoUkozNzYxOHN3Q0w1SW90SFZyX1hnMWFjMDV3a09YNW1qWExkODJsdmxxUWx1My1Ia1NwWTNuMkRJZzVmUzFacUpnWjFxU3ppMl8zNUUyLUs1WE5qX3JBbDJ3ZDF6TkF1aEFSYlZrMktITVNRQUd0anVJUXdqSXpJc3Y1STNJTGlEb1ZGTlFQcVFKUnZuMG5QdmF0Unp6OFJ2RHFINWQ4cWpmV2g2MzR0eA?oc=5",
+        "contentType": "transfer-update",
+        "trust": "Trusted report"
+      },
+      {
         "title": "Arsenal's Jurrien Timber signs new contract as defender commits to deal until 2031 with Gunners",
         "summary": "",
         "meta": "Wed 16 Dec",
         "publishedAt": "2026-12-16T13:42:36+00:00",
         "source": "Sky Sports",
         "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbFlEMzd6dlpNRmVFY1JpX3NTS3dpODBIbFRSSXRMZEJ5Y0VuS09UVjZuOUtWdVVoejk4a1phbUJ0RUFxckxUVFBpTVBMaDNqdnRpaUhMRG82Zk4zWU5iMnVoX2NQc3BlV0w4WWhDajRBV3p6SXByR1loZjhSb0hBVkk1aHpYQmNfQklrdEN1VnBxSXBpXzJVeGRaZHk0VjVJMjlaOGJDUHF2T1ZvZWdrQlU4MW9MVXF3b0x3a1ZWVG8wTU8zTlVYazN5NzBabUpaM0hCZTQzVkFuSDA?oc=5",
-        "contentType": "transfer-update",
-        "trust": "Trusted report"
-      },
-      {
-        "title": "Marcus Rashford to Arsenal?! Jamie O'Hara makes surprise transfer claim",
-        "summary": "",
-        "meta": "Wed 16 Dec",
-        "publishedAt": "2026-12-16T12:20:31+00:00",
-        "source": "Sky Sports",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQWRQNXh2NFZQWmVEa2VSM2xHUFZtdmRTb2otVjNQVTNmUWdTdlhlV3RDYkUyNHVkUDhzY0Y2dUtkRWZ5d0psSVBnU0RMOF9fRWEtZmNScXJJeFpJWWVhWnJpUGppemNBNzIycm44ZVdZRERKVUwtdV9TRXVPVVlEQk9zaGQxb3VINzhaYTc4MW52Q3dmOWYyNC1Kell5aTdlRXVoSFBybmh2b2Q5bzk1MHlBSDI0N2pSOFE?oc=5",
-        "contentType": "transfer-update",
-        "trust": "Trusted report"
-      },
-      {
-        "title": "Arsenal transfer news: Antonio Nusa interest intensifying ahead of January transfer window",
-        "summary": "",
-        "meta": "Fri 11 Dec",
-        "publishedAt": "2026-12-11T09:04:02+00:00",
-        "source": "Sky Sports",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkI5MksxNWJqNFlsRS1uTG1RWHVHVFVnTzQxdWp3U3UwY1ZoUkozNzYxOHN3Q0w1SW90SFZyX1hnMWFjMDV3a09YNW1qWExkODJsdmxxUWx1My1Ia1NwWTNuMkRJZzVmUzFacUpnWjFxU3ppMl8zNUUyLUs1WE5qX3JBbDJ3ZDF6TkF1aEFSYlZrMktITVNRQUd0anVJUXdqSXpJc3Y1STNJTGlEb1ZGTlFQcVFKUnZuMG5QdmF0Unp6OFJ2RHFINWQ4cWpmV2g2MzR0eA?oc=5",
         "contentType": "transfer-update",
         "trust": "Trusted report"
       },
@@ -967,7 +960,7 @@
         "contentType": "transfer-update",
         "trust": "Official",
         "corroboratedBy": {
-          "title": "Declan Rice contract: Arsenal midfielder extends deal at Premier League champions until 2031 with option of further year",
+          "title": "Declan Rice has signed a new long-term contract at Arsenal.",
           "source": "Sky Sports",
           "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQazNPRlgtVHhieEp3VTVHcUxUNDVES21NU1hzQ20ydllwb1poVnBpdEpkbk5BSXNMM3BSUTRPR2J4S05yZXNZcklSXzZWV3luUFREeWxJQ3VOdVc2LThCc0lHTGgyazlmTWcwZTFvS0pnakRtYVcwYW5MRENXd1UyMTItUHE2bVhOZzRzTGl2OVBCOENyVF9KMmxqZS0wMlVwRGZabGVPR1dIbENBbkl2Yl9ObHdsNWRPUXgwNzF1WHl3U280U0VrNGZXVklHQldTdWpLZVpkNGJmeXZfa0JBVVo0VGNLY2tWUjhZTzgyejJNLXA0MnU4Y1VwOXM?oc=5",
           "publishedAt": "2026-12-08T08:00:00+00:00"
@@ -975,6 +968,20 @@
       }
     ],
     "transferRumours": [
+      {
+        "title": "Matheus Cunha on facing Arsenal: \"They may be the best team in the league, but it doesn't matter\". \"We have the quality and the capacity to go there and win\". \"We have to maintain that same belief, and maybe it can be the perfect point to change everythi",
+        "summary": "",
+        "meta": "Thu 17 Dec",
+        "publishedAt": "2026-12-17T11:47:31+00:00",
+        "source": "Fabrizio Romano",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02REI4MFg1QmJ3M0t4b1d4VFVwcTRIMzRqWlV4XzZyejhWanA5dU1DbDdELWowOUFrZGhnRktjT1VFX1dIcWloZ1FOcWt0SExKQ2pWd2JBWm5BYUp5UW5hbnpzTlRzQQ?oc=5",
+        "contentType": "transfer-rumour",
+        "trust": "Unconfirmed",
+        "speculative": true,
+        "sourceType": "X",
+        "confidence": "Established reporter",
+        "sourceUrl": "https://x.com/FabrizioRomano"
+      },
       {
         "title": "Confirmed: Jurrien Timber has signed a new long term deal at Arsenal, as reported.",
         "summary": "",
@@ -988,6 +995,20 @@
         "sourceType": "X",
         "confidence": "Established reporter",
         "sourceUrl": "https://x.com/FabrizioRomano"
+      },
+      {
+        "title": "Arsenal have confirmed Jurrien Timber has signed his new contract. The new deal runs until the summer of 2031. Talks began towards the end of last season and after progressing during the summer an initial agreement was struck in October.",
+        "summary": "",
+        "meta": "Wed 16 Dec",
+        "publishedAt": "2026-12-16T10:00:06+00:00",
+        "source": "Charles Watts",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sNjhyc2k5RFJsNVZ6allQSGpnNGJuVlgxY053SVp2VElhY0c3Z2ppM1RERlZzQzl1MjFTX1FXZ3MwMXN5aWZvRjU0SThNNG51cFdVRFNmUklRMDNPR2t3OEdsNXI?oc=5",
+        "contentType": "transfer-rumour",
+        "trust": "Unconfirmed",
+        "speculative": true,
+        "sourceType": "X",
+        "confidence": "Arsenal specialist",
+        "sourceUrl": "https://x.com/charles_watts"
       },
       {
         "title": "Enzo Maresca on Cherki out vs Arsenal: “You always try to prioritise the team than one player. All the decisions I take every day, everything, every time, is about the team, team, team, team”. “Rayan in FA Cup was good. But, for me, you have to be good not ju",
@@ -1016,77 +1037,49 @@
         "sourceType": "X",
         "confidence": "Established reporter",
         "sourceUrl": "https://x.com/FabrizioRomano"
-      },
-      {
-        "title": "Bruno Guimarães: “The way Arsenal play is very different from the way Newcastle used to play”. “Sometimes in training I still ask Arteta: should I be here or there?”. “It takes a bit of adaptation and time. Now I’m understanding much better what Arteta want",
-        "summary": "",
-        "meta": "Mon 14 Dec",
-        "publishedAt": "2026-12-14T08:27:00+00:00",
-        "source": "Fabrizio Romano",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWUVRsQ1hXOVgzYUxyZGhuaGJ2S2xsS0ZfbkZjQ1pEZWJ5Q24tZjdHRUhKdE1fZVh1bVpHOG1WcmZleEpBQUt2am03Q3h6T0VZT3ZjSHljVmJpd1FTcmVtOUJHSGZqZw?oc=5",
-        "contentType": "transfer-rumour",
-        "trust": "Unconfirmed",
-        "speculative": true,
-        "sourceType": "X",
-        "confidence": "Established reporter",
-        "sourceUrl": "https://x.com/FabrizioRomano"
-      },
-      {
-        "title": "Arteta: “Bruno has beautiful ears!”. “He has celebrated like this in the past. He has beautiful ears! I had a conversation with him yesterday, I could sense how much he wants it, what he’s trying to do & he got rewarded”.",
-        "summary": "",
-        "meta": "Mon 14 Dec",
-        "publishedAt": "2026-12-14T06:00:01+00:00",
-        "source": "Fabrizio Romano",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16RFBodl9sTjVUeHBMR19KTFJ5TFIzdVdBWnJXRVplMGx6UktiX2Z4U3NLT2NiOFNHTDhuUlA1VGM0Z0EtOG80V3d3MkNEZzhKNkpBZ05McTI1OS1pZG5mMTZXSFpDUQ?oc=5",
-        "contentType": "transfer-rumour",
-        "trust": "Unconfirmed",
-        "speculative": true,
-        "sourceType": "X",
-        "confidence": "Established reporter",
-        "sourceUrl": "https://x.com/FabrizioRomano"
       }
     ]
   },
   "lead": {
-    "title": "US states sue OpenAI, Meta and Anthropic over AI safety risks",
+    "title": "Introducing Claude Conjectures",
     "summary": "",
     "meta": "Thu 17 Dec",
-    "publishedAt": "2026-12-17T09:44:18+00:00",
-    "source": "Computing UK",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNanVzUVRfZXJ2OVl4RUlEUTIyb0R5NFFZb2tmdEVIa19CcE9zdnpIWmhjWE9SVng0Rk9aUTlBOWVDOEE3VWVTbm5fYWRTTmNjcVZTMTh2a2ZXM3FSeHIxWnpMcjBGemY4MTNKcHpfbWpMOU9ZS0ZVMVdtdWZBUnpxOGJnVVZ2bDlBaFBr?oc=5",
+    "publishedAt": "2026-12-17T17:02:10+00:00",
+    "source": "Anthropic",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5",
     "contentType": "article"
   },
   "interests": [
     {
-      "title": "US states sue OpenAI, Meta and Anthropic over AI safety risks",
+      "title": "Introducing Claude Conjectures",
       "summary": "",
       "meta": "Thu 17 Dec",
-      "publishedAt": "2026-12-17T09:44:18+00:00",
-      "source": "Computing UK",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNanVzUVRfZXJ2OVl4RUlEUTIyb0R5NFFZb2tmdEVIa19CcE9zdnpIWmhjWE9SVng0Rk9aUTlBOWVDOEE3VWVTbm5fYWRTTmNjcVZTMTh2a2ZXM3FSeHIxWnpMcjBGemY4MTNKcHpfbWpMOU9ZS0ZVMVdtdWZBUnpxOGJnVVZ2bDlBaFBr?oc=5",
+      "publishedAt": "2026-12-17T17:02:10+00:00",
+      "source": "Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5",
       "contentType": "article",
       "section": "AI"
     },
     {
-      "title": "Nusa has already told Arsenal his transfer preference amid PSG links",
+      "title": "Arsenal awarded surprise cash boost after FIFA reach £195m agreement",
       "summary": "",
       "meta": "Thu 17 Dec",
-      "publishedAt": "2026-12-17T10:34:22+00:00",
+      "publishedAt": "2026-12-17T14:29:14+00:00",
       "source": "London Evening Standard",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjdzQkYxNURHRkFJMklvd0pqV19ud24wOXVSTGhDeUNTQXRNQlduQzR1cWlycG5zMy1TTTlCTW5tUTZXZnJ6UE05T2M2N1djRE1ZNnE2RWNaS3NKMDA2WG9STnRjUjhrZEFyQ1hIcDdRSmItM1EzekpjQi1mdjhrcmo2NEt4Vk9udkxRZ0M0S056MUh5MWNCWC10M1hhZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcHpfVVhGSDlnRkZwVkt4UFlOcnZQeEpFZDEtS1NMb1ozM0I4T2FQR0I1Z1VhNEptVERWNXhHY0dMMGg0QUZycHBMWjNtZUxRTkx4SlBqMkFDLWpxUDY1cWdkRnBDNTdDUHNFU2Z4QUxVZC0xeHhuc09kbkQtRzdHelJqMVFDVW9kb0E?oc=5",
       "contentType": "article",
       "section": "Arsenal"
     },
     {
-      "title": "Why Kingston retirees need to check their pensions as living costs rise",
+      "title": "Care home staff deliver donated Christmas toys to sick children in Kingston",
       "summary": "",
       "meta": "Thu 17 Dec",
-      "publishedAt": "2026-12-17T10:15:05+00:00",
+      "publishedAt": "2026-12-17T17:01:05+00:00",
       "source": "Kingston Nub News",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeHdSNkNFbFBEYXdHZ1pyZ1Y0Z29FVWduZGZlVjk5T3c3R292TEtTTUtFNmtSRjV3dTQzYVdtejVDUHBtajNZY1RnTV84MXZIQ3V1NE5QWlhlTnJRcGlIdUJrTUhJcmR3bGRCTDlZWVNxUVZrYmhUdHBmN3ZNSF9FekFBYzd0bjBqeFBEUzlmb3V3eTZwWkNFTmlQVm1nUFF2R2JIenM1OFlieXhUN3FVcUVnN0NDR05Xb2xQQ2czRUpkaENUSHFseUQ0ekk0WTh3OXppcGZMRQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZXFQYmtqSjFzRHVJUnNvQUpOZmh4aUdGckFIWjNPYjh2QW5Pb2VtNDQtS25remRETkhzalZEaFc5cVVUTWFWS2k5cFdPZ0ItUzh6UUdZWl9pSEU4eUJFbXFjRVVOSkZUemY3MzktMFZ2ci1LdUNRRFV1dTM5ek56X3ZnWnc1eGtDeEVvdUwwOXFPQUlOZ1paT0txRW13TURkVU5hVXJaS1VNSmlhbWJ4NFQ0REwxVGdYQXhyM0Z2RjdNQQ?oc=5",
       "contentType": "article",
       "localPublication": true,
-      "familyActivity": false,
+      "familyActivity": true,
       "homeArea": false,
       "section": "Local"
     }
@@ -1165,15 +1158,187 @@
       "preferenceScore": 519.8
     }
   ],
+  "watchAlternatives": [
+    {
+      "title": "Forensics: Catching the Killer",
+      "summary": "True crime series exploring horrific murders and the part forensic science played in finding the killers.",
+      "meta": "Sky Crime · Today, 9pm",
+      "source": "Sky Crime",
+      "channel": "Sky Crime",
+      "releaseDate": "2026-12-17",
+      "releaseDateLabel": "Today, 9pm",
+      "url": "https://www.nowtv.com/watch/forensics-catching-the-killer/iYEQYZaTURDhxqFbdBt679",
+      "badge": "True crime",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/483/1207937.jpg",
+      "artworkAlt": "Forensics: Catching the Killer programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-17",
+      "showId": 59349,
+      "episodeId": 3860767,
+      "contentType": "tv-pick",
+      "programmeType": "Documentary",
+      "genres": [
+        "Crime"
+      ],
+      "interestLane": "dark-documentary",
+      "generatedDate": "2026-12-17",
+      "preferenceScore": 519.2
+    },
+    {
+      "title": "Hope Street",
+      "summary": "Feature-length special. When popular barmaid Brandi is assaulted, Sergeant Marlene's new girlfriend is the suspect - but is the true culprit closer to home?",
+      "meta": "BBC iPlayer · Available since Mon 14 Dec",
+      "source": "BBC iPlayer",
+      "channel": "BBC iPlayer",
+      "releaseDate": "2026-12-14",
+      "releaseDateLabel": "Available since Mon 14 Dec",
+      "url": "https://www.bbc.co.uk/programmes/m0011yc0",
+      "badge": "Crime",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/378/947043.jpg",
+      "artworkAlt": "Hope Street programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-14",
+      "showId": 57165,
+      "episodeId": 3861826,
+      "contentType": "tv-pick",
+      "programmeType": "Scripted",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "interestLane": "police-series",
+      "generatedDate": "2026-12-17",
+      "preferenceScore": 467.8
+    },
+    {
+      "title": "Dispatches",
+      "summary": "Kate Quilton investigates the hidden world of extended breastfeeding, meeting mothers who breastfeed children as old as seven. She uncovers the surprising science behind extended…",
+      "meta": "Channel 4 · Tomorrow, 8pm",
+      "source": "Channel 4",
+      "channel": "Channel 4",
+      "releaseDate": "2026-12-18",
+      "releaseDateLabel": "Tomorrow, 8pm",
+      "url": "https://www.channel4.com/collection/dispatches",
+      "badge": "Documentary",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/222/556979.jpg",
+      "artworkAlt": "Dispatches programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-18",
+      "showId": 8541,
+      "episodeId": 3861821,
+      "contentType": "tv-pick",
+      "programmeType": "Documentary",
+      "genres": [],
+      "interestLane": "dark-documentary",
+      "generatedDate": "2026-12-17",
+      "preferenceScore": 449.3
+    },
+    {
+      "title": "Celebrity Escape to the Country",
+      "summary": "Briony May Williams is on the case to find crime-busting former police detective Rav Wilding a new character-filled home in the Kent countryside.",
+      "meta": "BBC One · Tue 22 Dec, 6:30pm",
+      "source": "BBC One",
+      "channel": "BBC One",
+      "releaseDate": "2026-12-22",
+      "releaseDateLabel": "Tue 22 Dec, 6:30pm",
+      "url": "https://www.bbc.co.uk/programmes/m001tl4n",
+      "badge": "Police",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/496/1241211.jpg",
+      "artworkAlt": "Celebrity Escape to the Country programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-22",
+      "showId": 72639,
+      "episodeId": 3861850,
+      "contentType": "tv-pick",
+      "programmeType": "Reality",
+      "genres": [],
+      "interestLane": "police-series",
+      "generatedDate": "2026-12-17",
+      "preferenceScore": 448.7
+    },
+    {
+      "title": "Uncanny",
+      "summary": "Danny Robins invites special guest Sir Lenny Henry to join him and Dr Ciaran O'Keeffe as they flip through the Uncanny Christmas Casebook, exploring brand new stories sent in by the…",
+      "meta": "BBC Two · Wed 23 Dec, 10:30pm",
+      "source": "BBC Two",
+      "channel": "BBC Two",
+      "releaseDate": "2026-12-23",
+      "releaseDateLabel": "Wed 23 Dec, 10:30pm",
+      "url": "https://www.bbc.co.uk/programmes/m001rcl0",
+      "badge": "Documentary",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/479/1199498.jpg",
+      "artworkAlt": "Uncanny programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-23",
+      "showId": 71735,
+      "episodeId": 3866711,
+      "contentType": "tv-pick",
+      "programmeType": "Documentary",
+      "genres": [],
+      "interestLane": "dark-documentary",
+      "generatedDate": "2026-12-17",
+      "preferenceScore": 432.1
+    },
+    {
+      "title": "Panorama",
+      "summary": "Reporter Richard Bilton meets the high street heroes who are determined to breathe new life into the communities they love. Are the odds stacked against them? Or can they pull it off?",
+      "meta": "BBC One · Available since Mon 14 Dec",
+      "source": "BBC One",
+      "channel": "BBC One",
+      "releaseDate": "2026-12-14",
+      "releaseDateLabel": "Available since Mon 14 Dec",
+      "url": "http://www.bbc.co.uk/programmes/b006t14n",
+      "badge": "Documentary",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/219/549380.jpg",
+      "artworkAlt": "Panorama programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-14",
+      "showId": 8534,
+      "episodeId": 3842297,
+      "contentType": "tv-pick",
+      "programmeType": "Documentary",
+      "genres": [],
+      "interestLane": "dark-documentary",
+      "generatedDate": "2026-12-17",
+      "preferenceScore": 424.7
+    }
+  ],
   "sections": {
     "AI": [
       {
-        "title": "US states sue OpenAI, Meta and Anthropic over AI safety risks",
+        "title": "Introducing Claude Conjectures",
         "summary": "",
         "meta": "Thu 17 Dec",
-        "publishedAt": "2026-12-17T09:44:18+00:00",
-        "source": "Computing UK",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNanVzUVRfZXJ2OVl4RUlEUTIyb0R5NFFZb2tmdEVIa19CcE9zdnpIWmhjWE9SVng0Rk9aUTlBOWVDOEE3VWVTbm5fYWRTTmNjcVZTMTh2a2ZXM3FSeHIxWnpMcjBGemY4MTNKcHpfbWpMOU9ZS0ZVMVdtdWZBUnpxOGJnVVZ2bDlBaFBr?oc=5",
+        "publishedAt": "2026-12-17T17:02:10+00:00",
+        "source": "Anthropic",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Anthropic launches Claude Conjectures: an open catalog of hundreds of AI-made scientific ideas",
+        "summary": "",
+        "meta": "Thu 17 Dec",
+        "publishedAt": "2026-12-17T17:00:00+00:00",
+        "source": "Endpoints News",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMjh0WjBwMENxS2Z0SUtFTHFwMkRLTmhXbjZhZ1dGd01sdHEzc0tkWTR5Und2djB3N214RnRzVXNtS0h0cTRfZUJJeXk5SWJFY1ZzT2ljTXg3TlpJR3F6NE05Tk4zNGJVTDBwVjFUejhROFpaaW5IU1NzbUxIVURIUmlQOFNHeWpDcDFSVVJlM2xXR3hvLU53cUV1MA?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "How Anthropic wants to connect AI to machines in the real world",
+        "summary": "",
+        "meta": "Thu 17 Dec",
+        "publishedAt": "2026-12-17T14:41:00+00:00",
+        "source": "The Independent",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSk9OUFF5ZE5SU3NKV0kwYUhpNDc2T2RKa0xkMjdXVXp1UGhiNmNUUzBOSTQ5TU9XbHdmSlpWRjRFeW9NeGFvN1ZQWENRajZmN2RQYlEyOGZjMlJ3cW8zZkVJZXo2cGE1dUduOEJoYnZONTJabTF6enNTaGJfTFdUU3NRdzM0TVRxaGdMMnJ2OExtcGxqOGlJN1BmYV8?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Anthropic unveils AI agents that can control robots and machines",
+        "summary": "",
+        "meta": "Thu 17 Dec",
+        "publishedAt": "2026-12-17T13:25:00+00:00",
+        "source": "The Independent",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVFZQallmOWR0Ujg5TDM3N2ljSV9pUmhhTVlJRDl1WTQ2cGxBcms5TDFxUWZlNU9lTXk3T3Z3eGRrSzE4SGE3dXV0R2t3YU1fRERPT3RfSmVLdlBDRm05ZlBJdUlmLWF6Mlo2WG5OYVhTS0xzY1ZGN1FNeDRaemQ0ZjNmUGJMZDc5WV82WGZaU1ZSdw?oc=5",
         "contentType": "article"
       },
       {
@@ -1186,48 +1351,21 @@
         "contentType": "article"
       },
       {
-        "title": "Anthropic, Arm pushing open sourced MHS for hardware agents",
+        "title": "Anthropic Also Suspended Work With Mercor After Data Labeler Was Hacked",
         "summary": "",
         "meta": "Thu 17 Dec",
-        "publishedAt": "2026-12-17T06:17:50+00:00",
-        "source": "Electronics Weekly",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FclFDdm5BVzNfWEpTOFFiYmlaZWp1RDBXQVV0cGF1UHRQbXlFNGVDNEhxSkhZcmtVR1Y1cGliV2NNT1RBX1NQS2RzTDB4cklibWNQS0JB?oc=5",
+        "publishedAt": "2026-12-17T02:40:42+00:00",
+        "source": "Forbes",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA4enJjLXRrdHBOZ204dmQ4dFJYLWE0MTFkTUpxN0trdURYSlZVNm5OV29Ed1Fwdm9KME9NTUZaNW50SGpRMXNQM3ZzZ3k5UzZ6QW9kU0UzS2FpcVhYeTd1Z1ZBdjVRbGhleWk4bkJNTDRyUUszZW5lV29B?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-        "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own",
-        "meta": "Thu 17 Dec",
-        "publishedAt": "2026-12-17T00:21:58+00:00",
+        "title": "Google launches Titanium, its first dedicated frontier cyber model",
+        "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+        "meta": "Wed 16 Dec",
+        "publishedAt": "2026-12-16T22:01:11+00:00",
         "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-        "contentType": "article"
-      },
-      {
-        "title": "Google launches Gemini Titanium AI model for cyber defence",
-        "summary": "",
-        "meta": "Thu 17 Dec",
-        "publishedAt": "2026-12-17T09:27:45+00:00",
-        "source": "Verdict",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yQlVaYlVNQmh4bndQTnNDX0ZSMmhSRk5DUHA3LUVTakJ3RURqSURHS1AtbGQ1NTRQd2RKU1A4RW1jdGFUZlVqcnM3SklPRnh5YVd6VnREREVSVG5JNmNUUzNIR21TTUdCZmc?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA",
-        "summary": "",
-        "meta": "Thu 17 Dec",
-        "publishedAt": "2026-12-17T01:08:19+00:00",
-        "source": "MarkTechPost",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVmFPaEhfUElPWkhKbFpNa0U0cUI0ZjI2T3hRazVtakhFcWtJRVhubW1TOWtXMHh6a0ZPcmNCdGRjMHQ1TDE3aVo1dTJpYnNJOVhLTmt3SjkyYm5OOFZmek5rb19ZVnRmVjJmX2R4dWRfNlZuTWNSVnpvVHJMRWY5b1FVaEprZDRSNm9Wd2RmNnZ6aXJoUWfSAZYBQVVfeXFMTVZhT2hIX1BJT1pISmxaTWtFNHFCNGYyNk94UWs1bWpIRXFrSUVYbm1tUzlrVzB4emtGT3JjQnRkYzB0NUwxN2laNXUyaWJzSTlYS05rd0o5MmJuTjhWZnpOa29fWVZ0ZlYyZl9keHVkXzZWbk1jUlZ6b1RyTEVmOW9RVWhKa2Q0UjZvVndkZjZ2emlyaFFn?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "How Higgsfield built a fast-growing business around AI video",
-        "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-        "meta": "Thu 17 Dec",
-        "publishedAt": "2026-12-17T04:53:24+00:00",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+        "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
         "contentType": "article"
       },
       {
@@ -1263,66 +1401,66 @@
     ],
     "Arsenal news": [
       {
-        "title": "Nusa has already told Arsenal his transfer preference amid PSG links",
+        "title": "Arsenal awarded surprise cash boost after FIFA reach £195m agreement",
         "summary": "",
         "meta": "Thu 17 Dec",
-        "publishedAt": "2026-12-17T10:34:22+00:00",
+        "publishedAt": "2026-12-17T14:29:14+00:00",
         "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjdzQkYxNURHRkFJMklvd0pqV19ud24wOXVSTGhDeUNTQXRNQlduQzR1cWlycG5zMy1TTTlCTW5tUTZXZnJ6UE05T2M2N1djRE1ZNnE2RWNaS3NKMDA2WG9STnRjUjhrZEFyQ1hIcDdRSmItM1EzekpjQi1mdjhrcmo2NEt4Vk9udkxRZ0M0S056MUh5MWNCWC10M1hhZw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcHpfVVhGSDlnRkZwVkt4UFlOcnZQeEpFZDEtS1NMb1ozM0I4T2FQR0I1Z1VhNEptVERWNXhHY0dMMGg0QUZycHBMWjNtZUxRTkx4SlBqMkFDLWpxUDY1cWdkRnBDNTdDUHNFU2Z4QUxVZC0xeHhuc09kbkQtRzdHelJqMVFDVW9kb0E?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Antonio Nusa: Why are Arsenal interested in Leipzig winger?",
+        "title": "Arsenal transfer news: Antonio Nusa interest intensifying ahead of January transfer window",
         "summary": "",
-        "meta": "Wed 16 Dec",
-        "publishedAt": "2026-12-16T19:40:49+00:00",
+        "meta": "Thu 17 Dec",
+        "publishedAt": "2026-12-17T13:57:08+00:00",
         "source": "Sky Sports",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ1hxU3hob1EwaGxVSFd3ZEl0RFItbmN3TTF1bUo1Tno5YnFNQmpla2JUWUhkdklsOVdpdW5meE5hNDA5ZEtPUDFRUXZoQ1k4QWxsaS1YdzlEb1l0UnhCTDdFOWlDNmFTaldjQ1VzSUo0dDQ5cU5BQ181VGNlNTB4M2FoUU04QXdBV2c4NU9neXRJRmZsSy03VTltLThGMlhsR0xRc09pTWJ5ZG8?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkI5MksxNWJqNFlsRS1uTG1RWHVHVFVnTzQxdWp3U3UwY1ZoUkozNzYxOHN3Q0w1SW90SFZyX1hnMWFjMDV3a09YNW1qWExkODJsdmxxUWx1My1Ia1NwWTNuMkRJZzVmUzFacUpnWjFxU3ppMl8zNUUyLUs1WE5qX3JBbDJ3ZDF6TkF1aEFSYlZrMktITVNRQUd0anVJUXdqSXpJc3Y1STNJTGlEb1ZGTlFQcVFKUnZuMG5QdmF0Unp6OFJ2RHFINWQ4cWpmV2g2MzR0eA?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Arsenal injury update: Saka and Zubimendi latest return dates",
+        "title": "Arsenal vs Manchester United predicted lineups, possible XI’s, latest team news",
         "summary": "",
         "meta": "Thu 17 Dec",
-        "publishedAt": "2026-12-17T06:00:28+00:00",
-        "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOG5IWDFaUGN3azQzdGZ5NHlzM2hBNjJNSEJRZEJzNkJLX2J2ajQ2QV8wSUFtX2hlMDVZQjJRZ0M3M3hReVo1X2N1bEppeGpnTmsyWDU5NWRJUmxhNHFuVm9JZ25tRk1PUGJiWGJORzFNeFVXSmJEa2FHN0ItdVN3bjRUQml1VXZBczZFcmZoQ3k5dlQ5bVE1RjI3bFhDNzJCMnJrZW1PNi1xMnBFU2YxX2lqVmNvNHZ0UTlHeA?oc=5",
+        "publishedAt": "2026-12-17T13:58:15+00:00",
+        "source": "NBC Sports",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWg1RGJnaDNZUktwV0l4UHZDcG1laXJ6dDZaNUhqSFF0eWVBbHpVVld6M2IyU0FJNDU5UG43bk5tYTJfbVB3T09lTkJjOHctekxxWW9QWm5nN3VKVURVMklTOTNxeHVXRi1pS3kxVDFBdTlucVh0M0JRYnhoaU9KVjEtVmw0ZXBXSkVLUGF5U2VIV1FacGJmRXpZcUtxR2JNLUNKV2VCa1lTSFRlYUNTWEdhd3o?oc=5",
         "contentType": "article"
       },
       {
-        "title": "How to watch Arsenal v Manchester United live on TV",
+        "title": "Antonio Nusa gives Arsenal £108m ultimatum after three transfer setbacks",
         "summary": "",
-        "meta": "Wed 16 Dec",
-        "publishedAt": "2026-12-16T14:00:39+00:00",
+        "meta": "Thu 17 Dec",
+        "publishedAt": "2026-12-17T12:39:53+00:00",
+        "source": "Football London",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWjRSQXp4a2NTbndwRV9SUU9qMWgzanBTM213T2hkc0x2bjc1eVZjTDhsa0RDV3dlVUJ1M0QzcVRSVlpIZDhEQzl0SzBkVDhaS2p2SEkwdmZqa1dhUWQzWWxtVTE4d1VDbWRYNkZyNzVFSjQxOVdnMFJhMkJYSEY1T0lOSVh2MkloWVpaZHRxTlc1NEZoekhJSNIBngFBVV95cUxNdkNhMWo1VUE0V3JtdmItblpnWlBIOW1HLXFpNnJOMDFSNWFKWXh2M3Y2QXd1N1ZBSlRyZXlkTnpnOWNJa2FxdHN4Q0tMN1dDeWs3LWR5YllzY0ExZnVUVDBsWVQ1MU9KN3ZJM09WVE1SQnlkbXhZdUVMRjNiOE5LaG9DZGZ2RHhjTjVpRlpRVnQ5cXlHaWpMR1RCM0Qxdw?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "‘Unbelievably good’: Arsenal tipped to make ‘frightening’ £100m transfer",
+        "summary": "",
+        "meta": "Thu 17 Dec",
+        "publishedAt": "2026-12-17T12:57:25+00:00",
+        "source": "London Evening Standard",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTjUwTUNoU0hOMTVuTVFJZnJuLWhoQ19hX0FkenozYWNlYzhvMGJjU2huMTIydGhncmpjSG9oeEFaRGFoN3NyTF9mV0tYWVBNSk9KRlpqZHNaLTdGalNWTHRnLTlJcWVxdGFBUElZdWktMTVsRHJScG01TGV6VnJUbXpPUUlreVJMTi0zNnZUZw?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Classic Full Match | Arsenal 3-1 Manchester United | 2001",
+        "summary": "",
+        "meta": "Thu 17 Dec",
+        "publishedAt": "2026-12-17T09:49:23+00:00",
         "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOWhyNGJrZHRiV2trcmRJRzlteWdqRW5Yd3dnVTlGVUNYdEhnaU1COWhkOW5PdHFPWEphUEt2a2hlVTlOZHZ3VklxdGVTb3FtNU1iWWZacTVabXlXN2tNMU44SWZoOVoxY0Nxb29vcUR4XzZCVnN0cHRPQWtGSkVFR1NMY21JcnREZkg2czJlQWJ5SWVhbDRKRw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc1V2UFczdHd3MVBJWTUyQU8yQnVSaVoxbExNS043RUxSNm9Kb2xoS0c5MXVMOVBkSnpNcER2RlZUN1QtU1hXRUFfTUhBaVJXRjE2dlYzQWowblY2WWtUNmVVRHZIWHdXMjVoNmFBU0p1d21YWjFyNDM4c2FLeXoyY2ZIRjdZRWFtdXJLWUgzSkVYN2lmYkduSlZFQVU?oc=5",
         "contentType": "article"
       },
       {
-        "title": "Arsenal and Chelsea boost as easiest festive fixture schedules ranked",
-        "summary": "",
+        "title": "When is the EFL Cup semi-final draw?",
+        "summary": "The semi-final draw for this season's EFL Cup will take place later this week",
         "meta": "Thu 17 Dec",
-        "publishedAt": "2026-12-17T03:13:24+00:00",
-        "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNREo3UzJQZlFOQVQwWG5vRkNlZWhaaVhEekxRZ3BSR3lNUzdtUEZHVUNOeUpKYko5dDdkZkE0a3FBSE9qYlB6NmFNVi10bUNlX1p5ejRKcjM0R0hGWUtZbjZMbDlmSWQ2cnJiR0RYb2ZxUlctU0JiSFBydmhzSWVOdjNFOGFSOHZEX25hZmgxYmxTTmNULXFNbTkxRWNrY3dlWFpR?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "The best training snaps ahead of Manchester United",
-        "summary": "",
-        "meta": "Wed 16 Dec",
-        "publishedAt": "2026-12-16T17:54:18+00:00",
-        "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNHVkT05hRjBGOGVZNHRoaXJlVXNhc0lMaHVhS3NMbTZBZjcweGNTUTZYa2o4MDBrTTMzTTdSOFN4azBTaXBkS1J3emU3T3RyZERmcDlzVGhZRmlGWXdaRXlrT2dISFV1dUUzaFNmVnBTRG1HWTFFUTItRjFuYUx5WDV1YlI2UUtlTWVwMm93ZGhteDhIZTcw?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "How Antonio Nusa would transform Arsenal in £100m transfer gamble",
-        "summary": "",
-        "meta": "Thu 17 Dec",
-        "publishedAt": "2026-12-17T08:08:34+00:00",
-        "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSC1QdkxtZmpvZHo1enVOSnZVWFlJTWlrU1FXbDQ2RVpsTE9GaVdvakpKaEpHWnc4bFJKOHpraGtqYTV4c0pHQ1NhVjZFM3huTy1tN1pQY2R2NU90eHRWNHNNSzBGR1FrMU1HYUpDTVNxNW5naUU3RmhRNkgzaTRaeUdydWd1SGd4OU4zTGhpS09pcV85RUVjeg?oc=5",
+        "publishedAt": "2026-12-17T16:45:05+00:00",
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c1kx39230dzo?at_medium=RSS&at_campaign=rss",
         "contentType": "article"
       },
       {
@@ -1341,15 +1479,6 @@
         "publishedAt": "2026-12-16T15:00:09+00:00",
         "source": "BBC Sport",
         "url": "https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro?at_medium=RSS&at_campaign=rss",
-        "contentType": "article"
-      },
-      {
-        "title": "When is the EFL Cup semi-final draw?",
-        "summary": "The semi-final draw for this season's EFL Cup will take place later this week",
-        "meta": "Wed 16 Dec",
-        "publishedAt": "2026-12-16T14:02:39+00:00",
-        "source": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c1kx39230dzo?at_medium=RSS&at_campaign=rss",
         "contentType": "article"
       },
       {
@@ -1382,36 +1511,48 @@
     ],
     "Local news": [
       {
-        "title": "Why Kingston retirees need to check their pensions as living costs rise",
+        "title": "Care home staff deliver donated Christmas toys to sick children in Kingston",
         "summary": "",
         "meta": "Thu 17 Dec",
-        "publishedAt": "2026-12-17T10:15:05+00:00",
+        "publishedAt": "2026-12-17T17:01:05+00:00",
         "source": "Kingston Nub News",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeHdSNkNFbFBEYXdHZ1pyZ1Y0Z29FVWduZGZlVjk5T3c3R292TEtTTUtFNmtSRjV3dTQzYVdtejVDUHBtajNZY1RnTV84MXZIQ3V1NE5QWlhlTnJRcGlIdUJrTUhJcmR3bGRCTDlZWVNxUVZrYmhUdHBmN3ZNSF9FekFBYzd0bjBqeFBEUzlmb3V3eTZwWkNFTmlQVm1nUFF2R2JIenM1OFlieXhUN3FVcUVnN0NDR05Xb2xQQ2czRUpkaENUSHFseUQ0ekk0WTh3OXppcGZMRQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZXFQYmtqSjFzRHVJUnNvQUpOZmh4aUdGckFIWjNPYjh2QW5Pb2VtNDQtS25remRETkhzalZEaFc5cVVUTWFWS2k5cFdPZ0ItUzh6UUdZWl9pSEU4eUJFbXFjRVVOSkZUemY3MzktMFZ2ci1LdUNRRFV1dTM5ek56X3ZnWnc1eGtDeEVvdUwwOXFPQUlOZ1paT0txRW13TURkVU5hVXJaS1VNSmlhbWJ4NFQ0REwxVGdYQXhyM0Z2RjdNQQ?oc=5",
         "contentType": "article",
         "localPublication": true,
-        "familyActivity": false,
+        "familyActivity": true,
+        "homeArea": false
+      },
+      {
+        "title": "Homeless Kingston couple face freezing Christmas on streets as rehousing plea fails",
+        "summary": "",
+        "meta": "Thu 17 Dec",
+        "publishedAt": "2026-12-17T15:41:28+00:00",
+        "source": "Kingston Nub News",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPT3VnX29SZ2gyd2RZeDNYbFMzVjdfTmRCRlR3UmxjM1Y0UEdOMlVGcTYtTlkxS0hYbjhFc3daemZvQWtCUkZ5RGFRdm1jQm8tOFd5bjc1WnJPeXhhcXZjRjlYWVpKYzA0T0NxZUtYVFdIcGpycm0xcDJsR0F0VVVpNnY2RTh3dy1WSTFyUGhiTnhabTdDVC10UFB1YzhhaW9WRlNNTTBCRzJtVWdhOWFXQnkwUERCV0NCcEU0dWFlR0VrbzN6eDExUkQzZzU?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": true,
+        "homeArea": false
+      },
+      {
+        "title": "Bushy Park's Christmas carriage rides are back for two mornings",
+        "summary": "",
+        "meta": "Thu 17 Dec",
+        "publishedAt": "2026-12-17T13:23:31+00:00",
+        "source": "London x London",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1iSnhmSmJ5RTVpbmtDZjV3bWY2V0ZYbEVqQ0s1MWRReEZFNGQxdm43eWVUei1MUmQwMEFtSUI1c196MV9nU0thbU41enBEX0VZWFZtMmpSek9abTFZaUtFVTZ1cmhUTkxsZ1pQTTdkby1veS13QUh3M1lnbVE?oc=5",
+        "contentType": "article",
+        "localPublication": false,
+        "familyActivity": true,
         "homeArea": false
       },
       {
         "title": "Superflex Roadside Patrol - Esher",
         "summary": "",
         "meta": "Thu 17 Dec",
-        "publishedAt": "2026-12-17T04:21:44+00:00",
-        "source": "Teddington Nub News",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeDVuTC1ObHR3cGNkTnFZMnM1SWVHVEFuT0xvSnViamJIOVQwaXltUEVKVWptVlN4ZFllT19Pa2RaMjl4MGsyLXF0QzBXUVowZ3NVMlEycXJCZDRCUVhmMzBxeHpiT0xTalNFdmU5WDdfTXo0b1drSDlYZ01lZGd3d2hMUmhtNzZpajd0bDBUVlZ3ZmZGZ2c?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Closed coffee shop near Surbiton Station becomes new independent bakery",
-        "summary": "",
-        "meta": "Wed 16 Dec",
-        "publishedAt": "2026-12-16T22:18:32+00:00",
+        "publishedAt": "2026-12-17T04:20:20+00:00",
         "source": "Kingston Nub News",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeWRxTGdZYTBBMlVFbU9RaW4tN0RnRk1GaFVUOGlGWFVuMVVRYVJMbG91OHZmZEZmN3R4MXVvdWMxSzVXMzVWcHVkZ1NqUi1QejR5bUcwUUFneGNIaldPV0dkWmUyMmItVFNWZ21GM2FTdDJtcTA0MzRJdXhVUTlXWnhrRUx4Q21ucEhyV2FScDBrOGRId1FyQnp4WkhPdzJlMGthNzBEMXVzdXllbWl0dEpNdEhydkpLa1JjTg?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOU0hEdEc2RzJyM1V3MDFydTdXQ2QxeVA2M0FyMVR4d1JycDI3d3p4TDlSMTZ0QmFZbTB2N3JZZEVKaHBndVE1b1NQdjl6bkpPRlJzS2VUQmIxd0tmaG0yRWFtY3E4RHhGTUVVLWwtUU5oTlE2anhOTWFUVlVoMFdsUkd3Q1ZZajdHWXU4QzM4alVkU3M?oc=5",
         "contentType": "article",
         "localPublication": true,
         "familyActivity": false,
@@ -1442,27 +1583,15 @@
         "homeArea": false
       },
       {
-        "title": "Terenure's Bushy Park Market shuts early this Christmas due to low footfall",
+        "title": "Closed coffee shop near Surbiton Station becomes new independent bakery",
         "summary": "",
         "meta": "Wed 16 Dec",
-        "publishedAt": "2026-12-16T12:47:00+00:00",
-        "source": "Irish Mirror",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTSEk1clozNVZ3OFNIQnl6SFJpeWh6d1FHd1FqT0pObUl4MkljR1JfSzZlQnRBOGw4b2JvcjdZLXJaenFvVnJ3QmMwN3lwbnhHSm1HU3NlNXlMa1VLOWk3czFwMzdJc3BTUHFLNWRVMWZRYmxtRWprUXBfckZlZHPSAYQBQVVfeXFMUHZ0YzVxR3R0TVFvX2FtOUZJdlBwNjF6ZWdkNHU4eHpMNnVTVTFieGdXNlNuU2RBNmZiWHNNWGdsMTFqT25VemFMbmdsREZpVk5NeU5FUV9ocG1HWTd4ZmhzRjE1dkFlM29lU25sdFpjWERuZlBkQU5EbEdaeldTaWhCNHNJ?oc=5",
-        "contentType": "article",
-        "localPublication": false,
-        "familyActivity": true,
-        "homeArea": false
-      },
-      {
-        "title": "How one Christmas wish inspired nearly 350 acts of kindness across Kingston",
-        "summary": "",
-        "meta": "Wed 16 Dec",
-        "publishedAt": "2026-12-16T10:33:57+00:00",
+        "publishedAt": "2026-12-16T15:05:14+00:00",
         "source": "Kingston Nub News",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMmkwQllzWkJ1ZE9wd2NnaDdUelhVSHZweXphU2FrWUwwb0JuRXBXNi1Bc2pvSlNycElrQWJfc1V1MGFEeG9OZVRucDJ5UDctaGhBQkRRWlh0UUxkbjdPeGFYMU5oeWxadi13TzZqYjZ5WFEtczl5RU9QTlFOeG1ZZW5TWnRhWFI1blF3VGloTGtQcXpsWEJLUHpEYXFjNTRrcm9LdUtxalpyVHRuMGNaMThKeXF4N3dfc3VpZUdmRmgyZw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeWRxTGdZYTBBMlVFbU9RaW4tN0RnRk1GaFVUOGlGWFVuMVVRYVJMbG91OHZmZEZmN3R4MXVvdWMxSzVXMzVWcHVkZ1NqUi1QejR5bUcwUUFneGNIaldPV0dkWmUyMmItVFNWZ21GM2FTdDJtcTA0MzRJdXhVUTlXWnhrRUx4Q21ucEhyV2FScDBrOGRId1FyQnp4WkhPdzJlMGthNzBEMXVzdXllbWl0dEpNdEhydkpLa1JjTg?oc=5",
         "contentType": "article",
         "localPublication": true,
-        "familyActivity": true,
+        "familyActivity": false,
         "homeArea": false
       },
       {
@@ -1505,7 +1634,7 @@
         "title": "Tickets remain available for magical family Christmas show in Teddington",
         "summary": "",
         "meta": "Mon 14 Dec",
-        "publishedAt": "2026-12-14T19:58:56+00:00",
+        "publishedAt": "2026-12-14T14:40:33+00:00",
         "source": "Teddington Nub News",
         "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTXlpVEl1T0JIY0VQcHU5RXAzcVByd1lQZ1JRekpxRGl1X0VFVWwtdUVTbnlBMHh3c0dfT1VRWWt2RXFYS29JaC1GeFRnaUNHZTFnRTFYRFZtYWVLX0IxYkxhVzlTenVDSkdSd2RycktwX2FSRGUzc2RtX2VTQlZPSkJYQ192S0ZxM3hMVFVoTXhmRExFQmZKdjN6M1hqZ242OElnTzJfU0xQQnBHc0tNRFhjMGd4RVR6OEhaQkp0by1WbjdEVDdETEdB?oc=5",
         "contentType": "article",
@@ -1774,151 +1903,6 @@
       }
     ]
   },
-  "watchAlternatives": [
-    {
-      "title": "Forensics: Catching the Killer",
-      "summary": "True crime series exploring horrific murders and the part forensic science played in finding the killers.",
-      "meta": "Sky Crime · Today, 9pm",
-      "source": "Sky Crime",
-      "channel": "Sky Crime",
-      "releaseDate": "2026-12-17",
-      "releaseDateLabel": "Today, 9pm",
-      "url": "https://www.nowtv.com/watch/forensics-catching-the-killer/iYEQYZaTURDhxqFbdBt679",
-      "badge": "True crime",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/483/1207937.jpg",
-      "artworkAlt": "Forensics: Catching the Killer programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-17",
-      "showId": 59349,
-      "episodeId": 3860767,
-      "contentType": "tv-pick",
-      "programmeType": "Documentary",
-      "genres": [
-        "Crime"
-      ],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-17",
-      "preferenceScore": 519.2
-    },
-    {
-      "title": "Hope Street",
-      "summary": "Feature-length special. When popular barmaid Brandi is assaulted, Sergeant Marlene's new girlfriend is the suspect - but is the true culprit closer to home?",
-      "meta": "BBC iPlayer · Available since Mon 14 Dec",
-      "source": "BBC iPlayer",
-      "channel": "BBC iPlayer",
-      "releaseDate": "2026-12-14",
-      "releaseDateLabel": "Available since Mon 14 Dec",
-      "url": "https://www.bbc.co.uk/programmes/m0011yc0",
-      "badge": "Crime",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/378/947043.jpg",
-      "artworkAlt": "Hope Street programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-14",
-      "showId": 57165,
-      "episodeId": 3861826,
-      "contentType": "tv-pick",
-      "programmeType": "Scripted",
-      "genres": [
-        "Drama",
-        "Crime"
-      ],
-      "interestLane": "police-series",
-      "generatedDate": "2026-12-17",
-      "preferenceScore": 467.8
-    },
-    {
-      "title": "Dispatches",
-      "summary": "Kate Quilton investigates the hidden world of extended breastfeeding, meeting mothers who breastfeed children as old as seven. She uncovers the surprising science behind extended…",
-      "meta": "Channel 4 · Tomorrow, 8pm",
-      "source": "Channel 4",
-      "channel": "Channel 4",
-      "releaseDate": "2026-12-18",
-      "releaseDateLabel": "Tomorrow, 8pm",
-      "url": "https://www.channel4.com/collection/dispatches",
-      "badge": "Documentary",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/222/556979.jpg",
-      "artworkAlt": "Dispatches programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-18",
-      "showId": 8541,
-      "episodeId": 3861821,
-      "contentType": "tv-pick",
-      "programmeType": "Documentary",
-      "genres": [],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-17",
-      "preferenceScore": 449.3
-    },
-    {
-      "title": "Celebrity Escape to the Country",
-      "summary": "Briony May Williams is on the case to find crime-busting former police detective Rav Wilding a new character-filled home in the Kent countryside.",
-      "meta": "BBC One · Tue 22 Dec, 6:30pm",
-      "source": "BBC One",
-      "channel": "BBC One",
-      "releaseDate": "2026-12-22",
-      "releaseDateLabel": "Tue 22 Dec, 6:30pm",
-      "url": "https://www.bbc.co.uk/programmes/m001tl4n",
-      "badge": "Police",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/496/1241211.jpg",
-      "artworkAlt": "Celebrity Escape to the Country programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-22",
-      "showId": 72639,
-      "episodeId": 3861850,
-      "contentType": "tv-pick",
-      "programmeType": "Reality",
-      "genres": [],
-      "interestLane": "police-series",
-      "generatedDate": "2026-12-17",
-      "preferenceScore": 448.7
-    },
-    {
-      "title": "Uncanny",
-      "summary": "Danny Robins invites special guest Sir Lenny Henry to join him and Dr Ciaran O'Keeffe as they flip through the Uncanny Christmas Casebook, exploring brand new stories sent in by the…",
-      "meta": "BBC Two · Wed 23 Dec, 10:30pm",
-      "source": "BBC Two",
-      "channel": "BBC Two",
-      "releaseDate": "2026-12-23",
-      "releaseDateLabel": "Wed 23 Dec, 10:30pm",
-      "url": "https://www.bbc.co.uk/programmes/m001rcl0",
-      "badge": "Documentary",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/479/1199498.jpg",
-      "artworkAlt": "Uncanny programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-23",
-      "showId": 71735,
-      "episodeId": 3866711,
-      "contentType": "tv-pick",
-      "programmeType": "Documentary",
-      "genres": [],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-17",
-      "preferenceScore": 432.1
-    },
-    {
-      "title": "Panorama",
-      "summary": "Reporter Richard Bilton meets the high street heroes who are determined to breathe new life into the communities they love. Are the odds stacked against them? Or can they pull it off?",
-      "meta": "BBC One · Available since Mon 14 Dec",
-      "source": "BBC One",
-      "channel": "BBC One",
-      "releaseDate": "2026-12-14",
-      "releaseDateLabel": "Available since Mon 14 Dec",
-      "url": "http://www.bbc.co.uk/programmes/b006t14n",
-      "badge": "Documentary",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/219/549380.jpg",
-      "artworkAlt": "Panorama programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-14",
-      "showId": 8534,
-      "episodeId": 3842297,
-      "contentType": "tv-pick",
-      "programmeType": "Documentary",
-      "genres": [],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-17",
-      "preferenceScore": 424.7
-    }
-  ],
   "refreshStatus": {
     "date": "2026-12-17",
     "degraded": false,
