@@ -1,10 +1,10 @@
 {
-  "updatedLabel": "Friday, 18 December 2026 · refreshed 12:47pm",
+  "updatedLabel": "Friday, 18 December 2026 · refreshed 1:00pm",
   "edition": {
     "date": "2026-12-18",
     "slot": "afternoon",
     "label": "Afternoon edition",
-    "publishedAt": "2026-12-18T12:47:39.767724+00:00"
+    "publishedAt": "2026-12-18T13:00:47.014270+00:00"
   },
   "worldFact": {
     "id": "italy-truffle-hunting-tradition",
@@ -27,8 +27,8 @@
   },
   "weather": {
     "temp": "11°",
-    "summary": "Sunny intervals",
-    "condition": "Sunny intervals",
+    "summary": "Sunny",
+    "condition": "Sunny",
     "currentRainChance": 10,
     "daily": [
       {
@@ -114,7 +114,8 @@
         "time": "12:00",
         "temp": 11,
         "rainChance": 30,
-        "condition": "Light showers"
+        "condition": "Light showers",
+        "earlier": true
       },
       {
         "time": "13:00",
@@ -205,10 +206,10 @@
         "displayLocation": "Swanage, Dorset",
         "value": "12.1°C",
         "photo": {
-          "src": "assets/weather-extremes/hot.webp?v=9193baf3a49c",
-          "page": "https://commons.wikimedia.org/wiki/File:Barrow,_obelisk_and_bridleway,_Ballard_Down,_Purbeck_-_geograph.org.uk_-_262320.jpg",
-          "credit": "Phil Champion · CC BY-SA 2.0",
-          "alt": "Swanage, Dorset",
+          "src": "assets/weather-extremes/hot.webp?v=4fa4dfd4139d",
+          "page": "https://commons.wikimedia.org/wiki/File:Studland,_Swanage_Bay_-_geograph.org.uk_-_8050275.jpg",
+          "credit": "Michael Garlick · CC BY-SA 2.0",
+          "alt": "Studland: Swanage Bay",
           "width": 1600,
           "height": 900
         }
@@ -221,10 +222,10 @@
         "displayLocation": "Shobdon, Herefordshire",
         "value": "-1.2°C",
         "photo": {
-          "src": "assets/weather-extremes/cold.webp?v=7e32cab26d01",
-          "page": "https://commons.wikimedia.org/wiki/File:Shobdon,_St._John_the_Evangelist%27s_Church,_Ceiling_detail_-_geograph.org.uk_-_5750368.jpg",
-          "credit": "Michael Garlick · CC BY-SA 2.0",
-          "alt": "Shobdon, St. John the Evangelist's Church: Ceiling detail",
+          "src": "assets/weather-extremes/cold.webp?v=a327acf19d44",
+          "page": "https://commons.wikimedia.org/wiki/File:Arrow_flood_plain_-_geograph.org.uk_-_388745.jpg",
+          "credit": "Richard Webb · CC BY-SA 2.0",
+          "alt": "Shobdon, Herefordshire",
           "width": 1600,
           "height": 900
         }
@@ -245,6 +246,21 @@
       "colorId": null,
       "googleEventId": "cco64e9iccrm2b9m64s64b9k60omcb9pcgr6cbb36or32oj1c4pjco9g6c",
       "calendarColorSource": "calendar-default",
+      "feed": "4886e929"
+    },
+    {
+      "title": "Pete Office",
+      "summary": "",
+      "url": "",
+      "start": "2026-12-21T00:00:00+00:00",
+      "end": "2026-12-22T00:00:00+00:00",
+      "date": "2026-12-21",
+      "time": "All day",
+      "allDay": true,
+      "color": "#7ae7bf",
+      "colorId": "2",
+      "googleEventId": "2qhtko3pett9rat8mhqjbjl1vi",
+      "calendarColorSource": "google",
       "feed": "4886e929"
     },
     {
@@ -275,21 +291,6 @@
       "colorId": null,
       "googleEventId": "6o0e4m1jmitqlmslvre7r3rbf6",
       "calendarColorSource": "calendar-default",
-      "feed": "4886e929"
-    },
-    {
-      "title": "Pete Office",
-      "summary": "",
-      "url": "",
-      "start": "2026-12-21T00:00:00+00:00",
-      "end": "2026-12-22T00:00:00+00:00",
-      "date": "2026-12-21",
-      "time": "All day",
-      "allDay": true,
-      "color": "#7ae7bf",
-      "colorId": "2",
-      "googleEventId": "2qhtko3pett9rat8mhqjbjl1vi",
-      "calendarColorSource": "google",
       "feed": "4886e929"
     },
     {
@@ -1249,19 +1250,28 @@
         "homeArea": false
       },
       {
-        "title": "Shop Local in Teddington | Architects / Architectural Designers",
+        "title": "5 Hampton Court Road, Carlton, NSW 2218",
         "summary": "",
-        "meta": "Mon 14 Dec",
-        "publishedAt": "2026-12-14T17:00:33+00:00",
-        "source": "Teddington Nub News",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RdDNDVE9LVlJJVjJ3WVRCRG12TG9NQ1RDTjVhMENlbUhRbk9lS1JNWTZoRjNzbERucnBCNGJCTHhENUhzbVhMTlFkT2l3QUJ4dHFOODR4MEpMUlN5el9xbUlYMzJOdVI5UEZMNTAyd0FQOEFkMXZHREZ5TFRCYW8?oc=5",
+        "meta": "Sun 13 Dec",
+        "publishedAt": "2026-12-13T16:13:08+00:00",
+        "source": "Real Estate",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5pazJTYTJiX0ZrcFE3blJ1ajBIOTQyRFpqSjZKYXZVX0t6akpZbnZlSGtXYTFrb012Yi1XbHhGemF4WkRHSUJpNFJpVnlxa0FZTDRkOGJFNWdOWnI5cTFXcnVWclhiMVpVYWhZWWZSVi1ETnI5?oc=5",
         "contentType": "article",
-        "localPublication": true,
+        "localPublication": false,
         "familyActivity": false,
-        "homeArea": false
+        "homeArea": true
       }
     ],
     "AI": [
+      {
+        "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+        "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offeri",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T13:00:03+00:00",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+        "contentType": "article"
+      },
       {
         "title": "Exclusive: Enveda taps AI, Anthropic to help write trial documents",
         "summary": "",
@@ -1296,15 +1306,6 @@
         "publishedAt": "2026-12-17T17:44:23+00:00",
         "source": "Anthropic",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hMFg2WTBVTm9tUTZEYnVWMWV4TFdnNExwa3Z1Z3dVd3I3dkxnQ1ZhbjVYZUJ6eHp1WGlZS091WC1DOU1vSGRwUm9MUV9ZNnRSbGdFcEZjc1ExRmVCZGlRb2xpbVlKNkpqdmZ6WHBVcHRlc2pX?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Introducing Claude Conjectures",
-        "summary": "",
-        "meta": "Thu 17 Dec",
-        "publishedAt": "2026-12-17T17:02:10+00:00",
-        "source": "Anthropic",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5",
         "contentType": "article"
       },
       {
@@ -1630,10 +1631,8 @@
   },
   "refreshStatus": {
     "date": "2026-12-18",
-    "degraded": true,
-    "carriedForward": {
-      "weather": "Met Office data incomplete (No verified landmark, civic, town-centre or exact-place photo found for Shobdon, Herefordshire)"
-    },
+    "degraded": false,
+    "carriedForward": {},
     "toppedUpSections": {},
     "failedSteps": {}
   }
