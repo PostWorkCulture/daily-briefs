@@ -1,10 +1,10 @@
 {
-  "updatedLabel": "Friday, 18 December 2026 · refreshed 1:00pm",
+  "updatedLabel": "Friday, 18 December 2026 · refreshed 5:32pm",
   "edition": {
     "date": "2026-12-18",
-    "slot": "afternoon",
-    "label": "Afternoon edition",
-    "publishedAt": "2026-12-18T13:00:47.014270+00:00"
+    "slot": "evening",
+    "label": "Evening edition",
+    "publishedAt": "2026-12-18T17:32:46.303435+00:00"
   },
   "worldFact": {
     "id": "italy-truffle-hunting-tradition",
@@ -26,18 +26,18 @@
     "imageHeight": 1440
   },
   "weather": {
-    "temp": "11°",
-    "summary": "Sunny intervals",
-    "condition": "Sunny intervals",
-    "currentRainChance": 20,
+    "temp": "8°",
+    "summary": "Clear",
+    "condition": "Clear",
+    "currentRainChance": 10,
     "daily": [
       {
         "date": "2026-12-18",
-        "high": 11,
+        "high": 10,
         "low": 9,
-        "summary": "Sunny intervals",
-        "condition": "Sunny intervals",
-        "rainChance": 90,
+        "summary": "Heavy rain",
+        "condition": "Heavy rain",
+        "rainChance": 95,
         "source": "Met Office"
       },
       {
@@ -52,15 +52,15 @@
       {
         "date": "2026-12-20",
         "high": 9,
-        "low": 4,
-        "summary": "Sunny intervals",
-        "condition": "Sunny intervals",
-        "rainChance": 70,
+        "low": 5,
+        "summary": "Overcast",
+        "condition": "Overcast",
+        "rainChance": 60,
         "source": "Met Office"
       },
       {
         "date": "2026-12-21",
-        "high": 8,
+        "high": 9,
         "low": 4,
         "summary": "Light rain",
         "condition": "Light rain",
@@ -78,17 +78,17 @@
       },
       {
         "date": "2026-12-23",
-        "high": 9,
-        "low": 8,
+        "high": 7,
+        "low": 5,
         "summary": "Sunny intervals",
         "condition": "Sunny intervals",
-        "rainChance": 4,
+        "rainChance": 10,
         "source": "Met Office"
       },
       {
         "date": "2026-12-24",
-        "high": 11,
-        "low": 10,
+        "high": 10,
+        "low": 8,
         "summary": "Overcast",
         "condition": "Overcast",
         "rainChance": 10,
@@ -121,25 +121,29 @@
         "time": "13:00",
         "temp": 11,
         "rainChance": 30,
-        "condition": "Sunny intervals"
+        "condition": "Sunny intervals",
+        "earlier": true
       },
       {
         "time": "14:00",
         "temp": 11,
         "rainChance": 20,
-        "condition": "Sunny intervals"
+        "condition": "Sunny intervals",
+        "earlier": true
       },
       {
         "time": "15:00",
         "temp": 10,
         "rainChance": 4,
-        "condition": "Sunny intervals"
+        "condition": "Sunny intervals",
+        "earlier": true
       },
       {
         "time": "16:00",
         "temp": 10,
         "rainChance": 4,
-        "condition": "Clear night"
+        "condition": "Clear night",
+        "earlier": true
       },
       {
         "time": "17:00",
@@ -151,7 +155,7 @@
         "time": "18:00",
         "temp": 8,
         "rainChance": 10,
-        "condition": "Cloudy"
+        "condition": "Clear night"
       },
       {
         "time": "19:00",
@@ -162,14 +166,14 @@
       {
         "time": "20:00",
         "temp": 9,
-        "rainChance": 50,
+        "rainChance": 90,
         "condition": "Light rain"
       },
       {
         "time": "21:00",
         "temp": 9,
-        "rainChance": 90,
-        "condition": "Light rain"
+        "rainChance": 95,
+        "condition": "Heavy rain"
       },
       {
         "time": "22:00",
@@ -179,15 +183,15 @@
       },
       {
         "time": "23:00",
-        "temp": 9,
-        "rainChance": 80,
+        "temp": 10,
+        "rainChance": 90,
         "condition": "Light rain"
       }
     ],
     "hourlyDate": "2026-12-18",
     "bestOutdoor": {
-      "label": "Drier spells likely best",
-      "detail": "Sunny intervals · peak rain chance around 90%",
+      "label": "Check hourly Met Office forecast",
+      "detail": "Heavy rain expected · rain chance around 95%",
       "source": "Met Office"
     },
     "source": "Met Office",
@@ -249,18 +253,18 @@
       "feed": "4886e929"
     },
     {
-      "title": "Pete Office",
+      "title": "XMAS BREAK",
       "summary": "",
       "url": "",
       "start": "2026-12-21T00:00:00+00:00",
-      "end": "2026-12-22T00:00:00+00:00",
+      "end": "2027-01-01T00:00:00+00:00",
       "date": "2026-12-21",
       "time": "All day",
       "allDay": true,
-      "color": "#7ae7bf",
-      "colorId": "2",
-      "googleEventId": "2qhtko3pett9rat8mhqjbjl1vi",
-      "calendarColorSource": "google",
+      "color": null,
+      "colorId": null,
+      "googleEventId": "6o0e4m1jmitqlmslvre7r3rbf6",
+      "calendarColorSource": "calendar-default",
       "feed": "4886e929"
     },
     {
@@ -279,18 +283,18 @@
       "feed": "4886e929"
     },
     {
-      "title": "XMAS BREAK",
+      "title": "Pete Office",
       "summary": "",
       "url": "",
       "start": "2026-12-21T00:00:00+00:00",
-      "end": "2027-01-01T00:00:00+00:00",
+      "end": "2026-12-22T00:00:00+00:00",
       "date": "2026-12-21",
       "time": "All day",
       "allDay": true,
-      "color": null,
-      "colorId": null,
-      "googleEventId": "6o0e4m1jmitqlmslvre7r3rbf6",
-      "calendarColorSource": "calendar-default",
+      "color": "#7ae7bf",
+      "colorId": "2",
+      "googleEventId": "2qhtko3pett9rat8mhqjbjl1vi",
+      "calendarColorSource": "google",
       "feed": "4886e929"
     },
     {
@@ -399,21 +403,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "Football 10-11am",
-      "summary": "",
-      "url": "",
-      "start": "2027-01-03T00:00:00+00:00",
-      "end": "2027-01-04T00:00:00+00:00",
-      "date": "2027-01-03",
-      "time": "All day",
-      "allDay": true,
-      "color": "#51b749",
-      "colorId": "10",
-      "googleEventId": "cks68cpgcdh36b9h6sqmab9k6ssjebb168om6b9h61gjaohmc4o3ee1pcg",
-      "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
-    {
       "title": "Clara's b-day party",
       "summary": "",
       "url": "",
@@ -425,6 +414,21 @@
       "color": "#dbadff",
       "colorId": "3",
       "googleEventId": "ccrm6dr560oj0b9k70s30b9kccojibb164om8bb16krm6or3cpgjee35cg",
+      "calendarColorSource": "google",
+      "feed": "4886e929"
+    },
+    {
+      "title": "Football 10-11am",
+      "summary": "",
+      "url": "",
+      "start": "2027-01-03T00:00:00+00:00",
+      "end": "2027-01-04T00:00:00+00:00",
+      "date": "2027-01-03",
+      "time": "All day",
+      "allDay": true,
+      "color": "#51b749",
+      "colorId": "10",
+      "googleEventId": "cks68cpgcdh36b9h6sqmab9k6ssjebb168om6b9h61gjaohmc4o3ee1pcg",
       "calendarColorSource": "google",
       "feed": "4886e929"
     },
@@ -857,48 +861,48 @@
     "played": 15,
     "news": [
       {
+        "title": "Every word of Mikel's pre-Manchester United press conference",
+        "summary": "",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T14:52:19+00:00",
+        "source": "Arsenal.com",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZDRraFQ2ajY5TnJKN1QyM0FCdHMtOTNQbk1wNEdKR0ZBWHFkTEtBVllSUjhBTWdmc3d1QVhYNG9ZTEVPcU51Yy01TUVJVWk1SE1ZWTAyX1J2Rzd2X0hIRnJmYnJMRGhITTJzMDE2TmdsZkd2R29WcGxwaGM3clBzdUIwbHFIUlpWN0lOc1RiSzN2U2Naby1JTGVEcXZuaGM1R3ZZ?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Arsenal XI vs Man Utd: Confirmed team news and predicted lineup",
+        "summary": "",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T15:26:31+00:00",
+        "source": "London Evening Standard",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZHc5Tm8ybjVnOHZveUIwZHJQRVBtM3dpUFRjbmtuSF9YRjJWRkdSaWFmNU9qbllfbkJfdnlTOG5PN0lZX3BFTnJNbnZITFY2dUZlS0lvTl9lV0otLWxYMVhqYmEzeWpNWUxDNkdxaXppSzh6ZEJtUEMyRkFGLW8ySkJzUmZGVmZGVjZIZk9nWHJmRDZTeHAxSF9IazlpNVZXUHlYQUxITE1rTDJJR2FXOHNpQlVWdGNRd2pyM3JGbDBiYS15RExMUl9DTEFmcGt5dkpYTVhhUWtQLXVkR2pUZ0xIT3VxZw?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Mikel Arteta says Arsenal won't underestimate Manchester Utd",
+        "summary": "",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T14:11:59+00:00",
+        "source": "Sky Sports",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZUZ1RXRQTk5OcE02Y1BUY0NINi1LbEE4R2Nxb3k4eTMyX2M4QmxUNE9DdVI2eXJ3S1ZzbzBMaXd1Z2NnLTB6a0EwcFFyckZtcm9iaC00UU00bXFiS2NqNkZSUkFfNFQ3NXBfMEFsNFJzUC1GNk5xdlFmRzZVR09UUXBTZTcwc1dZY2ZMaEF2VGhRRFVCRTljd2NnZThNVmdyRS13SS1QYTRYYTVxT0E?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Man Utd XI vs Arsenal: Confirmed team news and predicted lineup",
+        "summary": "",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T14:55:06+00:00",
+        "source": "London Evening Standard",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbk5CeTJtREIwSzBDWkR6b1N6UFpmdWVUQlY3TGlsN2hKTHBXcXktNVV6Q1pUbjJWXzhQV29mZnpZNm93Qm1UWXY1bG1TN2R4eWM1eE1QYlpMVjY3b3AwekNOWmZTdnBBTHhFVE84bDU5dFJqRlpHckgzV0xZYWlxNmNDSjZHdFg2VmlxX2cybUJpZ3BFT1UzSDFhYWZTR2RlUkhmOURHYU82aDQ2Q0dUWkNja0s2TUxUODBubWQ1cG9yRy1QbmVIalVPZUYxUEZPZGF2Ykc1MFloRXgzWHlBZmstRFU0dw?oc=5",
+        "contentType": "article"
+      },
+      {
         "title": "How Haaland can help Arsenal sign Alvarez",
         "summary": "",
         "meta": "Fri 18 Dec",
         "publishedAt": "2026-12-18T09:38:17+00:00",
         "source": "London Evening Standard",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ3FCQjM3b2gwYm5yVlp0dHRpQXVqUDJNaUZMUmdhbjk1SElfa1hEZUV2am1WeUc4Sm9GdHdlLU1FYi1nLWh4RVNMTUJhNUIzMnRpaTUtLTJMNHZIYldtTGxqQjdxeWxvUW1VRjhKQ2htcjF0REdDX3dfYk5ZNWliQW5EY2l0Rm1rOFJtb1oyYnEzMXdVMXNGYzNXRFM?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "7 of our best home wins against Manchester United",
-        "summary": "",
-        "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T08:46:58+00:00",
-        "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTHZ6Q0lRRVZ2NnE2b2JzOWIxbkxDYW1nSTctQlhvY2d2YXdnamZWYk0zSXNCT2VFXzRUVVQ2bHlRQnBUU3RwQXBDU1Zrc3RtSGF3d0ZYTFdad2RrNENLTGo1OW15djNlQmt1Q3VkR2RJMVgySXE5di1UWkxFdDRDYmFhdl8wZi1PNU5qSGZIZ1otM3gwMDFrNl9R?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Arsenal transfer news: Antonio Nusa interest intensifying ahead of January transfer window",
-        "summary": "",
-        "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T09:27:21+00:00",
-        "source": "Sky Sports",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkI5MksxNWJqNFlsRS1uTG1RWHVHVFVnTzQxdWp3U3UwY1ZoUkozNzYxOHN3Q0w1SW90SFZyX1hnMWFjMDV3a09YNW1qWExkODJsdmxxUWx1My1Ia1NwWTNuMkRJZzVmUzFacUpnWjFxU3ppMl8zNUUyLUs1WE5qX3JBbDJ3ZDF6TkF1aEFSYlZrMktITVNRQUd0anVJUXdqSXpJc3Y1STNJTGlEb1ZGTlFQcVFKUnZuMG5QdmF0Unp6OFJ2RHFINWQ4cWpmV2g2MzR0eA?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "The five players set to miss Arsenal vs Man Utd as Mikel Arteta gets welcome news",
-        "summary": "",
-        "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T06:05:17+00:00",
-        "source": "Football London",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbXZiNVJXa3d6RGxLU3F6RWRFcTJvdEFvYUt3QXNCdXg1RTdGb2VMcW1ic2N1SktscXZRMTdacENqOVQ3MmN4TWRyNGFLZVhZaS1tNldZV1RmdGRqcFhJcE5qLUgxOVpBN19GSXVHQnF6Z19TSUF2U2lFLXNXbTJ3VmtFM3dpLVU?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Arsenal - Manchester Utd",
-        "summary": "",
-        "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T10:44:58+00:00",
-        "source": "Flashscore.com",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbDZrZThrWlZBLU1KRUM1TFRFTlpWOGlMTFZwMXVNSk1keEpwNS01T3J6TllhSEhFb1R6YjhCUjcwb3FXSFR6c3NSblFhX2duSjV5RG9uVWp1SGstLW9xYXQxdUw2T2JFSEdLUFpxVUZUUVBwMEprOHdHVDh4NGtjQnAtcWctTjl4MUVoTkc1SQ?oc=5",
         "contentType": "article"
       }
     ],
@@ -912,10 +916,20 @@
     "scope": "Arsenal men's first team · all competitions",
     "transfers": [
       {
-        "title": "Arsenal transfer news: Antonio Nusa interest intensifying ahead of January transfer window",
+        "title": "Martin Odegaard contract: Arsenal in talks with captain over new deal with Kroenkes to decide on signing left winger in January",
         "summary": "",
         "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T09:27:21+00:00",
+        "publishedAt": "2026-12-18T15:06:25+00:00",
+        "source": "Sky Sports",
+        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNTng5aHBGWjlZeHdacWVRU0w2SXVZZUpnbkVxdWhXaHlWVGVoc1Jwai1WRWdXZmtWdm5TMmNBYUc1clhibV82RzNaX2Q1bmprLTc3NUdXbVFYYmM2TEFTSW40WEdhQk5oZVlQNE12U3RIdjJodlM4VlRSVFllVW9qSE5DMGJ0UHVzOE45VUsyVjA3eGRKNG5mWjQwT2RHN2tkeVd6R295VnJ6VWhxM04tQVlLMVM1ZFFuSG51NGRvUUtlRDhwZEJ0ZGs2ZERyLXZibkFHSE14dXBfdzFvQzJ4SXJnR0xmUXViUWFsMnp4dXg4LXI5OExyMXZjV1pYc3hYNXF2T3dB?oc=5",
+        "contentType": "transfer-update",
+        "trust": "Trusted report"
+      },
+      {
+        "title": "Arsenal transfer news: Antonio Nusa interest intensifying ahead of January transfer window",
+        "summary": "",
+        "meta": "Thu 17 Dec",
+        "publishedAt": "2026-12-17T08:00:00+00:00",
         "source": "Sky Sports",
         "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkI5MksxNWJqNFlsRS1uTG1RWHVHVFVnTzQxdWp3U3UwY1ZoUkozNzYxOHN3Q0w1SW90SFZyX1hnMWFjMDV3a09YNW1qWExkODJsdmxxUWx1My1Ia1NwWTNuMkRJZzVmUzFacUpnWjFxU3ppMl8zNUUyLUs1WE5qX3JBbDJ3ZDF6TkF1aEFSYlZrMktITVNRQUd0anVJUXdqSXpJc3Y1STNJTGlEb1ZGTlFQcVFKUnZuMG5QdmF0Unp6OFJ2RHFINWQ4cWpmV2g2MzR0eA?oc=5",
         "contentType": "transfer-update",
@@ -1032,45 +1046,45 @@
     ]
   },
   "lead": {
-    "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-    "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offeri",
+    "title": "Hugging Face’s CEO raises a disturbing question about Anthropic and safety",
+    "summary": "",
     "meta": "Fri 18 Dec",
-    "publishedAt": "2026-12-18T13:00:03+00:00",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+    "publishedAt": "2026-12-18T15:30:14+00:00",
+    "source": "LinkedIn",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNktYYU5kZ25idzk1ZjZyUjE2RXVKekJkUXMxZ2t5RkFITnZaMXF6SWlVWWo4bDBSMnlFTE1ZVHd5ZlNWQ2xPMkQzY01Ib3VvUWRqMUtXZ1Q3MjJBdnN3MGgzQ1ZfekJOcW96a25WWkF2Rl9QbzNoT0g5cFBCMXllMlNpZXlOcVJmcUc1X1liT09kVVZXMnJoVXlSaFVrcTQ?oc=5",
     "contentType": "article"
   },
   "interests": [
     {
-      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offeri",
+      "title": "Hugging Face’s CEO raises a disturbing question about Anthropic and safety",
+      "summary": "",
       "meta": "Fri 18 Dec",
-      "publishedAt": "2026-12-18T13:00:03+00:00",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "publishedAt": "2026-12-18T15:30:14+00:00",
+      "source": "LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNktYYU5kZ25idzk1ZjZyUjE2RXVKekJkUXMxZ2t5RkFITnZaMXF6SWlVWWo4bDBSMnlFTE1ZVHd5ZlNWQ2xPMkQzY01Ib3VvUWRqMUtXZ1Q3MjJBdnN3MGgzQ1ZfekJOcW96a25WWkF2Rl9QbzNoT0g5cFBCMXllMlNpZXlOcVJmcUc1X1liT09kVVZXMnJoVXlSaFVrcTQ?oc=5",
       "contentType": "article",
       "section": "AI"
     },
     {
-      "title": "How Haaland can help Arsenal sign Alvarez",
+      "title": "Every word of Mikel's pre-Manchester United press conference",
       "summary": "",
       "meta": "Fri 18 Dec",
-      "publishedAt": "2026-12-18T09:38:17+00:00",
-      "source": "London Evening Standard",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ3FCQjM3b2gwYm5yVlp0dHRpQXVqUDJNaUZMUmdhbjk1SElfa1hEZUV2am1WeUc4Sm9GdHdlLU1FYi1nLWh4RVNMTUJhNUIzMnRpaTUtLTJMNHZIYldtTGxqQjdxeWxvUW1VRjhKQ2htcjF0REdDX3dfYk5ZNWliQW5EY2l0Rm1rOFJtb1oyYnEzMXdVMXNGYzNXRFM?oc=5",
+      "publishedAt": "2026-12-18T14:52:19+00:00",
+      "source": "Arsenal.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZDRraFQ2ajY5TnJKN1QyM0FCdHMtOTNQbk1wNEdKR0ZBWHFkTEtBVllSUjhBTWdmc3d1QVhYNG9ZTEVPcU51Yy01TUVJVWk1SE1ZWTAyX1J2Rzd2X0hIRnJmYnJMRGhITTJzMDE2TmdsZkd2R29WcGxwaGM3clBzdUIwbHFIUlpWN0lOc1RiSzN2U2Naby1JTGVEcXZuaGM1R3ZZ?oc=5",
       "contentType": "article",
       "section": "Arsenal"
     },
     {
-      "title": "237 Kingston families move into warm eco council homes for Christmas",
+      "title": "Surbiton tutor reveals how kids can fix their comprehension troubles",
       "summary": "",
       "meta": "Fri 18 Dec",
-      "publishedAt": "2026-12-18T08:22:08+00:00",
+      "publishedAt": "2026-12-18T16:07:01+00:00",
       "source": "Kingston Nub News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdXczMnNXY1piMUVYUDRveWtIVGdQOVQwZFZjU3hJQXRLN0FudlktLVNFZEtOMl9IUHFtX00yM1U2eHNnYklQX1AySGtMYUppRnoxZ0ttMmFpQU1EMGh5ZFR0STlDMHRFQTd0ZEtPaEI0aUZpWF9FZkJhRnlYajk0a1ZONklkRk4xaU5nUWJSdTkySjRiWkRiaC1kQnhZWHdQN3JtbU5jeVdjbVZIa1NGVXc5QjVKOGpm?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX0JJVDhneWdsV3JuLWxCNGFtbUVTWXpvTGpYaFpBY2NVVFd6bGpJVnhodVVZeTJHcEV3Vl9JdE9XN2lHcHh5clh0dGhzMzdJalY1UjZDdWFnV2hDM3E1aG5iX005OFFGYlJPMWVLQThoUGFaR0tXTmRMUTFucnVrcGpXRTlRRHhMV3VJM1JvYnV4dmgwdUVIZjZER0FKVnFkRmhnaWdvQUIwWUk0am5ISmxKOS1GT1JsVmdic1JUZHVzZw?oc=5",
       "contentType": "article",
       "localPublication": true,
-      "familyActivity": true,
+      "familyActivity": false,
       "homeArea": false,
       "section": "Local"
     }
@@ -1296,6 +1310,42 @@
   "sections": {
     "AI": [
       {
+        "title": "Hugging Face’s CEO raises a disturbing question about Anthropic and safety",
+        "summary": "",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T15:30:14+00:00",
+        "source": "LinkedIn",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNktYYU5kZ25idzk1ZjZyUjE2RXVKekJkUXMxZ2t5RkFITnZaMXF6SWlVWWo4bDBSMnlFTE1ZVHd5ZlNWQ2xPMkQzY01Ib3VvUWRqMUtXZ1Q3MjJBdnN3MGgzQ1ZfekJOcW96a25WWkF2Rl9QbzNoT0g5cFBCMXllMlNpZXlOcVJmcUc1X1liT09kVVZXMnJoVXlSaFVrcTQ?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
+        "summary": "",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T15:10:36+00:00",
+        "source": "The Decoder",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbEs5eHB4WURKeG5MSGd6a0czTVE2STl5bmJfQVJXLWNmbncxX21HSE94VkVrWjZ3ZFlZazdPWHduZXYxd3hnYVlfTzRaRU00bVN1ZEREQjZXdjBaSVFrRldCYVJ6VXI1Smp4RzkwSzVoX2plWWt5VTJKNzZKV3pvTUdjWU1pRGNMaVV6YUxXZFZyNlh1MUdYM2NINjhOcTRJbzNKUEhDbTU?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Agents abound: Anthropic conjectures and Lilly partners in AI drug discovery",
+        "summary": "",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T15:10:00+00:00",
+        "source": "Fierce Biotech",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWjVyQ0NBSEcxZ1NLRno1THRZNlNFdEFLVU1WTUNPblVVYVN0d3RzeWhlVmRYX2FSUDJ5cHNwSkZfeVJwMU1IaHI3LWNGVHJQYzVjWERHN3hYVFN3VmtuNW9kUW1MS1FYVUw4WURMYnotczFsWmx0LTJ0UXQ2bmNpUHpONGlqUzhEYnVfOTdkbV9oMGdvNUgwVndKV1Nwc2pud0E?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Anthropic paid UK staff £1.2m on average last year",
+        "summary": "",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T13:45:00+00:00",
+        "source": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT0VMRms0VEI1RldsOXFNdkd1YVZHUkJHR3E0eThnTmpzWWxGVXlqMHFIc25nUER4LTBsMkM4SVJoZlRTU1NLR05rRUk4ZnF2UzJZajRmRDYySldJcW9hODZ4YTFueHpHMWsxR2NocWNKdGNaRFR4OTNxZF9JQm44c21yWDFha1dnNU4xN0xTcHZpREJTeE5wclp4ZXVaMzk1?oc=5",
+        "contentType": "article"
+      },
+      {
         "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
         "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offeri",
         "meta": "Fri 18 Dec",
@@ -1314,49 +1364,23 @@
         "contentType": "article"
       },
       {
-        "title": "Anthropic reveals hundreds of 'conjectures' made by Claude about biology",
+        "title": "Google launches Gemini Helium AI model that can cut coding costs",
         "summary": "",
-        "meta": "Thu 17 Dec",
-        "publishedAt": "2026-12-17T21:36:33+00:00",
-        "source": "FirstWord Pharma",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sUml3NVpvM0RRSTN0a3lXVUdRM2FLekJoN21lTjh4LXFBRlpUYUlkWGNmVmNZZW9GSUNOdWh3UUJ3UWxDenpRdld1NjdyMkxoNDRZ?oc=5",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T16:00:01+00:00",
+        "source": "CNBC",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3WklGRE1VQUFuRFMxLS12WW93MUFVTGZjaFlkOENiRVlQZFNqQW9NbjV6Tm9QTlNWc3RwcU1idnI4Vkt5eDZKSmtic0hmcHUzWElvRkRvcmhUN0VXWjZRSXE4NDlHekhrVW9QRUp3WTlMRFN20gF6QVVfeXFMTjlUUjFKb1h5dkFsLXZxZC15X1hlYjR1SGVldFJEeHZrTDk4aVgwa1JEZmZzMkhyUG1ISTNicDVKX1c5MmxIdjhxWnZGNDN1RTdURFA2azkzRWZ5RW5pUkpIWm1rMXJ2VW5YTjN2S25XTEF3R0h5cDU0MVE?oc=5",
         "contentType": "article"
       },
       {
-        "title": "You can use Claude to dictate text in other apps and websites now",
-        "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After tu",
-        "meta": "Thu 17 Dec",
-        "publishedAt": "2026-12-17T18:12:25+00:00",
-        "source": "The Verge",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-        "contentType": "article"
-      },
-      {
-        "title": "Inside Anthropic \\ Episode 3",
+        "title": "ESPA runs 1.6T DeepSeek-V4-Pro on a 24GB laptop at 15x oMLX",
         "summary": "",
-        "meta": "Thu 17 Dec",
-        "publishedAt": "2026-12-17T17:44:23+00:00",
-        "source": "Anthropic",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hMFg2WTBVTm9tUTZEYnVWMWV4TFdnNExwa3Z1Z3dVd3I3dkxnQ1ZhbjVYZUJ6eHp1WGlZS091WC1DOU1vSGRwUm9MUV9ZNnRSbGdFcEZjc1ExRmVCZGlRb2xpbVlKNkpqdmZ6WHBVcHRlc2pX?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Introducing EmbeddingGemma for Biomedicine",
-        "summary": "EmbeddingGemma for Biomedicine",
-        "meta": "Thu 17 Dec",
-        "publishedAt": "2026-12-17T17:00:00+00:00",
-        "source": "Google",
-        "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-        "contentType": "article"
-      },
-      {
-        "title": "Lyria 4: Evolving music generation into co-production",
-        "summary": "",
-        "meta": "Tue 15 Dec",
-        "publishedAt": "2026-12-15T18:01:30+00:00",
-        "source": "Google DeepMind",
-        "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-        "contentType": "article"
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T07:58:21+00:00",
+        "source": "AI Weekly",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR3VTTGE1VTRCTHdIZG5MU2VMSFRJanh6Z0JSMHB4Z1pZa2pSUDFCclJCUjZUc2xxS2dvUlRTS3BxOWFCYUI5ZW9sWG1LTGxwY2FsUkdkRHFCakd2N284SXBfS0gxcEs0SVR5MzJpRXR5d3JTYmVrWDhkVldOWVU0VzhraS1VcGNlZXhzRmR3?oc=5",
+        "contentType": "article",
+        "liveChineseLab": true
       },
       {
         "title": "MiniMax shares surge 150% as M4 model lifts $10B AI lab",
@@ -1365,16 +1389,6 @@
         "publishedAt": "2026-12-18T05:45:52+00:00",
         "source": "Dealroom",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTVJzWDRoYmxXLVNfX1JVOGMwQ1ZuVDd2cmFGNHFfOERqa3JPbjVCTW5ENFpsWVNMNzRrR1JMV1dNRjBmY01XM0hWaWxhRWl3VDlGV2hNckROdF84X1JObDR4NU5TMkU3UFpWZEJEUVRVUzJZUVJoVlk3UWVWQzZRdEN0eW5PNUhDTFpuQnc5dUs?oc=5",
-        "contentType": "article",
-        "liveChineseLab": true
-      },
-      {
-        "title": "DeepSeek speeds up agents on its V4.1 Flash model at an unchanged price",
-        "summary": "",
-        "meta": "Wed 16 Dec",
-        "publishedAt": "2026-12-16T11:33:00+00:00",
-        "source": "ActuIA",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSVNOMnRRUExiYlBIZDVrQWFmZUc2VlBmTUNRbXRySTFMZmFUeWlOSHc0WUR3NVl4S0M4b0UxejU2c3JNYzFNdHZlTXVWMFBWZHRtYUl5NVZEQzVoeUJFVGFxVzNZdUkxWlZrUnBKSlVsRExRTTlVbWhMYkVTVWx1SGptZGEzVEVKb3R2YUY3WEQzbXZobVJMYVNOTDZrcGRyUU9Udg?oc=5",
         "contentType": "article",
         "liveChineseLab": true
       },
@@ -1391,75 +1405,48 @@
     ],
     "Arsenal news": [
       {
+        "title": "Every word of Mikel's pre-Manchester United press conference",
+        "summary": "",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T14:52:19+00:00",
+        "source": "Arsenal.com",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZDRraFQ2ajY5TnJKN1QyM0FCdHMtOTNQbk1wNEdKR0ZBWHFkTEtBVllSUjhBTWdmc3d1QVhYNG9ZTEVPcU51Yy01TUVJVWk1SE1ZWTAyX1J2Rzd2X0hIRnJmYnJMRGhITTJzMDE2TmdsZkd2R29WcGxwaGM3clBzdUIwbHFIUlpWN0lOc1RiSzN2U2Naby1JTGVEcXZuaGM1R3ZZ?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Arsenal XI vs Man Utd: Confirmed team news and predicted lineup",
+        "summary": "",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T15:26:31+00:00",
+        "source": "London Evening Standard",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZHc5Tm8ybjVnOHZveUIwZHJQRVBtM3dpUFRjbmtuSF9YRjJWRkdSaWFmNU9qbllfbkJfdnlTOG5PN0lZX3BFTnJNbnZITFY2dUZlS0lvTl9lV0otLWxYMVhqYmEzeWpNWUxDNkdxaXppSzh6ZEJtUEMyRkFGLW8ySkJzUmZGVmZGVjZIZk9nWHJmRDZTeHAxSF9IazlpNVZXUHlYQUxITE1rTDJJR2FXOHNpQlVWdGNRd2pyM3JGbDBiYS15RExMUl9DTEFmcGt5dkpYTVhhUWtQLXVkR2pUZ0xIT3VxZw?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Mikel Arteta says Arsenal won't underestimate Manchester Utd",
+        "summary": "",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T14:11:59+00:00",
+        "source": "Sky Sports",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZUZ1RXRQTk5OcE02Y1BUY0NINi1LbEE4R2Nxb3k4eTMyX2M4QmxUNE9DdVI2eXJ3S1ZzbzBMaXd1Z2NnLTB6a0EwcFFyckZtcm9iaC00UU00bXFiS2NqNkZSUkFfNFQ3NXBfMEFsNFJzUC1GNk5xdlFmRzZVR09UUXBTZTcwc1dZY2ZMaEF2VGhRRFVCRTljd2NnZThNVmdyRS13SS1QYTRYYTVxT0E?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Man Utd XI vs Arsenal: Confirmed team news and predicted lineup",
+        "summary": "",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T14:55:06+00:00",
+        "source": "London Evening Standard",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbk5CeTJtREIwSzBDWkR6b1N6UFpmdWVUQlY3TGlsN2hKTHBXcXktNVV6Q1pUbjJWXzhQV29mZnpZNm93Qm1UWXY1bG1TN2R4eWM1eE1QYlpMVjY3b3AwekNOWmZTdnBBTHhFVE84bDU5dFJqRlpHckgzV0xZYWlxNmNDSjZHdFg2VmlxX2cybUJpZ3BFT1UzSDFhYWZTR2RlUkhmOURHYU82aDQ2Q0dUWkNja0s2TUxUODBubWQ1cG9yRy1QbmVIalVPZUYxUEZPZGF2Ykc1MFloRXgzWHlBZmstRFU0dw?oc=5",
+        "contentType": "article"
+      },
+      {
         "title": "How Haaland can help Arsenal sign Alvarez",
         "summary": "",
         "meta": "Fri 18 Dec",
         "publishedAt": "2026-12-18T09:38:17+00:00",
         "source": "London Evening Standard",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ3FCQjM3b2gwYm5yVlp0dHRpQXVqUDJNaUZMUmdhbjk1SElfa1hEZUV2am1WeUc4Sm9GdHdlLU1FYi1nLWh4RVNMTUJhNUIzMnRpaTUtLTJMNHZIYldtTGxqQjdxeWxvUW1VRjhKQ2htcjF0REdDX3dfYk5ZNWliQW5EY2l0Rm1rOFJtb1oyYnEzMXdVMXNGYzNXRFM?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "7 of our best home wins against Manchester United",
-        "summary": "",
-        "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T08:46:58+00:00",
-        "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTHZ6Q0lRRVZ2NnE2b2JzOWIxbkxDYW1nSTctQlhvY2d2YXdnamZWYk0zSXNCT2VFXzRUVVQ2bHlRQnBUU3RwQXBDU1Zrc3RtSGF3d0ZYTFdad2RrNENLTGo1OW15djNlQmt1Q3VkR2RJMVgySXE5di1UWkxFdDRDYmFhdl8wZi1PNU5qSGZIZ1otM3gwMDFrNl9R?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Arsenal transfer news: Antonio Nusa interest intensifying ahead of January transfer window",
-        "summary": "",
-        "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T09:27:21+00:00",
-        "source": "Sky Sports",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkI5MksxNWJqNFlsRS1uTG1RWHVHVFVnTzQxdWp3U3UwY1ZoUkozNzYxOHN3Q0w1SW90SFZyX1hnMWFjMDV3a09YNW1qWExkODJsdmxxUWx1My1Ia1NwWTNuMkRJZzVmUzFacUpnWjFxU3ppMl8zNUUyLUs1WE5qX3JBbDJ3ZDF6TkF1aEFSYlZrMktITVNRQUd0anVJUXdqSXpJc3Y1STNJTGlEb1ZGTlFQcVFKUnZuMG5QdmF0Unp6OFJ2RHFINWQ4cWpmV2g2MzR0eA?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "The five players set to miss Arsenal vs Man Utd as Mikel Arteta gets welcome news",
-        "summary": "",
-        "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T06:05:17+00:00",
-        "source": "Football London",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbXZiNVJXa3d6RGxLU3F6RWRFcTJvdEFvYUt3QXNCdXg1RTdGb2VMcW1ic2N1SktscXZRMTdacENqOVQ3MmN4TWRyNGFLZVhZaS1tNldZV1RmdGRqcFhJcE5qLUgxOVpBN19GSXVHQnF6Z19TSUF2U2lFLXNXbTJ3VmtFM3dpLVU?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Arsenal - Manchester Utd",
-        "summary": "",
-        "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T10:44:58+00:00",
-        "source": "Flashscore.com",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbDZrZThrWlZBLU1KRUM1TFRFTlpWOGlMTFZwMXVNSk1keEpwNS01T3J6TllhSEhFb1R6YjhCUjcwb3FXSFR6c3NSblFhX2duSjV5RG9uVWp1SGstLW9xYXQxdUw2T2JFSEdLUFpxVUZUUVBwMEprOHdHVDh4NGtjQnAtcWctTjl4MUVoTkc1SQ?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Chelsea out to DERAIL Arsenal's Antonio Nusa dream by offering MAJOR flop as swap deal bait - Exclusive",
-        "summary": "",
-        "meta": "Thu 17 Dec",
-        "publishedAt": "2026-12-17T11:06:10+00:00",
-        "source": "TEAMtalk",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMmZ5cFIwdjJlcjNENkVnMmt1UUx1VXVuNjRqQUlVQVdXV0JyejVmbjd0RXZwUFdXc0VsWFc2Z3hQak5yNXZqc2x6NEJLZW14YVl5ZUJhLXBrcHhZazloY1V6ZjRUc2hPMTJRRm15THlyUE9mWlVhc2xWQnkzMEE2LVJMWkpWeFBRc3dJRFdXRGdQVG5NWHRhMTBuQURvck5rWWJOaGJfRFFRcEE?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Arsenal awarded surprise cash boost after FIFA reach £195m agreement",
-        "summary": "",
-        "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T03:52:39+00:00",
-        "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcHpfVVhGSDlnRkZwVkt4UFlOcnZQeEpFZDEtS1NMb1ozM0I4T2FQR0I1Z1VhNEptVERWNXhHY0dMMGg0QUZycHBMWjNtZUxRTkx4SlBqMkFDLWpxUDY1cWdkRnBDNTdDUHNFU2Z4QUxVZC0xeHhuc09kbkQtRzdHelJqMVFDVW9kb0E?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Every word of Melissa’s pre-Charlton press conference",
-        "summary": "",
-        "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T11:48:17+00:00",
-        "source": "Arsenal.com",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS2dBVW9Ua0hYM0s2ZGJHRjZ0eWxpVk5UdDhpM1E2R0lfM0E5akFDajI1enZTeWRBVzRBbVF4Wm1XS1V6aVJ3YjFBSEtYSXhnR1JLRGw2UXZpampDQVQ0NEphZF9pWkplSnZuaFREcElLNkxCM3lETnBwOW11UFpoOFNKU2JISXAwNWtLOWQ2NWxENjloSWNOM293?oc=5",
         "contentType": "article"
       },
       {
@@ -1501,24 +1488,48 @@
     ],
     "Local news": [
       {
-        "title": "237 Kingston families move into warm eco council homes for Christmas",
+        "title": "Surbiton tutor reveals how kids can fix their comprehension troubles",
         "summary": "",
         "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T08:22:08+00:00",
+        "publishedAt": "2026-12-18T16:07:01+00:00",
         "source": "Kingston Nub News",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdXczMnNXY1piMUVYUDRveWtIVGdQOVQwZFZjU3hJQXRLN0FudlktLVNFZEtOMl9IUHFtX00yM1U2eHNnYklQX1AySGtMYUppRnoxZ0ttMmFpQU1EMGh5ZFR0STlDMHRFQTd0ZEtPaEI0aUZpWF9FZkJhRnlYajk0a1ZONklkRk4xaU5nUWJSdTkySjRiWkRiaC1kQnhZWHdQN3JtbU5jeVdjbVZIa1NGVXc5QjVKOGpm?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX0JJVDhneWdsV3JuLWxCNGFtbUVTWXpvTGpYaFpBY2NVVFd6bGpJVnhodVVZeTJHcEV3Vl9JdE9XN2lHcHh5clh0dGhzMzdJalY1UjZDdWFnV2hDM3E1aG5iX005OFFGYlJPMWVLQThoUGFaR0tXTmRMUTFucnVrcGpXRTlRRHhMV3VJM1JvYnV4dmgwdUVIZjZER0FKVnFkRmhnaWdvQUIwWUk0am5ISmxKOS1GT1JsVmdic1JUZHVzZw?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Surprise loved ones with unique town themed presents made right here in Teddington",
+        "summary": "",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T14:33:38+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNR19DREFldHB2b0YzazFFLTZ5eHEwdWhyUVNpSWVkanV1SnlvRjdyRGR1b3AyUThZRG95QUhYczFsS29uRnZ5bnBRdkZpTlhPRVpnbFl6TEJJVEJXcHFTUlBDWjFsclBpYUV0bmZCN2d4Nzd0RWhHQlpLTUpSM2JLRjJxWHd1a2o3Z1AxamRRWWVGRU9zZkdrMlN3V0dOdW1pelU1UEpOa1VRRktCOHFBb25sbnpLRHMxakRQVTVTYjByT0hhSjBIcU9MdmZCT1BkQVVVLVdzMG54dWNI?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Discover ten thoughtful Kingston-themed Christmas gift ideas",
+        "summary": "",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T14:32:33+00:00",
+        "source": "Kingston Nub News",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX0tJeVF2YURqLVJLTU96SXZEeTNRQzVoNm04WVJWS0FsXzVIcGV3ckg1Z0sxMGtBVnRoc0V6bEgxbXI4aWRHcWZ6cVFYOEFNWUMtUXRablhIUU93SFIyMVdIVFVFWlBNdUpIRFVmV25ENnlJU3BMNjJUX1J5M0tDOVR3SlVLZ1dsVE1GT3pNbzVTWU83a2thZ1g3ZVVvSmRlcEtsZ1RjSmUwUHlHQUhjZkN0c2hGUHhqdjZGcA?oc=5",
         "contentType": "article",
         "localPublication": true,
         "familyActivity": true,
         "homeArea": false
       },
       {
-        "title": "Care home staff deliver donated Christmas toys to sick children in Kingston",
+        "title": "237 Kingston families move into warm eco council homes for Christmas",
         "summary": "",
-        "meta": "Thu 17 Dec",
-        "publishedAt": "2026-12-17T17:01:05+00:00",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T08:31:27+00:00",
         "source": "Kingston Nub News",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZXFQYmtqSjFzRHVJUnNvQUpOZmh4aUdGckFIWjNPYjh2QW5Pb2VtNDQtS25remRETkhzalZEaFc5cVVUTWFWS2k5cFdPZ0ItUzh6UUdZWl9pSEU4eUJFbXFjRVVOSkZUemY3MzktMFZ2ci1LdUNRRFV1dTM5ek56X3ZnWnc1eGtDeEVvdUwwOXFPQUlOZ1paT0txRW13TURkVU5hVXJaS1VNSmlhbWJ4NFQ0REwxVGdYQXhyM0Z2RjdNQQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdXczMnNXY1piMUVYUDRveWtIVGdQOVQwZFZjU3hJQXRLN0FudlktLVNFZEtOMl9IUHFtX00yM1U2eHNnYklQX1AySGtMYUppRnoxZ0ttMmFpQU1EMGh5ZFR0STlDMHRFQTd0ZEtPaEI0aUZpWF9FZkJhRnlYajk0a1ZONklkRk4xaU5nUWJSdTkySjRiWkRiaC1kQnhZWHdQN3JtbU5jeVdjbVZIa1NGVXc5QjVKOGpm?oc=5",
         "contentType": "article",
         "localPublication": true,
         "familyActivity": true,
@@ -1537,18 +1548,6 @@
         "homeArea": false
       },
       {
-        "title": "Car crash leaves hole in historic Grade II listed Bushy Park wall in Teddington",
-        "summary": "",
-        "meta": "Thu 17 Dec",
-        "publishedAt": "2026-12-17T13:09:39+00:00",
-        "source": "Teddington Nub News",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQV25WRlNkMUhyd2RCUy1lZV9aVElfVTJJVjJlNjFvMmg2WklnRmRwVGxwSTdGaFJhTjN2b19ZSTBwT0Fac2V0UUYxQ0xCSkd4MFBGTWg5b0FYdkQ4QjBESkdEOVVwVjVqemJVR3RVZG1SWmNWbjVqS1V5NUNjc2twNVBqSzI3SnZiMzk1NzdUbXRxMXloVjVIZlNlNU1HSUpZOGdCZVpKT2U5R21fUUpGYy1nMjM4SXpYY0w3UWR3WHl0TlJqRzRpam13?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
         "title": "Five ways you can help lonely older people in Teddington this Christmas",
         "summary": "",
         "meta": "Wed 16 Dec",
@@ -1558,30 +1557,6 @@
         "contentType": "article",
         "localPublication": true,
         "familyActivity": true,
-        "homeArea": false
-      },
-      {
-        "title": "Closed coffee shop near Surbiton Station becomes new independent bakery",
-        "summary": "",
-        "meta": "Wed 16 Dec",
-        "publishedAt": "2026-12-16T15:05:14+00:00",
-        "source": "Kingston Nub News",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeWRxTGdZYTBBMlVFbU9RaW4tN0RnRk1GaFVUOGlGWFVuMVVRYVJMbG91OHZmZEZmN3R4MXVvdWMxSzVXMzVWcHVkZ1NqUi1QejR5bUcwUUFneGNIaldPV0dkWmUyMmItVFNWZ21GM2FTdDJtcTA0MzRJdXhVUTlXWnhrRUx4Q21ucEhyV2FScDBrOGRId1FyQnp4WkhPdzJlMGthNzBEMXVzdXllbWl0dEpNdEhydkpLa1JjTg?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Fire crews to pull hospital gifts sleigh 18 miles",
-        "summary": "Newly trained crews from Surrey and Guernsey will drag the toys from Walton-on-Thames to Reigate.",
-        "meta": "Wed 16 Dec",
-        "publishedAt": "2026-12-16T13:00:43+00:00",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/ck62pyzve44po?at_medium=RSS&at_campaign=rss",
-        "contentType": "article",
-        "localPublication": false,
-        "familyActivity": false,
         "homeArea": false
       },
       {
@@ -1629,6 +1604,18 @@
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaC1uZVdmYnZta2pSUTVjdmswVUtQcktORmZMVmxkR2xfZHlwWU9vTDczU09IWE1nUmV6Z3A4U1BwZ3REMXhvUk1nc2ktMWQ4dE00NVgwcjNoaUstak9ZTjJrNlZQUDRaR3FBZ003aklJVDc2aUFZNnk0ME03NGRsc0FiUzFodDl1NGtaN0phQlB4QXlkYm1QR2xn?oc=5",
         "contentType": "article",
         "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Hersham Boys Meaning: How Sham 69’s Biggest Hit Started as Album Filler",
+        "summary": "",
+        "meta": "Mon 14 Dec",
+        "publishedAt": "2026-12-14T11:13:54+00:00",
+        "source": "Neon Music",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DMXJpTURrbnlPVVl0a2RXdG9pX2NaRjdFczdfVUZCak4xSDFYMVpnZjM0azE3aEFrVkZtY2lGemN1SlhqSy1ZRDVkLUM5UzdZekVFWXRaeGtURnBKUlJxSHR3?oc=5",
+        "contentType": "article",
+        "localPublication": false,
         "familyActivity": false,
         "homeArea": false
       },
@@ -1919,8 +1906,10 @@
   },
   "refreshStatus": {
     "date": "2026-12-18",
-    "degraded": false,
-    "carriedForward": {},
+    "degraded": true,
+    "carriedForward": {
+      "weather": "Met Office data incomplete (No verified landmark, civic, town-centre or exact-place photo found for Shobdon, Herefordshire)"
+    },
     "toppedUpSections": {},
     "failedSteps": {}
   }
