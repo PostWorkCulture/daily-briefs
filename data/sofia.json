@@ -27,16 +27,16 @@
   },
   "weather": {
     "temp": "11°",
-    "summary": "Sunny",
-    "condition": "Sunny",
-    "currentRainChance": 10,
+    "summary": "Sunny intervals",
+    "condition": "Sunny intervals",
+    "currentRainChance": 20,
     "daily": [
       {
         "date": "2026-12-18",
         "high": 11,
         "low": 9,
-        "summary": "Light rain",
-        "condition": "Light rain",
+        "summary": "Sunny intervals",
+        "condition": "Sunny intervals",
         "rainChance": 90,
         "source": "Met Office"
       },
@@ -120,14 +120,14 @@
       {
         "time": "13:00",
         "temp": 11,
-        "rainChance": 10,
+        "rainChance": 30,
         "condition": "Sunny intervals"
       },
       {
         "time": "14:00",
         "temp": 11,
-        "rainChance": 10,
-        "condition": "Sunny"
+        "rainChance": 20,
+        "condition": "Sunny intervals"
       },
       {
         "time": "15:00",
@@ -137,9 +137,9 @@
       },
       {
         "time": "16:00",
-        "temp": 9,
+        "temp": 10,
         "rainChance": 4,
-        "condition": "Cloudy"
+        "condition": "Clear night"
       },
       {
         "time": "17:00",
@@ -149,14 +149,14 @@
       },
       {
         "time": "18:00",
-        "temp": 9,
+        "temp": 8,
         "rainChance": 10,
         "condition": "Cloudy"
       },
       {
         "time": "19:00",
         "temp": 8,
-        "rainChance": 30,
+        "rainChance": 40,
         "condition": "Cloudy"
       },
       {
@@ -186,8 +186,8 @@
     ],
     "hourlyDate": "2026-12-18",
     "bestOutdoor": {
-      "label": "Check hourly Met Office forecast",
-      "detail": "Light rain expected · rain chance around 90%",
+      "label": "Drier spells likely best",
+      "detail": "Sunny intervals · peak rain chance around 90%",
       "source": "Met Office"
     },
     "source": "Met Office",
