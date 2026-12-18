@@ -1,10 +1,10 @@
 {
-  "updatedLabel": "Friday, 18 December 2026 · refreshed 10:25am",
+  "updatedLabel": "Friday, 18 December 2026 · refreshed 12:47pm",
   "edition": {
     "date": "2026-12-18",
-    "slot": "morning",
-    "label": "Morning edition",
-    "publishedAt": "2026-12-18T10:25:29.415529+00:00"
+    "slot": "afternoon",
+    "label": "Afternoon edition",
+    "publishedAt": "2026-12-18T12:47:39.767724+00:00"
   },
   "worldFact": {
     "id": "italy-truffle-hunting-tradition",
@@ -26,26 +26,26 @@
     "imageHeight": 1440
   },
   "weather": {
-    "temp": "10°",
+    "temp": "11°",
     "summary": "Sunny intervals",
     "condition": "Sunny intervals",
-    "currentRainChance": 20,
+    "currentRainChance": 10,
     "daily": [
       {
         "date": "2026-12-18",
         "high": 11,
         "low": 9,
-        "summary": "Sunny intervals",
-        "condition": "Sunny intervals",
-        "rainChance": 95,
+        "summary": "Light rain",
+        "condition": "Light rain",
+        "rainChance": 90,
         "source": "Met Office"
       },
       {
         "date": "2026-12-19",
         "high": 10,
         "low": 6,
-        "summary": "Forecast",
-        "condition": "Forecast",
+        "summary": "Light showers",
+        "condition": "Light showers",
         "rainChance": 95,
         "source": "Met Office"
       },
@@ -61,7 +61,7 @@
       {
         "date": "2026-12-21",
         "high": 8,
-        "low": 3,
+        "low": 4,
         "summary": "Light rain",
         "condition": "Light rain",
         "rainChance": 95,
@@ -70,10 +70,10 @@
       {
         "date": "2026-12-22",
         "high": 8,
-        "low": 1,
+        "low": 0,
         "summary": "Sunny intervals",
         "condition": "Sunny intervals",
-        "rainChance": 30,
+        "rainChance": 40,
         "source": "Met Office"
       },
       {
@@ -82,7 +82,7 @@
         "low": 8,
         "summary": "Sunny intervals",
         "condition": "Sunny intervals",
-        "rainChance": 10,
+        "rainChance": 4,
         "source": "Met Office"
       },
       {
@@ -100,19 +100,21 @@
         "time": "10:00",
         "temp": 10,
         "rainChance": 40,
-        "condition": "Sunny intervals"
+        "condition": "Sunny intervals",
+        "earlier": true
       },
       {
         "time": "11:00",
         "temp": 10,
         "rainChance": 20,
-        "condition": "Sunny intervals"
+        "condition": "Sunny intervals",
+        "earlier": true
       },
       {
         "time": "12:00",
         "temp": 11,
-        "rainChance": 10,
-        "condition": "Sunny intervals"
+        "rainChance": 30,
+        "condition": "Light showers"
       },
       {
         "time": "13:00",
@@ -124,17 +126,17 @@
         "time": "14:00",
         "temp": 11,
         "rainChance": 10,
-        "condition": "Sunny intervals"
+        "condition": "Sunny"
       },
       {
         "time": "15:00",
         "temp": 10,
-        "rainChance": 10,
+        "rainChance": 4,
         "condition": "Sunny intervals"
       },
       {
         "time": "16:00",
-        "temp": 10,
+        "temp": 9,
         "rainChance": 4,
         "condition": "Cloudy"
       },
@@ -153,25 +155,25 @@
       {
         "time": "19:00",
         "temp": 8,
-        "rainChance": 20,
-        "condition": "Cloudy"
-      },
-      {
-        "time": "20:00",
-        "temp": 8,
         "rainChance": 30,
         "condition": "Cloudy"
       },
       {
+        "time": "20:00",
+        "temp": 9,
+        "rainChance": 50,
+        "condition": "Light rain"
+      },
+      {
         "time": "21:00",
         "temp": 9,
-        "rainChance": 80,
+        "rainChance": 90,
         "condition": "Light rain"
       },
       {
         "time": "22:00",
         "temp": 9,
-        "rainChance": 95,
+        "rainChance": 90,
         "condition": "Heavy rain"
       },
       {
@@ -183,8 +185,8 @@
     ],
     "hourlyDate": "2026-12-18",
     "bestOutdoor": {
-      "label": "Drier spells likely best",
-      "detail": "Sunny intervals · peak rain chance around 95%",
+      "label": "Check hourly Met Office forecast",
+      "detail": "Light rain expected · rain chance around 90%",
       "source": "Met Office"
     },
     "source": "Met Office",
@@ -246,21 +248,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "Pete Office",
-      "summary": "",
-      "url": "",
-      "start": "2026-12-21T00:00:00+00:00",
-      "end": "2026-12-22T00:00:00+00:00",
-      "date": "2026-12-21",
-      "time": "All day",
-      "allDay": true,
-      "color": "#7ae7bf",
-      "colorId": "2",
-      "googleEventId": "2qhtko3pett9rat8mhqjbjl1vi",
-      "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
-    {
       "title": "FULL DAYS",
       "summary": "",
       "url": "",
@@ -288,6 +275,21 @@
       "colorId": null,
       "googleEventId": "6o0e4m1jmitqlmslvre7r3rbf6",
       "calendarColorSource": "calendar-default",
+      "feed": "4886e929"
+    },
+    {
+      "title": "Pete Office",
+      "summary": "",
+      "url": "",
+      "start": "2026-12-21T00:00:00+00:00",
+      "end": "2026-12-22T00:00:00+00:00",
+      "date": "2026-12-21",
+      "time": "All day",
+      "allDay": true,
+      "color": "#7ae7bf",
+      "colorId": "2",
+      "googleEventId": "2qhtko3pett9rat8mhqjbjl1vi",
+      "calendarColorSource": "google",
       "feed": "4886e929"
     },
     {
@@ -843,10 +845,10 @@
       "tvChannel": "Sky Sports Premier League",
       "stadium": "Emirates Stadium",
       "previousMeeting": {
-        "score": "No previous meeting found",
-        "date": "",
-        "competition": "",
-        "source": ""
+        "score": "Arsenal 2–3 Manchester United",
+        "date": "25 Jan 2026",
+        "competition": "Premier League",
+        "source": "ESPN"
       }
     },
     "leaguePosition": 1,
@@ -875,7 +877,7 @@
         "title": "Arsenal transfer news: Antonio Nusa interest intensifying ahead of January transfer window",
         "summary": "",
         "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T06:27:19+00:00",
+        "publishedAt": "2026-12-18T09:27:21+00:00",
         "source": "Sky Sports",
         "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkI5MksxNWJqNFlsRS1uTG1RWHVHVFVnTzQxdWp3U3UwY1ZoUkozNzYxOHN3Q0w1SW90SFZyX1hnMWFjMDV3a09YNW1qWExkODJsdmxxUWx1My1Ia1NwWTNuMkRJZzVmUzFacUpnWjFxU3ppMl8zNUUyLUs1WE5qX3JBbDJ3ZDF6TkF1aEFSYlZrMktITVNRQUd0anVJUXdqSXpJc3Y1STNJTGlEb1ZGTlFQcVFKUnZuMG5QdmF0Unp6OFJ2RHFINWQ4cWpmV2g2MzR0eA?oc=5",
         "contentType": "article"
@@ -890,12 +892,12 @@
         "contentType": "article"
       },
       {
-        "title": "Arsenal awarded surprise cash boost after FIFA reach £195m agreement",
+        "title": "Arsenal - Manchester Utd",
         "summary": "",
         "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T00:03:17+00:00",
-        "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcHpfVVhGSDlnRkZwVkt4UFlOcnZQeEpFZDEtS1NMb1ozM0I4T2FQR0I1Z1VhNEptVERWNXhHY0dMMGg0QUZycHBMWjNtZUxRTkx4SlBqMkFDLWpxUDY1cWdkRnBDNTdDUHNFU2Z4QUxVZC0xeHhuc09kbkQtRzdHelJqMVFDVW9kb0E?oc=5",
+        "publishedAt": "2026-12-18T10:04:07+00:00",
+        "source": "Flashscore.com",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbDZrZThrWlZBLU1KRUM1TFRFTlpWOGlMTFZwMXVNSk1keEpwNS01T3J6TllhSEhFb1R6YjhCUjcwb3FXSFR6c3NSblFhX2duSjV5RG9uVWp1SGstLW9xYXQxdUw2T2JFSEdLUFpxVUZUUVBwMEprOHdHVDh4NGtjQnAtcWctTjl4MUVoTkc1SQ?oc=5",
         "contentType": "article"
       }
     ],
@@ -912,7 +914,7 @@
         "title": "Arsenal transfer news: Antonio Nusa interest intensifying ahead of January transfer window",
         "summary": "",
         "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T06:27:19+00:00",
+        "publishedAt": "2026-12-18T09:27:21+00:00",
         "source": "Sky Sports",
         "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkI5MksxNWJqNFlsRS1uTG1RWHVHVFVnTzQxdWp3U3UwY1ZoUkozNzYxOHN3Q0w1SW90SFZyX1hnMWFjMDV3a09YNW1qWExkODJsdmxxUWx1My1Ia1NwWTNuMkRJZzVmUzFacUpnWjFxU3ppMl8zNUUyLUs1WE5qX3JBbDJ3ZDF6TkF1aEFSYlZrMktITVNRQUd0anVJUXdqSXpJc3Y1STNJTGlEb1ZGTlFQcVFKUnZuMG5QdmF0Unp6OFJ2RHFINWQ4cWpmV2g2MzR0eA?oc=5",
         "contentType": "transfer-update",
@@ -1029,22 +1031,22 @@
     ]
   },
   "lead": {
-    "title": "Perplexity moves into vibe coding with its rival to Claude Code and Cursor",
+    "title": "Exclusive: Enveda taps AI, Anthropic to help write trial documents",
     "summary": "",
     "meta": "Fri 18 Dec",
-    "publishedAt": "2026-12-18T02:54:00+00:00",
-    "source": "SiliconANGLE",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTlRmZFJyNVFDUnRTbHBHZVpuTUlSVkFRM19QV2ZwYURoNnhPb0o2b1dveEdfTHpFNXhkMXplWk41Q1VSUlRKb0FIMDlnWllxNEh4THdNVmg1SmJiWlBmZ2tkY0RxMERHeFFZaW1hamloUTFndE94SEdzcTdnaEo3c1BMYllUWVNza05OVnJuaHp1aGEtU3ViN3F0NGl4SEVuRmNPTW5VQ0hlOUpSOGNhRQ?oc=5",
+    "publishedAt": "2026-12-18T11:00:00+00:00",
+    "source": "Endpoints News",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbWxLR0dBZXBqSzhlSDZ5T2NPdHJfdDFSTFM3T3FqekUxTlVOcmZ5MVhGeWhzR19yeFdhd0RUekhFSm00U0lTSHUwUDI0QndFV1d1THRwc1RwN3pyZ0o2UUZWSTNkOEdsWS02aFFSYzZ0WWN5bXowWDllTDJtNE43WXdYREVVd08wanc?oc=5",
     "contentType": "article"
   },
   "interests": [
     {
-      "title": "Perplexity moves into vibe coding with its rival to Claude Code and Cursor",
+      "title": "Exclusive: Enveda taps AI, Anthropic to help write trial documents",
       "summary": "",
       "meta": "Fri 18 Dec",
-      "publishedAt": "2026-12-18T02:54:00+00:00",
-      "source": "SiliconANGLE",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTlRmZFJyNVFDUnRTbHBHZVpuTUlSVkFRM19QV2ZwYURoNnhPb0o2b1dveEdfTHpFNXhkMXplWk41Q1VSUlRKb0FIMDlnWllxNEh4THdNVmg1SmJiWlBmZ2tkY0RxMERHeFFZaW1hamloUTFndE94SEdzcTdnaEo3c1BMYllUWVNza05OVnJuaHp1aGEtU3ViN3F0NGl4SEVuRmNPTW5VQ0hlOUpSOGNhRQ?oc=5",
+      "publishedAt": "2026-12-18T11:00:00+00:00",
+      "source": "Endpoints News",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbWxLR0dBZXBqSzhlSDZ5T2NPdHJfdDFSTFM3T3FqekUxTlVOcmZ5MVhGeWhzR19yeFdhd0RUekhFSm00U0lTSHUwUDI0QndFV1d1THRwc1RwN3pyZ0o2UUZWSTNkOEdsWS02aFFSYzZ0WWN5bXowWDllTDJtNE43WXdYREVVd08wanc?oc=5",
       "contentType": "article",
       "section": "AI"
     },
@@ -1146,15 +1148,159 @@
       "preferenceScore": 459.8
     }
   ],
+  "watchAlternatives": [
+    {
+      "title": "Forensics: Catching the Killer",
+      "summary": "True crime series exploring horrific murders and the part forensic science played in finding the killers.",
+      "meta": "Sky Crime · Available since yesterday",
+      "source": "Sky Crime",
+      "channel": "Sky Crime",
+      "releaseDate": "2026-12-17",
+      "releaseDateLabel": "Available since yesterday",
+      "url": "https://www.nowtv.com/watch/forensics-catching-the-killer/iYEQYZaTURDhxqFbdBt679",
+      "badge": "True crime",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/483/1207937.jpg",
+      "artworkAlt": "Forensics: Catching the Killer programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-17",
+      "showId": 59349,
+      "episodeId": 3860767,
+      "contentType": "tv-pick",
+      "programmeType": "Documentary",
+      "genres": [
+        "Crime"
+      ],
+      "interestLane": "dark-documentary",
+      "generatedDate": "2026-12-18",
+      "preferenceScore": 507.2
+    },
+    {
+      "title": "Dispatches",
+      "summary": "Kate Quilton investigates the hidden world of extended breastfeeding, meeting mothers who breastfeed children as old as seven. She uncovers the surprising science behind extended…",
+      "meta": "Channel 4 · Today, 8pm",
+      "source": "Channel 4",
+      "channel": "Channel 4",
+      "releaseDate": "2026-12-18",
+      "releaseDateLabel": "Today, 8pm",
+      "url": "https://www.channel4.com/collection/dispatches",
+      "badge": "Documentary",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/222/556979.jpg",
+      "artworkAlt": "Dispatches programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-18",
+      "showId": 8541,
+      "episodeId": 3861821,
+      "contentType": "tv-pick",
+      "programmeType": "Documentary",
+      "genres": [],
+      "interestLane": "dark-documentary",
+      "generatedDate": "2026-12-18",
+      "preferenceScore": 457.3
+    },
+    {
+      "title": "Celebrity Escape to the Country",
+      "summary": "Briony May Williams is on the case to find crime-busting former police detective Rav Wilding a new character-filled home in the Kent countryside.",
+      "meta": "BBC One · Tue 22 Dec, 6:30pm",
+      "source": "BBC One",
+      "channel": "BBC One",
+      "releaseDate": "2026-12-22",
+      "releaseDateLabel": "Tue 22 Dec, 6:30pm",
+      "url": "https://www.bbc.co.uk/programmes/m001tl4n",
+      "badge": "Police",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/496/1241211.jpg",
+      "artworkAlt": "Celebrity Escape to the Country programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-22",
+      "showId": 72639,
+      "episodeId": 3861850,
+      "contentType": "tv-pick",
+      "programmeType": "Reality",
+      "genres": [],
+      "interestLane": "police-series",
+      "generatedDate": "2026-12-18",
+      "preferenceScore": 456.8
+    },
+    {
+      "title": "Uncanny",
+      "summary": "Danny Robins invites special guest Sir Lenny Henry to join him and Dr Ciaran O'Keeffe as they flip through the Uncanny Christmas Casebook, exploring brand new stories sent in by the…",
+      "meta": "BBC Two · Wed 23 Dec, 10:30pm",
+      "source": "BBC Two",
+      "channel": "BBC Two",
+      "releaseDate": "2026-12-23",
+      "releaseDateLabel": "Wed 23 Dec, 10:30pm",
+      "url": "https://www.bbc.co.uk/programmes/m001rcl0",
+      "badge": "Documentary",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/479/1199498.jpg",
+      "artworkAlt": "Uncanny programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-23",
+      "showId": 71735,
+      "episodeId": 3866711,
+      "contentType": "tv-pick",
+      "programmeType": "Documentary",
+      "genres": [],
+      "interestLane": "dark-documentary",
+      "generatedDate": "2026-12-18",
+      "preferenceScore": 440.1
+    },
+    {
+      "title": "Panorama",
+      "summary": "Reporter Richard Bilton meets the high street heroes who are determined to breathe new life into the communities they love. Are the odds stacked against them? Or can they pull it off?",
+      "meta": "BBC One · Available since Mon 14 Dec",
+      "source": "BBC One",
+      "channel": "BBC One",
+      "releaseDate": "2026-12-14",
+      "releaseDateLabel": "Available since Mon 14 Dec",
+      "url": "http://www.bbc.co.uk/programmes/b006t14n",
+      "badge": "Documentary",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/219/549380.jpg",
+      "artworkAlt": "Panorama programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-14",
+      "showId": 8534,
+      "episodeId": 3842297,
+      "contentType": "tv-pick",
+      "programmeType": "Documentary",
+      "genres": [],
+      "interestLane": "dark-documentary",
+      "generatedDate": "2026-12-18",
+      "preferenceScore": 416.7
+    },
+    {
+      "title": "Killer in My Village",
+      "summary": "Documentary series shedding light on shocking crimes that have taken place in small towns and villages across Britain, from execution murders by complete strangers to crimes of passion.",
+      "meta": "Sky Crime · Available since Wed 16 Dec",
+      "source": "Sky Crime",
+      "channel": "Sky Crime",
+      "releaseDate": "2026-12-16",
+      "releaseDateLabel": "Available since Wed 16 Dec",
+      "url": "https://www.sky.com/watch/title/series/45fde57c-d297-48b6-bc28-e4e13ae80f1c/killer-in-my-village-pick",
+      "badge": "Documentary",
+      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/482/1206185.jpg",
+      "artworkAlt": "Killer in My Village programme artwork",
+      "artworkSource": "TVMaze",
+      "airdate": "2026-12-16",
+      "showId": 14517,
+      "episodeId": 3825258,
+      "contentType": "tv-pick",
+      "programmeType": "Documentary",
+      "genres": [
+        "Crime"
+      ],
+      "interestLane": "dark-documentary",
+      "generatedDate": "2026-12-18",
+      "preferenceScore": 409.3
+    }
+  ],
   "sections": {
     "AI": [
       {
-        "title": "Perplexity moves into vibe coding with its rival to Claude Code and Cursor",
+        "title": "Exclusive: Enveda taps AI, Anthropic to help write trial documents",
         "summary": "",
         "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T02:54:00+00:00",
-        "source": "SiliconANGLE",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTlRmZFJyNVFDUnRTbHBHZVpuTUlSVkFRM19QV2ZwYURoNnhPb0o2b1dveEdfTHpFNXhkMXplWk41Q1VSUlRKb0FIMDlnWllxNEh4THdNVmg1SmJiWlBmZ2tkY0RxMERHeFFZaW1hamloUTFndE94SEdzcTdnaEo3c1BMYllUWVNza05OVnJuaHp1aGEtU3ViN3F0NGl4SEVuRmNPTW5VQ0hlOUpSOGNhRQ?oc=5",
+        "publishedAt": "2026-12-18T11:00:00+00:00",
+        "source": "Endpoints News",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbWxLR0dBZXBqSzhlSDZ5T2NPdHJfdDFSTFM3T3FqekUxTlVOcmZ5MVhGeWhzR19yeFdhd0RUekhFSm00U0lTSHUwUDI0QndFV1d1THRwc1RwN3pyZ0o2UUZWSTNkOEdsWS02aFFSYzZ0WWN5bXowWDllTDJtNE43WXdYREVVd08wanc?oc=5",
         "contentType": "article"
       },
       {
@@ -1185,6 +1331,15 @@
         "contentType": "article"
       },
       {
+        "title": "Introducing Claude Conjectures",
+        "summary": "",
+        "meta": "Thu 17 Dec",
+        "publishedAt": "2026-12-17T17:02:10+00:00",
+        "source": "Anthropic",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5",
+        "contentType": "article"
+      },
+      {
         "title": "Introducing EmbeddingGemma for Biomedicine",
         "summary": "EmbeddingGemma for Biomedicine",
         "meta": "Thu 17 Dec",
@@ -1200,15 +1355,6 @@
         "publishedAt": "2026-12-15T18:01:30+00:00",
         "source": "Google DeepMind",
         "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-        "contentType": "article"
-      },
-      {
-        "title": "OpenAI GPT-6.3 Astra: Persistent Mode and Cryptography",
-        "summary": "",
-        "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T10:22:52+00:00",
-        "source": "AI Magazine",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON0pJS3FBOVhvUVkzczBvVzg2SEFSa2NWT3RTV21zS1RwNmlLVkVPMjBScFBaeGlTUDVkbTlFX3FqbGVLbEQ3bE9WT2UwOVh6eGNwVVhjLVBwREJHNHdFQkhnYkRZMTlnV2JpTE1Eam91c1dQenVmYnI2SU5aZk0zTUV2TklGcklFd3E2c181anBILVZtYmhEOW8xb2hiRUtQeEtiQTlfaFRzWXFFcjEwRw?oc=5",
         "contentType": "article"
       },
       {
@@ -1265,7 +1411,7 @@
         "title": "Arsenal transfer news: Antonio Nusa interest intensifying ahead of January transfer window",
         "summary": "",
         "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T06:27:19+00:00",
+        "publishedAt": "2026-12-18T09:27:21+00:00",
         "source": "Sky Sports",
         "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkI5MksxNWJqNFlsRS1uTG1RWHVHVFVnTzQxdWp3U3UwY1ZoUkozNzYxOHN3Q0w1SW90SFZyX1hnMWFjMDV3a09YNW1qWExkODJsdmxxUWx1My1Ia1NwWTNuMkRJZzVmUzFacUpnWjFxU3ppMl8zNUUyLUs1WE5qX3JBbDJ3ZDF6TkF1aEFSYlZrMktITVNRQUd0anVJUXdqSXpJc3Y1STNJTGlEb1ZGTlFQcVFKUnZuMG5QdmF0Unp6OFJ2RHFINWQ4cWpmV2g2MzR0eA?oc=5",
         "contentType": "article"
@@ -1280,10 +1426,19 @@
         "contentType": "article"
       },
       {
+        "title": "Arsenal - Manchester Utd",
+        "summary": "",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T10:04:07+00:00",
+        "source": "Flashscore.com",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbDZrZThrWlZBLU1KRUM1TFRFTlpWOGlMTFZwMXVNSk1keEpwNS01T3J6TllhSEhFb1R6YjhCUjcwb3FXSFR6c3NSblFhX2duSjV5RG9uVWp1SGstLW9xYXQxdUw2T2JFSEdLUFpxVUZUUVBwMEprOHdHVDh4NGtjQnAtcWctTjl4MUVoTkc1SQ?oc=5",
+        "contentType": "article"
+      },
+      {
         "title": "Arsenal awarded surprise cash boost after FIFA reach £195m agreement",
         "summary": "",
         "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T00:03:17+00:00",
+        "publishedAt": "2026-12-18T03:03:42+00:00",
         "source": "London Evening Standard",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcHpfVVhGSDlnRkZwVkt4UFlOcnZQeEpFZDEtS1NMb1ozM0I4T2FQR0I1Z1VhNEptVERWNXhHY0dMMGg0QUZycHBMWjNtZUxRTkx4SlBqMkFDLWpxUDY1cWdkRnBDNTdDUHNFU2Z4QUxVZC0xeHhuc09kbkQtRzdHelJqMVFDVW9kb0E?oc=5",
         "contentType": "article"
@@ -1307,15 +1462,6 @@
         "contentType": "article"
       },
       {
-        "title": "Man Utd XI vs Arsenal: Confirmed team news and predicted lineup",
-        "summary": "",
-        "meta": "Thu 17 Dec",
-        "publishedAt": "2026-12-17T21:46:54+00:00",
-        "source": "London Evening Standard",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbk5CeTJtREIwSzBDWkR6b1N6UFpmdWVUQlY3TGlsN2hKTHBXcXktNVV6Q1pUbjJWXzhQV29mZnpZNm93Qm1UWXY1bG1TN2R4eWM1eE1QYlpMVjY3b3AwekNOWmZTdnBBTHhFVE84bDU5dFJqRlpHckgzV0xZYWlxNmNDSjZHdFg2VmlxX2cybUJpZ3BFT1UzSDFhYWZTR2RlUkhmOURHYU82aDQ2Q0dUWkNja0s2TUxUODBubWQ1cG9yRy1QbmVIalVPZUYxUEZPZGF2Ykc1MFloRXgzWHlBZmstRFU0dw?oc=5",
-        "contentType": "article"
-      },
-      {
         "title": "The evolution of Arsenal - what is the next step for Arteta?",
         "summary": "Arsenal are six points clear in the Premier League, but what is the next phase of Mikel Arteta's tactical evolution?",
         "meta": "Thu 17 Dec",
@@ -1331,15 +1477,6 @@
         "publishedAt": "2026-12-16T15:00:09+00:00",
         "source": "BBC Sport",
         "url": "https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro?at_medium=RSS&at_campaign=rss",
-        "contentType": "article"
-      },
-      {
-        "title": "Fleetwood hero Haughey loves taking the last penalty",
-        "summary": "Fleetwood Town defender Conor Haughey tells BBC Sport why he relished taking the final penalty in their EFL Cup win over Arsenal, despite it being his first professional shootout.",
-        "meta": "Wed 16 Dec",
-        "publishedAt": "2026-12-16T13:41:57+00:00",
-        "source": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/videos/cr5y1ne8z26jo?at_medium=RSS&at_campaign=rss",
         "contentType": "article"
       },
       {
@@ -1399,6 +1536,18 @@
         "homeArea": false
       },
       {
+        "title": "Car crash leaves hole in historic Grade II listed Bushy Park wall in Teddington",
+        "summary": "",
+        "meta": "Thu 17 Dec",
+        "publishedAt": "2026-12-17T13:09:39+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQV25WRlNkMUhyd2RCUy1lZV9aVElfVTJJVjJlNjFvMmg2WklnRmRwVGxwSTdGaFJhTjN2b19ZSTBwT0Fac2V0UUYxQ0xCSkd4MFBGTWg5b0FYdkQ4QjBESkdEOVVwVjVqemJVR3RVZG1SWmNWbjVqS1V5NUNjc2twNVBqSzI3SnZiMzk1NzdUbXRxMXloVjVIZlNlNU1HSUpZOGdCZVpKT2U5R21fUUpGYy1nMjM4SXpYY0w3UWR3WHl0TlJqRzRpam13?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
         "title": "Five ways you can help lonely older people in Teddington this Christmas",
         "summary": "",
         "meta": "Wed 16 Dec",
@@ -1411,18 +1560,6 @@
         "homeArea": false
       },
       {
-        "title": "A team of newly-trained firefighters are pulling a sleigh filled with toys from Walton-on-Thames to Reigate to raise money for charity. More here: https://bbc.in/3XJgbZc",
-        "summary": "",
-        "meta": "Wed 16 Dec",
-        "publishedAt": "2026-12-16T15:15:05+00:00",
-        "source": "Facebook",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWGkzbG9nQWpSd1Z6YlZWcG9FbjRTYldaMG4xSG0tUGFMVDQyUmJib2ZWR2RIM0lvejkzQXM4amRQY05oenZxZEsxX094TmUwOV9qV0hJS1pEa2FqWFdPWWZRbUdyVkR2VDFmeHBhRzNfbkxJaGxHQ3Y0SzZJdkhnTDQ3dFF4dXozRFhJcF8yeGRhbXhJTmIwTmdiZ3h6Zl95YjVIakJ2RnNGZms1cV9HZjZxb28ybFRIaEZmYlVTbUFKV3B6Tk1uYWsyaldLVkszbDFWNQ?oc=5",
-        "contentType": "article",
-        "localPublication": false,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
         "title": "Closed coffee shop near Surbiton Station becomes new independent bakery",
         "summary": "",
         "meta": "Wed 16 Dec",
@@ -1431,6 +1568,18 @@
         "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeWRxTGdZYTBBMlVFbU9RaW4tN0RnRk1GaFVUOGlGWFVuMVVRYVJMbG91OHZmZEZmN3R4MXVvdWMxSzVXMzVWcHVkZ1NqUi1QejR5bUcwUUFneGNIaldPV0dkWmUyMmItVFNWZ21GM2FTdDJtcTA0MzRJdXhVUTlXWnhrRUx4Q21ucEhyV2FScDBrOGRId1FyQnp4WkhPdzJlMGthNzBEMXVzdXllbWl0dEpNdEhydkpLa1JjTg?oc=5",
         "contentType": "article",
         "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Fire crews to pull hospital gifts sleigh 18 miles",
+        "summary": "Newly trained crews from Surrey and Guernsey will drag the toys from Walton-on-Thames to Reigate.",
+        "meta": "Wed 16 Dec",
+        "publishedAt": "2026-12-16T13:00:43+00:00",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/ck62pyzve44po?at_medium=RSS&at_campaign=rss",
+        "contentType": "article",
+        "localPublication": false,
         "familyActivity": false,
         "homeArea": false
       },
@@ -1471,18 +1620,6 @@
         "homeArea": false
       },
       {
-        "title": "Teddington restaurant to host Christmas party with DJ",
-        "summary": "",
-        "meta": "Tue 15 Dec",
-        "publishedAt": "2026-12-15T10:49:47+00:00",
-        "source": "Teddington Nub News",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQWRLSjNyTmFaMnVBTDBRTm03WXBiV3lLOGVqLU1KSThyQmItSV9vYkZuYk5WU1ZxaFlfeHBTRHZKNHU2aHVKcjRmd3BPQ29QRzRPU2p4Q09hYWQySS1lT2t0cmNTSlZRcDd1WHNUQXM5NW1GbmxuSkZtdnVaTjNYYkFsTmUwaDRjUHQzdVZBWFcxRkE0UmZiT0FpbXFzdnFraDFkcldWRWVZSmRFWHY5elN3?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": true,
-        "homeArea": false
-      },
-      {
         "title": "Esher close gap on Oundle after 12th successive win at Leicester Lions",
         "summary": "",
         "meta": "Tue 15 Dec",
@@ -1495,19 +1632,65 @@
         "homeArea": false
       },
       {
-        "title": "5 Hampton Court Road, Carlton, NSW 2218",
+        "title": "Shop Local in Teddington | Architects / Architectural Designers",
         "summary": "",
-        "meta": "Sun 13 Dec",
-        "publishedAt": "2026-12-13T16:13:08+00:00",
-        "source": "Real Estate",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5pazJTYTJiX0ZrcFE3blJ1ajBIOTQyRFpqSjZKYXZVX0t6akpZbnZlSGtXYTFrb012Yi1XbHhGemF4WkRHSUJpNFJpVnlxa0FZTDRkOGJFNWdOWnI5cTFXcnVWclhiMVpVYWhZWWZSVi1ETnI5?oc=5",
+        "meta": "Mon 14 Dec",
+        "publishedAt": "2026-12-14T17:00:33+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RdDNDVE9LVlJJVjJ3WVRCRG12TG9NQ1RDTjVhMENlbUhRbk9lS1JNWTZoRjNzbERucnBCNGJCTHhENUhzbVhMTlFkT2l3QUJ4dHFOODR4MEpMUlN5el9xbUlYMzJOdVI5UEZMNTAyd0FQOEFkMXZHREZ5TFRCYW8?oc=5",
         "contentType": "article",
-        "localPublication": false,
+        "localPublication": true,
         "familyActivity": false,
-        "homeArea": true
+        "homeArea": false
       }
     ],
     "Fun": [
+      {
+        "id": "kingston-christmas-market-2026",
+        "title": "Kingston Traditional European Christmas Market",
+        "location": "Ancient Market Place & Alpine Village · Kingston upon Thames",
+        "summary": "Traditional wooden chalets serving mulled wine, bratwurst, artisan gifts, children's carousel rides, and live festive music on the pyramid stage.",
+        "when": "12 November – 24 December 2026 · Daily from 10am",
+        "startDate": "2026-11-12",
+        "endDate": "2026-12-24",
+        "ages": "All ages welcome; very family-friendly",
+        "cost": "Free entry to market area and Alpine Village",
+        "tags": [
+          "Events",
+          "Christmas",
+          "Markets",
+          "Festive"
+        ],
+        "source": "Kingston Christmas Market",
+        "url": "https://www.kingstonchristmasmarket.co.uk/",
+        "venue": "kingston-christmas-market",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-18"
+      },
+      {
+        "id": "hampton-court-ice-rink-2026",
+        "title": "Hampton Court Palace Open-Air Festive Ice Rink",
+        "location": "Tudor Palace Forecourt · East Molesey",
+        "summary": "Skate under the illuminated Tudor facade of Henry VIII's palace right in East Molesey. Features skate aids for young children and a heated café.",
+        "when": "20 November – 31 December 2026 · 10am–9pm daily",
+        "startDate": "2026-11-20",
+        "endDate": "2026-12-31",
+        "ages": "Ages 3+ (skate aids available for toddlers)",
+        "cost": "Adults £18–£21, Children £13–£15; booking essential",
+        "tags": [
+          "Events",
+          "Christmas",
+          "Ice-skating",
+          "East Molesey"
+        ],
+        "source": "Hampton Court Palace Ice Rink",
+        "url": "https://hamptoncourtpalaceicerink.co.uk/",
+        "venue": "hampton-court-ice-rink",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-18"
+      },
       {
         "id": "chessington-christmas-2026",
         "title": "Christmas at Chessington",
@@ -1733,154 +1916,12 @@
       }
     ]
   },
-  "watchAlternatives": [
-    {
-      "title": "Forensics: Catching the Killer",
-      "summary": "True crime series exploring horrific murders and the part forensic science played in finding the killers.",
-      "meta": "Sky Crime · Available since yesterday",
-      "source": "Sky Crime",
-      "channel": "Sky Crime",
-      "releaseDate": "2026-12-17",
-      "releaseDateLabel": "Available since yesterday",
-      "url": "https://www.nowtv.com/watch/forensics-catching-the-killer/iYEQYZaTURDhxqFbdBt679",
-      "badge": "True crime",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/483/1207937.jpg",
-      "artworkAlt": "Forensics: Catching the Killer programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-17",
-      "showId": 59349,
-      "episodeId": 3860767,
-      "contentType": "tv-pick",
-      "programmeType": "Documentary",
-      "genres": [
-        "Crime"
-      ],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-18",
-      "preferenceScore": 507.2
-    },
-    {
-      "title": "Dispatches",
-      "summary": "Kate Quilton investigates the hidden world of extended breastfeeding, meeting mothers who breastfeed children as old as seven. She uncovers the surprising science behind extended…",
-      "meta": "Channel 4 · Today, 8pm",
-      "source": "Channel 4",
-      "channel": "Channel 4",
-      "releaseDate": "2026-12-18",
-      "releaseDateLabel": "Today, 8pm",
-      "url": "https://www.channel4.com/collection/dispatches",
-      "badge": "Documentary",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/222/556979.jpg",
-      "artworkAlt": "Dispatches programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-18",
-      "showId": 8541,
-      "episodeId": 3861821,
-      "contentType": "tv-pick",
-      "programmeType": "Documentary",
-      "genres": [],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-18",
-      "preferenceScore": 457.3
-    },
-    {
-      "title": "Celebrity Escape to the Country",
-      "summary": "Briony May Williams is on the case to find crime-busting former police detective Rav Wilding a new character-filled home in the Kent countryside.",
-      "meta": "BBC One · Tue 22 Dec, 6:30pm",
-      "source": "BBC One",
-      "channel": "BBC One",
-      "releaseDate": "2026-12-22",
-      "releaseDateLabel": "Tue 22 Dec, 6:30pm",
-      "url": "https://www.bbc.co.uk/programmes/m001tl4n",
-      "badge": "Police",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/496/1241211.jpg",
-      "artworkAlt": "Celebrity Escape to the Country programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-22",
-      "showId": 72639,
-      "episodeId": 3861850,
-      "contentType": "tv-pick",
-      "programmeType": "Reality",
-      "genres": [],
-      "interestLane": "police-series",
-      "generatedDate": "2026-12-18",
-      "preferenceScore": 456.8
-    },
-    {
-      "title": "Uncanny",
-      "summary": "Danny Robins invites special guest Sir Lenny Henry to join him and Dr Ciaran O'Keeffe as they flip through the Uncanny Christmas Casebook, exploring brand new stories sent in by the…",
-      "meta": "BBC Two · Wed 23 Dec, 10:30pm",
-      "source": "BBC Two",
-      "channel": "BBC Two",
-      "releaseDate": "2026-12-23",
-      "releaseDateLabel": "Wed 23 Dec, 10:30pm",
-      "url": "https://www.bbc.co.uk/programmes/m001rcl0",
-      "badge": "Documentary",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/479/1199498.jpg",
-      "artworkAlt": "Uncanny programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-23",
-      "showId": 71735,
-      "episodeId": 3866711,
-      "contentType": "tv-pick",
-      "programmeType": "Documentary",
-      "genres": [],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-18",
-      "preferenceScore": 440.1
-    },
-    {
-      "title": "Panorama",
-      "summary": "Reporter Richard Bilton meets the high street heroes who are determined to breathe new life into the communities they love. Are the odds stacked against them? Or can they pull it off?",
-      "meta": "BBC One · Available since Mon 14 Dec",
-      "source": "BBC One",
-      "channel": "BBC One",
-      "releaseDate": "2026-12-14",
-      "releaseDateLabel": "Available since Mon 14 Dec",
-      "url": "http://www.bbc.co.uk/programmes/b006t14n",
-      "badge": "Documentary",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/219/549380.jpg",
-      "artworkAlt": "Panorama programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-14",
-      "showId": 8534,
-      "episodeId": 3842297,
-      "contentType": "tv-pick",
-      "programmeType": "Documentary",
-      "genres": [],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-18",
-      "preferenceScore": 416.7
-    },
-    {
-      "title": "Killer in My Village",
-      "summary": "Documentary series shedding light on shocking crimes that have taken place in small towns and villages across Britain, from execution murders by complete strangers to crimes of passion.",
-      "meta": "Sky Crime · Available since Wed 16 Dec",
-      "source": "Sky Crime",
-      "channel": "Sky Crime",
-      "releaseDate": "2026-12-16",
-      "releaseDateLabel": "Available since Wed 16 Dec",
-      "url": "https://www.sky.com/watch/title/series/45fde57c-d297-48b6-bc28-e4e13ae80f1c/killer-in-my-village-pick",
-      "badge": "Documentary",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/482/1206185.jpg",
-      "artworkAlt": "Killer in My Village programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-16",
-      "showId": 14517,
-      "episodeId": 3825258,
-      "contentType": "tv-pick",
-      "programmeType": "Documentary",
-      "genres": [
-        "Crime"
-      ],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-18",
-      "preferenceScore": 409.3
-    }
-  ],
   "refreshStatus": {
     "date": "2026-12-18",
-    "degraded": false,
-    "carriedForward": {},
+    "degraded": true,
+    "carriedForward": {
+      "weather": "Met Office data incomplete (No verified landmark, civic, town-centre or exact-place photo found for Shobdon, Herefordshire)"
+    },
     "toppedUpSections": {},
     "failedSteps": {}
   }

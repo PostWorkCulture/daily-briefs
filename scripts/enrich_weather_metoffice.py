@@ -23,11 +23,21 @@ UA = {"User-Agent": "Mozilla/5.0 DailyBriefs/4.0 (+https://github.com/PostWorkCu
 
 CONDITIONS = [
     "Thunderstorms", "Thunderstorm", "Heavy snow", "Light snow", "Snow",
-    "Heavy rain", "Light rain", "Rain", "Heavy showers", "Light showers", "Showers",
-    "Heavy drizzle", "Light drizzle", "Drizzle", "Fog", "Mist",
-    "Overcast", "Cloudy", "Partly cloudy", "Sunny intervals", "Sunny",
+    "Heavy rain", "Light rain", "Rain", "Heavy showers", "Heavy shower",
+    "Light showers", "Light shower", "Showers", "Shower",
+    "Heavy drizzle", "Light drizzle", "Drizzle", "Sleet shower", "Sleet", "Hail",
+    "Fog", "Mist", "Thick cloud", "Overcast", "Light cloud", "Cloudy",
+    "Partly cloudy", "Sunny intervals", "Sunny day", "Sunny",
     "Clear night", "Clear",
 ]
+
+CONDITION_ALIASES = {
+    "Heavy shower": "Heavy showers",
+    "Light shower": "Light showers",
+    "Shower": "Showers",
+    "Thick cloud": "Overcast",
+    "Sunny day": "Sunny",
+}
 
 
 def clean(value: str) -> str:
@@ -47,7 +57,7 @@ def condition_from(text: str) -> str | None:
     lower = text.lower()
     for condition in CONDITIONS:
         if condition.lower() in lower:
-            return condition
+            return CONDITION_ALIASES.get(condition, condition)
     return None
 
 
@@ -233,9 +243,11 @@ def daily_blocks(soup: BeautifulSoup) -> list[dict]:
     for idx, h in enumerate(headings):
         container = h.parent
         block = clean(container.get_text(" ", strip=True)) if container else clean(h.get_text(" ", strip=True))
+        block_container = container
         # Expand one level if the immediate wrapper does not contain temperatures.
         if "Maximum daytime temperature" not in block and container and container.parent:
-            block = clean(container.parent.get_text(" ", strip=True))
+            block_container = container.parent
+            block = clean(block_container.get_text(" ", strip=True))
 
         temps = re.search(
             r"(-?\d+)°\s*Maximum daytime temperature:.*?(-?\d+)°\s*Minimum nighttime temperature",
@@ -274,7 +286,7 @@ def daily_blocks(soup: BeautifulSoup) -> list[dict]:
             continue
         seen_dates.add(day.isoformat())
 
-        condition = symbol_condition(container) or condition_from(block) or "Forecast"
+        condition = symbol_condition(container) or symbol_condition(block_container) or condition_from(block) or "Forecast"
         rain_match = re.search(r"Rain\s+(<5%|\d+%)", block, re.I)
         rain_chance = pct(rain_match.group(1)) if rain_match else hourly_rain.get(day.isoformat())
         out.append({

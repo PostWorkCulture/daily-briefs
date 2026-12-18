@@ -23,7 +23,7 @@ The visual and interaction reference for the Daily Briefs. Read it with `CLAUDE.
 | `dayClear` | daytime, sunny / sunny intervals / partly cloudy | `#1f5596` | `#3f7fc0` | `#86b5e0` | `rgba(150,200,255,.12)` |
 | `dusk` | sunset −60 to +75 min | `#1b1636` | `#5e3557` | `#d77b55` | `rgba(255,150,110,.12)` |
 
-The condition comes from today's daily forecast (`weather.daily[today].condition`), else `weather.condition`. `html[data-sky]` and `html[data-weather]` expose the phase and kind. The sky re-evaluates every 5 minutes. The gradient is painted on a fixed `body::before` layer (works on iOS, where `background-attachment: fixed` is ignored).
+The condition comes from today's daily forecast (`weather.daily[today].condition`), else `weather.condition`. `html[data-sky]` and `html[data-weather]` expose the phase and kind, and `<meta name="theme-color">` updates to `--sky-top` (v7.27). The sky re-evaluates every 5 minutes. The gradient is painted on a fixed `body::before` layer (works on iOS, where `background-attachment: fixed` is ignored).
 
 ### Colour
 
@@ -63,8 +63,8 @@ Tiles have a 24 px radius, the translucent `--glass` fill with no backdrop blur 
 
 ## 4. Components
 
-### Header (`.sky-hero`)
-The dateline (`#briefDate` and the edition name only, e.g. `Afternoon edition`, since v7.12), then the greeting `#greeting` (Pete: `Good morning|afternoon|evening, Pete`: 05–12 morning, 12–18 afternoon, otherwise evening; Sofia: always `Hi Sofia`, v7.19), then the summary `#skySummary`, a template of `{condition}, up to {high}°.` + `First up: {event} at {time}.` / `Today: {all-day event}.` / `Nothing in the calendar today.` + (Pete only) `Arsenal host|visit {opponent}, {date} {kickoff}.`. The hero uses the full width on every screen (the 58 px kept for the menu button at ≤899 px was removed on 9 Dec 2026).
+### Header (`.sky-hero`) & Quick-jump bar (`#skyJump`)
+The dateline (`#briefDate` and the edition name only, e.g. `Afternoon edition`, since v7.12), then the greeting `#greeting` (Pete: `Good morning|afternoon|evening, Pete`: 05–12 morning, 12–18 afternoon, otherwise evening; Sofia: always `Hi Sofia`, v7.19), then the summary `#skySummary`, a template of `{condition}, up to {high}°.` + `First up: {event} at {time}.` / `Today: {all-day event}.` / `Nothing in the calendar today.` + (Pete only) `Arsenal host|visit {opponent}, {date} {kickoff}.`. Below `#skySummary`, `#skyJump` provides one-tap frosted pills (`Calendar`, `Fun`, `News`, `Arsenal` for Pete, `AI`, `Dida`, `Birthdays`) wrapping on desktop and scrolling horizontally without scrollbars on narrow mobile screens (v7.27). The hero uses the full width on every screen (the 58 px kept for the menu button at ≤899 px was removed on 9 Dec 2026).
 
 ### Your day (`#skyDayChart`)
 Drawn at the container's **real pixel width** (re-rendered on resize, with the draw-in animation only on first render), so type and strokes stay constant on every screen.
@@ -73,7 +73,7 @@ Drawn at the container's **real pixel width** (re-rendered on resize, with the d
 - Temperature: Met Office `weather.hourly` only, and only when `weather.hourlyDate` is today's London date (otherwise no line or rain band, and the note "Today’s hourly Met Office temperatures are not in this edition yet."), a Catmull-Rom white line (2.5 px) with a soft fill; the y range is padded by 1.5° (at least 4° span) so flat days stay calm. Max labelled above, min below.
 - Sunrise/Sunset: yellow 3.5 px dots with `Sunrise HH:MM` (just `HH:MM` when narrow).
 - **Heaviest rain**: only hours with a written rain/shower/drizzle/thunder condition whose chance is within 10 points of the day's peak (minimum 50%), contiguous around the peak. Shown as a fine 45° hatch with an `Heaviest rain` label at the top of the band.
-- Calendar bands (14 px pills), bin/birthday markers and the pulsing now dot as before.
+- Calendar bands (14 px pills), bin/birthday markers and the pulsing now dot (with interpolated current temperature `.day-now-temp` when clear of max/min labels, v7.27). Multi-day timed events clamp to `06:00–24:00` relative to today's start of day.
 - **Scrubber**: hover (desktop), tap (phone) or ←/→ keys show a white guide line, a dot on the curve and a white pill tooltip `HH:MM · T° · Condition · R% rain` (+ event titles; `earlier forecast` for kept past hours), in 5-minute steps; Esc, blur or tapping elsewhere hides it. Type: hours 12 px, sun 12 px, temperatures 15 px/600, tags 11 px.
 
 ### Tile (`.tile`)
@@ -83,8 +83,8 @@ A header row (`.tile-head` with a title `<button class="tile-open">` and a kicke
 | --- | --- | --- |
 | Weather | Big rolled temperature, icon (written condition), condition, High/Low, rain chance, next 3 days; motion layer | 7-day forecast `#forecastStrip`, Yesterday in England extremes, Met Office link |
 | Today | Today (up to 4) and Tomorrow (up to 3) with colour dots; past events dimmed | Month view button, two summary filters, event list |
-| Arsenal (Pete) | Last result if the match was within 2 days, followed by the next fixture (`.ars-next`, 16 px gap); else the next fixture alone. No league position on the tile (v7.13) | Last result (score, scorers, summary, source), next fixture (stadium, TV, last meeting, source), position, `Open match centre` |
-| Coming up | Bin type, next birthday (`Name’s birthday (turning N)`), next festive date, each with a countdown, in date order | Supplied-artwork reminder cards, `Days out nearby` (Fun), `All birthdays` |
+| Arsenal (Pete) | Last result if the match was within 2 days, followed by the next fixture (`.ars-next`, 16 px gap); else the next fixture alone. Subtle crimson top rim, corner wash and `Matchday`/`Tomorrow` badge (v7.27). No league position on the tile (v7.13) | Last result (score, scorers, summary, source), next fixture (stadium, TV, last meeting, source), position, `Open match centre` |
+| Coming up | Bin type, next birthday (`Name’s birthday (turning N)`), next festive date, each with a compact right-aligned countdown pill (`Today`, `Tmw`, `Nd`, v7.27), in date order | Supplied-artwork reminder cards, `Days out nearby` (Fun), `All birthdays` |
 | Local news | 6 headlines (2 columns) | Up to 12, `Open News` |
 | TV Picks | Exact-artwork cards (3), Hide | Picks with blurbs and links, hidden-picks restore panel |
 | Coming up (surface) | v7.22: normal card (light ink) on `linear-gradient(140deg, rgba(255,190,120,.30), rgba(255,128,170,.22) 55%, rgba(190,120,255,.16))`, inset edge `rgba(255,210,170,.5)`, glow `0 12px 32px rgba(255,140,120,.20)` (v7.21 writing pad rolled back) | Unchanged sheet (bins, birthdays, festive cards) |
@@ -93,8 +93,8 @@ A header row (`.tile-head` with a title `<button class="tile-open">` and a kicke
 | AI / Sweden | 4 headlines, newest first; AI always Claude/Anthropic first (stock items last in that group), then Google/DeepMind, other labs, Chinese labs, each newest first; non-article pages hidden | Up to 10, `Open AI` / `Open News` |
 | Today’s Around the World Quiz (`#geoTile`, both profiles, full row) | 3 multiple-choice questions side by side (stacked at ≤820 px): numbered question, 2×2 answer buttons (44 px min). A tap locks the question: the right answer turns green, a wrong pick red, then a one-line explanation and `Wikipedia ↗` fade in. Kicker reads `3 questions a day`, then `2/3 today · 4-day streak`. After a round: `2/3 today · Another round?` + Yes (white pill) / No (glass pill); extra rounds show a `ROUND N` label; No collapses the tile to `Done for today · score` + `Play another round` | Yesterday's answers with explanations and sources |
 
-### Detail sheet (`#skySheet`, `<dialog>`)
-Modal; `min(760px, 100% − 32px)` wide, ≤86 vh, centred; a bottom sheet at ≤560 px. Header with a 28 px light title and a 40 px round close button. Closes on Esc, the close button, a backdrop click, a destination button or the browser back button. Focus returns to the opener.
+### Detail sheet (`#skySheet`, `<dialog>`) & Unified sub-pages (v7.27)
+Modal; `min(760px, 100% − 32px)` wide, ≤86 vh, centred; a bottom sheet at ≤560 px. Header with a 28 px light title and a 40 px round close button. Closes on Esc, the close button, a backdrop click, a destination button or the browser back button. Focus returns to the opener. Inside the Weather sheet, `.forecast-strip` renders 7 frosted-glass columns on desktop (horizontal scroll-snap strip at ≤680 px). Destination panels (`.tab-panel`, `.calendar-page`, `.birthday-panel`) use matching frosted glass surfaces on the Living Sky gradient while Home hides (`#view-home.sky-home.active`).
 
 ### Footer (`#skyFooter`)
 **Fact of the day card** (`figure.sky-fact`): a glass card (24 px radius, same glass as tiles). On desktop it is a 7/5 grid, with the photo on the left filling its cell (`object-fit: cover`, centred, min-height 320 px) and the copy on the right, vertically centred. Copy: a 12 px uppercase `Fact of the day` label, the fact as a link to its verified source (weight 300, `clamp(18px, 1.7vw, 24px)`, line-height 1.4), and a 12 px faint place line with the photo credit. At ≤820 px the photo sits above the copy at 16:10. The picture fades in (.8 s) from scale 1.04 to 1 once it has loaded at ≥1,600 × 900, and zooms gently (1.025) on hover; otherwise the card is text-only. The source is the cached `assets/scenery/world-fact.webp` (published at ≥1,920 × 900 since 7 Dec 2026, enforced by the refresh and validator; the Commons original must still be ≥2,200 × 1,000). Nothing follows the card: the `Refreshed {time} · {date}` line was removed in v7.24.
@@ -146,6 +146,8 @@ Counts scale with tile area. The effect pauses off-screen (IntersectionObserver)
 - Legacy stylesheets (`signal-grid.css`, `editorial-system.css`, …) still style destination pages and components inside sheets; `living-sky.css` loads last and overrides Home, the canvas and the navigation.
 
 ## 8. Design history
+
+- **v7.27, 18 Dec 2026**: Fixed `#view-home` staying visible behind sub-pages; added `#skyJump` quick-jump frosted pill bar; unified Weather sheet 7-day forecast into a 7-column frosted strip (scroll-snap on mobile) and sub-page containers into Living Sky glass; added Coming up countdown pills, subtle Arsenal crimson top accent/badge, `.tile` top glass highlight, `.day-now-temp` readout, dynamic `theme-color`, and hid empty `Hidden TV picks (0)`.
 
 - **9 Dec 2026 (fixes, no spec change)**: mobile hero reclaims the menu-button padding; Your day hides yesterday's hours; the Coming up clocks card shows "Clocks go forward" in spring; the back pill returns through history; Home news tiles share the News/AI page lists.
 

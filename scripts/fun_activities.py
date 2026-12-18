@@ -15,7 +15,8 @@ ALLOWED_HOSTS = {
     'www.brooklandsmuseum.com', 'www.teddingtonbeerfestival.co.uk',
     'teddington.nub.news', 'kingston.nub.news',
     'www.amazon.co.uk', 'www.next.co.uk', 'www.zara.com', 'www.hm.com',
-    'www.bentallcentre.co.uk', 'www.kew.org', 'www.chessington.com'
+    'www.bentallcentre.co.uk', 'www.kew.org', 'www.chessington.com',
+    'www.kingstonchristmasmarket.co.uk', 'hamptoncourtpalaceicerink.co.uk'
 }
 
 def in_event_window(item, today):

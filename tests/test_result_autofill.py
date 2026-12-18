@@ -295,5 +295,25 @@ class BbcResultsFetchTests(unittest.TestCase):
         self.assertEqual(len(rows), 1)
 
 
+class NextFixtureH2HTests(unittest.TestCase):
+    def test_parse_meeting_reads_competition_status_when_event_status_missing(self) -> None:
+        enrich_next = load_script("enrich_next_fixture")
+        event = {
+            "date": "2026-01-25T16:30Z",
+            "competitions": [{
+                "status": {"type": {"completed": True}},
+                "competitors": [
+                    {"homeAway": "home", "score": {"value": 2.0}, "team": {"displayName": "Arsenal"}},
+                    {"homeAway": "away", "score": {"value": 3.0}, "team": {"displayName": "Manchester United"}},
+                ],
+            }],
+        }
+        meeting = enrich_next.parse_meeting(event, "Premier League", "manchester united")
+        self.assertIsNotNone(meeting)
+        self.assertEqual(meeting["score"], "Arsenal 2–3 Manchester United")
+        self.assertEqual(meeting["date"], "25 Jan 2026")
+        self.assertEqual(enrich_next.normalize_kickoff("4:30PM"), "4:30pm")
+
+
 if __name__ == "__main__":
     unittest.main()

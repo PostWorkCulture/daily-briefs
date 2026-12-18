@@ -199,6 +199,19 @@ class WikidataSitePhotoTests(unittest.TestCase):
              mock.patch.object(wx.requests, "get", return_value=FakeResponse({"query": {"pages": {"1": page}}})):
             self.assertIsNone(wx.exact_commons_photo("London, St James'S Park", "St James's Park", "Greater London"))
 
+    def test_interior_and_ceiling_details_are_not_place_photos(self):
+        pages = {
+            "1": {"title": "File:Shobdon, St. John the Evangelist's Church, Ceiling detail.jpg", "imageinfo": [{
+                "mime": "image/jpeg", "width": 2000, "height": 1300, "url": "https://upload.wikimedia.org/ceiling.jpg",
+                "extmetadata": {"ImageDescription": {"value": "Shobdon, St. John the Evangelist's Church: Ceiling detail"}}}]},
+            "2": {"title": "File:Shobdon village green.jpg", "imageinfo": [{
+                "mime": "image/jpeg", "width": 2000, "height": 1300, "url": "https://upload.wikimedia.org/village.jpg",
+                "extmetadata": {"ImageDescription": {"value": "View of Shobdon village, Herefordshire"}}}]},
+        }
+        with mock.patch.object(wx.requests, "get", return_value=FakeResponse({"query": {"pages": pages}})):
+            photo = wx.exact_commons_photo("Shobdon", "Shobdon", "Herefordshire")
+        self.assertIn("village.jpg", photo["src"])
+
 
 if __name__ == "__main__":
     unittest.main()

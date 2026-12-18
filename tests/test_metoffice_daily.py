@@ -155,6 +155,12 @@ class MetOfficeDailyForecastTests(unittest.TestCase):
             with patch.object(refresh, "DATA", folder), patch.object(refresh, "NOW", datetime(2026, 11, 29, 5, tzinfo=refresh.TZ)):
                 self.assertNotIn("hourly", refresh.carry_todays_hourly({"temp": "9°"}))
 
+    def test_singular_shower_and_cloud_alt_text_do_not_fall_back_to_forecast(self) -> None:
+        self.assertEqual(metoffice.condition_from("Heavy shower (day)"), "Heavy showers")
+        self.assertEqual(metoffice.condition_from("Light shower (night)"), "Light showers")
+        self.assertEqual(metoffice.condition_from("Thick cloud"), "Overcast")
+        self.assertEqual(metoffice.condition_from("Light cloud"), "Light cloud")
+
 
 if __name__ == "__main__":
     unittest.main()

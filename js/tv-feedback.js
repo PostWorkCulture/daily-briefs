@@ -15,9 +15,10 @@
       box.addEventListener('click', event => {
         const button = event.target.closest('[data-restore-tv]');
         if (!button) return;
-        delete hidden[button.dataset.restoreTv]; save(); draw();
-        box.querySelector('summary').focus();
+        delete hidden[button.dataset.restoreTv]; save();
         box.querySelector('.tv-feedback-status').textContent = 'Preference removed. This programme can appear again when it is current.';
+        draw();
+        box.querySelector('summary').focus();
       });
     }
     return box;
@@ -70,13 +71,15 @@
       article.append(link,button); card.replaceWith(article);
     });
     if (!visible.length) document.getElementById('watchStrip').innerHTML = '<p class="empty">You’ve hidden today’s qualifying picks. Restore one below or check the next edition.</p>';
-    const box = controls(), list = box.querySelector('.tv-hidden-list'); list.replaceChildren();
-    box.querySelector('summary span').textContent = `(${Object.keys(hidden).length})`;
+    const box = controls(), list = box.querySelector('.tv-hidden-list'), status = box.querySelector('.tv-feedback-status'); list.replaceChildren();
+    const count = Object.keys(hidden).length;
+    box.querySelector('summary span').textContent = `(${count})`;
+    box.hidden = count === 0 && !status?.textContent;
     for (const [id,value] of Object.entries(hidden)) {
       const row = document.createElement('div'), label = document.createElement('span'), button = document.createElement('button');
       label.textContent = `${value.title} · ${value.reason}`; button.textContent = 'Restore'; button.dataset.restoreTv=id; button.type='button'; button.setAttribute('aria-label',`Restore ${value.title}`); row.append(label,button); list.append(row);
     }
   }
-  window.renderWatch = items => { document.getElementById('tvFeedbackDialog')?.close(); profile=state.profile; current=items || []; hidden=read(); draw(); };
+  window.renderWatch = items => { document.getElementById('tvFeedbackDialog')?.close(); profile=state.profile; current=items || []; hidden=read(); const status=document.querySelector('#tvPreferences .tv-feedback-status'); if(status)status.textContent=''; draw(); };
   if (state.data) window.renderWatch(state.data.watch);
 })();

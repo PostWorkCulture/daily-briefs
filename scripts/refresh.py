@@ -676,6 +676,8 @@ PUBLISHER_FEEDS: dict[str, tuple[tuple[str, str], ...]] = {
         ("https://www.theguardian.com/football/arsenal/rss", "The Guardian"),
     ),
     "Sweden": (
+        ("https://api.sr.se/api/rss/program/2054", "Radio Sweden"),
+        ("https://www.svt.se/nyheter/rss.xml", "SVT Nyheter"),
         ("https://www.theguardian.com/world/sweden/rss", "The Guardian"),
     ),
 }
@@ -1081,6 +1083,10 @@ def news_item_is_job_vacancy(item: dict) -> bool:
 
 
 REFERENCE_SOURCES = frozenset({"britannica", "encyclopaedia britannica", "encyclopedia britannica", "wikipedia", "investopedia", "dictionary.com", "merriam-webster"})
+SOCIAL_MEDIA_SOURCES = frozenset({"facebook", "instagram", "tiktok", "reddit"})
+SOCIAL_MEDIA_DOMAINS = ("facebook.com", "fb.watch", "instagram.com", "tiktok.com", "reddit.com")
+SWEDEN_WIRE_SOURCES = frozenset({"globenewswire", "pr newswire", "business wire", "green street news"})
+SWEDEN_WIRE_DOMAINS = ("globenewswire.com", "prnewswire.com", "businesswire.com", "greenstreetnews.com")
 
 
 def reference_page(item: dict) -> bool:
@@ -1088,6 +1094,28 @@ def reference_page(item: dict) -> bool:
     source = re.sub(r"\s+", " ", str(item.get("source") or "")).strip().casefold()
     url = str(item.get("url") or "")
     return source in REFERENCE_SOURCES or bool(re.search(r"https?://(?:[a-z]+\.)?(?:britannica\.com|wikipedia\.org|investopedia\.com)/", url, re.I))
+
+
+def social_media_post(item: dict) -> bool:
+    """Reject raw social-media posts (Facebook/Instagram/TikTok/Reddit) from news sections."""
+    source = re.sub(r"\s+", " ", str(item.get("source") or "")).strip().casefold()
+    if source in SOCIAL_MEDIA_SOURCES:
+        return True
+    url = str(item.get("url") or "")
+    host = (urlparse(url).hostname or "").casefold()
+    if any(host == d or host.endswith("." + d) for d in SOCIAL_MEDIA_DOMAINS):
+        return True
+    title = str(item.get("title") or "")
+    return bool(re.search(r"\bhttps?://(?:fb\.me|bbc\.in)/\S+", title, re.I))
+
+
+def is_sweden_press_wire(item: dict) -> bool:
+    """Reject corporate PR wires so Sweden focuses on real journalism."""
+    source = re.sub(r"\s+", " ", str(item.get("source") or "")).strip().casefold()
+    if source in SWEDEN_WIRE_SOURCES:
+        return True
+    host = (urlparse(str(item.get("url") or "")).hostname or "").casefold()
+    return any(host == d or host.endswith("." + d) for d in SWEDEN_WIRE_DOMAINS)
 
 
 def editorial_news_item_is_in_scope(item: dict) -> bool:
@@ -1098,6 +1126,7 @@ def editorial_news_item_is_in_scope(item: dict) -> bool:
         and not news_item_is_job_vacancy(item)
         and not is_paywalled(item)
         and not reference_page(item)
+        and not social_media_post(item)
     )
 
 
@@ -2146,7 +2175,16 @@ def build_profiles() -> dict[str, dict]:
     except ModuleNotFoundError:
         from fun_activities import refresh_activities
     fun = resilient_section("Fun", lambda: refresh_activities(NOW.date()), minimum=0)
-    sweden = resilient_section("Sweden", lambda: editorial_news(merge_news(google_news('(Sweden OR Swedish) news when:4d', 7, 4), publisher_news("Sweden", 7, 4), limit=20), 7))
+    sweden = resilient_section(
+        "Sweden",
+        lambda: [
+            item
+            for item in editorial_news(
+                merge_news(publisher_news("Sweden", 8, 7), google_news('(Sweden OR Swedish) news when:4d', 7, 4), limit=20)
+            )
+            if not is_sweden_press_wire(item)
+        ][:7],
+    )
 
     # Final paywall gate: nothing behind a subscription reaches either brief.
     ai, arsenal_news, local, sweden = (without_paywalled(x) for x in (ai, arsenal_news, local, sweden))

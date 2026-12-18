@@ -196,7 +196,7 @@ def normalize_kickoff(value: str) -> str:
     for fmt in ("%I:%M%p", "%I%p"):
         try:
             dt = datetime.strptime(raw.upper(), fmt)
-            return dt.strftime("%-I:%M%p").lower()
+            return safe_strftime(dt, "%-I:%M%p").lower()
         except Exception:
             pass
     return value
@@ -233,7 +233,8 @@ def parse_meeting(event: dict, competition: str, wanted: str) -> dict | None:
     opp_name = opponent.get("team", {}).get("displayName", "")
     if norm_team(opp_name) != wanted:
         return None
-    if not event.get("status", {}).get("type", {}).get("completed"):
+    status = event.get("status") or comp.get("status") or {}
+    if not status.get("type", {}).get("completed"):
         return None
     a_score, o_score = score_value(arsenal), score_value(opponent)
     if a_score is None or o_score is None:

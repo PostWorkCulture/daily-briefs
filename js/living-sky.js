@@ -96,6 +96,7 @@
     root.setProperty('--tile-tint', tint);
     document.documentElement.dataset.sky = phase;
     document.documentElement.dataset.weather = kind;
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', top);
   }
 
   /* ---------- Calendar helpers ---------- */
@@ -149,6 +150,7 @@
   /* ---------- Your day line ---------- */
   function hourValue(time) { const m = /^(\d{1,2}):(\d{2})$/.exec(time || ''); return m ? +m[1] + +m[2] / 60 : null; }
   function dateHour(d) { return d.getHours() + d.getMinutes() / 60 + (sameDay(d, new Date()) ? 0 : 24); }
+  function dayRelHour(d, dayStart) { return (d.getTime() - dayStart.getTime()) / 3600000; }
   function smoothPath(pts) {
     if (pts.length < 2) return '';
     let d = `M${pts[0][0].toFixed(1)},${pts[0][1].toFixed(1)}`;
@@ -195,6 +197,7 @@
     const x = h => padX + ((Math.min(Math.max(h, DAY_START), DAY_END) - DAY_START) / (DAY_END - DAY_START)) * (W - padX * 2);
     const clampX = (v, half) => Math.min(Math.max(v, padX + half), W - padX - half);
     const now = new Date();
+    const dayStart = startOfDay(now);
     const { sunrise, sunset } = sunTimes(now);
     // Hourly values belong to one date (weather.hourlyDate). Before the morning
     // edition, or when an edition fails, they are yesterday's: never plot them as today.
@@ -226,19 +229,21 @@
       svg.push(`<text class="day-tag" x="${clampX((a + b) / 2, 40).toFixed(1)}" y="${top + 4}" text-anchor="middle">Heaviest rain</text>`);
     }
     timed.forEach(e => {
-      const a = x(dateHour(evStart(e))), b = Math.max(x(dateHour(evEnd(e))), a + 6);
+      const a = x(Math.max(DAY_START, dayRelHour(evStart(e), dayStart)));
+      const b = Math.max(x(Math.min(DAY_END, dayRelHour(evEnd(e), dayStart))), a + 6);
       if (b <= padX || a >= W - padX) return;
       const colour = e.color || '#ffffff';
       svg.push(`<g class="day-event"><rect x="${a.toFixed(1)}" y="${bandY}" width="${(b - a).toFixed(1)}" height="14" rx="7" fill="${esc(colour)}"/>${b - a > 64 ? `<text x="${(a + 8).toFixed(1)}" y="${bandY + 11}">${esc(strip(e.title).slice(0, Math.floor((b - a - 12) / 6.5)))}</text>` : ''}<title>${esc(evLabel(e))} · ${esc(strip(e.title))}</title></g>`);
     });
+    let maxH = null, minH = null;
     if (pts.length >= 2) {
       const path = smoothPath(pts);
       svg.push(`<path class="day-area" d="${path} L${pts[pts.length - 1][0].toFixed(1)},${bottom} L${pts[0][0].toFixed(1)},${bottom} Z" fill="url(#dayFill)"/>`);
       svg.push(`<path class="day-line" pathLength="1" d="${path}"/>`);
-      const max = inDay.reduce((m, h) => (h.temp > m.temp ? h : m), inDay[0] || hours[0]);
-      const min = inDay.reduce((m, h) => (h.temp < m.temp ? h : m), inDay[0] || hours[0]);
-      if (max) svg.push(`<text class="day-temp" x="${clampX(x(max.h), 14).toFixed(1)}" y="${(y(max.temp) - 10).toFixed(1)}" text-anchor="middle">${max.temp}°</text>`);
-      if (min && min !== max) svg.push(`<text class="day-temp" x="${clampX(x(min.h), 14).toFixed(1)}" y="${(y(min.temp) + 20).toFixed(1)}" text-anchor="middle">${min.temp}°</text>`);
+      maxH = inDay.reduce((m, h) => (h.temp > m.temp ? h : m), inDay[0] || hours[0]);
+      minH = inDay.reduce((m, h) => (h.temp < m.temp ? h : m), inDay[0] || hours[0]);
+      if (maxH) svg.push(`<text class="day-temp" x="${clampX(x(maxH.h), 14).toFixed(1)}" y="${(y(maxH.temp) - 10).toFixed(1)}" text-anchor="middle">${maxH.temp}°</text>`);
+      if (minH && minH !== maxH) svg.push(`<text class="day-temp" x="${clampX(x(minH.h), 14).toFixed(1)}" y="${(y(minH.temp) + 20).toFixed(1)}" text-anchor="middle">${minH.temp}°</text>`);
     }
     [['Sunrise', sunrise, sr], ['Sunset', sunset, ss]].forEach(([label, d, h]) => {
       if (h < DAY_START || h > DAY_END) return;
@@ -259,19 +264,22 @@
     });
     const nh = dateHour(now);
     if (nh >= DAY_START && nh <= DAY_END) {
-      let ny = bottom;
+      let ny = bottom, nowTemp = null;
       if (pts.length >= 2) {
         const after = hours.findIndex(h => h.h >= nh);
-        if (after > 0) { const a = hours[after - 1], b = hours[after]; ny = y(a.temp + (b.temp - a.temp) * ((nh - a.h) / (b.h - a.h))); }
-        else if (after === 0) ny = y(hours[0].temp); else ny = y(hours[hours.length - 1].temp);
+        if (after > 0) { const a = hours[after - 1], b = hours[after]; nowTemp = a.temp + (b.temp - a.temp) * ((nh - a.h) / (b.h - a.h)); ny = y(nowTemp); }
+        else if (after === 0) { nowTemp = hours[0].temp; ny = y(nowTemp); }
+        else { nowTemp = hours[hours.length - 1].temp; ny = y(nowTemp); }
       }
-      svg.push(`<g class="day-now"><line x1="${x(nh).toFixed(1)}" x2="${x(nh).toFixed(1)}" y1="${top - 12}" y2="${bottom}"/><circle class="day-now-pulse" cx="${x(nh).toFixed(1)}" cy="${ny.toFixed(1)}" r="6"/><circle class="day-now-dot" cx="${x(nh).toFixed(1)}" cy="${ny.toFixed(1)}" r="4.5"/></g>`);
+      const nearExtreme = (maxH && Math.abs(maxH.h - nh) < 1.3) || (minH && Math.abs(minH.h - nh) < 1.3);
+      const nowLabel = nowTemp != null && !nearExtreme ? `<text class="day-now-temp" x="${clampX(x(nh), 16).toFixed(1)}" y="${Math.max(top + 6, ny - 12).toFixed(1)}" text-anchor="middle">${Math.round(nowTemp)}°</text>` : '';
+      svg.push(`<g class="day-now"><line x1="${x(nh).toFixed(1)}" x2="${x(nh).toFixed(1)}" y1="${top - 12}" y2="${bottom}"/><circle class="day-now-pulse" cx="${x(nh).toFixed(1)}" cy="${ny.toFixed(1)}" r="6"/><circle class="day-now-dot" cx="${x(nh).toFixed(1)}" cy="${ny.toFixed(1)}" r="4.5"/>${nowLabel}</g>`);
     }
     const note = pts.length >= 2 ? '' : `<p class="sky-day-note">${hourlyIsToday ? 'Hourly Met Office temperatures are not in this edition.' : 'Today’s hourly Met Office temperatures are not in this edition yet.'}</p>`;
     host.toggleAttribute('data-static', fromResize);
     svg.push(`<g class="day-scrub" visibility="hidden"><line y1="${top - 12}" y2="${bottom}"/><circle r="5"/></g>`);
     host.innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" tabindex="0" aria-label="Your day from 06:00 to midnight. Hover, tap or use the arrow keys to see a time."><title>Your day from 06:00 to midnight</title>${svg.join('')}</svg><div class="day-tip" role="status" aria-live="polite" hidden></div>${note}`;
-    attachScrubber(host, { W, padX, top, bottom, hours, y, timed });
+    attachScrubber(host, { W, padX, top, bottom, hours, y, timed, dayStart });
   }
 
   /* Hover (desktop), tap (phone) or arrow keys: a precise time with the Met
@@ -300,7 +308,7 @@
         if (a.rainChance != null) parts.push(`${a.rainChance}% rain`);
         if (a.earlier) parts.push('<span class="day-tip-event">earlier forecast</span>');
       } else parts.push('No hourly forecast');
-      const ev = g.timed.filter(e => { const s = dateHour(evStart(e)), f = dateHour(evEnd(e)); return h >= s && h < Math.max(f, s + 0.25); });
+      const ev = g.timed.filter(e => { const s = dayRelHour(evStart(e), g.dayStart), f = dayRelHour(evEnd(e), g.dayStart); return h >= Math.max(DAY_START, s) && h < Math.max(Math.min(DAY_END, f), Math.max(DAY_START, s) + 0.25); });
       ev.slice(0, 2).forEach(e => parts.push(`<span class="day-tip-event">${esc(strip(e.title))}</span>`));
       const x = xAt(h);
       scrub.setAttribute('visibility', 'visible');
@@ -402,8 +410,13 @@
     const next = upcomingFixture(a), last = a.lastResult;
     const showResult = recentResult(a) || (!next && last?.result ? last : null);
     const pos = Number.isInteger(a.leaguePosition) ? a.leaguePosition : null;
+    const nextKey = next?.date ? londonKey(new Date(next.date)) : '';
+    const todayKey = londonKey(), tmwDate = new Date(); tmwDate.setDate(tmwDate.getDate() + 1);
+    const tmwKey = londonKey(tmwDate);
+    const dayBadge = nextKey === todayKey ? 'Matchday' : nextKey === tmwKey ? 'Tomorrow' : '';
+    tile.classList.toggle('is-matchday', dayBadge === 'Matchday');
     // 30 Nov 2026 (Pete): the next game (any competition) replaces the league position on the tile.
-    const nextFace = next ? `<p class="ars-kicker">Next · ${esc(next.competition)}</p><p class="ars-line">${esc(next.opponent)} <span>(${next.homeAway === 'home' ? 'H' : 'A'})</span></p><p class="ars-meta">${esc([next.dateLabel, next.kickoff].filter(Boolean).join(' · '))}</p>` : '';
+    const nextFace = next ? `<p class="ars-kicker">Next · ${esc(next.competition)}${dayBadge ? `<span class="ars-badge">${dayBadge}</span>` : ''}</p><p class="ars-line">${esc(next.opponent)} <span>(${next.homeAway === 'home' ? 'H' : 'A'})</span></p><p class="ars-meta">${esc([next.dateLabel, next.kickoff].filter(Boolean).join(' · '))}</p>` : '';
     let main = '<p class="sky-empty">No fixture available.</p>';
     if (showResult) main = `<p class="ars-kicker">Last result · ${esc(showResult.competition)}</p><p class="ars-line">Arsenal ${esc(showResult.result)} ${esc(showResult.opponent)}</p><p class="ars-meta">${esc([showResult.dateLabel, showResult.homeAway === 'home' ? 'Home' : 'Away'].filter(Boolean).join(' · '))}</p>`;
     else if (next) main = nextFace;
@@ -418,7 +431,7 @@
     if (!face || !rem) return;
     const today = startOfDay();
     const days = d => Math.round((startOfDay(d) - today) / 86400000);
-    const when = n => (n === 0 ? 'Today' : n === 1 ? 'Tomorrow' : `In ${n} days`);
+    const pill = n => (n === 0 ? 'Today' : n === 1 ? 'Tmw' : `${n}d`);
     const bin = rem.nextBinCollection(today), fest = rem.nextFestiveDate(today);
     // 30 Nov 2026 (Pete): the next birthday replaces the clock change (and the Birthday tile).
     const people = (rem.sortedOccasions(today) || []).filter(o => o.type === 'birthday');
@@ -436,7 +449,7 @@
     if (comingDetail && !comingDetail.querySelector('.sheet-actions') && !openTile) {
       comingDetail.insertAdjacentHTML('beforeend', '<div class="sheet-actions"><button type="button" data-goto-view="fun">Days out nearby</button><button type="button" data-goto-view="birthdays">All birthdays</button></div>');
     }
-    face.innerHTML = `<ul class="sky-coming">${rows.map(r => `<li class="coming-${r.k}"><b>${esc(r.t)}</b><span>${when(days(r.d))} · ${r.d.toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' })}</span></li>`).join('')}</ul>`;
+    face.innerHTML = `<ul class="sky-coming">${rows.map(r => { const n = days(r.d); return `<li class="coming-${r.k}"><div class="coming-copy"><b>${esc(r.t)}</b><span>${r.d.toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' })}</span></div><span class="coming-badge${n <= 1 ? ' is-soon' : ''}">${pill(n)}</span></li>`; }).join('')}</ul>`;
   }
   /* Dida (v7.19, 3 Dec 2026): one suggestion a day, shown as a single card:
      the clay/storybook illustration (not a photo of Dida) beside its title and
@@ -498,7 +511,7 @@
     if (!el) return;
     const fact = data.worldFact || {};
     const pic = fact.localImage || '';
-    el.innerHTML = `${fact.id ? `<figure class="sky-fact${pic ? ' has-pic' : ''}">${pic ? `<a class="sky-fact-media" href="${esc(fact.sourceUrl)}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img alt="" decoding="async" loading="lazy" data-src="${esc(pic)}"></a>` : ''}<figcaption class="sky-fact-copy"><span>Fact of the day</span><a href="${esc(fact.sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(fact.fact)}</a><small>${esc([fact.place, fact.locationContext || fact.country].filter(Boolean).join(' · '))}${fact.photoCredit ? ` · Photo ${esc(fact.photoCredit)}` : ''}</small></figcaption></figure>` : ''}`;
+    el.innerHTML = `${fact.id ? `<figure class="sky-fact${pic ? ' has-pic' : ''}">${pic ? `<a class="sky-fact-media" href="${esc(fact.sourceUrl)}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img alt="" decoding="async" data-src="${esc(pic)}"></a>` : ''}<figcaption class="sky-fact-copy"><span>Fact of the day</span><a href="${esc(fact.sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(fact.fact)}</a><small>${esc([fact.place, fact.locationContext || fact.country].filter(Boolean).join(' · '))}${fact.photoCredit ? ` · Photo ${esc(fact.photoCredit)}` : ''}</small></figcaption></figure>` : ''}`;
     // v7.24 (4 Dec 2026): Pete removed the "Refreshed 8:41pm" footer line; the date is in the header.
   }
 
@@ -532,6 +545,8 @@
     if (ai && pete && anchor && ai.nextElementSibling !== anchor) anchor.before(ai);
     if (ai && !pete && last && last.nextElementSibling !== ai) last.after(ai);
     $('#homeRemindersSection')?.classList.toggle('tile-pair', $('#arsenalTile')?.hidden !== false);
+    const jumpArsenal = $('#skyJump [data-goto-view="arsenal"]');
+    if (jumpArsenal) jumpArsenal.hidden = !pete;
   }
 
   /* ---------- Motion ---------- */
@@ -629,9 +644,10 @@
       nav.style.setProperty('--gc', getComputedStyle(b).getPropertyValue('--dest').trim() || '#fff');
       nav.classList.add('glide-on');
     };
-    nav.addEventListener('pointerover', e => glideTo(e.target.closest('button')));
-    nav.addEventListener('focusin', e => { if (e.target.matches(':focus-visible')) glideTo(e.target.closest('button')); });
+    nav.addEventListener('pointerover', e => { if (document.documentElement.classList.contains('menu-open')) glideTo(e.target.closest('button')); });
+    nav.addEventListener('focusin', e => { if (document.documentElement.classList.contains('menu-open') && e.target.matches(':focus-visible')) glideTo(e.target.closest('button')); });
     nav.addEventListener('pointermove', e => {
+      if (!document.documentElement.classList.contains('menu-open')) return;
       const r = glide.getBoundingClientRect();
       nav.style.setProperty('--mx', `${e.clientX - r.left}px`);
       nav.style.setProperty('--my', `${e.clientY - r.top}px`);
@@ -658,6 +674,8 @@
   }
   history.replaceState({ view: activeView(), idx: startIdx }, '', location.href);
   document.addEventListener('click', e => {
+    const jump = e.target.closest('#skyJump [data-goto-view]');
+    if (jump) window.showBriefView?.(jump.dataset.gotoView);
     if (e.target.closest('[data-view-target],[data-goto-view],[data-open-calendar]')) setTimeout(recordView, 0);
   });
   addEventListener('popstate', e => {

@@ -60,7 +60,17 @@ Try {
     $DateStr = (London-Now).ToString("yyyy-MM-dd")
 
     # 2. Sync with GitHub (the Actions refresh may already have published).
+    # Clear any stuck rebase or dirty data/assets left by an interrupted run.
     Log-Message "Syncing with GitHub..."
+    If ((Test-Path ".git/rebase-merge") -or (Test-Path ".git/rebase-apply")) {
+        Log-Message "Clearing interrupted rebase state..."
+        git rebase --abort 2>&1 | Out-Null
+    }
+    $Branch = (git rev-parse --abbrev-ref HEAD 2>$null).Trim()
+    If ($Branch -ne "main") {
+        Invoke-Step "git checkout main" { git checkout main }
+    }
+    git checkout -- data assets 2>&1 | Out-Null
     Invoke-Step "git fetch" { git fetch origin main }
     Invoke-Step "git pull" { git pull --rebase origin main }
 
@@ -116,7 +126,12 @@ Try {
 } Catch {
     Log-Message "ERROR: $_"
     # Leave the working tree on the last published edition so a failed local
-    # run never lingers as unpublished half-refreshed data.
-    Try { git checkout -- data assets 2>&1 | Out-Null } Catch { }
+    # run never lingers as unpublished half-refreshed data or a stuck rebase.
+    Try {
+        If ((Test-Path ".git/rebase-merge") -or (Test-Path ".git/rebase-apply")) {
+            git rebase --abort 2>&1 | Out-Null
+        }
+        git checkout -- data assets 2>&1 | Out-Null
+    } Catch { }
     Exit 1
 }

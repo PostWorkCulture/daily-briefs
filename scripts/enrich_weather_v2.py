@@ -134,6 +134,10 @@ def core_place(location: str) -> str:
 
 NAMED_SITE = re.compile(r"\b(?:park|gardens?|common|heath|green|reservoir|airport)\b", re.I)
 MUSEUM_OBJECT = re.compile(r"findid|portable antiquities|\b(?:token|coin|mould|artefact|artifact|museum number)\b", re.I)
+INTERIOR_DETAIL = re.compile(
+    r"\b(?:ceiling|plaque|memorial|gravestone|headstone|tombstone|stained glass|altar|pulpit|font|pew|organ|lectern|effigy|detail|interior|close-up|noticeboard)\b",
+    re.I,
+)
 TRANSPORT_STOP = re.compile(r"\b(?:station|underground|tube|platform)\b", re.I)
 
 
@@ -461,8 +465,8 @@ def exact_commons_photo(location: str, town: str = "", county: str = "") -> dict
                 hay = re.sub(r"\W+", "", hay_text)
                 if not any(needle in hay for needle in exact_needles):
                     continue
-                if MUSEUM_OBJECT.search(hay_text):
-                    continue  # finds, coins and catalogue objects are not views of the place
+                if MUSEUM_OBJECT.search(hay_text) or INTERIOR_DETAIL.search(hay_text):
+                    continue  # finds, coins, plaques and indoor details are not views of the place
                 if named_site and not station_site and TRANSPORT_STOP.search(hay_text):
                     continue  # e.g. "St James's Park Station" is not St James's Park itself
                 landmark_bonus = 2 if re.search(

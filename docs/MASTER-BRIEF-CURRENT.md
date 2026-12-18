@@ -1,10 +1,18 @@
 # MASTER BRIEF - CURRENT
 
-Version 7.26, 7 December 2026. Owner: Pete.
+Version 7.27, 18 December 2026. Owner: Pete.
 Repo: PostWorkCulture/daily-briefs
 Live: https://postworkculture.github.io/daily-briefs/
 
 This is the single source of truth. Preserve every requirement unless Pete explicitly supersedes it. Never change or remove an unrelated section, route, control, field, data source, link, colour treatment, or responsive behaviour. Flag conflicts before editing. Update this file and CHANGELOG.md after approved specification changes. Run QA-CHECKLIST.md after material work.
+
+## Unified Living Sky sheets, quick-jump bar and reliability fixes (v7.27, 18 December 2026)
+
+- Pete requested fixing all verified bugs plus implementing the recommended visual, setup and UX improvements:
+  - **Sub-page visibility & quick-jump bar**: Non-active Home view hides (`display: none`) so opening any destination starts at the top of the page. A subtle frosted quick-jump pill bar (`#skyJump`: Calendar, Fun, News, Arsenal for Pete only, AI, Dida, Birthdays) sits under the Home summary for one-tap navigation while keeping tile sheets and `← Today's brief` unchanged.
+  - **Unified Living Sky sheets & sub-pages**: The Weather detail sheet displays the 7-day forecast in a single 7-column frosted-glass row on desktop (horizontal scroll strip on mobile) instead of dark 5+2 boxes; sub-page panels (`.tab-panel`, `.calendar-page`, `.birthday-panel`) share the Living Sky frosted surface while preserving protected component colours (Arsenal white/red/navy, Calendar/Birthday glow, TV gold, Fun posters, Dida green).
+  - **Home polish & dynamic browser chrome**: Dynamic `<meta name="theme-color">` tracks `--sky-top`; Coming up shows compact countdown pills (`Today`, `Tmw`, `Nd`); Arsenal adds a subtle crimson top accent and `Matchday`/`Tomorrow` badge; Your day clamps multi-day timed events cleanly and labels the current interpolated temperature beside the now dot; `Hidden TV picks (0)` stays hidden until a programme is hidden or restored.
+  - **Pipeline & feed quality**: Local runner (`scripts/daily_refresh_runner.ps1`) clears interrupted rebase states automatically before syncing; Met Office parser maps singular/compound symbol alt labels (`Light showers`, `Heavy showers`, `Overcast`) without `"Forecast"` fallback; England extremes filter rejects indoor/ceiling detail photos; ESPN H2H lookup reads `competitions[0].status`; social-media posts (`Facebook`, `Instagram`, `TikTok`, `Reddit`) and corporate Sweden PR wires are excluded while free public-service Radio Sweden / SVT Nyheter feeds join Sofia's Sweden section.
 
 ## Geography quiz themes (v7.26, 7 December 2026)
 

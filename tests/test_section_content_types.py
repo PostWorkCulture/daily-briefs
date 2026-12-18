@@ -221,6 +221,23 @@ class SectionContentTypeTests(unittest.TestCase):
         }
         self.assertEqual(section_content_type_errors(sections), [])
 
+    def test_social_media_posts_and_sweden_press_wires_are_rejected(self) -> None:
+        from scripts.refresh import is_sweden_press_wire
+        fb_post = {
+            "title": "Firefighters pulling a sleigh - Read more here: https://bbc.in/3XJgbZc",
+            "source": "Facebook",
+            "url": "https://www.facebook.com/example/posts/123",
+            "contentType": "article",
+        }
+        self.assertEqual(editorial_news([fb_post]), [])
+        self.assertFalse(local_news_item_is_in_scope(fb_post))
+        pr_item = {
+            "title": "Solid State Secures Order",
+            "source": "GlobeNewswire",
+            "url": "https://www.globenewswire.com/news-release/123",
+        }
+        self.assertTrue(is_sweden_press_wire(pr_item))
+
 
 if __name__ == "__main__":
     unittest.main()
