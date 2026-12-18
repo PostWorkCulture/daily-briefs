@@ -26,17 +26,17 @@
     "imageHeight": 1440
   },
   "weather": {
-    "temp": "8°",
-    "summary": "Clear",
-    "condition": "Clear",
-    "currentRainChance": 10,
+    "temp": "9°",
+    "summary": "Light rain",
+    "condition": "Light rain",
+    "currentRainChance": 90,
     "daily": [
       {
         "date": "2026-12-18",
         "high": 10,
         "low": 9,
-        "summary": "Heavy rain",
-        "condition": "Heavy rain",
+        "summary": "Light rain",
+        "condition": "Light rain",
         "rainChance": 95,
         "source": "Met Office"
       },
@@ -52,18 +52,18 @@
       {
         "date": "2026-12-20",
         "high": 9,
-        "low": 5,
-        "summary": "Overcast",
-        "condition": "Overcast",
-        "rainChance": 60,
+        "low": 4,
+        "summary": "Cloudy",
+        "condition": "Cloudy",
+        "rainChance": 50,
         "source": "Met Office"
       },
       {
         "date": "2026-12-21",
         "high": 9,
         "low": 4,
-        "summary": "Light rain",
-        "condition": "Light rain",
+        "summary": "Heavy rain",
+        "condition": "Heavy rain",
         "rainChance": 95,
         "source": "Met Office"
       },
@@ -73,22 +73,22 @@
         "low": 0,
         "summary": "Sunny intervals",
         "condition": "Sunny intervals",
-        "rainChance": 40,
+        "rainChance": 30,
         "source": "Met Office"
       },
       {
         "date": "2026-12-23",
-        "high": 7,
-        "low": 5,
-        "summary": "Sunny intervals",
-        "condition": "Sunny intervals",
-        "rainChance": 10,
+        "high": 8,
+        "low": 6,
+        "summary": "Mist",
+        "condition": "Mist",
+        "rainChance": 4,
         "source": "Met Office"
       },
       {
         "date": "2026-12-24",
-        "high": 10,
-        "low": 8,
+        "high": 11,
+        "low": 9,
         "summary": "Overcast",
         "condition": "Overcast",
         "rainChance": 10,
@@ -149,49 +149,52 @@
         "time": "17:00",
         "temp": 9,
         "rainChance": 4,
-        "condition": "Cloudy"
+        "condition": "Cloudy",
+        "earlier": true
       },
       {
         "time": "18:00",
         "temp": 8,
         "rainChance": 10,
-        "condition": "Clear night"
+        "condition": "Clear night",
+        "earlier": true
       },
       {
         "time": "19:00",
         "temp": 8,
         "rainChance": 40,
-        "condition": "Cloudy"
+        "condition": "Cloudy",
+        "earlier": true
       },
       {
         "time": "20:00",
         "temp": 9,
-        "rainChance": 90,
+        "rainChance": 95,
         "condition": "Light rain"
       },
       {
         "time": "21:00",
         "temp": 9,
-        "rainChance": 95,
-        "condition": "Heavy rain"
+        "rainChance": 90,
+        "condition": "Light rain"
       },
       {
         "time": "22:00",
-        "temp": 9,
+        "temp": 10,
         "rainChance": 90,
-        "condition": "Heavy rain"
+        "condition": "Light rain"
       },
       {
         "time": "23:00",
         "temp": 10,
-        "rainChance": 90,
+        "rainChance": 80,
         "condition": "Light rain"
       }
     ],
     "hourlyDate": "2026-12-18",
     "bestOutdoor": {
       "label": "Check hourly Met Office forecast",
-      "detail": "Heavy rain expected · rain chance around 95%",
+      "detail": "Light rain expected · rain chance around 95%",
       "source": "Met Office"
     },
     "source": "Met Office",
