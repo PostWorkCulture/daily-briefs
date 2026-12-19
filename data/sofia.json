@@ -1,61 +1,52 @@
 {
-  "updatedLabel": "Friday, 18 December 2026 · refreshed 5:32pm",
+  "updatedLabel": "Saturday, 19 December 2026 · refreshed 5:01am",
   "edition": {
-    "date": "2026-12-18",
-    "slot": "evening",
-    "label": "Evening edition",
-    "publishedAt": "2026-12-18T17:32:46.303435+00:00"
+    "date": "2026-12-19",
+    "slot": "morning",
+    "label": "Morning edition",
+    "publishedAt": "2026-12-19T05:01:08.456129+00:00"
   },
   "worldFact": {
-    "id": "italy-truffle-hunting-tradition",
+    "id": "france-gastronomic-meal-tradition",
     "editorialPriority": "human-first",
-    "category": "Living cultural tradition",
-    "country": "Italy",
-    "place": "Truffle hunting and extraction",
+    "category": "Living culinary culture",
+    "country": "France",
+    "place": "Gastronomic meal of the French",
     "source": "UNESCO Intangible Cultural Heritage",
-    "sourceUrl": "https://ich.unesco.org/en/RL/truffle-hunting-and-extraction-in-italy-traditional-knowledge-and-practice-01395",
-    "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lagotto_Romagnolo_%C3%A0_la_recherche_de_truffes_(1).jpg?width=2400",
-    "imagePage": "https://commons.wikimedia.org/wiki/File:Lagotto_Romagnolo_%C3%A0_la_recherche_de_truffes_(1).jpg",
-    "photoCredit": "Gzen92 · CC BY-SA 4.0",
-    "fact": "Italian truffle hunters rely on oral lore and keen scent-trained dogs to harvest elusive subterranean truffles, carefully replacing topsoil to preserve delicate fungal mycelium webs.",
-    "locationContext": "Piedmont and Umbria · northern Italy",
-    "date": "2026-12-18",
-    "sequence": 110,
-    "localImage": "assets/scenery/world-fact.webp?v=3de9be864bf7",
+    "sourceUrl": "https://ich.unesco.org/en/RL/gastronomic-meal-of-the-french-00432",
+    "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Tour_d%27Argent_D160726_01_-_Table_decoration.jpg?width=2400",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Tour_d%27Argent_D160726_01_-_Table_decoration.jpg",
+    "photoCredit": "Tangopaso · Public domain",
+    "fact": "The traditional French gastronomic meal follows a strict sequence of courses celebrating terroir, precise wine pairings, and the ritual table arts of tasting and conversation.",
+    "locationContext": "Bordeaux and Burgundy · metropolitan France",
+    "date": "2026-12-19",
+    "sequence": 111,
+    "localImage": "assets/scenery/world-fact.webp?v=8e18f833862b",
     "imageWidth": 1920,
-    "imageHeight": 1440
+    "imageHeight": 1080
   },
   "weather": {
-    "temp": "9°",
-    "summary": "Light rain",
-    "condition": "Light rain",
-    "currentRainChance": 90,
+    "temp": "10°",
+    "summary": "Clear",
+    "condition": "Clear",
+    "currentRainChance": 10,
     "daily": [
-      {
-        "date": "2026-12-18",
-        "high": 10,
-        "low": 9,
-        "summary": "Light rain",
-        "condition": "Light rain",
-        "rainChance": 95,
-        "source": "Met Office"
-      },
       {
         "date": "2026-12-19",
         "high": 10,
-        "low": 6,
+        "low": 7,
         "summary": "Light showers",
         "condition": "Light showers",
-        "rainChance": 95,
+        "rainChance": 90,
         "source": "Met Office"
       },
       {
         "date": "2026-12-20",
         "high": 9,
-        "low": 4,
-        "summary": "Cloudy",
-        "condition": "Cloudy",
-        "rainChance": 50,
+        "low": 5,
+        "summary": "Overcast",
+        "condition": "Overcast",
+        "rainChance": 70,
         "source": "Met Office"
       },
       {
@@ -70,7 +61,7 @@
       {
         "date": "2026-12-22",
         "high": 8,
-        "low": 0,
+        "low": 1,
         "summary": "Sunny intervals",
         "condition": "Sunny intervals",
         "rainChance": 30,
@@ -78,17 +69,26 @@
       },
       {
         "date": "2026-12-23",
-        "high": 8,
+        "high": 9,
         "low": 6,
-        "summary": "Mist",
-        "condition": "Mist",
-        "rainChance": 4,
+        "summary": "Sunny intervals",
+        "condition": "Sunny intervals",
+        "rainChance": 20,
         "source": "Met Office"
       },
       {
         "date": "2026-12-24",
-        "high": 11,
-        "low": 9,
+        "high": 12,
+        "low": 11,
+        "summary": "Overcast",
+        "condition": "Overcast",
+        "rainChance": 10,
+        "source": "Met Office"
+      },
+      {
+        "date": "2026-12-25",
+        "high": 12,
+        "low": 7,
         "summary": "Overcast",
         "condition": "Overcast",
         "rainChance": 10,
@@ -97,104 +97,124 @@
     ],
     "hourly": [
       {
-        "time": "10:00",
+        "time": "05:00",
+        "temp": 9,
+        "rainChance": 70,
+        "condition": "Light showers"
+      },
+      {
+        "time": "06:00",
         "temp": 10,
-        "rainChance": 40,
-        "condition": "Sunny intervals",
-        "earlier": true
+        "rainChance": 10,
+        "condition": "Clear night"
+      },
+      {
+        "time": "07:00",
+        "temp": 9,
+        "rainChance": 20,
+        "condition": "Cloudy"
+      },
+      {
+        "time": "08:00",
+        "temp": 9,
+        "rainChance": 50,
+        "condition": "Sunny intervals"
+      },
+      {
+        "time": "09:00",
+        "temp": 8,
+        "rainChance": 60,
+        "condition": "Light showers"
+      },
+      {
+        "time": "10:00",
+        "temp": 9,
+        "rainChance": 50,
+        "condition": "Cloudy"
       },
       {
         "time": "11:00",
-        "temp": 10,
-        "rainChance": 20,
-        "condition": "Sunny intervals",
-        "earlier": true
+        "temp": 9,
+        "rainChance": 70,
+        "condition": "Light showers"
       },
       {
         "time": "12:00",
-        "temp": 11,
-        "rainChance": 30,
-        "condition": "Light showers",
-        "earlier": true
+        "temp": 9,
+        "rainChance": 80,
+        "condition": "Light showers"
       },
       {
         "time": "13:00",
-        "temp": 11,
-        "rainChance": 30,
-        "condition": "Sunny intervals",
-        "earlier": true
+        "temp": 9,
+        "rainChance": 90,
+        "condition": "Light showers"
       },
       {
         "time": "14:00",
-        "temp": 11,
-        "rainChance": 20,
-        "condition": "Sunny intervals",
-        "earlier": true
+        "temp": 9,
+        "rainChance": 90,
+        "condition": "Light showers"
       },
       {
         "time": "15:00",
-        "temp": 10,
-        "rainChance": 4,
-        "condition": "Sunny intervals",
-        "earlier": true
+        "temp": 9,
+        "rainChance": 70,
+        "condition": "Light showers"
       },
       {
         "time": "16:00",
-        "temp": 10,
-        "rainChance": 4,
-        "condition": "Clear night",
-        "earlier": true
+        "temp": 8,
+        "rainChance": 50,
+        "condition": "Cloudy"
       },
       {
         "time": "17:00",
-        "temp": 9,
-        "rainChance": 4,
-        "condition": "Cloudy",
-        "earlier": true
+        "temp": 8,
+        "rainChance": 60,
+        "condition": "Light rain"
       },
       {
         "time": "18:00",
         "temp": 8,
-        "rainChance": 10,
-        "condition": "Clear night",
-        "earlier": true
+        "rainChance": 70,
+        "condition": "Light rain"
       },
       {
         "time": "19:00",
         "temp": 8,
-        "rainChance": 40,
-        "condition": "Cloudy",
-        "earlier": true
+        "rainChance": 70,
+        "condition": "Light rain"
       },
       {
         "time": "20:00",
-        "temp": 9,
-        "rainChance": 95,
-        "condition": "Light rain"
+        "temp": 8,
+        "rainChance": 80,
+        "condition": "Heavy rain"
       },
       {
         "time": "21:00",
-        "temp": 9,
-        "rainChance": 90,
-        "condition": "Light rain"
+        "temp": 8,
+        "rainChance": 80,
+        "condition": "Heavy rain"
       },
       {
         "time": "22:00",
-        "temp": 10,
-        "rainChance": 90,
-        "condition": "Light rain"
+        "temp": 8,
+        "rainChance": 70,
+        "condition": "Light showers"
       },
       {
         "time": "23:00",
-        "temp": 10,
-        "rainChance": 80,
-        "condition": "Light rain"
+        "temp": 9,
+        "rainChance": 70,
+        "condition": "Light showers"
       }
     ],
-    "hourlyDate": "2026-12-18",
+    "hourlyDate": "2026-12-19",
     "bestOutdoor": {
       "label": "Check hourly Met Office forecast",
-      "detail": "Light rain expected · rain chance around 95%",
+      "detail": "Light showers expected · rain chance around 90%",
       "source": "Met Office"
     },
     "source": "Met Office",
@@ -202,21 +222,21 @@
     "location": "West Molesey, KT8 2LE",
     "forecastPoint": "Hampton W Wks",
     "yesterdayExtremes": {
-      "dateLabel": "Thursday 17 December 2026",
+      "dateLabel": "Friday 18 December 2026",
       "source": "Met Office",
       "sourceUrl": "https://weather.metoffice.gov.uk/observations/weather-extremes",
       "hot": {
-        "location": "Swanage",
-        "town": "Swanage",
-        "county": "Dorset",
+        "location": "Plymouth, Mountbatten",
+        "town": "Mount Batten",
+        "county": "Plymouth",
         "country": "England",
-        "displayLocation": "Swanage, Dorset",
-        "value": "12.1°C",
+        "displayLocation": "Mount Batten, Plymouth",
+        "value": "12.5°C",
         "photo": {
-          "src": "assets/weather-extremes/hot.webp?v=4fa4dfd4139d",
-          "page": "https://commons.wikimedia.org/wiki/File:Studland,_Swanage_Bay_-_geograph.org.uk_-_8050275.jpg",
-          "credit": "Michael Garlick · CC BY-SA 2.0",
-          "alt": "Studland: Swanage Bay",
+          "src": "assets/weather-extremes/hot.webp?v=d5682da9f75f",
+          "page": "https://commons.wikimedia.org/wiki/File:Plymouth_Citadel_from_Mount_Batten_-_geograph.org.uk_-_4592691.jpg",
+          "credit": "Martin Bodman · CC BY-SA 2.0",
+          "alt": "Plymouth Citadel from Mount Batten",
           "width": 1600,
           "height": 900
         }
@@ -227,7 +247,7 @@
         "county": "Herefordshire",
         "country": "England",
         "displayLocation": "Shobdon, Herefordshire",
-        "value": "-1.2°C",
+        "value": "2.3°C",
         "photo": {
           "src": "assets/weather-extremes/cold.webp?v=a327acf19d44",
           "page": "https://commons.wikimedia.org/wiki/File:Arrow_flood_plain_-_geograph.org.uk_-_388745.jpg",
@@ -253,6 +273,21 @@
       "colorId": null,
       "googleEventId": "cco64e9iccrm2b9m64s64b9k60omcb9pcgr6cbb36or32oj1c4pjco9g6c",
       "calendarColorSource": "calendar-default",
+      "feed": "4886e929"
+    },
+    {
+      "title": "Pete Office",
+      "summary": "",
+      "url": "",
+      "start": "2026-12-21T00:00:00+00:00",
+      "end": "2026-12-22T00:00:00+00:00",
+      "date": "2026-12-21",
+      "time": "All day",
+      "allDay": true,
+      "color": "#7ae7bf",
+      "colorId": "2",
+      "googleEventId": "2qhtko3pett9rat8mhqjbjl1vi",
+      "calendarColorSource": "google",
       "feed": "4886e929"
     },
     {
@@ -282,21 +317,6 @@
       "color": "#7ae7bf",
       "colorId": "2",
       "googleEventId": "3v3g7b8i8ak713e7kb0udbupru",
-      "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
-    {
-      "title": "Pete Office",
-      "summary": "",
-      "url": "",
-      "start": "2026-12-21T00:00:00+00:00",
-      "end": "2026-12-22T00:00:00+00:00",
-      "date": "2026-12-21",
-      "time": "All day",
-      "allDay": true,
-      "color": "#7ae7bf",
-      "colorId": "2",
-      "googleEventId": "2qhtko3pett9rat8mhqjbjl1vi",
       "calendarColorSource": "google",
       "feed": "4886e929"
     },
@@ -802,40 +822,27 @@
       "section": "Sweden"
     },
     {
-      "title": "Surbiton tutor reveals how kids can fix their comprehension troubles",
+      "title": "Enjoy family fun at Jump In by AirHop Esher this Christmas",
       "summary": "",
       "meta": "Fri 18 Dec",
-      "publishedAt": "2026-12-18T16:07:01+00:00",
-      "source": "Kingston Nub News",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX0JJVDhneWdsV3JuLWxCNGFtbUVTWXpvTGpYaFpBY2NVVFd6bGpJVnhodVVZeTJHcEV3Vl9JdE9XN2lHcHh5clh0dGhzMzdJalY1UjZDdWFnV2hDM3E1aG5iX005OFFGYlJPMWVLQThoUGFaR0tXTmRMUTFucnVrcGpXRTlRRHhMV3VJM1JvYnV4dmgwdUVIZjZER0FKVnFkRmhnaWdvQUIwWUk0am5ISmxKOS1GT1JsVmdic1JUZHVzZw?oc=5",
+      "publishedAt": "2026-12-18T17:34:00+00:00",
+      "source": "Surrey Live",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTjktQ3NrTlhWUXNzbDVOaGo3WmdZTzlXMnJsUVBhOUNFY0ViQVlVelZPRGdtTHNpUXZKN0ZBQTFUOV9NVXJzOWV5VWY1UHU2N0FCblUtSWJmTktqdDJ4ancxYkFyYUJ3dzNKNlJuaGVNcVQtbzV3LVNQUV9iQXJjWmc4MjFtZ1NqNFHSAY8BQVVfeXFMTkZyeVUtNUFNTklUZFlmZERxcXZQbC1BWU1ZazlFeWRaNWFha3Q0aUI3MUg4ZXNxeDYtU3pfVnlldUJVNFVOWFR1bnY1YVUtODRsV3RLczVZWUtkdVdYSnpRVlFUdnRtMzRsM29COThYT1VVQXpsT09acWFxUDVwdG43S0c3NkNhQUVESGYtVzA?oc=5",
       "contentType": "article",
       "localPublication": true,
-      "familyActivity": false,
+      "familyActivity": true,
       "homeArea": false,
       "section": "Local"
     },
     {
-      "title": "Global Eye",
-      "summary": "Award-winning investigations - revealing secrets, rooting out injustice, and exposing crime, corruption, and abuse. The biggest stories from BBC correspondents all over the world.",
-      "meta": "BBC Two · Available since Mon 14 Dec",
-      "source": "BBC Two",
-      "channel": "BBC Two",
-      "releaseDate": "2026-12-14",
-      "releaseDateLabel": "Available since Mon 14 Dec",
-      "url": "https://www.bbc.co.uk/programmes/m002j92n",
-      "badge": "Documentary",
-      "artwork": "https://static.tvmaze.com/uploads/images/original_untouched/587/1467592.jpg",
-      "artworkAlt": "Global Eye programme artwork",
-      "artworkSource": "TVMaze",
-      "airdate": "2026-12-14",
-      "showId": 87011,
-      "episodeId": 3839710,
-      "contentType": "tv-pick",
-      "programmeType": "Documentary",
-      "genres": [],
-      "interestLane": "dark-documentary",
-      "generatedDate": "2026-12-18",
-      "preferenceScore": 600.3,
+      "title": "Apple TV's Silo Spin-off Begins Casting Its Lead Ahead of Season 4",
+      "summary": "",
+      "meta": "Mon 14 Dec",
+      "publishedAt": "2026-12-14T13:09:35+00:00",
+      "source": "The Direct",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DY0xLU2U0TmtXLWhGeGxpLVlyUWtoWjcta1A4QVdMdE9yTENFaGZIYkREUk9YR1RYbEp3MlYzLTZLQXpHQjZ6RXZ6Y2JQNDJwaVYtN2Y0N3AwUU5TblZVRHlwNC1MR3pBcTlYc0U5VkE2NUgtTFNlclpjOU9GcTA?oc=5",
+      "contentType": "article",
+      "preferenceScore": 130,
       "section": "Watch"
     }
   ],
@@ -913,6 +920,585 @@
       "preferenceScore": 459.8
     }
   ],
+  "sections": {
+    "Sweden": [
+      {
+        "title": "Julmust — why does it remain Sweden's favourite Christmas beverage?",
+        "summary": "Julmust is a soft drink that's only sold for a few weeks around Christmas and remains Sweden's favourite holiday soda, despite competition from global giants. Jonas Engman at the Nordic Museum explains how the beverage w",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T16:21:00+00:00",
+        "source": "Radio Sweden",
+        "url": "https://www.sverigesradio.se/artikel/9368385",
+        "contentType": "article"
+      },
+      {
+        "title": "Volvo Cars to sell factory in China",
+        "summary": "Volvo Cars is selling its factory in Chengdu, China and most of its share of a factory in Gent in Belgium, broadcaster SVT News reports. The company says it will sell 75% of its stake in the Belgian factory to a joint ve",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T14:26:00+00:00",
+        "source": "Radio Sweden",
+        "url": "https://www.sverigesradio.se/artikel/9368218",
+        "contentType": "article"
+      },
+      {
+        "title": "Christmas warning as wastewater shows flu still spreading",
+        "summary": "Swedish scientists are continuing to see sharp increase of the flu virus, according to reports from the Swedish University for Agricutltural Sciences. The measurements have been carried out in waste water. Covid-19 is al",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T13:46:00+00:00",
+        "source": "Radio Sweden",
+        "url": "https://www.sverigesradio.se/artikel/9368169",
+        "contentType": "article"
+      },
+      {
+        "title": "Court orders new psychiatric assessment in Rönninge murder trial",
+        "summary": "New information has now emerged suggesting that the suspect in a high-profile murder trial may have tried to appear more mentally ill in order to get psychiatric care instead of being sentenced to prison. Vilma Andersson",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T10:54:00+00:00",
+        "source": "Radio Sweden",
+        "url": "https://www.sverigesradio.se/artikel/9367903",
+        "contentType": "article"
+      },
+      {
+        "title": "New rural affairs minister faces criticism over views on sex purchases and polygamy",
+        "summary": "Sweden's new Rural Affairs Minister Hanna Mattsson Wagenius from the Center Party stands by her views that Sweden should legalize cannabis, buying sex, and she also wants to legalize polygamy. Speaking on Swedish Radio's",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T09:48:00+00:00",
+        "source": "Radio Sweden",
+        "url": "https://www.sverigesradio.se/artikel/9367780",
+        "contentType": "article"
+      },
+      {
+        "title": "Government defends plan to cut wolf numbers despite EU criticism",
+        "summary": "The new government's goal is still to reduce the number of wolves. This despite the European Commission having criticized Sweden's wolf policy. The criticism, however, does not worry Sweden's Minister for Agriculture and",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T05:00:00+00:00",
+        "source": "Radio Sweden",
+        "url": "https://www.sverigesradio.se/artikel/9367299",
+        "contentType": "article"
+      },
+      {
+        "title": "Sweden’s rail network 'well prepared' for Christmas travel rush",
+        "summary": "Sweden's Transport Administration (Trafikverket) says it's learned the lessons from last Christmas and New Year and is fully prepared to ensure a smooth trip for rail passengers travelling to meet friends and family over",
+        "meta": "Thu 17 Dec",
+        "publishedAt": "2026-12-17T15:21:00+00:00",
+        "source": "Radio Sweden",
+        "url": "https://www.sverigesradio.se/artikel/9367239",
+        "contentType": "article"
+      }
+    ],
+    "Local news": [
+      {
+        "title": "Enjoy family fun at Jump In by AirHop Esher this Christmas",
+        "summary": "",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T17:34:00+00:00",
+        "source": "Surrey Live",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTjktQ3NrTlhWUXNzbDVOaGo3WmdZTzlXMnJsUVBhOUNFY0ViQVlVelZPRGdtTHNpUXZKN0ZBQTFUOV9NVXJzOWV5VWY1UHU2N0FCblUtSWJmTktqdDJ4ancxYkFyYUJ3dzNKNlJuaGVNcVQtbzV3LVNQUV9iQXJjWmc4MjFtZ1NqNFHSAY8BQVVfeXFMTkZyeVUtNUFNTklUZFlmZERxcXZQbC1BWU1ZazlFeWRaNWFha3Q0aUI3MUg4ZXNxeDYtU3pfVnlldUJVNFVOWFR1bnY1YVUtODRsV3RLczVZWUtkdVdYSnpRVlFUdnRtMzRsM29COThYT1VVQXpsT09acWFxUDVwdG43S0c3NkNhQUVESGYtVzA?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": true,
+        "homeArea": false
+      },
+      {
+        "title": "Discover ten thoughtful Kingston-themed Christmas gift ideas",
+        "summary": "",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T16:07:01+00:00",
+        "source": "Kingston Nub News",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX0tJeVF2YURqLVJLTU96SXZEeTNRQzVoNm04WVJWS0FsXzVIcGV3ckg1Z0sxMGtBVnRoc0V6bEgxbXI4aWRHcWZ6cVFYOEFNWUMtUXRablhIUU93SFIyMVdIVFVFWlBNdUpIRFVmV25ENnlJU3BMNjJUX1J5M0tDOVR3SlVLZ1dsVE1GT3pNbzVTWU83a2thZ1g3ZVVvSmRlcEtsZ1RjSmUwUHlHQUhjZkN0c2hGUHhqdjZGcA?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": true,
+        "homeArea": false
+      },
+      {
+        "title": "Surbiton tutor reveals how kids can fix their comprehension troubles",
+        "summary": "",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T16:07:01+00:00",
+        "source": "Kingston Nub News",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX0JJVDhneWdsV3JuLWxCNGFtbUVTWXpvTGpYaFpBY2NVVFd6bGpJVnhodVVZeTJHcEV3Vl9JdE9XN2lHcHh5clh0dGhzMzdJalY1UjZDdWFnV2hDM3E1aG5iX005OFFGYlJPMWVLQThoUGFaR0tXTmRMUTFucnVrcGpXRTlRRHhMV3VJM1JvYnV4dmgwdUVIZjZER0FKVnFkRmhnaWdvQUIwWUk0am5ISmxKOS1GT1JsVmdic1JUZHVzZw?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Surprise loved ones with unique town themed presents made right here in Teddington",
+        "summary": "",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T14:33:38+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNR19DREFldHB2b0YzazFFLTZ5eHEwdWhyUVNpSWVkanV1SnlvRjdyRGR1b3AyUThZRG95QUhYczFsS29uRnZ5bnBRdkZpTlhPRVpnbFl6TEJJVEJXcHFTUlBDWjFsclBpYUV0bmZCN2d4Nzd0RWhHQlpLTUpSM2JLRjJxWHd1a2o3Z1AxamRRWWVGRU9zZkdrMlN3V0dOdW1pelU1UEpOa1VRRktCOHFBb25sbnpLRHMxakRQVTVTYjByT0hhSjBIcU9MdmZCT1BkQVVVLVdzMG54dWNI?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "237 Kingston families move into warm eco council homes for Christmas",
+        "summary": "",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T08:31:27+00:00",
+        "source": "Kingston Nub News",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdXczMnNXY1piMUVYUDRveWtIVGdQOVQwZFZjU3hJQXRLN0FudlktLVNFZEtOMl9IUHFtX00yM1U2eHNnYklQX1AySGtMYUppRnoxZ0ttMmFpQU1EMGh5ZFR0STlDMHRFQTd0ZEtPaEI0aUZpWF9FZkJhRnlYajk0a1ZONklkRk4xaU5nUWJSdTkySjRiWkRiaC1kQnhZWHdQN3JtbU5jeVdjbVZIa1NGVXc5QjVKOGpm?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": true,
+        "homeArea": false
+      },
+      {
+        "title": "Bushy Park's Christmas carriage rides are back for two mornings",
+        "summary": "",
+        "meta": "Thu 17 Dec",
+        "publishedAt": "2026-12-17T13:23:31+00:00",
+        "source": "London x London",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1iSnhmSmJ5RTVpbmtDZjV3bWY2V0ZYbEVqQ0s1MWRReEZFNGQxdm43eWVUei1MUmQwMEFtSUI1c196MV9nU0thbU41enBEX0VZWFZtMmpSek9abTFZaUtFVTZ1cmhUTkxsZ1pQTTdkby1veS13QUh3M1lnbVE?oc=5",
+        "contentType": "article",
+        "localPublication": false,
+        "familyActivity": true,
+        "homeArea": false
+      },
+      {
+        "title": "Five ways you can help lonely older people in Teddington this Christmas",
+        "summary": "",
+        "meta": "Wed 16 Dec",
+        "publishedAt": "2026-12-16T16:58:47+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRV96VTVTM3pFaFV1UjZiU2hmSVBWU19KNk91VUxyWTBUNl9hT2dDSzBYREwyajR4UWVtVGxOVlhSQVhYZW5HX0RILVRHNF94dnBNLWFIUnZtbmRPYURJVnlPOVg4V3R2ZmhKb1hBTXVkMDJsZjZNRUR3THo2dkJrLW43YTZObmxUV05Sbi1VN0JYdWxqUXFoNTNQNzVjb1lVZ3RGYWFYNV9EMVYxTThmSjVIdmpPY2N3QmotdDFKOXpFMHYzZ3BGbg?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": true,
+        "homeArea": false
+      },
+      {
+        "title": "Hampton Court's Horse Rangers win prestigious international award",
+        "summary": "",
+        "meta": "Tue 15 Dec",
+        "publishedAt": "2026-12-15T13:29:29+00:00",
+        "source": "London Borough of Richmond upon Thames",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRHlrcDVHSW1jMmlnZVZ6S0JwcGUtTVE2RG14SkJNNTYxdDBuZjFPeFcwdDJ2eHNCNTY4bGZmd3NsTjhkYUszd1NJUkZtd21mc1hJWk54UUdIQUNwZnluSVhHWGpjUDJRLUVWb2F5MkxybW1QcXNIYTJOTGFKQ2RkZXI0dTV4bWtxNUE4Ug?oc=5",
+        "contentType": "article",
+        "localPublication": false,
+        "familyActivity": false,
+        "homeArea": true
+      },
+      {
+        "title": "Bushy Park horse centre gets funding boost to care for animals supporting disabled children",
+        "summary": "",
+        "meta": "Tue 15 Dec",
+        "publishedAt": "2026-12-15T13:29:18+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRnNVMG5hMlBLc1hDMFRTNlZSY2E3cTI1WEFSUGE4U0c4UTlTOTBoYzhMdXJ4NGV4TjFVeWJNMndUb251ZjVBMXQ0cjNITk9EaDRQU2NFemlNT29BcVlJVlZtVzBWemxvaXpnTmpnMXh1Q1lVcWZkRUFfU1F2ZHl3bWR0YjNKOWJtazdtWkI5UERoSHZzU0lsTlpKS3NKX2tnakI3Yjh5Ykw0eDYzcjRRNGE1ZExfZHBBV1VUXzVMSzR1cjNTSnNvQmpVU3BIbHdEXzdJTWE5dUl5QQ?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Esher close gap on Oundle after 12th successive win at Leicester Lions",
+        "summary": "",
+        "meta": "Tue 15 Dec",
+        "publishedAt": "2026-12-15T05:00:00+00:00",
+        "source": "Surrey Comet",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaC1uZVdmYnZta2pSUTVjdmswVUtQcktORmZMVmxkR2xfZHlwWU9vTDczU09IWE1nUmV6Z3A4U1BwZ3REMXhvUk1nc2ktMWQ4dE00NVgwcjNoaUstak9ZTjJrNlZQUDRaR3FBZ003aklJVDc2aUFZNnk0ME03NGRsc0FiUzFodDl1NGtaN0phQlB4QXlkYm1QR2xn?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Shop Local in Teddington | Architects / Architectural Designers",
+        "summary": "",
+        "meta": "Mon 14 Dec",
+        "publishedAt": "2026-12-14T17:00:33+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RdDNDVE9LVlJJVjJ3WVRCRG12TG9NQ1RDTjVhMENlbUhRbk9lS1JNWTZoRjNzbERucnBCNGJCTHhENUhzbVhMTlFkT2l3QUJ4dHFOODR4MEpMUlN5el9xbUlYMzJOdVI5UEZMNTAyd0FQOEFkMXZHREZ5TFRCYW8?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Truro City beat Walton and Hersham 5-4 on penalties in FA Trophy",
+        "summary": "",
+        "meta": "Sat 12 Dec",
+        "publishedAt": "2026-12-12T17:32:08+00:00",
+        "source": "BBC",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PZElSOGt3cE55TFZQdWFnLVMwSC12VzQxREFHeHAwVnIxeHA5ZFc3ejhSbGx0N2VyYlZnZTRReXZ4VWg0M3dscHpxcUFwTVpBeEttVDBweGlzX1pRQUJ2R0Jkc0hUSHUt?oc=5",
+        "contentType": "article",
+        "localPublication": false,
+        "familyActivity": false,
+        "homeArea": false
+      }
+    ],
+    "AI": [
+      {
+        "title": "I gave Claude Code, Google Antigravity, and ChatGPT Codex my childhood DOS platformer, and only one gave me a Steam-worthy remake",
+        "summary": "",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T22:31:20+00:00",
+        "source": "XDA",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQM0dnamFMQ3JVVE5NTF9POE11RFFBbzVGakNaYklGVFBwMTd1Q0dkSTBFX2JtNGxFMHFRT3lNZV9rWjhid0JFV2ZSZGdsYldodUtzSTlCVHdwdkVpczByVmhHNzV1bkJKcWQ3b0xzRnhvMXlYdVh3Z2RBVWtSUi0zYUxqNmE1V2dIWl9RdXIwdFJiVHRmNk9oSUlHWFMyR3BGSW9VTTRUemxUMjFzdHJEc2hCMnVjcEZNTmlWQWR4WlVZaDhfWm1tdGxuQy03RW9FRjgwNWFvaDZuSE1FMVUyTi14MTJfQVZaYkE2MFhRTQ?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+        "summary": "",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T20:48:26+00:00",
+        "source": "TechCrunch",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNzNOdlVBZE54NmpIU29JVU9vV3llTUxwcWxHV05QTlNxZEhrU3RzS1hlNFZIVVRqZk1OZjlDY0pqQnZnT1BLRzRNR01vSVRUVm5GWGxmbU9nSjc0WnFuOFAxXzlBLVlERFhrQkRscXR0ZFViZ25MbTMtYUhNTHpVTlJETGhyOU93UGtYVnRxTE4weEhUSHBCd0JHdkhpQUlGLTFsaFZMUl9ZeFRIU0xvalBB?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Anthropic Has Deployed a Huge Number of AI Agents Internally and They're Creating Hopeless Corporate Gridlock",
+        "summary": "",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T15:46:34+00:00",
+        "source": "Futurism",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaVpybzRCQVRrOTRnQzExcEdWTUVrLS0tNHhrczhpTUJEeThQNEtMdVFXQUx6eVd3YWQxSVlJa01uSlhhSUJKV2N3UkppdmtLaDltX3RibzVoeHNIUVJGekY3UkZyR1FBZV9zYlpkNXpzUDdSaG9UWVN0NWtXVTJ1eEpZcDRJbUh0VVdrRTB3dDlZUXVS?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Anthropic paid UK staff £1.2m on average last year",
+        "summary": "",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T13:45:00+00:00",
+        "source": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT0VMRms0VEI1RldsOXFNdkd1YVZHUkJHR3E0eThnTmpzWWxGVXlqMHFIc25nUER4LTBsMkM4SVJoZlRTU1NLR05rRUk4ZnF2UzJZajRmRDYySldJcW9hODZ4YTFueHpHMWsxR2NocWNKdGNaRFR4OTNxZF9JQm44c21yWDFha1dnNU4xN0xTcHZpREJTeE5wclp4ZXVaMzk1?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+        "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T22:19:44+00:00",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+        "contentType": "article"
+      },
+      {
+        "title": "Google launches Gemini Helium AI model that can cut coding costs",
+        "summary": "",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T16:00:01+00:00",
+        "source": "CNBC",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3WklGRE1VQUFuRFMxLS12WW93MUFVTGZjaFlkOENiRVlQZFNqQW9NbjV6Tm9QTlNWc3RwcU1idnI4Vkt5eDZKSmtic0hmcHUzWElvRkRvcmhUN0VXWjZRSXE4NDlHekhrVW9QRUp3WTlMRFN20gF6QVVfeXFMTjlUUjFKb1h5dkFsLXZxZC15X1hlYjR1SGVldFJEeHZrTDk4aVgwa1JEZmZzMkhyUG1ISTNicDVKX1c5MmxIdjhxWnZGNDN1RTdURFA2azkzRWZ5RW5pUkpIWm1rMXJ2VW5YTjN2S25XTEF3R0h5cDU0MVE?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "OpenAI releases GPT-6.3 Astra",
+        "summary": "",
+        "meta": "Sat 19 Dec",
+        "publishedAt": "2026-12-19T00:24:10+00:00",
+        "source": "Mashable",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53N0JNNHROeUJLZzRCSEstUGNDa0xGVVZpQUhfejZtOFd0NXZfQTZjYjBQTWNlSVhabGtacERsWkdPQzJvMHhHNUVnczk2ZHlCZGhVUGdSLUdpblZGWXBZVFdOT1hrQQ?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "MiniMax shares surge 150% as M4 model lifts $10B AI lab",
+        "summary": "",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T05:45:52+00:00",
+        "source": "Dealroom",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTVJzWDRoYmxXLVNfX1JVOGMwQ1ZuVDd2cmFGNHFfOERqa3JPbjVCTW5ENFpsWVNMNzRrR1JMV1dNRjBmY01XM0hWaWxhRWl3VDlGV2hNckROdF84X1JObDR4NU5TMkU3UFpWZEJEUVRVUzJZUVJoVlk3UWVWQzZRdEN0eW5PNUhDTFpuQnc5dUs?oc=5",
+        "contentType": "article",
+        "liveChineseLab": true
+      },
+      {
+        "title": "DeepSeek speeds up agents on its V4.1 Flash model at an unchanged price",
+        "summary": "",
+        "meta": "Wed 16 Dec",
+        "publishedAt": "2026-12-16T11:33:00+00:00",
+        "source": "ActuIA",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSVNOMnRRUExiYlBIZDVrQWFmZUc2VlBmTUNRbXRySTFMZmFUeWlOSHc0WUR3NVl4S0M4b0UxejU2c3JNYzFNdHZlTXVWMFBWZHRtYUl5NVZEQzVoeUJFVGFxVzNZdUkxWlZrUnBKSlVsRExRTTlVbWhMYkVTVWx1SGptZGEzVEVKb3R2YUY3WEQzbXZobVJMYVNOTDZrcGRyUU9Udg?oc=5",
+        "contentType": "article",
+        "liveChineseLab": true
+      },
+      {
+        "title": "Kimi K3.1 Pro is now available in GitHub Copilot - GitHub Changelog",
+        "summary": "",
+        "meta": "Tue 15 Dec",
+        "publishedAt": "2026-12-15T21:31:11+00:00",
+        "source": "The GitHub Blog",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUWhDWmcxYS1ZQXpBejJTRk1pNWd3eWk4amdYX3lWVGthTnpjZG56Qkc4dFg0bl9PS1Noa0VTc0FNMWZOZFZYNTZUQkQ4ekg2QU8wTnRqdHJacnlSUF9CZi1IMGdSV0c0Y2huVzN4bnA0SV9iWnlYbjZzTGZqU0JxVFc0dk1fS2ZkNFlGeDZLVUpJcGVHWTdFOHVR?oc=5",
+        "contentType": "article",
+        "liveChineseLab": true
+      }
+    ],
+    "Fun": [
+      {
+        "id": "kingston-christmas-market-2026",
+        "title": "Kingston Traditional European Christmas Market",
+        "location": "Ancient Market Place & Alpine Village · Kingston upon Thames",
+        "summary": "Traditional wooden chalets serving mulled wine, bratwurst, artisan gifts, children's carousel rides, and live festive music on the pyramid stage.",
+        "when": "12 November – 24 December 2026 · Daily from 10am",
+        "startDate": "2026-11-12",
+        "endDate": "2026-12-24",
+        "ages": "All ages welcome; very family-friendly",
+        "cost": "Free entry to market area and Alpine Village",
+        "tags": [
+          "Events",
+          "Christmas",
+          "Markets",
+          "Festive"
+        ],
+        "source": "Kingston Christmas Market",
+        "url": "https://www.kingstonchristmasmarket.co.uk/",
+        "venue": "kingston-christmas-market",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-19"
+      },
+      {
+        "id": "hampton-court-ice-rink-2026",
+        "title": "Hampton Court Palace Open-Air Festive Ice Rink",
+        "location": "Tudor Palace Forecourt · East Molesey",
+        "summary": "Skate under the illuminated Tudor facade of Henry VIII's palace right in East Molesey. Features skate aids for young children and a heated café.",
+        "when": "20 November – 31 December 2026 · 10am–9pm daily",
+        "startDate": "2026-11-20",
+        "endDate": "2026-12-31",
+        "ages": "Ages 3+ (skate aids available for toddlers)",
+        "cost": "Adults £18–£21, Children £13–£15; booking essential",
+        "tags": [
+          "Events",
+          "Christmas",
+          "Ice-skating",
+          "East Molesey"
+        ],
+        "source": "Hampton Court Palace Ice Rink",
+        "url": "https://hamptoncourtpalaceicerink.co.uk/",
+        "venue": "hampton-court-ice-rink",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-19"
+      },
+      {
+        "id": "chessington-christmas-2026",
+        "title": "Christmas at Chessington",
+        "location": "Chessington World of Adventures · Chessington",
+        "summary": "Visit Father Christmas in his grotto through the Christmas Village, then catch the festive panto on the Mane Stage, the carollers and selected rides.",
+        "when": "Selected dates until 24 December",
+        "startDate": "2026-11-21",
+        "endDate": "2026-12-24",
+        "ages": "Christmas day out for all ages",
+        "cost": "From £32pp; book ahead for selected dates",
+        "tags": [
+          "Events",
+          "Christmas",
+          "Theme Park",
+          "Family"
+        ],
+        "source": "Chessington World of Adventures",
+        "url": "https://www.chessington.com/explore/events/christmas/",
+        "venue": "chessington",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-19"
+      },
+      {
+        "id": "bentall-santas-grotto-2026",
+        "title": "Santa’s Grotto at The Bentall Centre",
+        "location": "The Bentall Centre · Kingston upon Thames",
+        "summary": "Meet Santa and his elves and share your Christmas wishes in the centre’s grotto. Book a slot before visiting.",
+        "when": "Selected dates 1–20 December, then 21–23 December · 11am–5pm",
+        "startDate": "2026-12-01",
+        "endDate": "2026-12-23",
+        "ages": "Families; see booking page",
+        "cost": "Booking required; see booking page for details",
+        "tags": [
+          "Events",
+          "Christmas",
+          "Indoors"
+        ],
+        "source": "The Bentall Centre",
+        "url": "https://www.bentallcentre.co.uk/whats-on/",
+        "venue": "bentalls-kingston",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-19"
+      },
+      {
+        "id": "orleans-play-explore-draw-2026",
+        "title": "Play Explore Draw: Family Activity",
+        "location": "Orleans House Gallery · Twickenham",
+        "summary": "Borrow a game pack from the Front Desk and play an outdoor board game by artist Sarina Mantle, with drawing, looking and listening challenges around the gallery grounds.",
+        "when": "5 December 2026 – 31 March 2027 · 10am–5pm; gallery closed Mondays",
+        "startDate": "2026-12-05",
+        "endDate": "2027-03-31",
+        "ages": "Suitable for children aged 8+ and their families",
+        "cost": "Free to borrow",
+        "tags": [
+          "Events",
+          "Creative",
+          "Outdoors"
+        ],
+        "source": "Orleans House Gallery",
+        "url": "https://www.orleanshousegallery.org/events/play-explore-draw-family-activity/",
+        "venue": "orleans",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-19"
+      },
+      {
+        "id": "richmond-park-carriage-rides-2026",
+        "title": "Winter Carriage Rides in Richmond Park",
+        "location": "Holly Lodge, Richmond Park · Richmond",
+        "summary": "A 75-minute festive experience: an hour-long ride through the park in a six-person carriage drawn by Shire horses, with seasonal refreshments and a visit to the working stables.",
+        "when": "Selected dates, 5 December 2026 – 1 January 2027",
+        "startDate": "2026-12-05",
+        "endDate": "2027-01-01",
+        "ages": "Children are welcome; carriages cannot take wheelchair users",
+        "cost": "Paid; one ticket (plus booking fee) seats six in an exclusive carriage",
+        "tags": [
+          "Events",
+          "Christmas",
+          "Outdoors"
+        ],
+        "source": "The Royal Parks",
+        "url": "https://www.royalparks.org.uk/whats-on/winter-carriage-rides-richmond-park-2026",
+        "venue": "richmond-park",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-19"
+      },
+      {
+        "id": "brooklands-christmas-holidays-2026",
+        "title": "Christmas Holidays at Brooklands Museum",
+        "location": "Brooklands Museum · Weybridge",
+        "summary": "Follow the Grand Prix-themed scavenger hunt trail and design your own Christmas wreath in the Sunbeam Café. Vintage bus rides and short Concorde family tours cost extra. The museum is closed 24–26 December.",
+        "when": "19 December – 3 January · wreath-making 10am–3.30pm",
+        "startDate": "2026-12-19",
+        "endDate": "2027-01-03",
+        "ages": "Families; children under 4 go free",
+        "cost": "Museum admission; kids entry from £10.15; bus rides and Concorde tours extra",
+        "tags": [
+          "Events",
+          "Christmas",
+          "Indoors",
+          "Outdoors"
+        ],
+        "source": "Brooklands Museum",
+        "url": "https://www.brooklandsmuseum.com/whats-on/christmas-holidays/",
+        "venue": "brooklands",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-19"
+      },
+      {
+        "id": "stwc-christmas-grotto-2026",
+        "title": "STWC Christmas Grotto",
+        "location": "STWC charity warehouse, 18 Southsea Road · Kingston upon Thames",
+        "summary": "Visit Santa’s grotto and share your wishes ahead of Christmas at a charity warehouse full of sustainable gift items.",
+        "when": "Saturday 19 December · 2pm–6pm",
+        "startDate": "2026-12-19",
+        "endDate": "2026-12-19",
+        "ages": "Santa has gifts for children of primary school age and under",
+        "cost": "See organiser for event admission",
+        "tags": [
+          "Events",
+          "Christmas",
+          "Indoors"
+        ],
+        "source": "Kingston Council",
+        "url": "https://www.kingston.gov.uk/events/stwc-christmas-grotto-2026",
+        "venue": "stwc-kingston",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-19"
+      },
+      {
+        "id": "kempton-new-year-steam-2026",
+        "title": "Kempton Steam Museum New Year’s Steam Up",
+        "location": "Kempton Steam Museum · Hanworth",
+        "summary": "See the mighty triple-expansion engine steam back to life to end the year. An optional joint ticket adds the London Museum of Water & Steam and a Routemaster bus shuttle between the two.",
+        "when": "29–31 December · 10.30am–4pm",
+        "startDate": "2026-12-29",
+        "endDate": "2026-12-31",
+        "ages": "Family outing; the heritage bus has no step-free access",
+        "cost": "Paid admission; see booking page for ticket options",
+        "tags": [
+          "Events",
+          "Open-days",
+          "Indoors"
+        ],
+        "source": "Kempton Steam Museum",
+        "url": "https://kemptonsteam.merlintickets.co.uk/product/EVNT00010",
+        "venue": "kempton-steam",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-19"
+      },
+      {
+        "id": "brooklands-new-years-day-2027",
+        "title": "New Year's Day Classic Gathering",
+        "location": "Brooklands Museum · Weybridge",
+        "summary": "Brooklands’ largest annual event fills the site with classic vehicles, plus live music, a winter BBQ and breakfast and lunch stalls. Pre-booking is recommended.",
+        "when": "Friday 1 January 2027 · 9am–4pm",
+        "startDate": "2027-01-01",
+        "endDate": "2027-01-01",
+        "ages": "Family event; check the museum’s visitor information",
+        "cost": "Included in museum admission; tickets also available on the door",
+        "tags": [
+          "Events",
+          "Festivals",
+          "Outdoors"
+        ],
+        "source": "Brooklands Museum",
+        "url": "https://www.brooklandsmuseum.com/whats-on/calendar/new-years-day-classic-gathering/",
+        "venue": "brooklands",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-19"
+      },
+      {
+        "id": "landmark-rapunzel-2027",
+        "title": "Rapunzel",
+        "location": "Landmark Arts Centre · Teddington",
+        "summary": "Nix Theatre Company presents Tom Whalley’s Rapunzel with the full pantomime treatment: comedy, heroes and villains, and plenty of audience participation. About 2 hours including interval.",
+        "when": "Friday 15 – Saturday 16 January 2027; see booking page for times",
+        "startDate": "2027-01-15",
+        "endDate": "2027-01-16",
+        "ages": "Family pantomime; check the booking page for guidance",
+        "cost": "See booking page for ticket prices",
+        "tags": [
+          "Events",
+          "Panto",
+          "Indoors"
+        ],
+        "source": "Landmark Arts Centre",
+        "url": "https://www.landmarkartscentre.org/shows/rapunzel/",
+        "venue": "landmark",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-19"
+      },
+      {
+        "id": "chessington-february-half-term-2027",
+        "title": "February Half-Term at Chessington",
+        "location": "Chessington World of Adventures · Chessington",
+        "summary": "Selected family rides plus Chessington Zoo and SEA LIFE Aquarium, animal talks with zookeepers and giraffe sneak peeks.",
+        "when": "12–21 February",
+        "startDate": "2027-02-12",
+        "endDate": "2027-02-21",
+        "ages": "Whole family; under 90cm visit free",
+        "cost": "Day tickets online from £24pp",
+        "tags": [
+          "Events",
+          "Half-term",
+          "Theme Park",
+          "Family"
+        ],
+        "source": "Chessington World of Adventures",
+        "url": "https://www.chessington.com/explore/events/february-half-term/",
+        "venue": "chessington",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-19"
+      }
+    ]
+  },
   "watchAlternatives": [
     {
       "title": "Forensics: Catching the Killer",
@@ -1057,590 +1643,11 @@
       "preferenceScore": 409.3
     }
   ],
-  "sections": {
-    "Sweden": [
-      {
-        "title": "Julmust — why does it remain Sweden's favourite Christmas beverage?",
-        "summary": "Julmust is a soft drink that's only sold for a few weeks around Christmas and remains Sweden's favourite holiday soda, despite competition from global giants. Jonas Engman at the Nordic Museum explains how the beverage w",
-        "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T16:21:00+00:00",
-        "source": "Radio Sweden",
-        "url": "https://www.sverigesradio.se/artikel/9368385",
-        "contentType": "article"
-      },
-      {
-        "title": "Volvo Cars to sell factory in China",
-        "summary": "Volvo Cars is selling its factory in Chengdu, China and most of its share of a factory in Gent in Belgium, broadcaster SVT News reports. The company says it will sell 75% of its stake in the Belgian factory to a joint ve",
-        "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T14:26:00+00:00",
-        "source": "Radio Sweden",
-        "url": "https://www.sverigesradio.se/artikel/9368218",
-        "contentType": "article"
-      },
-      {
-        "title": "Christmas warning as wastewater shows flu still spreading",
-        "summary": "Swedish scientists are continuing to see sharp increase of the flu virus, according to reports from the Swedish University for Agricutltural Sciences. The measurements have been carried out in waste water. Covid-19 is al",
-        "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T13:46:00+00:00",
-        "source": "Radio Sweden",
-        "url": "https://www.sverigesradio.se/artikel/9368169",
-        "contentType": "article"
-      },
-      {
-        "title": "Court orders new psychiatric assessment in Rönninge murder trial",
-        "summary": "New information has now emerged suggesting that the suspect in a high-profile murder trial may have tried to appear more mentally ill in order to get psychiatric care instead of being sentenced to prison. Vilma Andersson",
-        "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T10:54:00+00:00",
-        "source": "Radio Sweden",
-        "url": "https://www.sverigesradio.se/artikel/9367903",
-        "contentType": "article"
-      },
-      {
-        "title": "New rural affairs minister faces criticism over views on sex purchases and polygamy",
-        "summary": "Sweden's new Rural Affairs Minister Hanna Mattsson Wagenius from the Center Party stands by her views that Sweden should legalize cannabis, buying sex, and she also wants to legalize polygamy. Speaking on Swedish Radio's",
-        "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T09:48:00+00:00",
-        "source": "Radio Sweden",
-        "url": "https://www.sverigesradio.se/artikel/9367780",
-        "contentType": "article"
-      },
-      {
-        "title": "Government defends plan to cut wolf numbers despite EU criticism",
-        "summary": "The new government's goal is still to reduce the number of wolves. This despite the European Commission having criticized Sweden's wolf policy. The criticism, however, does not worry Sweden's Minister for Agriculture and",
-        "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T05:00:00+00:00",
-        "source": "Radio Sweden",
-        "url": "https://www.sverigesradio.se/artikel/9367299",
-        "contentType": "article"
-      },
-      {
-        "title": "Sweden’s rail network 'well prepared' for Christmas travel rush",
-        "summary": "Sweden's Transport Administration (Trafikverket) says it's learned the lessons from last Christmas and New Year and is fully prepared to ensure a smooth trip for rail passengers travelling to meet friends and family over",
-        "meta": "Thu 17 Dec",
-        "publishedAt": "2026-12-17T15:21:00+00:00",
-        "source": "Radio Sweden",
-        "url": "https://www.sverigesradio.se/artikel/9367239",
-        "contentType": "article"
-      }
-    ],
-    "Local news": [
-      {
-        "title": "Surbiton tutor reveals how kids can fix their comprehension troubles",
-        "summary": "",
-        "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T16:07:01+00:00",
-        "source": "Kingston Nub News",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX0JJVDhneWdsV3JuLWxCNGFtbUVTWXpvTGpYaFpBY2NVVFd6bGpJVnhodVVZeTJHcEV3Vl9JdE9XN2lHcHh5clh0dGhzMzdJalY1UjZDdWFnV2hDM3E1aG5iX005OFFGYlJPMWVLQThoUGFaR0tXTmRMUTFucnVrcGpXRTlRRHhMV3VJM1JvYnV4dmgwdUVIZjZER0FKVnFkRmhnaWdvQUIwWUk0am5ISmxKOS1GT1JsVmdic1JUZHVzZw?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Surprise loved ones with unique town themed presents made right here in Teddington",
-        "summary": "",
-        "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T14:33:38+00:00",
-        "source": "Teddington Nub News",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNR19DREFldHB2b0YzazFFLTZ5eHEwdWhyUVNpSWVkanV1SnlvRjdyRGR1b3AyUThZRG95QUhYczFsS29uRnZ5bnBRdkZpTlhPRVpnbFl6TEJJVEJXcHFTUlBDWjFsclBpYUV0bmZCN2d4Nzd0RWhHQlpLTUpSM2JLRjJxWHd1a2o3Z1AxamRRWWVGRU9zZkdrMlN3V0dOdW1pelU1UEpOa1VRRktCOHFBb25sbnpLRHMxakRQVTVTYjByT0hhSjBIcU9MdmZCT1BkQVVVLVdzMG54dWNI?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Discover ten thoughtful Kingston-themed Christmas gift ideas",
-        "summary": "",
-        "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T14:32:33+00:00",
-        "source": "Kingston Nub News",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX0tJeVF2YURqLVJLTU96SXZEeTNRQzVoNm04WVJWS0FsXzVIcGV3ckg1Z0sxMGtBVnRoc0V6bEgxbXI4aWRHcWZ6cVFYOEFNWUMtUXRablhIUU93SFIyMVdIVFVFWlBNdUpIRFVmV25ENnlJU3BMNjJUX1J5M0tDOVR3SlVLZ1dsVE1GT3pNbzVTWU83a2thZ1g3ZVVvSmRlcEtsZ1RjSmUwUHlHQUhjZkN0c2hGUHhqdjZGcA?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": true,
-        "homeArea": false
-      },
-      {
-        "title": "237 Kingston families move into warm eco council homes for Christmas",
-        "summary": "",
-        "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T08:31:27+00:00",
-        "source": "Kingston Nub News",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdXczMnNXY1piMUVYUDRveWtIVGdQOVQwZFZjU3hJQXRLN0FudlktLVNFZEtOMl9IUHFtX00yM1U2eHNnYklQX1AySGtMYUppRnoxZ0ttMmFpQU1EMGh5ZFR0STlDMHRFQTd0ZEtPaEI0aUZpWF9FZkJhRnlYajk0a1ZONklkRk4xaU5nUWJSdTkySjRiWkRiaC1kQnhZWHdQN3JtbU5jeVdjbVZIa1NGVXc5QjVKOGpm?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": true,
-        "homeArea": false
-      },
-      {
-        "title": "Bushy Park's Christmas carriage rides are back for two mornings",
-        "summary": "",
-        "meta": "Thu 17 Dec",
-        "publishedAt": "2026-12-17T13:23:31+00:00",
-        "source": "London x London",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1iSnhmSmJ5RTVpbmtDZjV3bWY2V0ZYbEVqQ0s1MWRReEZFNGQxdm43eWVUei1MUmQwMEFtSUI1c196MV9nU0thbU41enBEX0VZWFZtMmpSek9abTFZaUtFVTZ1cmhUTkxsZ1pQTTdkby1veS13QUh3M1lnbVE?oc=5",
-        "contentType": "article",
-        "localPublication": false,
-        "familyActivity": true,
-        "homeArea": false
-      },
-      {
-        "title": "Five ways you can help lonely older people in Teddington this Christmas",
-        "summary": "",
-        "meta": "Wed 16 Dec",
-        "publishedAt": "2026-12-16T16:58:47+00:00",
-        "source": "Teddington Nub News",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRV96VTVTM3pFaFV1UjZiU2hmSVBWU19KNk91VUxyWTBUNl9hT2dDSzBYREwyajR4UWVtVGxOVlhSQVhYZW5HX0RILVRHNF94dnBNLWFIUnZtbmRPYURJVnlPOVg4V3R2ZmhKb1hBTXVkMDJsZjZNRUR3THo2dkJrLW43YTZObmxUV05Sbi1VN0JYdWxqUXFoNTNQNzVjb1lVZ3RGYWFYNV9EMVYxTThmSjVIdmpPY2N3QmotdDFKOXpFMHYzZ3BGbg?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": true,
-        "homeArea": false
-      },
-      {
-        "title": "Building a stronger future for Esher",
-        "summary": "",
-        "meta": "Tue 15 Dec",
-        "publishedAt": "2026-12-15T20:42:24+00:00",
-        "source": "Elmbridge Borough Council",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RM0ZmcXFUV29oWWJJMl9taUVsVDMza1d2TnVZVzBSOEVJQkRsVWdIdHM1c1pyQXpnal9DV25yX3VYZ1FfckFhNzRSb1FvWHB1aERTNUs0eHlEQ19VZXFYSnFOTjA2SXYyM3J0ZkVZRnMwUXNfaVgwZA?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Hampton Court's Horse Rangers win prestigious international award",
-        "summary": "",
-        "meta": "Tue 15 Dec",
-        "publishedAt": "2026-12-15T13:29:29+00:00",
-        "source": "London Borough of Richmond upon Thames",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRHlrcDVHSW1jMmlnZVZ6S0JwcGUtTVE2RG14SkJNNTYxdDBuZjFPeFcwdDJ2eHNCNTY4bGZmd3NsTjhkYUszd1NJUkZtd21mc1hJWk54UUdIQUNwZnluSVhHWGpjUDJRLUVWb2F5MkxybW1QcXNIYTJOTGFKQ2RkZXI0dTV4bWtxNUE4Ug?oc=5",
-        "contentType": "article",
-        "localPublication": false,
-        "familyActivity": false,
-        "homeArea": true
-      },
-      {
-        "title": "Bushy Park horse centre gets funding boost to care for animals supporting disabled children",
-        "summary": "",
-        "meta": "Tue 15 Dec",
-        "publishedAt": "2026-12-15T13:29:18+00:00",
-        "source": "Teddington Nub News",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRnNVMG5hMlBLc1hDMFRTNlZSY2E3cTI1WEFSUGE4U0c4UTlTOTBoYzhMdXJ4NGV4TjFVeWJNMndUb251ZjVBMXQ0cjNITk9EaDRQU2NFemlNT29BcVlJVlZtVzBWemxvaXpnTmpnMXh1Q1lVcWZkRUFfU1F2ZHl3bWR0YjNKOWJtazdtWkI5UERoSHZzU0lsTlpKS3NKX2tnakI3Yjh5Ykw0eDYzcjRRNGE1ZExfZHBBV1VUXzVMSzR1cjNTSnNvQmpVU3BIbHdEXzdJTWE5dUl5QQ?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Esher close gap on Oundle after 12th successive win at Leicester Lions",
-        "summary": "",
-        "meta": "Tue 15 Dec",
-        "publishedAt": "2026-12-15T05:00:00+00:00",
-        "source": "Surrey Comet",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaC1uZVdmYnZta2pSUTVjdmswVUtQcktORmZMVmxkR2xfZHlwWU9vTDczU09IWE1nUmV6Z3A4U1BwZ3REMXhvUk1nc2ktMWQ4dE00NVgwcjNoaUstak9ZTjJrNlZQUDRaR3FBZ003aklJVDc2aUFZNnk0ME03NGRsc0FiUzFodDl1NGtaN0phQlB4QXlkYm1QR2xn?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Hersham Boys Meaning: How Sham 69’s Biggest Hit Started as Album Filler",
-        "summary": "",
-        "meta": "Mon 14 Dec",
-        "publishedAt": "2026-12-14T11:13:54+00:00",
-        "source": "Neon Music",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DMXJpTURrbnlPVVl0a2RXdG9pX2NaRjdFczdfVUZCak4xSDFYMVpnZjM0azE3aEFrVkZtY2lGemN1SlhqSy1ZRDVkLUM5UzdZekVFWXRaeGtURnBKUlJxSHR3?oc=5",
-        "contentType": "article",
-        "localPublication": false,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "5 Hampton Court Road, Carlton, NSW 2218",
-        "summary": "",
-        "meta": "Sun 13 Dec",
-        "publishedAt": "2026-12-13T16:13:08+00:00",
-        "source": "Real Estate",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5pazJTYTJiX0ZrcFE3blJ1ajBIOTQyRFpqSjZKYXZVX0t6akpZbnZlSGtXYTFrb012Yi1XbHhGemF4WkRHSUJpNFJpVnlxa0FZTDRkOGJFNWdOWnI5cTFXcnVWclhiMVpVYWhZWWZSVi1ETnI5?oc=5",
-        "contentType": "article",
-        "localPublication": false,
-        "familyActivity": false,
-        "homeArea": true
-      }
-    ],
-    "AI": [
-      {
-        "title": "Hugging Face’s CEO raises a disturbing question about Anthropic and safety",
-        "summary": "",
-        "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T15:30:14+00:00",
-        "source": "LinkedIn",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNktYYU5kZ25idzk1ZjZyUjE2RXVKekJkUXMxZ2t5RkFITnZaMXF6SWlVWWo4bDBSMnlFTE1ZVHd5ZlNWQ2xPMkQzY01Ib3VvUWRqMUtXZ1Q3MjJBdnN3MGgzQ1ZfekJOcW96a25WWkF2Rl9QbzNoT0g5cFBCMXllMlNpZXlOcVJmcUc1X1liT09kVVZXMnJoVXlSaFVrcTQ?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
-        "summary": "",
-        "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T15:10:36+00:00",
-        "source": "The Decoder",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbEs5eHB4WURKeG5MSGd6a0czTVE2STl5bmJfQVJXLWNmbncxX21HSE94VkVrWjZ3ZFlZazdPWHduZXYxd3hnYVlfTzRaRU00bVN1ZEREQjZXdjBaSVFrRldCYVJ6VXI1Smp4RzkwSzVoX2plWWt5VTJKNzZKV3pvTUdjWU1pRGNMaVV6YUxXZFZyNlh1MUdYM2NINjhOcTRJbzNKUEhDbTU?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Agents abound: Anthropic conjectures and Lilly partners in AI drug discovery",
-        "summary": "",
-        "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T15:10:00+00:00",
-        "source": "Fierce Biotech",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWjVyQ0NBSEcxZ1NLRno1THRZNlNFdEFLVU1WTUNPblVVYVN0d3RzeWhlVmRYX2FSUDJ5cHNwSkZfeVJwMU1IaHI3LWNGVHJQYzVjWERHN3hYVFN3VmtuNW9kUW1MS1FYVUw4WURMYnotczFsWmx0LTJ0UXQ2bmNpUHpONGlqUzhEYnVfOTdkbV9oMGdvNUgwVndKV1Nwc2pud0E?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Anthropic paid UK staff £1.2m on average last year",
-        "summary": "",
-        "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T13:45:00+00:00",
-        "source": "The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT0VMRms0VEI1RldsOXFNdkd1YVZHUkJHR3E0eThnTmpzWWxGVXlqMHFIc25nUER4LTBsMkM4SVJoZlRTU1NLR05rRUk4ZnF2UzJZajRmRDYySldJcW9hODZ4YTFueHpHMWsxR2NocWNKdGNaRFR4OTNxZF9JQm44c21yWDFha1dnNU4xN0xTcHZpREJTeE5wclp4ZXVaMzk1?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-        "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offeri",
-        "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T13:00:03+00:00",
-        "source": "The Verge",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-        "contentType": "article"
-      },
-      {
-        "title": "Exclusive: Enveda taps AI, Anthropic to help write trial documents",
-        "summary": "",
-        "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T11:00:00+00:00",
-        "source": "Endpoints News",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbWxLR0dBZXBqSzhlSDZ5T2NPdHJfdDFSTFM3T3FqekUxTlVOcmZ5MVhGeWhzR19yeFdhd0RUekhFSm00U0lTSHUwUDI0QndFV1d1THRwc1RwN3pyZ0o2UUZWSTNkOEdsWS02aFFSYzZ0WWN5bXowWDllTDJtNE43WXdYREVVd08wanc?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Google launches Gemini Helium AI model that can cut coding costs",
-        "summary": "",
-        "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T16:00:01+00:00",
-        "source": "CNBC",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3WklGRE1VQUFuRFMxLS12WW93MUFVTGZjaFlkOENiRVlQZFNqQW9NbjV6Tm9QTlNWc3RwcU1idnI4Vkt5eDZKSmtic0hmcHUzWElvRkRvcmhUN0VXWjZRSXE4NDlHekhrVW9QRUp3WTlMRFN20gF6QVVfeXFMTjlUUjFKb1h5dkFsLXZxZC15X1hlYjR1SGVldFJEeHZrTDk4aVgwa1JEZmZzMkhyUG1ISTNicDVKX1c5MmxIdjhxWnZGNDN1RTdURFA2azkzRWZ5RW5pUkpIWm1rMXJ2VW5YTjN2S25XTEF3R0h5cDU0MVE?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "ESPA runs 1.6T DeepSeek-V4-Pro on a 24GB laptop at 15x oMLX",
-        "summary": "",
-        "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T07:58:21+00:00",
-        "source": "AI Weekly",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR3VTTGE1VTRCTHdIZG5MU2VMSFRJanh6Z0JSMHB4Z1pZa2pSUDFCclJCUjZUc2xxS2dvUlRTS3BxOWFCYUI5ZW9sWG1LTGxwY2FsUkdkRHFCakd2N284SXBfS0gxcEs0SVR5MzJpRXR5d3JTYmVrWDhkVldOWVU0VzhraS1VcGNlZXhzRmR3?oc=5",
-        "contentType": "article",
-        "liveChineseLab": true
-      },
-      {
-        "title": "MiniMax shares surge 150% as M4 model lifts $10B AI lab",
-        "summary": "",
-        "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T05:45:52+00:00",
-        "source": "Dealroom",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTVJzWDRoYmxXLVNfX1JVOGMwQ1ZuVDd2cmFGNHFfOERqa3JPbjVCTW5ENFpsWVNMNzRrR1JMV1dNRjBmY01XM0hWaWxhRWl3VDlGV2hNckROdF84X1JObDR4NU5TMkU3UFpWZEJEUVRVUzJZUVJoVlk3UWVWQzZRdEN0eW5PNUhDTFpuQnc5dUs?oc=5",
-        "contentType": "article",
-        "liveChineseLab": true
-      },
-      {
-        "title": "Kimi K3.1 Pro is now available in GitHub Copilot - GitHub Changelog",
-        "summary": "",
-        "meta": "Tue 15 Dec",
-        "publishedAt": "2026-12-15T21:31:11+00:00",
-        "source": "The GitHub Blog",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUWhDWmcxYS1ZQXpBejJTRk1pNWd3eWk4amdYX3lWVGthTnpjZG56Qkc4dFg0bl9PS1Noa0VTc0FNMWZOZFZYNTZUQkQ4ekg2QU8wTnRqdHJacnlSUF9CZi1IMGdSV0c0Y2huVzN4bnA0SV9iWnlYbjZzTGZqU0JxVFc0dk1fS2ZkNFlGeDZLVUpJcGVHWTdFOHVR?oc=5",
-        "contentType": "article",
-        "liveChineseLab": true
-      }
-    ],
-    "Fun": [
-      {
-        "id": "kingston-christmas-market-2026",
-        "title": "Kingston Traditional European Christmas Market",
-        "location": "Ancient Market Place & Alpine Village · Kingston upon Thames",
-        "summary": "Traditional wooden chalets serving mulled wine, bratwurst, artisan gifts, children's carousel rides, and live festive music on the pyramid stage.",
-        "when": "12 November – 24 December 2026 · Daily from 10am",
-        "startDate": "2026-11-12",
-        "endDate": "2026-12-24",
-        "ages": "All ages welcome; very family-friendly",
-        "cost": "Free entry to market area and Alpine Village",
-        "tags": [
-          "Events",
-          "Christmas",
-          "Markets",
-          "Festive"
-        ],
-        "source": "Kingston Christmas Market",
-        "url": "https://www.kingstonchristmasmarket.co.uk/",
-        "venue": "kingston-christmas-market",
-        "kind": "event",
-        "contentType": "activity",
-        "verifiedAt": "2026-12-18"
-      },
-      {
-        "id": "hampton-court-ice-rink-2026",
-        "title": "Hampton Court Palace Open-Air Festive Ice Rink",
-        "location": "Tudor Palace Forecourt · East Molesey",
-        "summary": "Skate under the illuminated Tudor facade of Henry VIII's palace right in East Molesey. Features skate aids for young children and a heated café.",
-        "when": "20 November – 31 December 2026 · 10am–9pm daily",
-        "startDate": "2026-11-20",
-        "endDate": "2026-12-31",
-        "ages": "Ages 3+ (skate aids available for toddlers)",
-        "cost": "Adults £18–£21, Children £13–£15; booking essential",
-        "tags": [
-          "Events",
-          "Christmas",
-          "Ice-skating",
-          "East Molesey"
-        ],
-        "source": "Hampton Court Palace Ice Rink",
-        "url": "https://hamptoncourtpalaceicerink.co.uk/",
-        "venue": "hampton-court-ice-rink",
-        "kind": "event",
-        "contentType": "activity",
-        "verifiedAt": "2026-12-18"
-      },
-      {
-        "id": "chessington-christmas-2026",
-        "title": "Christmas at Chessington",
-        "location": "Chessington World of Adventures · Chessington",
-        "summary": "Visit Father Christmas in his grotto through the Christmas Village, then catch the festive panto on the Mane Stage, the carollers and selected rides.",
-        "when": "Selected dates until 24 December",
-        "startDate": "2026-11-21",
-        "endDate": "2026-12-24",
-        "ages": "Christmas day out for all ages",
-        "cost": "From £32pp; book ahead for selected dates",
-        "tags": [
-          "Events",
-          "Christmas",
-          "Theme Park",
-          "Family"
-        ],
-        "source": "Chessington World of Adventures",
-        "url": "https://www.chessington.com/explore/events/christmas/",
-        "venue": "chessington",
-        "kind": "event",
-        "contentType": "activity",
-        "verifiedAt": "2026-12-18"
-      },
-      {
-        "id": "bentall-santas-grotto-2026",
-        "title": "Santa’s Grotto at The Bentall Centre",
-        "location": "The Bentall Centre · Kingston upon Thames",
-        "summary": "Meet Santa and his elves and share your Christmas wishes in the centre’s grotto. Book a slot before visiting.",
-        "when": "Selected dates 1–20 December, then 21–23 December · 11am–5pm",
-        "startDate": "2026-12-01",
-        "endDate": "2026-12-23",
-        "ages": "Families; see booking page",
-        "cost": "Booking required; see booking page for details",
-        "tags": [
-          "Events",
-          "Christmas",
-          "Indoors"
-        ],
-        "source": "The Bentall Centre",
-        "url": "https://www.bentallcentre.co.uk/whats-on/",
-        "venue": "bentalls-kingston",
-        "kind": "event",
-        "contentType": "activity",
-        "verifiedAt": "2026-12-18"
-      },
-      {
-        "id": "orleans-play-explore-draw-2026",
-        "title": "Play Explore Draw: Family Activity",
-        "location": "Orleans House Gallery · Twickenham",
-        "summary": "Borrow a game pack from the Front Desk and play an outdoor board game by artist Sarina Mantle, with drawing, looking and listening challenges around the gallery grounds.",
-        "when": "5 December 2026 – 31 March 2027 · 10am–5pm; gallery closed Mondays",
-        "startDate": "2026-12-05",
-        "endDate": "2027-03-31",
-        "ages": "Suitable for children aged 8+ and their families",
-        "cost": "Free to borrow",
-        "tags": [
-          "Events",
-          "Creative",
-          "Outdoors"
-        ],
-        "source": "Orleans House Gallery",
-        "url": "https://www.orleanshousegallery.org/events/play-explore-draw-family-activity/",
-        "venue": "orleans",
-        "kind": "event",
-        "contentType": "activity",
-        "verifiedAt": "2026-12-18"
-      },
-      {
-        "id": "richmond-park-carriage-rides-2026",
-        "title": "Winter Carriage Rides in Richmond Park",
-        "location": "Holly Lodge, Richmond Park · Richmond",
-        "summary": "A 75-minute festive experience: an hour-long ride through the park in a six-person carriage drawn by Shire horses, with seasonal refreshments and a visit to the working stables.",
-        "when": "Selected dates, 5 December 2026 – 1 January 2027",
-        "startDate": "2026-12-05",
-        "endDate": "2027-01-01",
-        "ages": "Children are welcome; carriages cannot take wheelchair users",
-        "cost": "Paid; one ticket (plus booking fee) seats six in an exclusive carriage",
-        "tags": [
-          "Events",
-          "Christmas",
-          "Outdoors"
-        ],
-        "source": "The Royal Parks",
-        "url": "https://www.royalparks.org.uk/whats-on/winter-carriage-rides-richmond-park-2026",
-        "venue": "richmond-park",
-        "kind": "event",
-        "contentType": "activity",
-        "verifiedAt": "2026-12-18"
-      },
-      {
-        "id": "brooklands-christmas-holidays-2026",
-        "title": "Christmas Holidays at Brooklands Museum",
-        "location": "Brooklands Museum · Weybridge",
-        "summary": "Follow the Grand Prix-themed scavenger hunt trail and design your own Christmas wreath in the Sunbeam Café. Vintage bus rides and short Concorde family tours cost extra. The museum is closed 24–26 December.",
-        "when": "19 December – 3 January · wreath-making 10am–3.30pm",
-        "startDate": "2026-12-19",
-        "endDate": "2027-01-03",
-        "ages": "Families; children under 4 go free",
-        "cost": "Museum admission; kids entry from £10.15; bus rides and Concorde tours extra",
-        "tags": [
-          "Events",
-          "Christmas",
-          "Indoors",
-          "Outdoors"
-        ],
-        "source": "Brooklands Museum",
-        "url": "https://www.brooklandsmuseum.com/whats-on/christmas-holidays/",
-        "venue": "brooklands",
-        "kind": "event",
-        "contentType": "activity",
-        "verifiedAt": "2026-12-18"
-      },
-      {
-        "id": "stwc-christmas-grotto-2026",
-        "title": "STWC Christmas Grotto",
-        "location": "STWC charity warehouse, 18 Southsea Road · Kingston upon Thames",
-        "summary": "Visit Santa’s grotto and share your wishes ahead of Christmas at a charity warehouse full of sustainable gift items.",
-        "when": "Saturday 19 December · 2pm–6pm",
-        "startDate": "2026-12-19",
-        "endDate": "2026-12-19",
-        "ages": "Santa has gifts for children of primary school age and under",
-        "cost": "See organiser for event admission",
-        "tags": [
-          "Events",
-          "Christmas",
-          "Indoors"
-        ],
-        "source": "Kingston Council",
-        "url": "https://www.kingston.gov.uk/events/stwc-christmas-grotto-2026",
-        "venue": "stwc-kingston",
-        "kind": "event",
-        "contentType": "activity",
-        "verifiedAt": "2026-12-18"
-      },
-      {
-        "id": "kempton-new-year-steam-2026",
-        "title": "Kempton Steam Museum New Year’s Steam Up",
-        "location": "Kempton Steam Museum · Hanworth",
-        "summary": "See the mighty triple-expansion engine steam back to life to end the year. An optional joint ticket adds the London Museum of Water & Steam and a Routemaster bus shuttle between the two.",
-        "when": "29–31 December · 10.30am–4pm",
-        "startDate": "2026-12-29",
-        "endDate": "2026-12-31",
-        "ages": "Family outing; the heritage bus has no step-free access",
-        "cost": "Paid admission; see booking page for ticket options",
-        "tags": [
-          "Events",
-          "Open-days",
-          "Indoors"
-        ],
-        "source": "Kempton Steam Museum",
-        "url": "https://kemptonsteam.merlintickets.co.uk/product/EVNT00010",
-        "venue": "kempton-steam",
-        "kind": "event",
-        "contentType": "activity",
-        "verifiedAt": "2026-12-18"
-      },
-      {
-        "id": "brooklands-new-years-day-2027",
-        "title": "New Year's Day Classic Gathering",
-        "location": "Brooklands Museum · Weybridge",
-        "summary": "Brooklands’ largest annual event fills the site with classic vehicles, plus live music, a winter BBQ and breakfast and lunch stalls. Pre-booking is recommended.",
-        "when": "Friday 1 January 2027 · 9am–4pm",
-        "startDate": "2027-01-01",
-        "endDate": "2027-01-01",
-        "ages": "Family event; check the museum’s visitor information",
-        "cost": "Included in museum admission; tickets also available on the door",
-        "tags": [
-          "Events",
-          "Festivals",
-          "Outdoors"
-        ],
-        "source": "Brooklands Museum",
-        "url": "https://www.brooklandsmuseum.com/whats-on/calendar/new-years-day-classic-gathering/",
-        "venue": "brooklands",
-        "kind": "event",
-        "contentType": "activity",
-        "verifiedAt": "2026-12-18"
-      },
-      {
-        "id": "landmark-rapunzel-2027",
-        "title": "Rapunzel",
-        "location": "Landmark Arts Centre · Teddington",
-        "summary": "Nix Theatre Company presents Tom Whalley’s Rapunzel with the full pantomime treatment: comedy, heroes and villains, and plenty of audience participation. About 2 hours including interval.",
-        "when": "Friday 15 – Saturday 16 January 2027; see booking page for times",
-        "startDate": "2027-01-15",
-        "endDate": "2027-01-16",
-        "ages": "Family pantomime; check the booking page for guidance",
-        "cost": "See booking page for ticket prices",
-        "tags": [
-          "Events",
-          "Panto",
-          "Indoors"
-        ],
-        "source": "Landmark Arts Centre",
-        "url": "https://www.landmarkartscentre.org/shows/rapunzel/",
-        "venue": "landmark",
-        "kind": "event",
-        "contentType": "activity",
-        "verifiedAt": "2026-12-18"
-      },
-      {
-        "id": "chessington-february-half-term-2027",
-        "title": "February Half-Term at Chessington",
-        "location": "Chessington World of Adventures · Chessington",
-        "summary": "Selected family rides plus Chessington Zoo and SEA LIFE Aquarium, animal talks with zookeepers and giraffe sneak peeks.",
-        "when": "12–21 February",
-        "startDate": "2027-02-12",
-        "endDate": "2027-02-21",
-        "ages": "Whole family; under 90cm visit free",
-        "cost": "Day tickets online from £24pp",
-        "tags": [
-          "Events",
-          "Half-term",
-          "Theme Park",
-          "Family"
-        ],
-        "source": "Chessington World of Adventures",
-        "url": "https://www.chessington.com/explore/events/february-half-term/",
-        "venue": "chessington",
-        "kind": "event",
-        "contentType": "activity",
-        "verifiedAt": "2026-12-18"
-      }
-    ]
-  },
   "refreshStatus": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "degraded": true,
     "carriedForward": {
-      "weather": "Met Office data incomplete (No verified landmark, civic, town-centre or exact-place photo found for Shobdon, Herefordshire)"
+      "watch": "validator: pete: reality TV appeared in TV Picks"
     },
     "toppedUpSections": {},
     "failedSteps": {}
