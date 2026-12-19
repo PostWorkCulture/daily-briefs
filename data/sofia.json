@@ -1,10 +1,10 @@
 {
-  "updatedLabel": "Saturday, 19 December 2026 · refreshed 5:01am",
+  "updatedLabel": "Saturday, 19 December 2026 · refreshed 3:59pm",
   "edition": {
     "date": "2026-12-19",
-    "slot": "morning",
-    "label": "Morning edition",
-    "publishedAt": "2026-12-19T05:01:08.456129+00:00"
+    "slot": "afternoon",
+    "label": "Afternoon edition",
+    "publishedAt": "2026-12-19T15:59:08.409808+00:00"
   },
   "worldFact": {
     "id": "france-gastronomic-meal-tradition",
@@ -35,24 +35,24 @@
         "date": "2026-12-19",
         "high": 10,
         "low": 8,
-        "summary": "Light showers",
-        "condition": "Light showers",
+        "summary": "Heavy rain",
+        "condition": "Heavy rain",
         "rainChance": 95,
         "source": "Met Office"
       },
       {
         "date": "2026-12-20",
         "high": 9,
-        "low": 4,
-        "summary": "Overcast",
-        "condition": "Overcast",
+        "low": 5,
+        "summary": "Light rain",
+        "condition": "Light rain",
         "rainChance": 70,
         "source": "Met Office"
       },
       {
         "date": "2026-12-21",
         "high": 8,
-        "low": 3,
+        "low": 4,
         "summary": "Heavy rain",
         "condition": "Heavy rain",
         "rainChance": 95,
@@ -64,22 +64,22 @@
         "low": 1,
         "summary": "Sunny intervals",
         "condition": "Sunny intervals",
-        "rainChance": 20,
+        "rainChance": 30,
         "source": "Met Office"
       },
       {
         "date": "2026-12-23",
         "high": 9,
-        "low": 6,
+        "low": 7,
         "summary": "Cloudy",
         "condition": "Cloudy",
-        "rainChance": 4,
+        "rainChance": 20,
         "source": "Met Office"
       },
       {
         "date": "2026-12-24",
-        "high": 12,
-        "low": 11,
+        "high": 11,
+        "low": 10,
         "summary": "Overcast",
         "condition": "Overcast",
         "rainChance": 10,
@@ -88,10 +88,10 @@
       {
         "date": "2026-12-25",
         "high": 12,
-        "low": 8,
+        "low": 7,
         "summary": "Overcast",
         "condition": "Overcast",
-        "rainChance": 10,
+        "rainChance": 20,
         "source": "Met Office"
       }
     ],
@@ -156,73 +156,75 @@
         "time": "13:00",
         "temp": 9,
         "rainChance": 95,
-        "condition": "Light showers"
+        "condition": "Light showers",
+        "earlier": true
       },
       {
         "time": "14:00",
         "temp": 9,
         "rainChance": 95,
-        "condition": "Light showers"
+        "condition": "Light showers",
+        "earlier": true
       },
       {
         "time": "15:00",
         "temp": 9,
-        "rainChance": 90,
+        "rainChance": 60,
         "condition": "Light showers"
       },
       {
         "time": "16:00",
         "temp": 9,
-        "rainChance": 50,
-        "condition": "Cloudy"
-      },
-      {
-        "time": "17:00",
-        "temp": 9,
         "rainChance": 40,
         "condition": "Light showers"
       },
       {
-        "time": "18:00",
-        "temp": 8,
+        "time": "17:00",
+        "temp": 9,
         "rainChance": 70,
         "condition": "Light rain"
       },
       {
-        "time": "19:00",
+        "time": "18:00",
         "temp": 9,
+        "rainChance": 95,
+        "condition": "Heavy rain"
+      },
+      {
+        "time": "19:00",
+        "temp": 8,
         "rainChance": 90,
         "condition": "Heavy rain"
       },
       {
         "time": "20:00",
-        "temp": 9,
+        "temp": 8,
         "rainChance": 90,
         "condition": "Heavy rain"
       },
       {
         "time": "21:00",
-        "temp": 9,
+        "temp": 8,
         "rainChance": 90,
         "condition": "Heavy rain"
       },
       {
         "time": "22:00",
-        "temp": 9,
+        "temp": 8,
         "rainChance": 90,
-        "condition": "Heavy rain"
+        "condition": "Heavy showers"
       },
       {
         "time": "23:00",
-        "temp": 9,
-        "rainChance": 90,
-        "condition": "Light rain"
+        "temp": 8,
+        "rainChance": 80,
+        "condition": "Light showers"
       }
     ],
     "hourlyDate": "2026-12-19",
     "bestOutdoor": {
       "label": "Check hourly Met Office forecast",
-      "detail": "Light showers expected · rain chance around 95%",
+      "detail": "Heavy rain expected · rain chance around 95%",
       "source": "Met Office"
     },
     "source": "Met Office",
@@ -284,21 +286,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "Pete Office",
-      "summary": "",
-      "url": "",
-      "start": "2026-12-21T00:00:00+00:00",
-      "end": "2026-12-22T00:00:00+00:00",
-      "date": "2026-12-21",
-      "time": "All day",
-      "allDay": true,
-      "color": "#7ae7bf",
-      "colorId": "2",
-      "googleEventId": "2qhtko3pett9rat8mhqjbjl1vi",
-      "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
-    {
       "title": "XMAS BREAK",
       "summary": "",
       "url": "",
@@ -311,6 +298,21 @@
       "colorId": null,
       "googleEventId": "6o0e4m1jmitqlmslvre7r3rbf6",
       "calendarColorSource": "calendar-default",
+      "feed": "4886e929"
+    },
+    {
+      "title": "Pete Office",
+      "summary": "",
+      "url": "",
+      "start": "2026-12-21T00:00:00+00:00",
+      "end": "2026-12-22T00:00:00+00:00",
+      "date": "2026-12-21",
+      "time": "All day",
+      "allDay": true,
+      "color": "#7ae7bf",
+      "colorId": "2",
+      "googleEventId": "2qhtko3pett9rat8mhqjbjl1vi",
+      "calendarColorSource": "google",
       "feed": "4886e929"
     },
     {
@@ -434,21 +436,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "Clara's b-day party",
-      "summary": "",
-      "url": "",
-      "start": "2027-01-03T00:00:00+00:00",
-      "end": "2027-01-04T00:00:00+00:00",
-      "date": "2027-01-03",
-      "time": "All day",
-      "allDay": true,
-      "color": "#dbadff",
-      "colorId": "3",
-      "googleEventId": "ccrm6dr560oj0b9k70s30b9kccojibb164om8bb16krm6or3cpgjee35cg",
-      "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
-    {
       "title": "Football 10-11am",
       "summary": "",
       "url": "",
@@ -460,6 +447,21 @@
       "color": "#51b749",
       "colorId": "10",
       "googleEventId": "cks68cpgcdh36b9h6sqmab9k6ssjebb168om6b9h61gjaohmc4o3ee1pcg",
+      "calendarColorSource": "google",
+      "feed": "4886e929"
+    },
+    {
+      "title": "Clara's b-day party",
+      "summary": "",
+      "url": "",
+      "start": "2027-01-03T00:00:00+00:00",
+      "end": "2027-01-04T00:00:00+00:00",
+      "date": "2027-01-03",
+      "time": "All day",
+      "allDay": true,
+      "color": "#dbadff",
+      "colorId": "3",
+      "googleEventId": "ccrm6dr560oj0b9k70s30b9kccojibb164om8bb16krm6or3cpgjee35cg",
       "calendarColorSource": "google",
       "feed": "4886e929"
     },
@@ -830,16 +832,16 @@
       "section": "Sweden"
     },
     {
-      "title": "Enjoy family fun at Jump In by AirHop Esher this Christmas",
+      "title": "MP calls for end to Hampton Court Palace garden access charges",
       "summary": "",
-      "meta": "Fri 18 Dec",
-      "publishedAt": "2026-12-18T17:34:00+00:00",
-      "source": "Surrey Live",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTjktQ3NrTlhWUXNzbDVOaGo3WmdZTzlXMnJsUVBhOUNFY0ViQVlVelZPRGdtTHNpUXZKN0ZBQTFUOV9NVXJzOWV5VWY1UHU2N0FCblUtSWJmTktqdDJ4ancxYkFyYUJ3dzNKNlJuaGVNcVQtbzV3LVNQUV9iQXJjWmc4MjFtZ1NqNFHSAY8BQVVfeXFMTkZyeVUtNUFNTklUZFlmZERxcXZQbC1BWU1ZazlFeWRaNWFha3Q0aUI3MUg4ZXNxeDYtU3pfVnlldUJVNFVOWFR1bnY1YVUtODRsV3RLczVZWUtkdVdYSnpRVlFUdnRtMzRsM29COThYT1VVQXpsT09acWFxUDVwdG43S0c3NkNhQUVESGYtVzA?oc=5",
+      "meta": "Sat 19 Dec",
+      "publishedAt": "2026-12-19T14:04:49+00:00",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Wa2VrUEt4S0EwejVxM1FxOFk1OGZBaUFKQUh2TTI1VjJDTmxyaEpEY3pHRnNnX2o5MVdMNDZ6bnpuLWl0THpfY1ltaHNxNnIwQ1p1Y2t4V2tHNXRnUVE?oc=5",
       "contentType": "article",
-      "localPublication": true,
-      "familyActivity": true,
-      "homeArea": false,
+      "localPublication": false,
+      "familyActivity": false,
+      "homeArea": true,
       "section": "Local"
     },
     {
@@ -996,6 +998,30 @@
     ],
     "Local news": [
       {
+        "title": "MP calls for end to Hampton Court Palace garden access charges",
+        "summary": "",
+        "meta": "Sat 19 Dec",
+        "publishedAt": "2026-12-19T14:04:49+00:00",
+        "source": "BBC",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Wa2VrUEt4S0EwejVxM1FxOFk1OGZBaUFKQUh2TTI1VjJDTmxyaEpEY3pHRnNnX2o5MVdMNDZ6bnpuLWl0THpfY1ltaHNxNnIwQ1p1Y2t4V2tHNXRnUVE?oc=5",
+        "contentType": "article",
+        "localPublication": false,
+        "familyActivity": false,
+        "homeArea": true
+      },
+      {
+        "title": "Maidstone - Walton & Hersham",
+        "summary": "",
+        "meta": "Sat 19 Dec",
+        "publishedAt": "2026-12-19T08:03:06+00:00",
+        "source": "Flashscore.com",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQODRNWjkzR1lkOVFLbzVjTmg2NE5WWXFSMjRabXRlNUQzNkdYVzV5Q3JUVHA1WEtHQkF0TmF3eDB3Y3dLQUJoUEZrRExUWkpvNmZyQXFxdWd2OUVHUHAwS0I5bk5aLXZmTlFFUnBWYXRNNUREX1BhWjlUSGIyVk1mZnpQYnlTY2tQdjhDU3NR?oc=5",
+        "contentType": "article",
+        "localPublication": false,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
         "title": "Enjoy family fun at Jump In by AirHop Esher this Christmas",
         "summary": "",
         "meta": "Fri 18 Dec",
@@ -1056,6 +1082,30 @@
         "homeArea": false
       },
       {
+        "title": "Kingston Upon Thames Optometrist Opportunity - OCT",
+        "summary": "",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T08:18:06+00:00",
+        "source": "Teddington Nub News",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNM0lZcUthZ0p0VmV3T2ZISjF0U3BtS1NxRi1KUmJGTjhYVExHVFNiZ1lyX29KZXN1XzM3TVppQndoNkJKRzFPelNvb3k1QlZUOGxvMlV2VXhCbC1ZTkdLRGxVdjBrek41UGZITEpaQWdtc3JfMEtrQlpBRGoxUTlDbG13SldHeGVCcDBCRTRXNUJzb0RrcHBxQzZ4anRsMnVjMkswcmgwMnZvblFGbDBUZQ?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
+        "title": "Homeless Kingston couple face freezing Christmas on streets as rehousing plea fails",
+        "summary": "",
+        "meta": "Thu 17 Dec",
+        "publishedAt": "2026-12-17T15:40:41+00:00",
+        "source": "Kingston Nub News",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPT3VnX29SZ2gyd2RZeDNYbFMzVjdfTmRCRlR3UmxjM1Y0UEdOMlVGcTYtTlkxS0hYbjhFc3daemZvQWtCUkZ5RGFRdm1jQm8tOFd5bjc1WnJPeXhhcXZjRjlYWVpKYzA0T0NxZUtYVFdIcGpycm0xcDJsR0F0VVVpNnY2RTh3dy1WSTFyUGhiTnhabTdDVC10UFB1YzhhaW9WRlNNTTBCRzJtVWdhOWFXQnkwUERCV0NCcEU0dWFlR0VrbzN6eDExUkQzZzU?oc=5",
+        "contentType": "article",
+        "localPublication": true,
+        "familyActivity": true,
+        "homeArea": false
+      },
+      {
         "title": "Bushy Park's Christmas carriage rides are back for two mornings",
         "summary": "",
         "meta": "Thu 17 Dec",
@@ -1068,15 +1118,15 @@
         "homeArea": false
       },
       {
-        "title": "Five ways you can help lonely older people in Teddington this Christmas",
+        "title": "Car crash leaves hole in historic Grade II listed Bushy Park wall in Teddington",
         "summary": "",
-        "meta": "Wed 16 Dec",
-        "publishedAt": "2026-12-16T16:58:47+00:00",
+        "meta": "Thu 17 Dec",
+        "publishedAt": "2026-12-17T13:09:39+00:00",
         "source": "Teddington Nub News",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRV96VTVTM3pFaFV1UjZiU2hmSVBWU19KNk91VUxyWTBUNl9hT2dDSzBYREwyajR4UWVtVGxOVlhSQVhYZW5HX0RILVRHNF94dnBNLWFIUnZtbmRPYURJVnlPOVg4V3R2ZmhKb1hBTXVkMDJsZjZNRUR3THo2dkJrLW43YTZObmxUV05Sbi1VN0JYdWxqUXFoNTNQNzVjb1lVZ3RGYWFYNV9EMVYxTThmSjVIdmpPY2N3QmotdDFKOXpFMHYzZ3BGbg?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQV25WRlNkMUhyd2RCUy1lZV9aVElfVTJJVjJlNjFvMmg2WklnRmRwVGxwSTdGaFJhTjN2b19ZSTBwT0Fac2V0UUYxQ0xCSkd4MFBGTWg5b0FYdkQ4QjBESkdEOVVwVjVqemJVR3RVZG1SWmNWbjVqS1V5NUNjc2twNVBqSzI3SnZiMzk1NzdUbXRxMXloVjVIZlNlNU1HSUpZOGdCZVpKT2U5R21fUUpGYy1nMjM4SXpYY0w3UWR3WHl0TlJqRzRpam13?oc=5",
         "contentType": "article",
         "localPublication": true,
-        "familyActivity": true,
+        "familyActivity": false,
         "homeArea": false
       },
       {
@@ -1090,137 +1140,79 @@
         "localPublication": false,
         "familyActivity": false,
         "homeArea": true
-      },
-      {
-        "title": "Bushy Park horse centre gets funding boost to care for animals supporting disabled children",
-        "summary": "",
-        "meta": "Tue 15 Dec",
-        "publishedAt": "2026-12-15T13:29:18+00:00",
-        "source": "Teddington Nub News",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRnNVMG5hMlBLc1hDMFRTNlZSY2E3cTI1WEFSUGE4U0c4UTlTOTBoYzhMdXJ4NGV4TjFVeWJNMndUb251ZjVBMXQ0cjNITk9EaDRQU2NFemlNT29BcVlJVlZtVzBWemxvaXpnTmpnMXh1Q1lVcWZkRUFfU1F2ZHl3bWR0YjNKOWJtazdtWkI5UERoSHZzU0lsTlpKS3NKX2tnakI3Yjh5Ykw0eDYzcjRRNGE1ZExfZHBBV1VUXzVMSzR1cjNTSnNvQmpVU3BIbHdEXzdJTWE5dUl5QQ?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Esher close gap on Oundle after 12th successive win at Leicester Lions",
-        "summary": "",
-        "meta": "Tue 15 Dec",
-        "publishedAt": "2026-12-15T05:00:00+00:00",
-        "source": "Surrey Comet",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaC1uZVdmYnZta2pSUTVjdmswVUtQcktORmZMVmxkR2xfZHlwWU9vTDczU09IWE1nUmV6Z3A4U1BwZ3REMXhvUk1nc2ktMWQ4dE00NVgwcjNoaUstak9ZTjJrNlZQUDRaR3FBZ003aklJVDc2aUFZNnk0ME03NGRsc0FiUzFodDl1NGtaN0phQlB4QXlkYm1QR2xn?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Shop Local in Teddington | Architects / Architectural Designers",
-        "summary": "",
-        "meta": "Mon 14 Dec",
-        "publishedAt": "2026-12-14T17:00:33+00:00",
-        "source": "Teddington Nub News",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RdDNDVE9LVlJJVjJ3WVRCRG12TG9NQ1RDTjVhMENlbUhRbk9lS1JNWTZoRjNzbERucnBCNGJCTHhENUhzbVhMTlFkT2l3QUJ4dHFOODR4MEpMUlN5el9xbUlYMzJOdVI5UEZMNTAyd0FQOEFkMXZHREZ5TFRCYW8?oc=5",
-        "contentType": "article",
-        "localPublication": true,
-        "familyActivity": false,
-        "homeArea": false
-      },
-      {
-        "title": "Truro City beat Walton and Hersham 5-4 on penalties in FA Trophy",
-        "summary": "",
-        "meta": "Sat 12 Dec",
-        "publishedAt": "2026-12-12T17:32:08+00:00",
-        "source": "BBC",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PZElSOGt3cE55TFZQdWFnLVMwSC12VzQxREFHeHAwVnIxeHA5ZFc3ejhSbGx0N2VyYlZnZTRReXZ4VWg0M3dscHpxcUFwTVpBeEttVDBweGlzX1pRQUJ2R0Jkc0hUSHUt?oc=5",
-        "contentType": "article",
-        "localPublication": false,
-        "familyActivity": false,
-        "homeArea": false
       }
     ],
     "AI": [
       {
-        "title": "I gave Claude Code, Google Antigravity, and ChatGPT Codex my childhood DOS platformer, and only one gave me a Steam-worthy remake",
-        "summary": "",
-        "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T22:31:20+00:00",
-        "source": "XDA",
-        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQM0dnamFMQ3JVVE5NTF9POE11RFFBbzVGakNaYklGVFBwMTd1Q0dkSTBFX2JtNGxFMHFRT3lNZV9rWjhid0JFV2ZSZGdsYldodUtzSTlCVHdwdkVpczByVmhHNzV1bkJKcWQ3b0xzRnhvMXlYdVh3Z2RBVWtSUi0zYUxqNmE1V2dIWl9RdXIwdFJiVHRmNk9oSUlHWFMyR3BGSW9VTTRUemxUMjFzdHJEc2hCMnVjcEZNTmlWQWR4WlVZaDhfWm1tdGxuQy03RW9FRjgwNWFvaDZuSE1FMVUyTi14MTJfQVZaYkE2MFhRTQ?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-        "summary": "",
-        "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T20:48:26+00:00",
-        "source": "TechCrunch",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNzNOdlVBZE54NmpIU29JVU9vV3llTUxwcWxHV05QTlNxZEhrU3RzS1hlNFZIVVRqZk1OZjlDY0pqQnZnT1BLRzRNR01vSVRUVm5GWGxmbU9nSjc0WnFuOFAxXzlBLVlERFhrQkRscXR0ZFViZ25MbTMtYUhNTHpVTlJETGhyOU93UGtYVnRxTE4weEhUSHBCd0JHdkhpQUlGLTFsaFZMUl9ZeFRIU0xvalBB?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Anthropic Has Deployed a Huge Number of AI Agents Internally and They're Creating Hopeless Corporate Gridlock",
-        "summary": "",
-        "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T15:46:34+00:00",
-        "source": "Futurism",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaVpybzRCQVRrOTRnQzExcEdWTUVrLS0tNHhrczhpTUJEeThQNEtMdVFXQUx6eVd3YWQxSVlJa01uSlhhSUJKV2N3UkppdmtLaDltX3RibzVoeHNIUVJGekY3UkZyR1FBZV9zYlpkNXpzUDdSaG9UWVN0NWtXVTJ1eEpZcDRJbUh0VVdrRTB3dDlZUXVS?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Anthropic paid UK staff £1.2m on average last year",
-        "summary": "",
-        "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T13:45:00+00:00",
-        "source": "The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT0VMRms0VEI1RldsOXFNdkd1YVZHUkJHR3E0eThnTmpzWWxGVXlqMHFIc25nUER4LTBsMkM4SVJoZlRTU1NLR05rRUk4ZnF2UzJZajRmRDYySldJcW9hODZ4YTFueHpHMWsxR2NocWNKdGNaRFR4OTNxZF9JQm44c21yWDFha1dnNU4xN0xTcHZpREJTeE5wclp4ZXVaMzk1?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-        "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-        "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T22:19:44+00:00",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-        "contentType": "article"
-      },
-      {
-        "title": "Google launches Gemini Helium AI model that can cut coding costs",
-        "summary": "",
-        "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T16:00:01+00:00",
-        "source": "CNBC",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3WklGRE1VQUFuRFMxLS12WW93MUFVTGZjaFlkOENiRVlQZFNqQW9NbjV6Tm9QTlNWc3RwcU1idnI4Vkt5eDZKSmtic0hmcHUzWElvRkRvcmhUN0VXWjZRSXE4NDlHekhrVW9QRUp3WTlMRFN20gF6QVVfeXFMTjlUUjFKb1h5dkFsLXZxZC15X1hlYjR1SGVldFJEeHZrTDk4aVgwa1JEZmZzMkhyUG1ISTNicDVKX1c5MmxIdjhxWnZGNDN1RTdURFA2azkzRWZ5RW5pUkpIWm1rMXJ2VW5YTjN2S25XTEF3R0h5cDU0MVE?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "OpenAI releases GPT-6.3 Astra",
+        "title": "Anthropic expands Claude safeguards to prevent uncontrolled AI development",
         "summary": "",
         "meta": "Sat 19 Dec",
-        "publishedAt": "2026-12-19T00:24:10+00:00",
-        "source": "Mashable",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53N0JNNHROeUJLZzRCSEstUGNDa0xGVVZpQUhfejZtOFd0NXZfQTZjYjBQTWNlSVhabGtacERsWkdPQzJvMHhHNUVnczk2ZHlCZGhVUGdSLUdpblZGWXBZVFdOT1hrQQ?oc=5",
+        "publishedAt": "2026-12-19T15:17:20+00:00",
+        "source": "Anadolu Ajansı",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcmxUSmphdGF4V0JpQllZdEY0eVc1a0lSZzk2SjJZcHpoS1dvZzYwNTJFSm5FV0RzZG5kTG51SmxqZHdseHFPdTZEM1lzVlMwMzhqQlNWbDg1Vnpfcl83Y2NrRTdKVnR2Y0I2MXR3YzlxTWlxTFB3YTVvWndCbklWSHpZeHR5Skc3Rl9sWTVEc1BwZFJsdXRnd21DUmdINEdjT1hCUUN5M2NnT1RpNl80VnlvTTFUZXNraGZvWDZtZkFJREFPV1U4TFNxYw?oc=5",
         "contentType": "article"
       },
       {
-        "title": "MiniMax shares surge 150% as M4 model lifts $10B AI lab",
-        "summary": "",
-        "meta": "Fri 18 Dec",
-        "publishedAt": "2026-12-18T05:45:52+00:00",
-        "source": "Dealroom",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTVJzWDRoYmxXLVNfX1JVOGMwQ1ZuVDd2cmFGNHFfOERqa3JPbjVCTW5ENFpsWVNMNzRrR1JMV1dNRjBmY01XM0hWaWxhRWl3VDlGV2hNckROdF84X1JObDR4NU5TMkU3UFpWZEJEUVRVUzJZUVJoVlk3UWVWQzZRdEN0eW5PNUhDTFpuQnc5dUs?oc=5",
-        "contentType": "article",
-        "liveChineseLab": true
+        "title": "The year AI got better, and the backlash got worse",
+        "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to age",
+        "meta": "Sat 19 Dec",
+        "publishedAt": "2026-12-19T15:00:00+00:00",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+        "contentType": "article"
       },
       {
-        "title": "DeepSeek speeds up agents on its V4.1 Flash model at an unchanged price",
+        "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
         "summary": "",
-        "meta": "Wed 16 Dec",
-        "publishedAt": "2026-12-16T11:33:00+00:00",
-        "source": "ActuIA",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSVNOMnRRUExiYlBIZDVrQWFmZUc2VlBmTUNRbXRySTFMZmFUeWlOSHc0WUR3NVl4S0M4b0UxejU2c3JNYzFNdHZlTXVWMFBWZHRtYUl5NVZEQzVoeUJFVGFxVzNZdUkxWlZrUnBKSlVsRExRTTlVbWhMYkVTVWx1SGptZGEzVEVKb3R2YUY3WEQzbXZobVJMYVNOTDZrcGRyUU9Udg?oc=5",
+        "meta": "Sat 19 Dec",
+        "publishedAt": "2026-12-19T14:24:43+00:00",
+        "source": "Interconnects AI",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XcDBUWkVCTjE1NXoyRjZYTjdnak44NURzUk8yNVRCMzhvbUF0YzYwRnJ2RkFyRmVpdUY4VW5yMWF0VTZ0aktGRm41YjlTN2VCb3N1NmgyX3U1RXluS3VsUG96NGgxd2FvdzVJamRqN08tSTA?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "I used Claude Code to do something I had no talent for, and it changed how I think about creativity",
+        "summary": "",
+        "meta": "Sat 19 Dec",
+        "publishedAt": "2026-12-19T11:00:19+00:00",
+        "source": "XDA",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOczhGckQyZ0ZrSGZXNGZFRm1VbG9GbXRQTkxqbWVIcHpNMTFnWXNBbjZnaFpVXzNQZ1QyUFpkZDhFMlVKdmhMZDFyXy10MW5BUzdlcUZ5cGFpWkc5aDBoRHV4NzBCMFQtOXRhMVY5amplRzBwUDR4WjNadW50QzFZZjZQZENPWUZISUJCTU5jblAyVDRCM2haUXNIakJnMUFsSkNXRVBpRUF0Q0hjclJxWGJWaFRiWk10T1ZB?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Anthropic launches Claude Conjectures; Biopharma’s winners and losers; and more",
+        "summary": "",
+        "meta": "Sat 19 Dec",
+        "publishedAt": "2026-12-19T11:00:00+00:00",
+        "source": "Endpoints News",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdnlWcEdncm9xWUVhd3BhOHZEdEg0bm8zOEFlQWVXLVBoX25Eb3BtLXoyT0o2ZTJtRXAtMHc1OUVsdnJ0THhDeDVYVjl5d1prRDA1RkttQkFvNTlNUGJGMUN0dnB4eG9vRHJodGZNUnowamJ5WW9SZElteE4yelhtbndjd21id3hBWFZ6OHYzTDRPQWdhT3dqOE1Ed3d3ZVFxakE?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+        "summary": "",
+        "meta": "Sat 19 Dec",
+        "publishedAt": "2026-12-19T10:00:00+00:00",
+        "source": "NPR",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVRwNFJPTzZWeU1KTnp0MXJuZm5ibWJHQnloQlR2S0Z1d19pQ1pzelY5WHRlLXR1elRpblU3THdzM1d0bXJxSWlnVmdIREkzeGlXU1Jsb2ZKVk02bEJnWmRhc2tFSElaT1Y1amRmN01oSHVUY2twR1JwckcwVHRwXzlNcUhwNnNoUWRvZVBkWC1Td01hRGJCZg?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "What is Rattle, Anthropic's new programming language? A Rust-like research language that proves code correct",
+        "summary": "",
+        "meta": "Sat 19 Dec",
+        "publishedAt": "2026-12-19T09:32:24+00:00",
+        "source": "Nacionale",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeEQzMU00d19TS2Q3V2RkVThpRkFzVU9IRURwdEJIdG5uRnBaV0RnUUhyRklHM3ViSlJsbXlvaVcwbXk0MmJZdmY1dlZfcGxOWGRLQWRQLWxmaWtCYzJPcUNRRWlFcXN2XzRveHRNSjJXdU1tYW10eklaZl80Qmd4S0N5eTVQZlQzaFFMdk92NG9Ua2NtU0N1bjctYWxSOWVyeGl5MTF1SXE5aTRDcFVsTjd3?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Run DeepSeek V4.1 Flash on AMD Ryzen™ AI Max PRO 400 Series Agentic PCs",
+        "summary": "",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T20:03:41+00:00",
+        "source": "AMD",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVUtKTHFNVlZraENWWE1OTmhPMEcwZTVDcG1WbHE0NGdFcTVsUVNLYmtVYnd0a0pfTVhWbVFGcHF0SEJEYTk2UkZ2QnJreHlqZExEcGN3U3hrT19LN2EtUHVZT2haZGNGZkEtMG1NMG4zOURVbVEtdE45YTNiaGJWbUQybE5vWXEzSWF1dGpGYU5INlVoZFZLU0JMWQ?oc=5",
         "contentType": "article",
         "liveChineseLab": true
       },
@@ -1231,6 +1223,16 @@
         "publishedAt": "2026-12-15T21:31:11+00:00",
         "source": "The GitHub Blog",
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUWhDWmcxYS1ZQXpBejJTRk1pNWd3eWk4amdYX3lWVGthTnpjZG56Qkc4dFg0bl9PS1Noa0VTc0FNMWZOZFZYNTZUQkQ4ekg2QU8wTnRqdHJacnlSUF9CZi1IMGdSV0c0Y2huVzN4bnA0SV9iWnlYbjZzTGZqU0JxVFc0dk1fS2ZkNFlGeDZLVUpJcGVHWTdFOHVR?oc=5",
+        "contentType": "article",
+        "liveChineseLab": true
+      },
+      {
+        "title": "MiniMax shares surge 150% as M4 model lifts $10B AI lab",
+        "summary": "",
+        "meta": "Fri 18 Dec",
+        "publishedAt": "2026-12-18T05:45:52+00:00",
+        "source": "Dealroom",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTVJzWDRoYmxXLVNfX1JVOGMwQ1ZuVDd2cmFGNHFfOERqa3JPbjVCTW5ENFpsWVNMNzRrR1JMV1dNRjBmY01XM0hWaWxhRWl3VDlGV2hNckROdF84X1JObDR4NU5TMkU3UFpWZEJEUVRVUzJZUVJoVlk3UWVWQzZRdEN0eW5PNUhDTFpuQnc5dUs?oc=5",
         "contentType": "article",
         "liveChineseLab": true
       }
@@ -1301,28 +1303,6 @@
         "source": "Chessington World of Adventures",
         "url": "https://www.chessington.com/explore/events/christmas/",
         "venue": "chessington",
-        "kind": "event",
-        "contentType": "activity",
-        "verifiedAt": "2026-12-19"
-      },
-      {
-        "id": "bentall-santas-grotto-2026",
-        "title": "Santa’s Grotto at The Bentall Centre",
-        "location": "The Bentall Centre · Kingston upon Thames",
-        "summary": "Meet Santa and his elves and share your Christmas wishes in the centre’s grotto. Book a slot before visiting.",
-        "when": "Selected dates 1–20 December, then 21–23 December · 11am–5pm",
-        "startDate": "2026-12-01",
-        "endDate": "2026-12-23",
-        "ages": "Families; see booking page",
-        "cost": "Booking required; see booking page for details",
-        "tags": [
-          "Events",
-          "Christmas",
-          "Indoors"
-        ],
-        "source": "The Bentall Centre",
-        "url": "https://www.bentallcentre.co.uk/whats-on/",
-        "venue": "bentalls-kingston",
         "kind": "event",
         "contentType": "activity",
         "verifiedAt": "2026-12-19"
@@ -1456,28 +1436,6 @@
         "source": "Brooklands Museum",
         "url": "https://www.brooklandsmuseum.com/whats-on/calendar/new-years-day-classic-gathering/",
         "venue": "brooklands",
-        "kind": "event",
-        "contentType": "activity",
-        "verifiedAt": "2026-12-19"
-      },
-      {
-        "id": "landmark-rapunzel-2027",
-        "title": "Rapunzel",
-        "location": "Landmark Arts Centre · Teddington",
-        "summary": "Nix Theatre Company presents Tom Whalley’s Rapunzel with the full pantomime treatment: comedy, heroes and villains, and plenty of audience participation. About 2 hours including interval.",
-        "when": "Friday 15 – Saturday 16 January 2027; see booking page for times",
-        "startDate": "2027-01-15",
-        "endDate": "2027-01-16",
-        "ages": "Family pantomime; check the booking page for guidance",
-        "cost": "See booking page for ticket prices",
-        "tags": [
-          "Events",
-          "Panto",
-          "Indoors"
-        ],
-        "source": "Landmark Arts Centre",
-        "url": "https://www.landmarkartscentre.org/shows/rapunzel/",
-        "venue": "landmark",
         "kind": "event",
         "contentType": "activity",
         "verifiedAt": "2026-12-19"
@@ -1655,6 +1613,7 @@
     "date": "2026-12-19",
     "degraded": true,
     "carriedForward": {
+      "weather": "Met Office data incomplete (No verified landmark, civic, town-centre or exact-place photo found for Mount Batten, Plymouth)",
       "watch": "validator: pete: reality TV appeared in TV Picks"
     },
     "toppedUpSections": {},
