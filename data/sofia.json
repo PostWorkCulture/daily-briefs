@@ -1,10 +1,10 @@
 {
-  "updatedLabel": "Saturday, 19 December 2026 · refreshed 3:59pm",
+  "updatedLabel": "Saturday, 19 December 2026 · refreshed 7:55pm",
   "edition": {
     "date": "2026-12-19",
-    "slot": "afternoon",
-    "label": "Afternoon edition",
-    "publishedAt": "2026-12-19T15:59:08.409808+00:00"
+    "slot": "evening",
+    "label": "Evening edition",
+    "publishedAt": "2026-12-19T19:55:07.432564+00:00"
   },
   "worldFact": {
     "id": "france-gastronomic-meal-tradition",
@@ -26,14 +26,14 @@
     "imageHeight": 1080
   },
   "weather": {
-    "temp": "9°",
-    "summary": "Heavy rain",
-    "condition": "Heavy rain",
-    "currentRainChance": 90,
+    "temp": "8°",
+    "summary": "Light rain",
+    "condition": "Light rain",
+    "currentRainChance": 80,
     "daily": [
       {
         "date": "2026-12-19",
-        "high": 10,
+        "high": 9,
         "low": 8,
         "summary": "Heavy rain",
         "condition": "Heavy rain",
@@ -51,7 +51,7 @@
       },
       {
         "date": "2026-12-21",
-        "high": 8,
+        "high": 9,
         "low": 3,
         "summary": "Light rain",
         "condition": "Light rain",
@@ -61,19 +61,19 @@
       {
         "date": "2026-12-22",
         "high": 9,
-        "low": 1,
+        "low": 2,
         "summary": "Sunny intervals",
         "condition": "Sunny intervals",
-        "rainChance": 20,
+        "rainChance": 30,
         "source": "Met Office"
       },
       {
         "date": "2026-12-23",
         "high": 10,
-        "low": 7,
+        "low": 8,
         "summary": "Sunny intervals",
         "condition": "Sunny intervals",
-        "rainChance": 30,
+        "rainChance": 40,
         "source": "Met Office"
       },
       {
@@ -184,13 +184,15 @@
         "time": "17:00",
         "temp": 8,
         "rainChance": 90,
-        "condition": "Heavy rain"
+        "condition": "Heavy rain",
+        "earlier": true
       },
       {
         "time": "18:00",
         "temp": 9,
         "rainChance": 95,
-        "condition": "Heavy rain"
+        "condition": "Heavy rain",
+        "earlier": true
       },
       {
         "time": "19:00",
@@ -201,26 +203,26 @@
       {
         "time": "20:00",
         "temp": 8,
-        "rainChance": 95,
-        "condition": "Heavy rain"
+        "rainChance": 80,
+        "condition": "Light rain"
       },
       {
         "time": "21:00",
         "temp": 8,
-        "rainChance": 95,
+        "rainChance": 90,
         "condition": "Heavy rain"
       },
       {
         "time": "22:00",
         "temp": 9,
         "rainChance": 90,
-        "condition": "Heavy showers"
+        "condition": "Heavy rain"
       },
       {
         "time": "23:00",
         "temp": 9,
         "rainChance": 80,
-        "condition": "Light showers"
+        "condition": "Light rain"
       }
     ],
     "hourlyDate": "2026-12-19",
@@ -261,10 +263,10 @@
         "displayLocation": "Shobdon, Herefordshire",
         "value": "2.3°C",
         "photo": {
-          "src": "assets/weather-extremes/cold.webp?v=a327acf19d44",
-          "page": "https://commons.wikimedia.org/wiki/File:Arrow_flood_plain_-_geograph.org.uk_-_388745.jpg",
-          "credit": "Richard Webb · CC BY-SA 2.0",
-          "alt": "Shobdon, Herefordshire",
+          "src": "assets/weather-extremes/cold.webp?v=a6311ee9fbda",
+          "page": "https://commons.wikimedia.org/wiki/File:A_Misty_Day_in_Shobdon_Hill_Wood_-_geograph.org.uk_-_4731211.jpg",
+          "credit": "Des Blenkinsopp · CC BY-SA 2.0",
+          "alt": "A Misty Day in Shobdon Hill Wood",
           "width": 1600,
           "height": 900
         }
@@ -438,21 +440,6 @@
       "feed": "4886e929"
     },
     {
-      "title": "Football 10-11am",
-      "summary": "",
-      "url": "",
-      "start": "2027-01-03T00:00:00+00:00",
-      "end": "2027-01-04T00:00:00+00:00",
-      "date": "2027-01-03",
-      "time": "All day",
-      "allDay": true,
-      "color": "#51b749",
-      "colorId": "10",
-      "googleEventId": "cks68cpgcdh36b9h6sqmab9k6ssjebb168om6b9h61gjaohmc4o3ee1pcg",
-      "calendarColorSource": "google",
-      "feed": "4886e929"
-    },
-    {
       "title": "Clara's b-day party",
       "summary": "",
       "url": "",
@@ -464,6 +451,21 @@
       "color": "#dbadff",
       "colorId": "3",
       "googleEventId": "ccrm6dr560oj0b9k70s30b9kccojibb164om8bb16krm6or3cpgjee35cg",
+      "calendarColorSource": "google",
+      "feed": "4886e929"
+    },
+    {
+      "title": "Football 10-11am",
+      "summary": "",
+      "url": "",
+      "start": "2027-01-03T00:00:00+00:00",
+      "end": "2027-01-04T00:00:00+00:00",
+      "date": "2027-01-03",
+      "time": "All day",
+      "allDay": true,
+      "color": "#51b749",
+      "colorId": "10",
+      "googleEventId": "cks68cpgcdh36b9h6sqmab9k6ssjebb168om6b9h61gjaohmc4o3ee1pcg",
       "calendarColorSource": "google",
       "feed": "4886e929"
     },
@@ -834,16 +836,16 @@
       "section": "Sweden"
     },
     {
-      "title": "MP calls for end to Hampton Court Palace garden access charges",
+      "title": "Maidstone - Walton & Hersham",
       "summary": "",
       "meta": "Sat 19 Dec",
-      "publishedAt": "2026-12-19T14:04:49+00:00",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Wa2VrUEt4S0EwejVxM1FxOFk1OGZBaUFKQUh2TTI1VjJDTmxyaEpEY3pHRnNnX2o5MVdMNDZ6bnpuLWl0THpfY1ltaHNxNnIwQ1p1Y2t4V2tHNXRnUVE?oc=5",
+      "publishedAt": "2026-12-19T15:42:17+00:00",
+      "source": "Flashscore.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQODRNWjkzR1lkOVFLbzVjTmg2NE5WWXFSMjRabXRlNUQzNkdYVzV5Q3JUVHA1WEtHQkF0TmF3eDB3Y3dLQUJoUEZrRExUWkpvNmZyQXFxdWd2OUVHUHAwS0I5bk5aLXZmTlFFUnBWYXRNNUREX1BhWjlUSGIyVk1mZnpQYnlTY2tQdjhDU3NR?oc=5",
       "contentType": "article",
       "localPublication": false,
       "familyActivity": false,
-      "homeArea": true,
+      "homeArea": false,
       "section": "Local"
     },
     {
@@ -1000,6 +1002,18 @@
     ],
     "Local news": [
       {
+        "title": "Maidstone - Walton & Hersham",
+        "summary": "",
+        "meta": "Sat 19 Dec",
+        "publishedAt": "2026-12-19T15:42:17+00:00",
+        "source": "Flashscore.com",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQODRNWjkzR1lkOVFLbzVjTmg2NE5WWXFSMjRabXRlNUQzNkdYVzV5Q3JUVHA1WEtHQkF0TmF3eDB3Y3dLQUJoUEZrRExUWkpvNmZyQXFxdWd2OUVHUHAwS0I5bk5aLXZmTlFFUnBWYXRNNUREX1BhWjlUSGIyVk1mZnpQYnlTY2tQdjhDU3NR?oc=5",
+        "contentType": "article",
+        "localPublication": false,
+        "familyActivity": false,
+        "homeArea": false
+      },
+      {
         "title": "MP calls for end to Hampton Court Palace garden access charges",
         "summary": "",
         "meta": "Sat 19 Dec",
@@ -1010,18 +1024,6 @@
         "localPublication": false,
         "familyActivity": false,
         "homeArea": true
-      },
-      {
-        "title": "Maidstone - Walton & Hersham",
-        "summary": "",
-        "meta": "Sat 19 Dec",
-        "publishedAt": "2026-12-19T08:03:06+00:00",
-        "source": "Flashscore.com",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQODRNWjkzR1lkOVFLbzVjTmg2NE5WWXFSMjRabXRlNUQzNkdYVzV5Q3JUVHA1WEtHQkF0TmF3eDB3Y3dLQUJoUEZrRExUWkpvNmZyQXFxdWd2OUVHUHAwS0I5bk5aLXZmTlFFUnBWYXRNNUREX1BhWjlUSGIyVk1mZnpQYnlTY2tQdjhDU3NR?oc=5",
-        "contentType": "article",
-        "localPublication": false,
-        "familyActivity": false,
-        "homeArea": false
       },
       {
         "title": "Enjoy family fun at Jump In by AirHop Esher this Christmas",
@@ -1146,12 +1148,48 @@
     ],
     "AI": [
       {
+        "title": "I didn't think Claude could replace Gemini on my phone; these 3 features changed that",
+        "summary": "",
+        "meta": "Sat 19 Dec",
+        "publishedAt": "2026-12-19T18:00:10+00:00",
+        "source": "Android Police",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVHdrMUlEamdmOHZ4U0ZyMDA2NTd4ZHpRUkxhb1pKeGRUOVRndmtFMjl6dVZ4UnUtczVDRFQ3TXZvQjhDcjRZWkhPZ3ByelFiT280UVA5Nk12M2diNzF6VkVFeVNVTWl4RTlNUTgxaU9hZWtiWjBCVHRXT3Q1UWEyajhSMVNONmt3Y0ZybnFaa2loVlExeHRBZlpKRDVoYmxFS2pFcnZ0cEdVZjNqT0k3anhn?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Anthropic says no immediate threat to online security",
+        "summary": "",
+        "meta": "Sat 19 Dec",
+        "publishedAt": "2026-12-19T17:32:55+00:00",
+        "source": "AFP.com",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WY2RXd3RrTFp2ODBvTmpXbTRhSlFKamgxUDd2NGlSZ0k4cTY1WTZHb0ptS3RKUHQ5aGxfTWIxWU9tTUlXY2ZxQWhJMA?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Anthropic's 'Terminator' Models Were Built To Save Us",
+        "summary": "",
+        "meta": "Sat 19 Dec",
+        "publishedAt": "2026-12-19T15:44:25+00:00",
+        "source": "Forbes",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUXdnc1BhanV1WW93bzh1bVdkLS0zWXR1OXFLdy1QU3RiZXRxUWxVc2xVX0VYbXd0d05lUzIwUlQ0dG1sZEtGREtRN0NHZ0RfT0dCdnBwQXZvbXl5ZElBbmVMSUQtM3B3SS0yZU5mZUUyMjRXRjhUUENtZVdNMnZ6VE9CTWs4WlhwYkJkWnVIaVNKVUVzdlpKM3ZGQkNGUllmY1pTeUJhTzhyQ1gtOUE?oc=5",
+        "contentType": "article"
+      },
+      {
+        "title": "Anthropic built a programming language to verify AI-generated code — but there’s a catch",
+        "summary": "",
+        "meta": "Sat 19 Dec",
+        "publishedAt": "2026-12-19T15:30:49+00:00",
+        "source": "The New Stack",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VeG15ZnJqZHVJb2tQeF9SRndJUEFFR3BWVXZva2JGRXF0WUlicXN4QXJ4OHF4eVNpdld5RkRCM0tpTWptY3daYWJsaUEzMEloWWRLSVk0TjlRcE85a1hLbEtlU2ExX28yRVE?oc=5",
+        "contentType": "article"
+      },
+      {
         "title": "Anthropic expands Claude safeguards to prevent uncontrolled AI development",
         "summary": "",
         "meta": "Sat 19 Dec",
         "publishedAt": "2026-12-19T15:17:20+00:00",
         "source": "Anadolu Ajansı",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcmxUSmphdGF4V0JpQllZdEY0eVc1a0lSZzk2SjJZcHpoS1dvZzYwNTJFSm5FV0RzZG5kTG51SmxqZHdseHFPdTZEM1lzVlMwMzhqQlNWbDg1Vnpfcl83Y2NrRTdKVnR2Y0I2MXR3YzlxTWlxTFB3YTVvWndCbklWSHpZeHR5Skc3Rl9sWTVEc1BwZFJsdXRnd21DUmdINEdjT1hCUUN5M2NnT1RpNl80VnlvTTFUZXNraGZvWDZtZkFJREFPV1U4TFNxYw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOY0REb3FuWjE3aVNyd19uZ2k4dUtqSUlPMzFOLU5YNlRsYVBCSl9yd0tjaFNyLUVaNFo4eWpzRGQ4QXpRNEZLSzhDSi1ZNXNNRF9kQ0RIZmR3OVBXYW9aNlpsLTl1eHN3eWRhZTVSblZyM0s3X2wxZ25xMGM4aHowcHg3SkxHdUNmM0Qwd3Fac0FmWmpYckdCRHNvNTZnOV9jN2F2WnRTTXBwWUVWNzRPTEVyUUJxRWh4N3dNeVFZQTJlbGhKVkE?oc=5",
         "contentType": "article"
       },
       {
@@ -1170,42 +1208,6 @@
         "publishedAt": "2026-12-19T14:24:43+00:00",
         "source": "Interconnects AI",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XcDBUWkVCTjE1NXoyRjZYTjdnak44NURzUk8yNVRCMzhvbUF0YzYwRnJ2RkFyRmVpdUY4VW5yMWF0VTZ0aktGRm41YjlTN2VCb3N1NmgyX3U1RXluS3VsUG96NGgxd2FvdzVJamRqN08tSTA?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "I used Claude Code to do something I had no talent for, and it changed how I think about creativity",
-        "summary": "",
-        "meta": "Sat 19 Dec",
-        "publishedAt": "2026-12-19T11:00:19+00:00",
-        "source": "XDA",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOczhGckQyZ0ZrSGZXNGZFRm1VbG9GbXRQTkxqbWVIcHpNMTFnWXNBbjZnaFpVXzNQZ1QyUFpkZDhFMlVKdmhMZDFyXy10MW5BUzdlcUZ5cGFpWkc5aDBoRHV4NzBCMFQtOXRhMVY5amplRzBwUDR4WjNadW50QzFZZjZQZENPWUZISUJCTU5jblAyVDRCM2haUXNIakJnMUFsSkNXRVBpRUF0Q0hjclJxWGJWaFRiWk10T1ZB?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Anthropic launches Claude Conjectures; Biopharma’s winners and losers; and more",
-        "summary": "",
-        "meta": "Sat 19 Dec",
-        "publishedAt": "2026-12-19T11:00:00+00:00",
-        "source": "Endpoints News",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdnlWcEdncm9xWUVhd3BhOHZEdEg0bm8zOEFlQWVXLVBoX25Eb3BtLXoyT0o2ZTJtRXAtMHc1OUVsdnJ0THhDeDVYVjl5d1prRDA1RkttQkFvNTlNUGJGMUN0dnB4eG9vRHJodGZNUnowamJ5WW9SZElteE4yelhtbndjd21id3hBWFZ6OHYzTDRPQWdhT3dqOE1Ed3d3ZVFxakE?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-        "summary": "",
-        "meta": "Sat 19 Dec",
-        "publishedAt": "2026-12-19T10:00:00+00:00",
-        "source": "NPR",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVRwNFJPTzZWeU1KTnp0MXJuZm5ibWJHQnloQlR2S0Z1d19pQ1pzelY5WHRlLXR1elRpblU3THdzM1d0bXJxSWlnVmdIREkzeGlXU1Jsb2ZKVk02bEJnWmRhc2tFSElaT1Y1amRmN01oSHVUY2twR1JwckcwVHRwXzlNcUhwNnNoUWRvZVBkWC1Td01hRGJCZg?oc=5",
-        "contentType": "article"
-      },
-      {
-        "title": "What is Rattle, Anthropic's new programming language? A Rust-like research language that proves code correct",
-        "summary": "",
-        "meta": "Sat 19 Dec",
-        "publishedAt": "2026-12-19T09:32:24+00:00",
-        "source": "Nacionale",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeEQzMU00d19TS2Q3V2RkVThpRkFzVU9IRURwdEJIdG5uRnBaV0RnUUhyRklHM3ViSlJsbXlvaVcwbXk0MmJZdmY1dlZfcGxOWGRLQWRQLWxmaWtCYzJPcUNRRWlFcXN2XzRveHRNSjJXdU1tYW10eklaZl80Qmd4S0N5eTVQZlQzaFFMdk92NG9Ua2NtU0N1bjctYWxSOWVyeGl5MTF1SXE5aTRDcFVsTjd3?oc=5",
         "contentType": "article"
       },
       {
@@ -1305,6 +1307,28 @@
         "source": "Chessington World of Adventures",
         "url": "https://www.chessington.com/explore/events/christmas/",
         "venue": "chessington",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-19"
+      },
+      {
+        "id": "bentall-santas-grotto-2026",
+        "title": "Santa’s Grotto at The Bentall Centre",
+        "location": "The Bentall Centre · Kingston upon Thames",
+        "summary": "Meet Santa and his elves and share your Christmas wishes in the centre’s grotto. Book a slot before visiting.",
+        "when": "Selected dates 1–20 December, then 21–23 December · 11am–5pm",
+        "startDate": "2026-12-01",
+        "endDate": "2026-12-23",
+        "ages": "Families; see booking page",
+        "cost": "Booking required; see booking page for details",
+        "tags": [
+          "Events",
+          "Christmas",
+          "Indoors"
+        ],
+        "source": "The Bentall Centre",
+        "url": "https://www.bentallcentre.co.uk/whats-on/",
+        "venue": "bentalls-kingston",
         "kind": "event",
         "contentType": "activity",
         "verifiedAt": "2026-12-19"
@@ -1438,6 +1462,28 @@
         "source": "Brooklands Museum",
         "url": "https://www.brooklandsmuseum.com/whats-on/calendar/new-years-day-classic-gathering/",
         "venue": "brooklands",
+        "kind": "event",
+        "contentType": "activity",
+        "verifiedAt": "2026-12-19"
+      },
+      {
+        "id": "landmark-rapunzel-2027",
+        "title": "Rapunzel",
+        "location": "Landmark Arts Centre · Teddington",
+        "summary": "Nix Theatre Company presents Tom Whalley’s Rapunzel with the full pantomime treatment: comedy, heroes and villains, and plenty of audience participation. About 2 hours including interval.",
+        "when": "Friday 15 – Saturday 16 January 2027; see booking page for times",
+        "startDate": "2027-01-15",
+        "endDate": "2027-01-16",
+        "ages": "Family pantomime; check the booking page for guidance",
+        "cost": "See booking page for ticket prices",
+        "tags": [
+          "Events",
+          "Panto",
+          "Indoors"
+        ],
+        "source": "Landmark Arts Centre",
+        "url": "https://www.landmarkartscentre.org/shows/rapunzel/",
+        "venue": "landmark",
         "kind": "event",
         "contentType": "activity",
         "verifiedAt": "2026-12-19"
@@ -1615,7 +1661,6 @@
     "date": "2026-12-19",
     "degraded": true,
     "carriedForward": {
-      "weather": "Met Office data incomplete (No verified landmark, civic, town-centre or exact-place photo found for Mount Batten, Plymouth)",
       "watch": "validator: pete: reality TV appeared in TV Picks"
     },
     "toppedUpSections": {},
